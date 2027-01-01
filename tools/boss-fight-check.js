@@ -17,6 +17,8 @@ const ok=(n,c,d)=>{out.push((c?'  ok   ':'  FAIL ')+n+(d?'   '+d:''));if(!c)bad+
 /* run one fight at a fixed life fraction for `secs`, walking the player in a
    straight line so a predictor has something to predict */
 const FIGHT=(a)=>{const g=window.__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;W.projs.length=0;
+  /* stage every fight on open floor: the new areas put arrivals by walls and edges */
+  {const o=g.openNear(P.x,P.y,5)||g.openNear(P.x,P.y,3);if(o){P.x=o.x;P.y=o.y}}
   /* dungeon arrivals sit in a corner room, so the spot four tiles east can be wall */
   let e=g.spawn(a.k,P.x+4,P.y,{});for(const[dx,dy]of[[-4,0],[0,4],[0,-4],[3,3],[-3,3],[3,-3],[-3,-3]]){if(e)break;e=g.spawn(a.k,P.x+dx,P.y+dy,{})}for(let r=2;r<9&&!e;r++){const f=g.floorNear(P.x+r,P.y,8);if(f)e=g.spawn(a.k,f.x,f.y,{})}e.aggro=true;e.p1=e.p2=e.asked=1;if(a.doubt)e.doubt=1;
   let i=0;const o={lanes:0,pads:0,ring:0,board:0,slowDrain:0,white:0,kinds:{},aims:[],stopped:0,used:0};const seen=new Set();
@@ -60,7 +62,7 @@ ok('last third: the floor is covered but for one tile',o.board>=8&&o.pads>=1,'bl
 ok('last third: no more lanes',o.lanes===0,'lanes '+o.lanes);
 /* Micah, 2026-11-02: giving it the seventh part ends the fight. Survive a short last phase, it stops. */
 await p.evaluate(()=>{const g=__g,W=g.W,P=g.P;W.ents.length=0;W.fx.length=0;W.projs.length=0;g.G.module=1;g.G.q.q25=2;
-  const e=g.spawn('boss5',P.x+4,P.y,{});e.aggro=true;e.p1=e.asked=1;e.hp=e.max*.3;window.__pv=e;g.update(1/60)});
+  {const o=g.openNear(P.x,P.y,5)||g.openNear(P.x,P.y,4);if(o){P.x=o.x;P.y=o.y}}const e=g.spawn('boss5',P.x+4,P.y,{});e.aggro=true;e.p1=e.asked=1;e.hp=e.max*.3;window.__pv=e;g.update(1/60)});
 let gave=0;for(let i=0;i<30&&!gave;i++){gave=await p.evaluate(()=>{const b=[...document.querySelectorAll('#dBtns button:not([disabled])')].find(x=>/nineteen/.test(x.textContent));if(b){b.click();return 1}return 0});if(!gave)await p.waitForTimeout(300)}
 o=await p.evaluate(()=>{const g=__g,W=g.W,P=g.P,e=window.__pv;const hp0=e.hp;let shots=0,minDm=9;const seen=new Set();
   for(let i=0;i<60*16&&W.ents.includes(e);i++){P.hp=P.max;e.stun=0;if(i===60)e.hits=0;g.update(1/60);if(W.ents.includes(e))minDm=Math.min(minDm,e.dm);
@@ -68,7 +70,8 @@ o=await p.evaluate(()=>{const g=__g,W=g.W,P=g.P,e=window.__pv;const hp0=e.hp;let
   return{alive:W.ents.includes(e),hpSame:e.hp===hp0,dm0:minDm===0,shots,y:e.yielded,q25:g.G.q.q25}});
 ok('giving it the seventh part starts a last phase it cannot be hurt in',gave&&o.dm0&&o.shots>=10,'shots '+o.shots);
 ok('surviving the last phase, PROVIDENCE chooses to stop',!o.alive&&o.y===1&&o.q25===3&&o.hpSame,JSON.stringify(o));
-await p.waitForTimeout(1500);let sc='';for(let i=0;i<20&&!/stop/.test(sc);i++){await p.waitForTimeout(400);sc=await p.evaluate(()=>(document.getElementById('scene')||{}).innerText||'')}
+/* the hand-over ending now opens on the pages; step through to the card that says it stopped */
+await p.waitForTimeout(1500);let sc='';for(let i=0;i<24&&!/chose to stop/.test(sc);i++){await p.waitForTimeout(400);sc=await p.evaluate(()=>(document.getElementById('scene')||{}).innerText||'');if(i%4===3&&!/chose to stop/.test(sc))await p.evaluate(()=>{const n=document.getElementById('scNext');n&&n.click()})}
 const sc0=await p.evaluate(()=>(document.getElementById('scene')||{}).innerText||'');
 ok('the ending says it chose to stop',/chose to stop/.test(sc),sc.slice(0,80));
 await clearUI(p);
@@ -83,6 +86,8 @@ ok('and MANDATE comes in from the edges',o.white>=2,'white '+o.white);
 /* TARO-9: off the dock it shrugs most of a blow off; lure a charge across the dock and it saves */
 await run(24,{k:'mech',f:1,secs:0});
 o=await p.evaluate(async()=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;
+  /* its charges run in lanes: stage it in the roomiest open floor, its own room if it has one */
+  {const c=W.suAt||P;const o=g.openNear(c.x,c.y,6)||g.openNear(c.x,c.y,5)||g.openNear(c.x,c.y,4);if(o){P.x=o.x;P.y=o.y}}
   const e=g.spawn('mech',P.x+4,P.y,{su:g.ZONES[24].su});e.aggro=true;g.update(1/60);
   const r={dm:e.dm,docked:0,lanes:0};e.dock={x:(e.x+P.x)/2,y:(e.y+P.y)/2};
   for(let i=0;i<600&&!r.docked;i++){g.update(1/60);if(W.fx.some(f=>f.k==='warn'&&!f.boom))r.lanes=1;if(e.dm===1&&e.stun>0)r.docked=1}
@@ -93,7 +98,7 @@ ok('a charge across the dock docks it',o.docked===1);
 /* Reorg: damage done in the last three seconds is undone, and below half the player goes back too */
 await run(31,{k:'mech',f:1,secs:0});
 o=await p.evaluate(async()=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;
-  const e=g.spawn('mech',P.x+3,P.y,{su:g.ZONES[31].su});e.aggro=true;const r={undo:0,back:0};
+  {const o=g.openNear(P.x,P.y,5)||g.openNear(P.x,P.y,4);if(o){P.x=o.x;P.y=o.y}}const e=g.spawn('mech',P.x+3,P.y,{su:g.ZONES[31].su});e.aggro=true;const r={undo:0,back:0};
   for(let i=0;i<60*8.2;i++){g.update(1/60);if(i===60*7)e.hp-=e.max*.1}
   const before=e.hp;for(let i=0;i<60*2;i++)g.update(1/60);r.undo=e.hp>before+e.max*.05?1:0;
   e.hp=e.max*.4;e.rg=3.2;if(e.hist)e.hist.length=0;const p0={x:P.x,y:P.y};
@@ -102,7 +107,7 @@ o=await p.evaluate(async()=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx
 ok('a reorg undoes the last three seconds of damage',o.undo===1);
 ok('a deep reorg takes the player back too',o.back===1);
 /* the other six lieutenants, each against its one rule */
-const LT=async(zi,body)=>{await run(zi,{k:'mech',f:1,secs:0});return p.evaluate(([zi,body])=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;W.projs.length=0;
+const LT=async(zi,body)=>{await run(zi,{k:'mech',f:1,secs:0});return p.evaluate(([zi,body])=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;W.projs.length=0;{const o=g.openNear(P.x,P.y,5)||g.openNear(P.x,P.y,3);if(o){P.x=o.x;P.y=o.y}}
   const su=g.ZONES[zi].su;let e=null;for(let i=0;i<12&&!e;i++)e=g.spawn(su.k,P.x+2+i*.3,P.y+(i%3-1),{su});for(let r=2;r<8&&!e;r++){const f=g.floorNear(P.x+r,P.y,6);if(f)e=g.spawn(su.k,f.x,f.y,{su})}e.aggro=true;
   const step=n=>{for(let i=0;i<n;i++){e.stun=0;g.update(1/60)}};return (new Function('g','W','P','e','step',body))(g,W,P,e,step)},[zi,body])};
 o=await LT(22,`step(2);const d0=e.dm;P.x+=8;for(let i=0;i<4;i++){e.hits=(e.hits|0)+4;step(1)}P.x-=8;const n=e.fl.length;for(const f of e.fl.slice()){P.x=f.x;P.y=f.y;step(2)}return{d0,n,dm:e.dm,op:e.op>0}`);

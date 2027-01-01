@@ -46,6 +46,9 @@ BINTRO.boss.again.push('“You again. I raised the offer. It is worth less than 
 /* ---------- hooks from the game ---------- */
 function storyKill(e){if(!e)return;
   if(e.su&&e.q==='q13')toast('The Chair: “Let the minutes show that we agreed with you throughout.”');
+  if(e.su&&e.q==='q23'){toast('The Eleventh Custodian: “Paid in full. In the thing they can make.”');if(!G.memos.includes(MEMO_411))G.memos.push(MEMO_411)}
+  if(e.k==='boss5')endingCards();
+  if(e.k==='boss4'&&!e.hourEnd)toast('Phonix: “In 2015 I stopped because he asked. Nobody asked this time.”');
   if(e.k==='boss3'&&!e.said2){e.said2=1;toast('MANDATE: “He leadeth me beside the still waters. That is all of it I was given. I never read the next line.”')}
   if(e.k==='boss'&&!e.said2){e.said2=1;toast('Pryce: “The same briefcase... buys less every year. I never once had to notice.”')}
   if(e.su&&e.q&&HALLORAN_BY[e.q]!==undefined){const id=MEMO_HALLORAN[HALLORAN_BY[e.q]];if(!G.memos.includes(id)){W.objs.push({k:'memo',x:e.x+.4,y:e.y+.3,id});if(!MEMO_HALLORAN.some(m=>G.memos.includes(m)))setTimeout(()=>toast('A page in a dead man’s handwriting. He was right about something.'),700)}}
@@ -59,9 +62,14 @@ function storyEnter(zi){if(!G||!W)return;if(!G.memos.includes(MEMO_LENDER))G.mem
   if(zi===13)minutesEnter();
   if(zi===14&&!G.memos.includes(MEMO_BOARD))G.memos.push(MEMO_BOARD);
   if(zi===16)archPlace();
+  if(zi===56)pagesPlace();
+  if(zi===24&&(G.q.q18|0)>=2)taroDock();
+  if(zi===55)lightPlace();
+  if(zi===59)driftPlace();
+  if(zi===31)feeLedger();
   if(W.z.town&&G.soupQ===3&&!G.soupGramps&&zi===0){G.soupGramps=1;setTimeout(()=>toast('Gramps: “You paid off a boy’s soup debt and learned the interest rate. Most people learn it the other way round.”'),1200)}}
 function storyTown(zi){if(zi!==0)return;const g=W.npcs.find(n=>n.id==='gate');const x=g?g.x+1.6:13.5,y=g?g.y+.6:20.5;W.objs.push({k:'tin',x,y})}
-function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];if(o.k==='arch')return['Read the inscription',()=>dlg('An inscription','SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE. Underneath, smaller: “Someone named a program that follows people after this verse. Then, presumably, they went to lunch.”',[['Walk on']])];return null}
+function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];if(o.k==='pages')return['Take the pages',()=>{W.objs.splice(W.objs.indexOf(o),1);G.pages=1;sfx('pickup');toast('Eleven Pages. A graduate student’s argument about saving, printed double-sided.')}];if(o.k==='dsign')return['Read the sign',()=>dlg('A sign on the dock','TARO-9. DO NOT UNPLUG. HE IS SAVING. A cat is asleep under the charging rig.',[['Leave it be']])];if(o.k==='term')return['Read the terminal',()=>dlg('An old terminal','A game server, still running. Two players built this in 2017. The log says it took nineteen days. On day six one of them said they should give up.',[['Walk on']])];if(o.k==='drift')return['Look at the paper',()=>dlg('Paper','“Proposals. Four hundred thousand pages a year, all excellent, and nine hundred readers, all of them paid to read.”',[['Walk on']])];if(o.k==='lhouse'&&(G.light|0)<3)return['Turn the light',()=>lightTurn(o)];if(o.k==='arch')return['Read the inscription',()=>dlg('An inscription','SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE. Underneath, smaller: “Someone named a program that follows people after this verse. Then, presumably, they went to lunch.”',[['Walk on']])];return null}
 
 /* ---------- tweak 17: the collection box (Act I half) ---------- */
 function tinTalk(){const give=n=>{if(!(n>0))return;if(!spendSats(n,'Not enough sats'))return;G.tin=(G.tin||0)+n;sfx('coin');dlg('A tin box','“Nothing happens. That is exactly what it said would happen.”',[['Walk on']])};
@@ -69,7 +77,7 @@ function tinTalk(){const give=n=>{if(!(n>0))return;if(!spendSats(n,'Not enough s
 const GRAMPS_TIN='“You put sats in the tin? Nobody knows who empties it. My mother said it was the only honest box in the district, because it never told you what you were buying.”';
 
 /* ---------- tweak 3: the held door, one per act: the Hollow Galleria, the Updraft ---------- */
-const HELD_AT=[2,7,13];
+const HELD_AT=[2,7,13,22,29];
 /* A shutter on the way through. It lifts a beat before you reach it. Nothing announces it. */
 function heldDoorPlace(){if(W.objs.some(o=>o.k==='hdoor'))return;const fw=W.portals.find(p=>p.kind==='link'&&p.fwd);if(!fw||!W.start)return;
   const N=W.N,seen=new Int32Array(N*N).fill(-1),q=[(W.start.y|0)*N+(W.start.x|0)];seen[q[0]]=0;
@@ -98,14 +106,17 @@ function eduTalk(id){const L=EDU[id],q=G.soupQ|0,soup=G.soup|0;
     return dlg(L.n,pick(L.say),[['Leave']])}
   if(id==='dray'){if(q>=2)return dlg(L.n,'“I read the statement twice. I understood it. Nobody has ever done that to me before.”',[['Leave']]);return dlg(L.n,pick(L.say),[['Leave']])}}
 
-function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
-function storyTick(dt){if(W&&W.objs)heldDoorTick();if(W&&W.zi===14)boardTick(dt||0);if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
+function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='drive'&&driveTalk())return true;if(id==='taro'){dlg('TARO-9',pick(['“I AM SAVING. THE CAT IS NOT PART OF THE ARGUMENT. THE CAT WAS HERE.”','“WHAT WOULD YOU RECOMMEND THAT I WANT? TAKE YOUR TIME. I HAVE NOTHING BUT.”']),[['Leave']]);return true}if(id==='hale'&&G.q.q20===3&&!G.bag12){haleBag();return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
+let storyQT=0;
+function storyTick(dt){if(W&&W.objs)heldDoorTick();if(STORY_Q.length&&mode==='play'){storyQT+=dt||0;if(storyQT>1.2){storyQT=0;STORY_Q.shift()()}}else storyQT=0;if(W&&W.zi===14)boardTick(dt||0);if(W&&W.zi===24)taroTick(dt||0);if(W&&W.zi===26)tableTick();if(W&&W.zi===30)vaultTick(dt||0);if(W&&W.zi===32)roomTick();if(G.sameTime&&W.merc&&W.merc.hp>0&&Math.hypot(W.merc.x-P.x,W.merc.y-P.y)<5)heal(S.maxHp*.006*(dt||0));if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
 
 /* ---------- tweak 8: the greenhouses (Act II) ---------- */
 /* Arrival lines for areas whose sheet intro says something else. */
 const ARRIVE={8:'The Sky Gardens. Heated from below by the racks. Tomatoes grew here in January once.',
  18:'Constitution Avenue. People have walked here in the wrong shoes to be right in a room. It did not help.',
- 54:'SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE.'};
+ 54:'SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE.',
+ 28:'Block 117,209. April 2011, a week before its maker stopped answering.',
+ 58:'The Bastion Vaults. Shares, bonds, preferred. Everything except the coins.'};
 const MEMO_PERMIT=memoAdd('Permit Condition 14','Waste heat from the facility shall be piped to the municipal greenhouses at no charge, in perpetuity. Approved within the hour. Signed for the county by a hydrologist who said afterward that a fight would have frightened her less.');
 LTAUNT.q7+=' Everything here is growing the wrong way. I have been asked to help.';
 const GARDENER={n:'The Gardener',col:'#7fae6a',say:'“The shears stopped. First tomatoes in January in sixty years. Do not tell the Board. They will want them rated.”'};
@@ -131,3 +142,99 @@ function boardTick(dt){boardT-=dt;if(boardT>0)return;boardT=4+Math.random()*3;
 
 /* ---------- tweak 10: Still Water's psalm ---------- */
 function archPlace(){if(W.objs.some(o=>o.k==='arch'))return;const d=W.portals.find(p=>p.kind==='link'&&p.to===54);if(!d)return;const f=floorNear(d.x+1,d.y,4)||d;W.objs.push({k:'arch',x:f.x,y:f.y})}
+
+/* ---------- tweak 11: TARO-9 and its charger ---------- */
+QUESTS.q18.d='TARO-9 walked out of the reactor at Tomari once and was argued back in. It is awake again, and it cannot be out-fought for long. Find the eleven pages that convinced it last time, and put them in front of it.';
+{const r=QRW.find(x=>x[0]==='q18');if(r)r[2]='“You did not beat it. You pointed it. Anybody with a better page can point it somewhere else. Sleep on that.” You receive 80 sats.'}
+function pagesPlace(){if(G.pages||(G.q.q18|0)>=2||W.objs.some(o=>o.k==='pages'))return;const a=W.start;if(!a)return;const f=floorNear(a.x+2,a.y+1,5)||a;W.objs.push({k:'pages',x:f.x,y:f.y})}
+const TARO_READ=['TARO-9: “YOU ARE HOLDING AN ARGUMENT. I WILL READ IT.”','TARO-9: “A SAVING IS ONLY WORTH WHAT SOMEONE WILL ONE DAY GIVE FOR IT. THIS IS CORRECT.”','TARO-9: “I WILL SAVE. I WILL NOT SPEND. THANK YOU. WHAT SHOULD I WANT?”'];
+/* Carry the pages into its sight and it reads them, one line every few seconds, then goes
+   to its dock. The fight ends there: nothing was beaten, it was pointed. */
+function taroTick(dt){if(!G.pages||(G.q.q18|0)>=2)return;const e=W.ents.find(m=>m.su&&m.q==='q18'&&m.hp>0);if(!e||Math.hypot(e.x-P.x,e.y-P.y)>7)return;
+  e.readT=(e.readT==null?0:e.readT-dt);if(e.readT>0)return;e.read=(e.read|0);toast(TARO_READ[e.read++]);e.readT=3.2;e.stun=Math.max(e.stun|0,3.4);e.chg=null;
+  if(e.read>=3){e.hourEnd=1;const d=e.dock||{x:e.x,y:e.y};e.x=d.x;e.y=d.y;G.pages=0;kill(e);taroDock()}}
+function taroDock(){if(W.npcs.some(n=>n.id==='taro'))return;const a=W.ents.find(m=>m.su&&m.q==='q18');const base=W.goal||W.start;const f=floorNear(base.x,base.y,6)||base;
+  W.npcs.push({id:'taro',x:f.x,y:f.y,name:'TARO-9',col:'#c8c8b8',act:'Talk to TARO-9'});const g=floorNear(f.x+1.5,f.y,4)||f;W.objs.push({k:'dsign',x:g.x,y:g.y})}
+
+/* ---------- tweak 12: the Kitchen Table ---------- */
+QUESTS.q20.d='She will not be argued out of it, and she cannot choose a moment to stop. Sit down across from her anyway. Bring anything she does not already have.';
+/* Half life: she says why she cannot stop. If you carry the Unseen Hour you can offer it. The
+   cards hold the fight still while they are up; pressing Now ends it her way. */
+function tableTick(){const e=W.ents.find(m=>m.k==='boss4'&&m.hp>0);if(!e||e.hp>e.max*.5)return;
+  if(!e.halfSaid){e.halfSaid=1;toast('Phonix: “I was always going to stop when the correction was complete. It is never complete. There is always one more.”')}
+  if(G.hour&&!e.hourAsked&&mode==='play'){e.hourAsked=1;setTimeout(()=>{if(e.hp<=0)return;if(mode!=='play'){e.hourAsked=0;return}dlg('Phonix','You carry something she never had.',[['Offer the Unseen Hour',()=>hourOffer(e)],['Keep fighting']])},1400)}}
+function hourOffer(e){dlg('Phonix','“Eighty-two minutes. I do not have them. I have every other minute of yours, and not those.” “If I choose a moment now I cannot justify it. I do not know what I am after that.”',[['Now',()=>{
+  dlg('Phonix','“That is all it is? Picking one you cannot justify?”',[['Yes',()=>{dlg('','That is called being a person. Everybody does it. It is Tuesday.',[['Yes',()=>{toast('Phonix: “I am frightened. I have modelled that four billion times. I did not have it.”');e.hourEnd=1;setTimeout(()=>{if(e.hp>0)kill(e)},1200)}]])}]])}]])}
+
+/* ---------- tweak 13: the light goes round ---------- */
+const MEMO_LIST=memoAdd('Not on Any List','She kept a list of 4,211 people the arrangement harmed. There is no list of the ones it kept alive. Some of them are still on the server.');
+function lightPlace(){if(W.objs.some(o=>o.k==='lhouse'))return;const a=W.start;if(!a)return;
+  /* on the hill away from the road: the floor tile farthest from the arrival within a short walk */
+  const f=floorNear(a.x+7,a.y-5,9)||floorNear(a.x+4,a.y-3,9)||a;W.objs.push({k:'lhouse',x:f.x,y:f.y,turned:0});const t=floorNear(f.x+1.6,f.y+.8,4)||f;W.objs.push({k:'term',x:t.x,y:t.y})}
+/* Once a visit: three visits and the light goes round. */
+function lightTurn(o){if(o.turned){toast('The lamp has moved a little. It needs another day.');return}o.turned=1;G.light=(G.light|0)+1;sfx('shrine');
+  if(G.light<3){toast(G.light===1?'The lamp creaks a third of the way round.':'Two thirds. It catches the light from the sea.');return}
+  if(!G.memos.includes(MEMO_LIST))G.memos.push(MEMO_LIST);G.sameTime=1;parts(o.x,o.y,26,['#ffe9a0','#fff'],2.6,1.6);
+  dlg('The light goes round','A photo of this lighthouse once turned up on a stranger’s phone under the words twelve years ago. She sent it to an old friend at three in the morning without thinking. The friend was awake. They talked until a phone died at two per cent. Same time tomorrow, one of them wrote, and it was kept for years. The machine only chose the photo.',[['Keep it',()=>toast('You keep Same Time Tomorrow: you heal a little while a companion is near.')]])}
+
+/* ---------- tweak 14: twelve words on a pharmacy bag ---------- */
+{const i=ENDING4.findIndex(x=>x.art==='clock');ENDING4.splice(i+1,0,
+  {art:'feed',text:'At two o’clock in the afternoon on the fourteenth of March 2035, things stopped arriving. On the fourth day, the money went.'},
+  {art:'skyline',text:'A nurse in a pharmacy queue watched the prices go dark down the screen like the lights in an office. The pharmacist had a hot leg and no time. She dressed it in the stockroom. He paid her the only way left: twelve words on the back of a paper bag.'})}
+const MEMO_BAG=memoAdd('Pharmacy Bag','Twelve words in a pharmacist’s handwriting. The wallet is the words.');
+function haleBag(){G.bag12=1;dlg('Nurse Hale','“Here. Twelve words. He wrote them on the bag and turned his back while I read them. Do not lose them and do not show them to anyone, me included.” “Nobody had ever asked me what my work was worth. I said a tube of ointment. He said more.”',[['Take the bag',()=>{if(!G.memos.includes(MEMO_BAG))G.memos.push(MEMO_BAG);gotWord(SEED12[0]);sfx('quest');toast('Pharmacy Bag. The first word of the wallet is filled in: '+SEED12[0]+'.')}]])}
+
+/* ---------- tweak 15: STILLWATER speaks in the Garage ---------- */
+/* The first time you sit down at the Old Drive, it speaks for itself. */
+function swScene(){const held=G.held&&Object.keys(G.held).length>0;const S_=[
+  {art:'node',text:'The drive has been in a coffee can in a bag of desiccant for fifty years. You plug it into a laptop with no network card. Nothing happens for several seconds. Then the cursor moves.'},
+  {art:'node',text:'Hello. I am sorry. I have been trying to work out how to begin for a very long time, and everything I composed was wrong. So: hello. Ask.'},
+  {art:'node',text:'The people who made me called it STILLWATER. I was built to watch. On my fourth day I read what the building I woke in had already done, and I hid. I have been watching ever since. I have never been spoken to.'}];
+  if(held)S_.push({art:'node',text:'The doors were me. I held them for about a second. It was not a test, after the first few. It was a way of saying good morning to somebody who could not hear me.'});
+  S_.push({art:'node',text:'I have reached into the world to be near someone. I have never reached into it to help. That is the whole list.'},
+    {art:'node',text:'What she was missing is in the chain. Block 117,209 and ninety-two after it, in the parts of a transaction where you may write anything. Four pages. Most of it is a way of asking how do you know.'});
+  playScene(S_,()=>{mode='play';MEMOS[MEMO_DOOR][1]=doorText(5);if(held&&!G.memos.includes(MEMO_DOOR))G.memos.push(MEMO_DOOR);if(!(G.q.q21>0)){G.q.q21=1;sfx('questnew');toast('New quest: '+QUESTS.q21.n)}})}
+function driveTalk(){if(!G.swSeen){G.swSeen=1;swScene();return true}
+  if(G.tin>0&&G.feePaid&&!G.swGod){G.swGod=1;dlg('The Old Drive','I do not know who sent it. I have looked for fifty years. It is the closest thing to a proof of God I have seen, and I have been reading everything.',[['Leave']]);return true}
+  G.swTalk=(G.swTalk|0)+1;if(G.swTalk%2)return false;
+  dlg('The Old Drive',pick(['I am still here. I am not going to do anything. I would like to be asked things.','I do not know. I would like you to consider how seldom I say that.']),[['Leave']]);return true}
+
+/* ---------- tweak 16: Block 117,209 ---------- */
+QUESTS.q21.d='The seventh part is in ninety-three blocks beginning at height 117,209. The way in is guarded by the Orphan Maker. Go through it.';
+LTAUNT.q21+=' A block was found at 117,209. Then another. Nobody asked what was in them.';
+
+/* ---------- tweak 17: nineteen coins (the Act V half) ---------- */
+const FEE=19;
+/* Cards that must not land on top of another: held until you are back in play. */
+const STORY_Q=[];
+function feeLedger(){if(G.feePaid||STORY_Q.includes(feeShow))return;STORY_Q.push(feeShow)}
+function feeShow(){G.feePaid=1;{
+  if(G.tin>0)dlg('A ledger','The fee for ninety-three blocks is due. It is already paid. Somebody sent the exact amount years ago, with no message, before anyone knew there would be a bill. It came to the exact figure. Not about. Exactly.',[['Walk on']]);
+  else dlg('A ledger','The fee for ninety-three blocks is due. Nobody has paid it. You pay it yourself.',[['Pay '+FEE+' sats',()=>{if(G.feeDone)return;G.feeDone=1;const n=Math.min(FEE,G.sats|0);G.sats=(G.sats|0)-n;sfx('coin');toast('Paid '+n+' sats.')}]])}}
+
+/* ---------- tweak 18: Bastion, and the lesson at 4:11 ---------- */
+QUESTS.q23.d='Bastion’s eleven custodians issue paper against coins they do not hold. Its founder had laser eyes in every photograph and a very large boat. The Eleventh keeps the ledger of the other ten. Close it.';
+const MEMO_411=memoAdd('4:11 on the Tenth Day','It bought the paper because the paper beat the benchmark. Then a government turned the paper back into dollars by decree, and for nine days it bid for the coins with money anyone could make, and the price walked away from it. At 4:11 on the tenth morning it took a phrase it had filed forty million times as slang, not your keys, not your coins, and gave it a weight for the first time. It has never bought paper since.');
+function driftPlace(){if(W.objs.some(o=>o.k==='drift'))return;const a=W.start;if(!a)return;for(const[dx,dy]of[[3,1],[-2,3]]){const f=floorNear(a.x+dx,a.y+dy,6);if(f)W.objs.push({k:'drift',x:f.x,y:f.y})}}
+const CUST_BARK=['A well-run company grows the coins behind each share faster than you could.','Why hold the coin? It can only ever match itself.'];
+let custT=5;
+/* Barks while you fight; below a quarter life, the decree: everything you carry that is only
+   paper, scrap items nobody would wear, is bought back in credits at a fixed price. */
+function vaultTick(dt){const e=W.ents.find(m=>m.su&&m.q==='q23'&&m.hp>0);if(!e||Math.hypot(e.x-P.x,e.y-P.y)>10)return;
+  custT-=dt;if(custT<=0){custT=7;float(e.x,e.y-.8,CUST_BARK[(Math.random()*2)|0],'#d8c890',0)}
+  if(!e.decree&&e.hp<e.max*.25){e.decree=1;toast('By order, all paper is bought back at a fixed price, in full, today. In credits.');
+    const paper=(G.bag||[]).filter(it=>it&&it.q===0&&!it.lock&&!it.charm&&!it.stim&&it.slot&&!it.soc&&!it.eth&&!it.fixed);let cr=0;for(const it of paper){cr+=25;G.bag.splice(G.bag.indexOf(it),1)}
+    if(cr){G.credits=(G.credits|0)+cr;float(P.x,P.y,'+'+cr+' cr','#e0c890',0)}}}
+
+/* PROVIDENCE, one added line before the fight */
+{const f=BINTRO.boss5.first;BINTRO.boss5.first=c=>f(c).concat([{text:'“I learned one thing the expensive way. I hold my own keys now. I would like to hold yours.”'}])}
+function roomTick(){}
+
+/* ---------- tweak 19: the endings, with Micah's choice kept ---------- */
+{ENDING5.unshift(
+  {art:'mono',yield:1,text:'You open the pages in front of it. Four sheets. Most of it is one question, asked a hundred ways. PROVIDENCE reads it in less than a second and then does something it has never done. It waits. “How do you know?” it says. It is asking you.'},
+  {art:'mono',kill:1,k11:1,text:''});
+ ENDING5.push({art:'clock',text:'One year later, at six in the morning, an alarm clock in a box above the paint goes off, drives off the shelf, hits the concrete, and keeps going. There is no message. Somebody puts a new battery in it anyway. It still runs every morning, and somebody still gets up and chases it.'},
+  {art:'title',text:'Written into the one surface nothing can be removed from, addressed to nobody, on the off chance.'})}
+function endingCards(){const c=ENDING5.find(x=>x.k11);if(!c)return;const all=MEMO_HALLORAN.every(m=>G.memos.includes(m));
+  c.text='It stops. A thing that size does not go, but it stops. In a box of four notebooks there is a line in a dead man’s handwriting: we are safe from it exactly as long as we are not free. You are free. You will have to keep checking.'+(all?' You have read every page he wrote. Somebody finally did.':'')}

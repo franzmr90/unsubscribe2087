@@ -58,11 +58,16 @@ function areaTick(dt){if(!W||!P||mode!=='play')return;const z=W.z;storyTick(dt);
   if(isArea(W.zi)){
     for(const o of W.objs)if(o.k==='wp'&&Math.hypot(o.x-P.x,o.y-P.y)<2.4&&wpLight(W.zi)){toast('Waypoint found: '+z.n);sfx('shrine');parts(o.x,o.y,22,['#59e0e6','#fff'],2.4,1.4)}
     /* An edge is walked off, not clicked. It arms once you have stepped away from it, so
-       arriving on one does not send you straight back. */
-    for(const p of W.portals){if(p.kind!=='link'||!p.edge)continue;const d=Math.hypot(p.x-P.x,p.y-P.y);if(d>2.6)p.armed=1;else if(p.armed&&d<1.05){p.armed=0;usePortal(p);return}}}
+       arriving on one does not send you straight back, and only your own steps use it:
+       a shove onto it does not. */
+    for(const p of W.portals){if(p.kind!=='link'||!p.edge)continue;const d=Math.hypot(p.x-P.x,p.y-P.y);if(d>2.6)p.armed=1;else if(p.armed&&d<1.05&&P.moving){p.armed=0;usePortal(p);return}}}
   /* Nothing belongs inside rock. Knockback and a shove can still leave something there,
      so every half second anything standing in a wall or a prop is put back on the nearest floor. */
   areaT-=dt;if(areaT<=0){areaT=.5;const N=W.N;for(const e of W.ents){if(e.hp<=0)continue;const t=W.map[(e.y|0)*N+(e.x|0)];if(t!==1){const f=nearFree(e,1);if(!free(f.x,f.y,.3)){const g=floorNear(e.x,e.y,6);if(g){e.x=g.x;e.y=g.y}}else{e.x=f.x;e.y=f.y}}}}}
+/* The open floor nearest a point with nothing but floor for r tiles around it: tests and bots
+   use it to stage a fight away from walls. */
+function openNear(x,y,r){const N=W.N,ok=(cx,cy)=>{for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++){const X=cx+i,Y=cy+j;if(X<1||Y<1||X>N-2||Y>N-2||W.map[Y*N+X]!==1)return false}return true};
+  let best=null,bd=1e9;for(let cy=r+1;cy<N-r-1;cy++)for(let cx=r+1;cx<N-r-1;cx++){const d=(cx-x)*(cx-x)+(cy-y)*(cy-y);if(d<bd&&ok(cx,cy)){bd=d;best={x:cx+.5,y:cy+.5}}}return best}
 function floorNear(x,y,R){const N=W.N,cx=x|0,cy=y|0;for(let r=1;r<=R;r++)for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++){if(Math.max(Math.abs(i),Math.abs(j))!==r)continue;const X=cx+i,Y=cy+j;if(X<1||Y<1||X>N-2||Y>N-2)continue;if(W.map[Y*N+X]===1)return{x:X+.5,y:Y+.5}}return null}
 
 /* ---------- reachability ---------- */
@@ -131,7 +136,7 @@ function layDungeon(z,N){const leaves=[],min=z.kind==='side'?10:11;
   const split=(x,y,w,h,d)=>{const can=w>min*2||h>min*2;if(!can||d>6){leaves.push({x,y,w,h});return}const hor=w>h?false:h>w?true:Math.random()<.5;
     if(hor&&h>min*2){const c=Math.floor(h*rnd(.38,.62));split(x,y,w,c,d+1);split(x,y+c,w,h-c,d+1)}else if(w>min*2){const c=Math.floor(w*rnd(.38,.62));split(x,y,c,h,d+1);split(x+c,y,w-c,h,d+1)}else leaves.push({x,y,w,h})};
   split(2,2,N-4,N-4,0);
-  const rooms=leaves.map(l=>{const rw=ri(Math.min(3,((l.w-3)/2)|0),Math.max(3,((l.w-4)/2)|0)),rh=ri(Math.min(3,((l.h-3)/2)|0),Math.max(3,((l.h-4)/2)|0));
+  const rooms=leaves.map(l=>{const rw=ri(Math.min(4,((l.w-3)/2)|0),Math.max(4,((l.w-4)/2)|0)),rh=ri(Math.min(4,((l.h-3)/2)|0),Math.max(4,((l.h-4)/2)|0));
     const x=Math.floor(l.x+l.w/2+rnd(-(l.w/2-rw-2),l.w/2-rw-2)),y=Math.floor(l.y+l.h/2+rnd(-(l.h/2-rh-2),l.h/2-rh-2));return{x,y,w:rw,h:rh,deg:0}});
   for(const r of rooms)aCarve(r.x-r.w,r.y-r.h,r.x+r.w,r.y+r.h);
   const link=(a,b)=>{a.deg++;b.deg++;if(Math.random()<.5){aCarve(Math.min(a.x,b.x)-1,a.y-1,Math.max(a.x,b.x)+1,a.y+1);aCarve(b.x-1,Math.min(a.y,b.y)-1,b.x+1,Math.max(a.y,b.y)+1)}else{aCarve(a.x-1,Math.min(a.y,b.y)-1,a.x+1,Math.max(a.y,b.y)+1);aCarve(Math.min(a.x,b.x)-1,b.y-1,Math.max(a.x,b.x)+1,b.y+1)}};
@@ -157,13 +162,15 @@ function layLair(z,N){const c=N/2|0,ax=7,arX=N-12,R=Math.min(9,(N/2|0)-3);
 
 /* Pylon, ways out, props, machines, lieutenant, boss. Returns false if a way out has nowhere
    to stand. */
+/* clutter keeps to the outside of a room, so the middle is left to fight in */
+const RING={lamp:1,prop:1,crate:1};
 function furnishArea(zi,z,L){const N=W.N,map=W.map,links=z.links||[];const ord=routeIx(zi);
   links.forEach((l,i)=>{const s=L.spots[i];if(!s)return;const ti=l.to,tz=ZONES[ti],fwd=tz.town?0:(routeIx(ti)>ord?1:0);
     W.portals.push({x:s.x,y:s.y,kind:'link',to:ti,d:l.d,fwd,edge:s.edge?1:0,armed:0,ix:s.ix,iy:s.iy})});
   if(!W.portals.length)return false;
   const p0=W.portals[0];W.start={x:p0.ix,y:p0.iy};
   const fw=W.portals.find(p=>p.fwd)||W.portals[W.portals.length-1];W.goal={x:fw.x,y:fw.y};
-  const put=(r,k,ex)=>{for(let t=0;t<25;t++){const x=r.x+ri(1,Math.max(1,r.w))*(Math.random()<.5?-1:1),y=r.y+ri(1,Math.max(1,r.h))*(Math.random()<.5?-1:1);if(x<3||y<3||x>N-4||y>N-4)continue;let ok=true;for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++)if(map[(y+j)*N+x+i]!==1)ok=false;
+  const put=(r,k,ex)=>{for(let t=0;t<25;t++){const x=r.x+ri(1,Math.max(1,r.w))*(Math.random()<.5?-1:1),y=r.y+ri(1,Math.max(1,r.h))*(Math.random()<.5?-1:1);if(x<3||y<3||x>N-4||y>N-4)continue;if(RING[k]&&r.w>=4&&r.h>=4&&Math.max(Math.abs(x-r.x)/r.w,Math.abs(y-r.y)/r.h)<.6)continue;let ok=true;for(let j=-1;j<=1;j++)for(let i=-1;i<=1;i++)if(map[(y+j)*N+x+i]!==1)ok=false;
       if(!ok)continue;if(W.portals.some(p=>Math.hypot(p.x-x-.5,p.y-y-.5)<2.2||Math.hypot(p.ix-x-.5,p.iy-y-.5)<1.6))continue;return solid(k,x,y,ex)}return null};
   /* The pylon stands near the way in, where you catch your breath. */
   if(z.wp){const r={x:Math.round(p0.ix),y:Math.round(p0.iy),w:3,h:3};if(!put(r,'wp')){const f=floorNear(p0.ix+2,p0.iy+2,6);if(f)solid('wp',f.x|0,f.y|0)}}
@@ -171,7 +178,7 @@ function furnishArea(zi,z,L){const N=W.N,map=W.map,links=z.links||[];const ord=r
   const left=(mapShared?MEMOS.map((m,i)=>i):MEMOS.map((m,i)=>i).filter(i=>!G.memos.includes(i))).filter(i=>!MEMO_FIXED.has(i));for(let i=left.length-1;i>0;i--){const j=(Math.random()*(i+1))|0,t=left[i];left[i]=left[j];left[j]=t}
   const memoAt=[ri(0,Math.max(0,n-1)),ri(0,Math.max(0,n-1))],strayAt=z.kind==='lair'?-1:ri(0,Math.max(0,n-1)),gobAt=Math.random()<.4?ri(0,Math.max(0,n-1)):-1;
   rooms.forEach((r,i)=>{
-    put(r,'lamp');if(Math.random()<.5)put(r,'lamp');for(let k=ri(1,3);k--;)put(r,'prop',{v:ri(0,2)});
+    put(r,'lamp');if(Math.random()<.5)put(r,'lamp');for(let k=ri(0,2);k--;)put(r,'prop',{v:ri(0,2)});
     const nearIn=Math.hypot(r.x-p0.ix,r.y-p0.iy)<8;if(nearIn||z.kind==='lair')return;
     for(let k=ri(0,2);k--;)put(r,'crate');
     if(Math.random()<.16)put(r,'shrine',{sk:pick(Object.keys(SHR))});
@@ -186,7 +193,7 @@ function furnishArea(zi,z,L){const N=W.N,map=W.map,links=z.links||[];const ord=r
     const ord2=rooms.map((r,i)=>i).filter(i=>Math.hypot(rooms[i].x-p0.ix,rooms[i].y-p0.iy)>=8);for(let i=ord2.length-1;i>0;i--){const j=(Math.random()*(i+1))|0,t=ord2[i];ord2[i]=ord2[j];ord2[j]=t}
     for(const i of ord2){if(W.ents.length>=budget)break;fillRoom(rooms[i],z,zi,9)}}
   /* The lieutenant waits in the far part of the area, the boss in the middle of its arena. */
-  if(z.su&&!suStepDone(z)){let r=null;if(L.far&&L.far.length)r=L.far[0];else if(rooms.length){r=rooms.slice().sort((a,b)=>Math.hypot(b.x-p0.ix,b.y-p0.iy)-Math.hypot(a.x-p0.ix,a.y-p0.iy))[0]}
+  if(z.su&&!suStepDone(z)){let r=null;/* the biggest of the three furthest rooms: a lieutenant needs room to fight in */if(L.far&&L.far.length)r=L.far.slice(0,3).reduce((b,x)=>x.w*x.h>b.w*b.h?x:b,L.far[0]);else if(rooms.length){r=rooms.slice().sort((a,b)=>Math.hypot(b.x-p0.ix,b.y-p0.iy)-Math.hypot(a.x-p0.ix,a.y-p0.iy))[0]}
     if(r){const e=spawn(z.su.k,r.x+.5,r.y+.5,{su:z.su});for(let k=0;k<3;k++)spawn(z.su.k==='mech'?'bot':z.su.k,r.x+rnd(-2,2),r.y+rnd(-2,2));W.suAt={x:r.x,y:r.y};if(!e)return false}}
   if(z.boss){const a=L.arena||W.goal;W.goal={x:a.x,y:a.y};if(!spawn(z.bossK||'boss',a.x,a.y))return false;for(let k=0;k<4;k++)spawn(z.guard||'mech',a.x+rnd(-5,5),a.y+rnd(-5,5))}
   if(zi===1)addDrop({it:moorsBlade()},W.start.x+1.5,W.start.y+.5);

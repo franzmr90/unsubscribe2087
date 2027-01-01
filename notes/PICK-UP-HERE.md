@@ -47,7 +47,7 @@ two endings and the prequel fights once at the cage. What was built and what is 
 waypoint pylons lit on foot (`src/world.js`, zones 34-43), plus the Act I and prequel story tweaks
 (`src/story.js`). Plan: https://claude.ai/artifact/1PqtpKRWUbz7cjZb4v714w; tweaks approved by
 the author: https://claude.ai/artifact/XqWfnRfBgoZohtCGDtsYnS; text in `notes/world/game-text.md`.
-Acts II-V next, tweaks 7 and 20 last. Branch `claude/project-thread-6o7jlw`.
+All five acts are built that way now, with tweaks 1-6 and 8-19; tweaks 7 (the Round) and 20 (the bold words) are last. Branch `claude/project-thread-6o7jlw`, draft PR 146, not merged.
 
 ## Next, if you only do one thing
 

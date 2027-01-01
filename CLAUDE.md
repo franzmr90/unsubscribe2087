@@ -32,11 +32,11 @@ All files share one scope, so load order decides what a top-level statement may 
 | post | the WebGL finishing pass over the finished world: bloom, ripples, grade (`OPT.post`); off without WebGL |
 | p4 | cinematics, dialogs, HUD, sheets/menus, input, `window.__g` test hook |
 | p12 | late additions that need p4 tables (quest turn-ins), the Maximalist's unlock and auras |
-| story | storyline tweaks from the new draft (Act I + prequel so far): tin box, held door, Education Department, Pryce's offers, Halloran pages |
+| story | the storyline tweaks from the new draft, act by act (`notes/world/game-text.md` is the text): lender, Halloran pages, held doors, soup, Pryce, greenhouses, the Board, the psalm, TARO's pages, the Unseen Hour, the lighthouse, the pharmacy bag, STILLWATER, the fee, Bastion, the endings |
 | p13 | games, parties, hostility, chat, proximity voice, the bug reporter — inert without the account server |
 | offsite | the All-Hands cabinet in the back of the Simulator. Last, and calls no combat function |
 
-Zones: 0 Stillwater, 1-5 Act I, 6 Simulator, 7-11 Act II, 12-16 Act III, 17/18 towns II/III, 19 subpoena, 20 Bull Run, 21-33 see p11. 34-43 are Act I's connected areas, 44-49 Act II's, 50-54 Act III's (see `region` in levels.tsv); acts IV-V still use the old stacked districts.
+Zones: 0 Stillwater, 1-5 Act I, 6 Simulator, 7-11 Act II, 12-16 Act III, 17/18 towns II/III, 19 subpoena, 20 Bull Run, 21-33 see p11. 34-60 are the acts' connected areas (Act I 34-43, II 44-49, III 50-54, IV 55-57, V 58-60; `region` in levels.tsv names the old district each serves). Every act is a walked route now; bosses sit in lairs (43, 49, 54, 26, 32).
 
 ## Merging
 Merge to `main` every three to five commits with `--ff-only`, never in a batch at the end of a
