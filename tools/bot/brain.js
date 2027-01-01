@@ -31,7 +31,7 @@ function brain(cfg) {
 
   const log = {
     build: cfg.build, name: B.n, seed: cfg.seed, adaptive: !!cfg.adaptive,
-    casts: {}, basic: 0, points: [], attrs: [], web: [], gear: [], town: [], deaths: [], zones: [], bosses: [],
+    casts: {}, starved: {}, learnedAt: {}, basic: 0, points: [], attrs: [], web: [], gear: [], town: [], deaths: [], zones: [], bosses: [],
     stims: 0, dodges: 0, dodgeMiss: 0, farms: [], notes: [], unspentPeak: 0, reqSpend: 0, pickups: 0, vendorBuys: 0,
     samples: []
   };
@@ -62,7 +62,7 @@ function brain(cfg) {
     while (G.sp > 0) {
       const i = nextSkill(); if (i < 0) break;
       const c = G.sk[i] >= 5 ? 2 : 1; if (G.sp < c) break;
-      G.sp -= c; G.sk[i]++; n++;
+      G.sp -= c; G.sk[i]++; n++; if (G.sk[i] === 1) log.learnedAt[SK[i].n] = +G.time.toFixed(0);
       log.points.push({lvl: G.lvl, i, n: SK[i].n, rank: G.sk[i]});
     }
     return n;
@@ -128,7 +128,11 @@ function brain(cfg) {
   /* ---------------- gear, scored for this build ---------------- */
   const caster = B.at[3] >= 40 || cfg.caster;
   function score(it) {
-    const A = g.S, S2 = g.statsWith(it.slot, it);
+    /* both sides from a fresh calc, and log ratios rather than percentage changes: with percentages a
+       trade of damage for life scores as a gain in both directions (x2 then x0.5 is +100% then -50%),
+       which made the pilot swap two weapons back and forth. ln(b/a) = -ln(a/b), so the better of two
+       pieces is better whichever one is worn. */
+    const A = g.statsWith(it.slot, g.G.eq[it.slot] || null), S2 = g.statsWith(it.slot, it);
     const pa = {dps: 1, ehp: 1}, pb = {dps: 1, ehp: 1};
     const f = s => (1 + (s.dmg || 0) / 100);
     pa.dps = ((A.dmin + A.dmax) / 2 * f(A) + (A.shock || 0)) * (1 + Math.max(-50, A.aspd) / 100) * (1 + Math.min(100, A.crit) / 100 * ((A.critM || 2) - 1));
@@ -137,7 +141,8 @@ function brain(cfg) {
     pb.ehp = S2.maxHp * (1 + S2.armor / 100) / (1 - Math.min(0.6, (S2.dodge || 0) / 100));
     const res = s => g.RTK.reduce((a, k) => a + Math.min(75, (s.res && s.res[k]) || 0), 0);
     const w = caster ? {dps: 0.35, ehp: 0.9, en: 0.5, sk: 0.35, cdr: 0.02, spell: 0.8} : {dps: 1, ehp: 0.8, en: 0.15, sk: 0.15, cdr: 0.01, spell: 0.2};
-    const d = w.dps * (pb.dps / pa.dps - 1) + w.ehp * (pb.ehp / pa.ehp - 1) + w.en * (S2.maxEn - A.maxEn) / A.maxEn
+    const ln = (b, a) => Math.log(Math.max(1e-6, b) / Math.max(1e-6, a));
+    const d = w.dps * ln(pb.dps, pa.dps) + w.ehp * ln(pb.ehp, pa.ehp) + w.en * ln(S2.maxEn, A.maxEn)
       + w.sk * ((S2.skills || 0) - (A.skills || 0)) + w.cdr * ((S2.cdr || 0) - (A.cdr || 0)) * 100
       + w.spell * (((S2.dmg || 0) - (A.dmg || 0)) / 100) * (caster ? 1 : 0)
       + 0.004 * (res(S2) - res(A)) + 0.02 * ((S2.leech || 0) - (A.leech || 0)) + 0.004 * ((S2.mspd || 0) - (A.mspd || 0))
@@ -152,6 +157,10 @@ function brain(cfg) {
       if (bi < 0) break;
       const it = G.bag[bi], old = G.eq[it.slot];
       if (!g.equipFromBag(bi)) break;
+      bot.offAt = bot.offAt || new WeakMap();
+      const old2 = old && old.duraMax > 0 && old.dura <= 0;   /* a death (gear left on the body, a loaner handed out) or a broken piece is a real reason to go back */
+      if (bot.offAt.has(it) && G.time - bot.offAt.get(it) < 600 && !((bot.deathT || -1) > bot.offAt.get(it)) && !old2) log.swapBacks = (log.swapBacks || 0) + 1;   /* put back on something taken off within ten minutes */
+      if (old) bot.offAt.set(old, G.time);
       n++; log.gear.push({lvl: G.lvl, where, slot: it.slot, name: it.name, q: it.q, il: it.il, gain: +bd.toFixed(3), old: old ? old.name : null});
     }
     for (let k = 0; k < 10; k++) { const i = G.bag.findIndex(it => it && it.charm && it.id); if (i < 0 || !g.charmSocket(i)) break; }
@@ -191,7 +200,7 @@ function brain(cfg) {
     if (bot.moveT > 0) { bot.moveT -= DT; return; }
     const P = g.P; if (Math.hypot(x - P.x, y - P.y) < 0.6) return;
     bot.moveT = 0.4;
-    if (Math.hypot(x - P.x, y - P.y) > 7) { const r = route(x, y); if (r && r.length > 2) { const hop = r[Math.min(6, r.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; } }
+    if (Math.hypot(x - P.x, y - P.y) > 1.5) { const r = route(x, y); if (r && r.length > 2) { const hop = r[Math.min(4, r.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; } }   /* the pilot's own route, round obstacles the game's short pathing gives up on */
     const path = g.pathFind(x, y);
     if (path && path.length) { const hop = path[Math.min(10, path.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; }
     const ang = Math.atan2(y - P.y, x - P.x);
@@ -236,6 +245,7 @@ function brain(cfg) {
   }
   const ORDER = ['escape', 'buff', 'big', 'aoe', 'prime', 'main'];
   const roles = ROT.roles.slice().sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role));
+  log.rotation = [...new Set(roles.map(r => SK[r.i].n))];
   function castable(i) { const G = g.G, P = g.P; if (!G.sk[i] || !SK[i].a) return false; if ((P.cd[i] || 0) > 0.02) return false; if (G.en < (SK[i].cost || 0)) return false; return true; }
   function holds(w, i, e, d) {
     const G = g.G, S = g.S, P = g.P;
@@ -277,7 +287,8 @@ function brain(cfg) {
     if (!w || w.e !== e) { bot.fw = {e, t0: G.time, hp: e.hp, d}; return false; }
     if (e.hp < w.hp * 0.985 || d < w.d - 1) { bot.fw = {e, t0: G.time, hp: e.hp, d}; return false; }
     if (G.time - w.t0 < 7) return false;
-    if (!bossK(e.k)) e._botSkip = G.time + 25;   /* a boss in an untouchable phase is not given up on: step away, hit the adds, come back */
+    if (bossK(e.k)) { bot.bossStall = G.time + 8; bot.fw = null; return true; }   /* a boss in an untouchable phase is not given up on: clear its adds, then come back */
+    e._botSkip = G.time + 25;
     bot.fw = null; bot.tgt = null; bot.skips = (bot.skips || 0) + 1;
     const a = rnd() * 6.283; bot.wander = {x: g.P.x + Math.cos(a) * 6, y: g.P.y + Math.sin(a) * 6, until: G.time + 3};
     return true;
@@ -297,7 +308,11 @@ function brain(cfg) {
     if (bot.think > 0) return;
     bot.think = REACT * (0.75 + rnd() * 0.5);
     for (const r of roles) {
-      if (!castable(r.i)) continue;
+      if (!castable(r.i)) {
+        /* why a listed skill did not go off, when it was learned and off cooldown: short of energy is the one worth knowing */
+        if (G.sk[r.i] && SK[r.i].a && (P.cd[r.i] || 0) <= 0.02 && G.en < (SK[r.i].cost || 0) && (r.role === 'buff' || d <= reachOf(r.i) + (e.r || 0.4)) && holds(r.when, r.i, e, d)) log.starved[SK[r.i].n] = (log.starved[SK[r.i].n] || 0) + 1;
+        continue;
+      }
       if (r.role !== 'buff' && r.role !== 'escape' && d > reachOf(r.i) + (e.r || 0.4)) continue;
       if (ROT.reserve && r.role !== 'escape' && G.en - (SK[r.i].cost || 0) < ROT.reserve && r.role !== 'main') continue;
       if (!holds(r.when, r.i, e, d)) continue;
@@ -317,12 +332,12 @@ function brain(cfg) {
     try {
       if (G.marrow) rec.id = g.idAll();
       else { g.openVend('brenda'); rec.id = g.vendIdentify() ? 'paid' : 0; g.closeSheet(); }
+      g.openVend('brenda'); if (g.repairAll) rec.repair = g.repairAll() || 0; g.closeSheet();   /* repair first: a broken piece scores as nothing and would be swapped out, then back */
       gearUp('town');
       g.openVend('brenda');
       let sold = 0;
       for (let i = G.bag.length - 1; i >= 0; i--) if (junk(G.bag[i]) && g.vendSell(i, true)) sold++;
       rec.sold = sold;
-      if (g.repairAll) rec.repair = g.repairAll() || 0;
       let st = 0; while (G.stims < S.cap && st < 12) { const b = G.stims; g.vendBuyStim(); if (G.stims === b) break; st++; }
       rec.stims = st;
       const shop = g.shop || []; let bi = -1, bd = 0.06;
@@ -361,7 +376,7 @@ function brain(cfg) {
     if (W.zi !== TOWN[act]) return {kind: 'travel', zi: TOWN[act]};
     return {kind: 'exit'};
   };
-  bot.townServices = townServices;
+  bot.townServices = townServices; bot.score = score;
   bot.travel = function (zi) { if (g.mode === 'sheet') g.closeSheet(); g.setMode('play'); g.enter(zi); g.setMode('play'); return g.W.zi; };
 
   /* ---------------- the field loop ---------------- */
@@ -378,6 +393,7 @@ function brain(cfg) {
     const W = g.W, G = g.G; if (!W.z.boss) return;
     const e = bossEnt();
     if (e && !bot.pull && hyp(e, g.P) < 11) bot.pull = {zi: W.zi, name: e.name || (g.ET[e.k] || {}).n, lvl: G.lvl, ml: W.ml, t0: G.time, hp0: e.hp / e.max, deaths0: G.deaths | 0, stims0: G.stims};
+    if (bot.pull && e) bot.pull.last = +(e.hp / e.max).toFixed(2);
     if (bot.pull && !e) { const p = bot.pull; bot.pull = null; log.bosses.push(Object.assign(p, {win: true, sec: +(G.time - p.t0).toFixed(1)})); }
   }
   function lootNear() {
@@ -389,6 +405,21 @@ function brain(cfg) {
     if (bot.lootFor !== d) { bot.lootFor = d; bot.lootT = 0; }
     bot.lootT += DT; if (bot.lootT > 4) { W.drops.splice(W.drops.indexOf(d), 1); return false; }   // cannot reach it: give up on it, as a person would
     bot.moveT = Math.min(bot.moveT, 0.1); toward(d.x, d.y);
+    return true;
+  }
+  /* Micah (2027-01-01): a decent player clears most of each district, not only what is in the way. Before
+     leaving, hunt what is left until CLEAR of the district's monsters are down, or the time box runs out. */
+  const CLEAR = cfg.clear == null ? 0.75 : cfg.clear;
+  function hunt() {
+    const W = g.W, G = g.G, P = g.P;
+    if (W.z.town || W.z.pre || W.z.sim || CLEAR <= 0) return false;
+    if (G.time - bot.zoneT0 > (cfg.huntCap || 420)) return false;
+    const live = W.ents.filter(e => e.hp > 0 && !e.mp && !e.ally && !e.minion && !((e._botSkip || 0) > G.time) && W.map[(e.y | 0) * W.N + (e.x | 0)] === 1);
+    bot.zoneMax = Math.max(bot.zoneMax || 0, live.length + (bot.zoneKills || 0));
+    if (!bot.zoneMax || live.length <= bot.zoneMax * (1 - CLEAR)) return false;
+    live.sort((a, b) => hyp(a, P) - hyp(b, P));
+    const t = live[0];
+    if (hyp(t, P) < 6.5) fight(t); else toward(t.x, t.y);
     return true;
   }
   function act(k) { bot.acts[k] = (bot.acts[k] || 0) + 1; return k; }
@@ -433,12 +464,16 @@ function brain(cfg) {
     const why = needTown();
     if (why && !nearest(5)) { bot.home = why; return; }
     const boss = W.z.boss ? bossEnt() : null;   /* bossEnt uses nearest(), so a boss the pilot cannot hurt is skipped for a while too */
-    if (boss) { const t = nearest(3, e => !bossK(e.k)); fight(t && t.d + 0.4 < hyp(boss, P) ? t.e : boss); return 'boss'; }
+    if (boss) {
+      if (G.time < (bot.bossStall || 0)) { const add = nearest(14, e => !bossK(e.k)); if (add) { fight(add.e); return 'adds'; } const a = G.time * 0.8; bot.moveT = 0; toward(boss.x + Math.cos(a) * 4, boss.y + Math.sin(a) * 4); return 'circle'; }
+      const t = nearest(3, e => !bossK(e.k)); fight(t && t.d + 0.4 < hyp(boss, P) ? t.e : boss); return 'boss';
+    }
     const su = W.ents.find(e => e.hp > 0 && e.su && e.q && (G.q[e.q] || 0) < 2 && !((e._botSkip || 0) > G.time));
     /* a quest lieutenant standing inside a wall cannot be reached by anyone; a player saves, exits and comes back to a fresh district, so the pilot does the same and writes it down */
-    if (su) {
-      const N = W.N, t = W.map[(su.y | 0) * N + (su.x | 0)];
-      if (t !== 1) { bot.walled = (bot.walled || 0) + DT; if (bot.walled > 30) { bot.walled = 0; log.notes.push('lieutenant ' + (su.name || su.k) + ' stuck inside a wall in ' + W.z.n + ' at ' + su.x.toFixed(1) + ',' + su.y.toFixed(1) + ' (' + Math.round(su.hp / su.max * 100) + '% life): re-entered a fresh district'); const zs = g.ZS(); delete zs[W.zi]; g.enter(W.zi, {fresh: true}); return 'reroll'; } }
+    const stuckOne = su || (W.z.boss ? W.ents.find(e => e.hp > 0 && bossK(e.k)) : null);   /* bosses get knocked off the map too */
+    if (stuckOne) {
+      const su = stuckOne, N = W.N, t = (su.x >= 0 && su.y >= 0 && su.x < N && su.y < N) ? W.map[(su.y | 0) * N + (su.x | 0)] : 0;
+      if (t !== 1) { bot.walled = (bot.walled || 0) + DT; if (bot.walled > 30) { bot.walled = 0; log.notes.push((bossK(su.k) ? 'boss ' : 'lieutenant ') + (su.name || su.k) + ' stuck off the walkable map in ' + W.z.n + ' at ' + su.x.toFixed(1) + ',' + su.y.toFixed(1) + ' (' + Math.round(su.hp / su.max * 100) + '% life): re-entered a fresh district'); const zs = g.ZS(); delete zs[W.zi]; g.enter(W.zi, {fresh: true}); return 'reroll'; } }
       else bot.walled = 0;
     }
     const threat = nearest(ROT.kite ? 7.5 : 6.5);
@@ -451,6 +486,7 @@ function brain(cfg) {
       if (hyp(goal, P) < 1.9 && goal.k) { useNear(o => o === goal, 'obj', 2.1); if (!goal.used) toward(goal.x, goal.y); return; }
       toward(goal.x, goal.y); return 'goal';
     }
+    if (hunt()) return 'hunt';
     const s = g.storyStep(), back = /return to|speak to|talk to/i.test(s.d || '');
     const next = W.portals.find(p => p.kind === 'next');
     if (back || !next) {
@@ -466,17 +502,18 @@ function brain(cfg) {
       if (g.mode !== 'play') break;
       const G = g.G, W = g.W; if (!W || !g.P) break;
       if (bot.lastZi !== W.zi) {
-        bot.lastZi = W.zi; bot.acts = {}; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
+        if (bot.zoneMax && bot.lastZi != null && !(g.ZONES[bot.lastZi] || {}).town) (log.cleared = log.cleared || []).push({zi: bot.lastZi, share: +Math.min(1, (bot.zoneKills || 0) / bot.zoneMax).toFixed(2), kills: bot.zoneKills || 0}); bot.lastZi = W.zi; bot.acts = {}; bot.zoneMax = 0; bot.zoneKills = 0; bot.kills0 = G.kills | 0; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
         if (bot.order === 'next' && W.zi !== bot.orderZi) bot.order = null;
         if (bot.order === 'exit' || bot.order === 'back') bot.order = null;
         if (W.z.town) bot.order = bot.order === 'farm' ? null : bot.order;
         if (!W.z.town) bot.fieldZi = W.zi;
         log.zones.push({zi: W.zi, n: W.z.n, lvl: G.lvl, t: +G.time.toFixed(1), town: !!W.z.town, ml: W.ml});
       }
+      if ((G.kills | 0) > (bot.kills0 | 0)) { bot.zoneKills = (bot.zoneKills || 0) + (G.kills | 0) - (bot.kills0 | 0); bot.kills0 = G.kills | 0; }
       if ((G.deaths | 0) > (bot.deaths | 0)) {
-        bot.deaths = G.deaths | 0;
+        bot.deaths = G.deaths | 0; bot.deathT = G.time;
         log.deaths.push({zi: bot.fieldZi, zone: (g.ZONES[bot.fieldZi] || {}).n, lvl: G.lvl, t: +G.time.toFixed(1), boss: !!bot.pull});
-        if (bot.pull) { const p = bot.pull; bot.pull = null; const e = bossEnt(); log.bosses.push(Object.assign(p, {win: false, left: e ? +(e.hp / e.max).toFixed(2) : null, sec: +(G.time - p.t0).toFixed(1)})); }
+        if (bot.pull) { const p = bot.pull; bot.pull = null; const e = bossEnt(); log.bosses.push(Object.assign(p, {win: false, left: e ? +(e.hp / e.max).toFixed(2) : (p.last == null ? null : p.last), sec: +(G.time - p.t0).toFixed(1)})); }
         const here = log.deaths.filter(d => d.zi === bot.fieldZi).length;
         if (here >= 3 && here % 3 === 0) { bot.wantFarm = true; bot.farmWhy = here + ' deaths in ' + (g.ZONES[bot.fieldZi] || {}).n; }
         if (here >= 12) { bot.giveUp = true; bot.reason = '12 deaths in ' + (g.ZONES[bot.fieldZi] || {}).n; }

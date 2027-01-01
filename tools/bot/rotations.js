@@ -39,6 +39,9 @@ module.exports = {
       {role: 'big', i: 13, when: {pack: 3}},                   // or into a tight pack
       {role: 'aoe', i: 3, when: {pack: 2}},                    // Turnstile with two or more around
       {role: 'aoe', i: 7, when: {pack: 2}},                    // Earthbreaker through a line of them
+      {role: 'aoe', i: 5, when: {near: [4, 3]}},               // War Horn stuns a crowd round you
+      {role: 'prime', i: 4, when: {far: 3.2}},                 // Picket Rush to close on a target out of reach
+      {role: 'prime', i: 1, when: {far: 3.2, fresh: true}},    // Hurl at one that will not come to you
       {role: 'main', i: 0, when: {always: true}},              // Stop Sign
     ]
   },
@@ -50,7 +53,7 @@ module.exports = {
       {role: 'escape', i: 12, when: {hurt: 0.6, near: [2.2, 1]}},   // Step Back when they are on you
       {role: 'buff', i: 7, when: {near: [7, 3]}},                    // Botnet for a crowd
       {role: 'big', i: 14, when: {big: true}},                       // Kill Dash Nine on the elite
-      {role: 'aoe', i: 3, when: {near: [3.2, 3]}},                   // Null Nova when three close in
+      {role: 'aoe', i: 3, when: {near: [3.2, 2]}},                   // Null Nova when two close in
       {role: 'aoe', i: 6, when: {pack: 4}},                          // Black Storm on a big pack
       {role: 'prime', i: 1, when: {fresh: true}},                    // Spark Lance opens every target
       {role: 'main', i: 0, when: {always: true}},                    // Arc Chain whenever it is back

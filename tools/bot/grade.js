@@ -14,11 +14,15 @@ function grade(L) {
   const distinct = casts.filter(n => n >= 3).length;
   const top = total ? Math.max(...casts) / total : 1;
   if ((last.lvl || 1) >= 6 && distinct < 3) why.push('only ' + distinct + ' skills cast three or more times');
-  if (top > 0.85 && total > 50) why.push('one skill is ' + Math.round(top * 100) + '% of casts');
+  if (top > 0.8 && total > 50) why.push('one skill is ' + Math.round(top * 100) + '% of casts');
+  /* every skill the rotation lists and the hero had learned for ten game minutes should have gone off at least once */
+  const idle = Object.entries(L.learnedAt || {}).filter(([n, t]) => (L.rotation || []).includes(n) && (L.simTime || 0) - t > 600 && !(L.casts || {})[n]).map(([n]) => n);
+  if (idle.length) why.push('never cast ' + idle.join(', ') + ' though it was learned and in the rotation');
   const basicShare = L.basic / Math.max(1, L.basic + total);
   if (basicShare > 0.6) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
   const lv = (last.lvl || 1);
   if (lv >= 8 && (L.gear || []).length < Math.floor(lv / 4)) why.push('wore only ' + (L.gear || []).length + ' upgrades by level ' + lv);
+  if ((L.swapBacks || 0) > 2) why.push('put gear back on ' + L.swapBacks + ' times after taking it off: the gear score disagrees with itself');
   const stuck = (L.notes || []).filter(n => /^stuck/.test(n)).length;
   if (stuck > 4) why.push('stuck ' + stuck + ' times');
   if (!/^done/.test(L.end || '')) why.push('did not finish: ' + L.end);
@@ -50,10 +54,14 @@ function report(runs, opt) {
     const casts = Object.entries(L.casts || {}).sort((a, b) => b[1] - a[1]);
     const total = casts.reduce((a, c) => a + c[1], 0);
     h.push('- **Skills cast:** ' + (casts.map(([n, c]) => n + ' ' + Math.round(c / Math.max(1, total) * 100) + '%').join(', ') || 'none') + '. Basic attacks: ' + L.basic + '.');
+    const st = Object.entries(L.starved || {}).sort((a, b) => b[1] - a[1]);
+    if (st.length) h.push('- **Wanted but short of energy:** ' + st.map(([n, c]) => n + ' ' + c).join(', ') + '. Gear put back on after being taken off: ' + (L.swapBacks || 0) + '.');
+    const cl = {}; for (const c of L.cleared || []) { const z = c.zi; cl[z] = Math.max(cl[z] || 0, c.share); }
+    if (Object.keys(cl).length) h.push('- **Share of each district cleared (best visit):** ' + Object.entries(cl).map(([z, v]) => 'zone ' + z + ' ' + Math.round(v * 100) + '%').join(', ') + '.');
     const byZone = {};
     for (const d of L.deaths || []) byZone[d.zone] = (byZone[d.zone] || 0) + 1;
     h.push('- **Deaths by zone:** ' + (Object.entries(byZone).map(([z, n]) => z + ' ' + n).join(', ') || 'none') + '.');
-    for (const b of L.bosses || []) h.push('- **Boss:** ' + b.name + ' at level ' + b.lvl + ' (monster level ' + b.ml + '): ' + (b.win ? 'won in ' + b.sec + 's' : 'died with it at ' + Math.round((b.left || 0) * 100) + '%') + '.');
+    for (const b of L.bosses || []) h.push('- **Boss:** ' + b.name + ' at level ' + b.lvl + ' (monster level ' + b.ml + '): ' + (b.win ? 'won in ' + b.sec + 's' : b.left == null ? 'died ' + b.sec + 's into the pull' : 'died with it at ' + Math.round(b.left * 100) + '%') + '.');
     const zl = (L.zones || []).filter(z => !z.town).map(z => z.n + ' ' + z.lvl + '/' + z.ml);
     h.push('- **Arrived (hero level / monster level):** ' + ([...new Set(zl)].join(', ') || 'none') + '.');
     const last = L.samples[L.samples.length - 1];
