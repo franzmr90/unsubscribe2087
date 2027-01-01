@@ -67,6 +67,7 @@ async function swipe(p,x0,y0,x1,y1){const c=await p.context().newCDPSession(p);
     const after=await p.evaluate(()=>({open:!document.getElementById('pop').hidden,n:document.querySelector('#pop .nm')&&document.querySelector('#pop .nm').textContent}));
     check(nm+': a sideways swipe shows the next piece',after.open&&after.n!==before,{before,after});
     // swipe down from the top: closed
+    await p.waitForTimeout(300);await p.evaluate(()=>{document.getElementById('popIn').scrollTop=0});
     const ir2=(await card(p)).inner;await swipe(p,ir2.x+ir2.w/2,ir2.y+10,ir2.x+ir2.w/2,ir2.y+200);
     check(nm+': a swipe down closes it',await p.evaluate(()=>document.getElementById('pop').hidden));
     // Close at the thumb end closes it too

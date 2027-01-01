@@ -32,7 +32,11 @@ pane it shows (Gear > Stats is `char:standing`, Journal > World is `char:people`
 moved into `.ssub` above the segments. Town screens (`only` holds no main tab) get a title and Done.
 `node tools/menu-shell.js` holds it; stage 1 is merged and live. Stage 2, the slide-up item card (touch only:
 `upActsHTML` splits an `itemCard`'s buttons into the first two plus Fabricate and More; `#pop.sheetUp` in `src/p0.html`;
-swipes on `#pop`), is held by `node tools/item-sheet.js`. Stages 3-4 (the merges, the ? help) are not started.
+swipes on `#pop`), is held by `node tools/item-sheet.js`. Stage 3 tidies inside the tabs: Options in four panes (`loot hands disp game`), the Codex and the story open
+on a contents list (`LISTED`/`MENULIST` in `navHoist`, `data-mlist` is Back), short sub-tab rows stay one row
+(`.ssub.one`), and Brenda has three bins (`weapons` is Gear, `supplies` holds charms too; old bin names map
+across in `vendHTML`). `node tools/menu-tidy.js` holds it. Stage 4 (the ? help) is not started.
+`sim-nonce` and `price-tag` fail the same way before stage 3.
 `item-compare`, `lockbox-tabs` and `input-layout` fail identically on `main` before this branch.
 
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has

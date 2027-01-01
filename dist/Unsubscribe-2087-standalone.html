@@ -558,6 +558,18 @@ html[data-ui="touch"] .ssub .menuTabs button{min-height:44px}
   html[data-hand="left"] #sheetIn>.shead.nav{grid-column:1;flex-direction:column;margin:0 6px 0 -8px;border-left:0;border-right:1px solid var(--edge)}
   html[data-hand="left"] #sheetIn>.ssub,html[data-hand="left"] #sheetIn>.sseg{margin:0 -8px 0 0}
 }
+/* stage 3: reading tabs open on their contents; short sub-tab rows stay one row */
+.secList{gap:6px}
+.secList .secRow{min-height:56px;text-align:left}
+.secList .secRow .pr{font-size:20px;color:var(--gold)}
+.ssub.sec{align-items:center;gap:8px}
+.ssub.sec .secBack{flex:0 0 auto;min-height:44px;padding:6px 14px}
+.ssub .secTitle{flex:1;min-width:0;text-align:right;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-hand="left"] .ssub.sec{flex-direction:row-reverse}
+html[data-hand="left"] .ssub .secTitle{text-align:left}
+.ssub.one .menuTabs{flex-wrap:nowrap}
+.ssub.one .menuTabs button{flex:1 1 auto;min-width:0;padding:6px 4px}
+.vendCharms{margin-top:2px}
 /* the slide-up item card (touch): anchored to the bottom, actions stuck to its foot, Close at the thumb end */
 #pop.sheetUp{padding:0;align-items:flex-end;background:rgba(5,4,9,.62)}
 #pop.sheetUp #popX{display:none}
@@ -8904,9 +8916,10 @@ function vendIdSats(){const n=unidCount();if(!n||G.marrow)return 0;return vendCr
 function vendBoxSats(){return vendCreditSats(boxPrice())}
 function vendList(){
   const tab=VEND.tab||'weapons',out=[];
-  if(vendKind()==='gamble'||tab==='boxes'||tab==='supplies'||tab==='buyback')return out;
-  if(vendKind()==='sat')satShop.forEach((o,i)=>{if(o&&o.it&&vendTabOf(o.it)===tab)out.push({i:i,it:o.it,ask:satPrice(o)})});
-  else shop.forEach((it,i)=>{if(it&&vendTabOf(it)===tab)out.push({i:i,it:it,ask:satCost(it)})});
+  if(vendKind()==='gamble'||tab==='boxes'||tab==='buyback')return out;
+  const want=tab==='weapons'?['weapons','armor','trinkets']:tab==='supplies'?['charms']:[tab];
+  if(vendKind()==='sat')satShop.forEach((o,i)=>{if(o&&o.it&&want.indexOf(vendTabOf(o.it))>=0)out.push({i:i,it:o.it,ask:satPrice(o)})});
+  else shop.forEach((it,i)=>{if(it&&want.indexOf(vendTabOf(it))>=0)out.push({i:i,it:it,ask:satCost(it)})});
   return out;
 }
 function vendPay(ask,label,go){
@@ -9098,7 +9111,9 @@ function cmpPlain(title,lines){
 function vendHTML(){
   const k=vendKind(),gamble=k==='gamble';
   const who=shopVia&&k==='brenda'?'Nonce · Brenda’s goods':(VEND.who||'Brenda');
-  const tabs=gamble?[['boxes','Boxes']]:[['weapons','Weapons'],['armor','Armor'],['trinkets','Trinkets'],['charms','Charms'],['supplies','Supplies'],['buyback','Buyback']];
+  const tabs=gamble?[['boxes','Boxes']]:[['weapons','Gear'],['supplies','Charms & supplies'],['buyback','Buy back']];
+  /* Weapons, armor and trinkets share the Gear bin; charms sit with the supplies. The old names still land there. */
+  const VT={armor:'weapons',trinkets:'weapons',charms:'supplies'};if(!gamble&&VT[VEND.tab])VEND.tab=VT[VEND.tab];
   if(!tabs.some(t=>t[0]===VEND.tab))VEND.tab=tabs[0][0];
   let h='<div class="vendHead"><h2>'+esc(who)+'</h2><p>You hold <strong style="color:#f7931a">'+(G.sats|0)+' sats</strong>.</p>';
   if(shopVia&&k==='brenda')h+='<p>Thirty percent off her price.</p>';
@@ -9127,6 +9142,7 @@ function vendHTML(){
     if(vendKind()==='brenda'&&W&&W.pie){const pieOff=!bagCan({aff:[]});h+='<button type="button" class="cell" data-vpie="1" '+(pieOff?'disabled':'')+'><small>'+esc(EGG.pieName)+'</small><u class="vp">10000 sats</u></button>'}
     h+='</div>';
     h+='<p>A stim restores 45% of your life. You carry '+G.stims+' of '+S.cap+'.</p>';
+    const ch=vendList();if(ch.length)h+='<h3>Charms</h3><div class="grid vendCharms">'+vendOccupy(ch,'vend')+'</div>';
   }else if(VEND.tab==='buyback'){
     const rows=vendBackRows();
     h+='<div class="grid" id="vendGrid">'+vendOccupy(rows,'back')+'</div>';
@@ -9203,7 +9219,21 @@ function navHTML(only){
   const segs=cur&&cur[2].length>1?`<div class="sseg">${cur[2].filter(s=>only.indexOf(s[0])>=0).map(s=>`<button class="seg${segOn(s)?' on':''}${segPts(s)>0?' pts':''}" data-tab="${s[0]}"${s[1]?` data-pane="${s[1]}"`:''}>${s[2]}</button>`).join('')}</div>`:'';
   return {h:`<div class="shead nav">${nav}<button class="tab x" data-close="1">Close</button></div>${segs}<div class="ssub"></div>`,town:false,hoist:true,hero:tab==='char'}}
 /* A tab's own row of sub-tabs moves down beside the thumb. The hero sheet's row is the segments now. */
-function navHoist(shell){if(!shell||!shell.hoist)return;const body=document.querySelector('#sheetIn .sheetBody'),sub=document.querySelector('#sheetIn .ssub');if(!body||!sub)return;const bar=body.querySelector('.menuTabs');if(!bar){sub.remove();return}if(shell.hero||bar.querySelectorAll('button').length<2){bar.remove();sub.remove();return}sub.appendChild(bar)}
+const LISTED={codex:'Codex',story:'The story'},MENULIST={};
+function navHoist(shell){if(!shell||!shell.hoist)return;const body=document.querySelector('#sheetIn .sheetBody'),sub=document.querySelector('#sheetIn .ssub');if(!body||!sub)return;const bar=body.querySelector('.menuTabs');if(!bar){sub.remove();return}
+  const btns=[...bar.querySelectorAll('button')];if(shell.hero||btns.length<2){bar.remove();sub.remove();return}
+  const key=String(btns[0].dataset.mside||'').split(':')[0];
+  if(LISTED[key]){
+    /* A reading tab opens on its contents: one row per section, with the section's first line under it. */
+    if(MENULIST[key]!==false){
+      const rows=btns.map(b=>{const id=b.dataset.mside,pane=body.querySelector('[data-mpane="'+id+'"]');const first=pane?((pane.querySelector('h2,h3,b,p')||pane).textContent||'').replace(/\s+/g,' ').trim():'';
+        return `<button class="li secRow" data-mside="${id}"><div><b>${esc(b.textContent.trim())}</b><span>${esc(first.length>72?first.slice(0,70)+'…':first)}</span></div><span class="pr">›</span></button>`}).join('');
+      const list=document.createElement('div');list.className='list secList';list.innerHTML=rows;bar.replaceWith(list);
+      body.querySelectorAll('.menuPane').forEach(p=>p.classList.add('off'));sub.remove();return}
+    const on=btns.find(b=>b.classList.contains('big'));
+    sub.innerHTML=`<button type="button" class="seg secBack" data-mlist="${key}">‹ ${LISTED[key]}</button><span class="secTitle">${esc(on?on.textContent.trim():'')}</span>`;sub.classList.add('sec');bar.remove();return}
+  const chars=btns.reduce((n,b)=>n+b.textContent.trim().length,0);if(btns.length<=6&&chars<=32)sub.classList.add('one');
+  sub.appendChild(bar)}
 function menuPick(key,tabs,fallback){const ids=tabs.map(t=>t[0]);let cur=MENUV[key];if(ids.indexOf(cur)<0)cur=(fallback&&ids.indexOf(fallback)>=0)?fallback:ids[0];MENUV[key]=cur;return cur}
 function menuBar(key,tabs,fallback){const cur=menuPick(key,tabs,fallback);return '<div class="row menuTabs">'+tabs.map(t=>'<button type="button" class="'+(cur===t[0]?'big':'ghost')+'" data-mside="'+key+':'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'}
 function menuPane(key,id,html){return '<div class="menuPane'+(MENUV[key]===id?'':' off')+'" data-mpane="'+key+':'+id+'">'+html+'</div>'}
@@ -9311,7 +9341,7 @@ function drawSheet(){
     h+=menuPane('codex','guide',guide)+menuPane('codex','drops',drops)+menuPane('codex','fight',fight)+menuPane('codex','money',money)+menuPane('codex','words',words)+menuPane('codex','feats',feats)+menuPane('codex','memos',memos)}
   if(tab==='opts'){
     h+=`<h2>Options</h2><button class="ghost" data-walk="1">Walkthrough</button>${hasCleared(G.diff|0)?'<button class="ghost" data-credits="1">Credits</button>':''}`+scSayHTML();
-    h+=menuBar('opts',[['play','Play'],['fight','Fight'],['disp','Display'],['field','Names'],['hands','Hands'],['who','Characters'],['save','Save']],'play');
+    h+=menuBar('opts',[['loot','Loot'],['hands','Controls'],['disp','Screen & sound'],['game','Game']],'loot');
     let who=`<h3>Characters</h3><div class="list">${[0,1,2].slice(0,NSLOT).map(n=>{const i=n===SLOT?{lvl:G.lvl,cls:G.cls,act:heroAct(G),dead:heroDead(G)}:slotInfo(n);return i&&CLS[i.cls]?`<button class="li${n===SLOT?' on':''}" ${n===SLOT?'':`data-swslot="${n}"`}><i style="background:${CLS[i.cls].col}"></i><div><b>${i.dead?'Hardcore · fallen':'Level '+i.lvl+' '+CLS[i.cls].n}${n===SLOT?' · playing now':''}</b><span>Slot ${n+1} · Act ${actRoman(i.act)}${i.dead?' · begins again':n===SLOT?'':' · '+uiSay('click','tap')+' to switch'}</span></div></button>${n===SLOT?'':`<button class="ghost" data-delslot="${n}" style="margin:-4px 0 8px auto;display:block;font-size:10px;padding:5px 10px;min-height:0">Delete slot ${n+1}</button>`}`:`<button class="li" data-newslot="${n}"><div><b>Slot ${n+1} · empty</b><span>${uiSay('Click to create a new character here','Tap to create a new character here')}</span></div></button>`}).join('')}</div><p class="hint" style="font-size:13.5px">Your current character is saved before you switch. The town lockbox is shared between them.</p>`;
     let fight=`<h3>Difficulty</h3><div class="row">${DIFFS.map((f,i)=>`<button class="${(G.diff||0)===i?'big':'ghost'}" disabled>${f.n}</button>`).join('')}</div><p class="hint" id="diffHint" style="font-size:13.5px">This game is <b>${esc(DIFFS[G.diff||0].n)}</b>, and stays that way until it ends. Hard and Brutal machines have more life and hit harder, and pay more experience to match: every machine’s experience scales with how tough it is. ${diffUnlocked(1)?'':'Hard opens after you clear Act V on Normal. '}${diffUnlocked(2)?'':'Brutal opens after you clear Act V on Hard. '}To play another difficulty, leave for the title and create a new game.</p><button class="tog${G.hc?' on':''}" data-hc="1"><span>Hardcore: one life. If this hero dies, they are gone and a new wanderer starts from nothing. +25% experience and magic find.</span><i>${G.hc?'ON':'OFF'}</i></button>`;
     const LOOK={post:1,dmgOut:1,dmgIn:1,enemyBars:1,orbNums:1,selfBars:1,minimap:1,shake:1,calm:1,sound:1,music:1,obj:1};
@@ -9319,10 +9349,10 @@ function drawSheet(){
     let disp='<h3>What you see</h3>';
     let field=`${pkRow()}`;
     let hands='';
-    let play=`${lootAutoHTML()}<div class="list optg">`;for(const k in OPT_LBL){const bit=k==='labels'?`<button class="tog${LOOT.always?' on':''}" data-opt="labels"><span>Always show item names on the ground</span><i>${LOOT.always?'ON':'OFF'}</i></button>`:`<button class="tog${OPT[k]?' on':''}" data-opt="${k}"><span>${OPT_LBL[k]}</span><i>${OPT[k]?'ON':'OFF'}</i></button>`;(LOOK[k]?disp+=bit:HAND[k]?hands+=bit:field+=bit)}play+=`<button class="tog${OPT.fx==='thin'?'':' on'}" data-opt="fx"><span>Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.</span><i>${OPT.fx==='full'?'Full':OPT.fx==='thin'?'Thin':'Normal'}</i></button></div>`;hands+=`<button class="tog on" data-opt="aim"><span>Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. ${uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')}</span><i>${OPT.aim==='drag'?'Drag to aim':OPT.aim==='quick'?'Quick cast':'Auto'}</i></button><button class="tog on" data-opt="ui"><span>Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse &amp; keyboard keeps the hotbar.</span><i>${OPT.ui==='touch'?'Touch':OPT.ui==='mouse'?'Mouse & keyboard':'Auto'}</i></button>`;field+=lootOptHTML();
-    if(devOn())play+=`<h3>Testing tools</h3><div class="row"><button class="ghost" data-dev="lvl">+1 level</button><button class="ghost" data-dev="cr">+credits</button><button class="ghost" data-dev="loot">Loot pile</button></div><div class="row"><button class="ghost" data-dev="zones">Unlock zones</button><button class="ghost" data-dev="god">Untouchable ${G.god?'ON':'OFF'}</button><button class="ghost" data-dev="reset">Respawn machines</button></div>`;
+    let play=`${lootAutoHTML()}<div class="list optg">`;for(const k in OPT_LBL){const bit=k==='labels'?`<button class="tog${LOOT.always?' on':''}" data-opt="labels"><span>Always show item names on the ground</span><i>${LOOT.always?'ON':'OFF'}</i></button>`:`<button class="tog${OPT[k]?' on':''}" data-opt="${k}"><span>${OPT_LBL[k]}</span><i>${OPT[k]?'ON':'OFF'}</i></button>`;(LOOK[k]?disp+=bit:HAND[k]?hands+=bit:field+=bit)}const fxB=`<button class="tog${OPT.fx==='thin'?'':' on'}" data-opt="fx"><span>Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.</span><i>${OPT.fx==='full'?'Full':OPT.fx==='thin'?'Thin':'Normal'}</i></button>`;play+=`</div>`;hands+=`<button class="tog on" data-opt="aim"><span>Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. ${uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')}</span><i>${OPT.aim==='drag'?'Drag to aim':OPT.aim==='quick'?'Quick cast':'Auto'}</i></button><button class="tog on" data-opt="ui"><span>Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse &amp; keyboard keeps the hotbar.</span><i>${OPT.ui==='touch'?'Touch':OPT.ui==='mouse'?'Mouse & keyboard':'Auto'}</i></button>`;field+=lootOptHTML();
+    let dev='';if(devOn())dev+=`<h3>Testing tools</h3><div class="row"><button class="ghost" data-dev="lvl">+1 level</button><button class="ghost" data-dev="cr">+credits</button><button class="ghost" data-dev="loot">Loot pile</button></div><div class="row"><button class="ghost" data-dev="zones">Unlock zones</button><button class="ghost" data-dev="god">Untouchable ${G.god?'ON':'OFF'}</button><button class="ghost" data-dev="reset">Respawn machines</button></div>`;
     let save=`<h3>Saving</h3><p>${CL?(clState==='err'?'The last save to your account failed and will be retried. A copy is kept in this browser.':'Saved to your account every ten seconds, on every zone change and when you close this menu. Closing the page mid-zone brings you back to the same spot.'):'Account saving is not available in this view. The game saves in this browser every few seconds.'}</p><div class="row"><button class="big" data-save="1">Save now</button><button class="ghost" data-code="1">Copy save code</button></div><textarea id="codeOut" hidden readonly></textarea><button class="ghost" data-title="1">Save and return to title</button>`;
-    h+=menuPane('opts','play',play)+menuPane('opts','fight',fight)+menuPane('opts','disp',disp)+menuPane('opts','field',field)+menuPane('opts','hands',hands)+menuPane('opts','who',who)+menuPane('opts','save',save);
+    h+=menuPane('opts','loot',play+field)+menuPane('opts','hands',hands)+menuPane('opts','disp',disp+`<div class="list optg">${fxB}</div>`)+menuPane('opts','game',fight+who+save+dev);
     h+=`<div class="row menuFoot"><button type="button" class="big" data-save="1">Save now</button></div>`}
   if(tab==='vend'){const v=vendHTML();h+=v.h;if(v.pop)pop=v.pop}  if(tab==='bounty'){const rows=bounties(),bump=repRank('anon')>=1?1.25:1;h+=`<h2>Bounty board</h2><p>Posted by anons, paid on proof. ${rows.length} contract${rows.length===1?'':'s'} at a time; a new one is pinned up when you claim one. You hold <strong style="color:#f7931a">${G.sats} sats</strong>.</p><div class="list">`;
     rows.forEach((b,i)=>{const dn=b.c>=b.n,sats=Math.ceil(b.sats*bump),pay=Math.floor(b.cr*bump*G.cpi);h+=`<button class="li${dn?' on':''}" data-claim="${i}" ${dn?'':'disabled'}><div><b>${b.n} × ${ET[b.k].n}</b><span>${ZONES[b.zi].n} · ${b.c}/${b.n}${dn?' · tap to claim':''}</span></div><span class="pr" style="color:#f7931a">${sats} sats<br>${fmt(pay)}</span></button>`});if(typeof arcBoardHTML==='function')h+=arcBoardHTML();h+=`</div>`}
@@ -9489,7 +9519,8 @@ const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.ta
   if(d.claim!==undefined){const b=G.bounties[+d.claim];if(b&&b.c>=b.n){const m=repRank('anon')>=1?1.25:1;b.sats=Math.ceil(b.sats*m);b.cr*=m;addRep('anon',6);if(repRank('anon')>=3){const w=rollWord((G.lvl||1)+(G.tier||0)*12);gotWord(w);toast('A note is pinned to the payment: '+w)}G.sats+=b.sats;/* The board and the paid line print whole credits, so the purse gains that floor. */const pay=Math.floor(b.cr*G.cpi);G.credits+=pay;G.bounties.splice(+d.claim,1);sfx('quest');toast('Paid: '+b.sats+' sats and '+fmt(pay))}}
   if(d.cmpk)CMP_KEY=d.cmpk;
   if(d.sside){STASHV.side=d.sside==='pack'?'pack':'box'}
-  if(d.mside){const parts=String(d.mside).split(':');if(parts[0]&&parts[1])MENUV[parts[0]]=parts.slice(1).join(':')}
+  if(d.mside){const parts=String(d.mside).split(':');if(parts[0]&&parts[1]){MENUV[parts[0]]=parts.slice(1).join(':');MENULIST[parts[0]]=false}}
+  if(d.mlist){MENULIST[d.mlist]=true}
   if(d.smove!==undefined){if(sel&&sel.st!=null)stashToPack(+sel.st);else if(sel&&sel.sb!=null)packToStash(+sel.sb)}
   if(d.stmv!==undefined)stashToPack(+d.stmv);
   if(d.sbmv!==undefined)packToStash(+d.sbmv);

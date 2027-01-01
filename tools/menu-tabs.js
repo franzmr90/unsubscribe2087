@@ -64,7 +64,7 @@ async function clearUI(p){
     return p.evaluate(tab=>{
       __g.closeSheet();__g.setMode('play');__g.openSheet(tab,{});
       const body=document.querySelector('#sheet .sheetBody');
-      const tabs=[...document.querySelectorAll(tab==='char'?'#sheet .sseg .seg':'.menuTabs button')].map(b=>({t:b.textContent,on:b.classList.contains('big'),h:Math.round(b.getBoundingClientRect().height)}));
+      const tabs=[...document.querySelectorAll(tab==='char'?'#sheet .sseg .seg':(tab==='codex'||tab==='story')?'#sheet .secRow':'.menuTabs button')].map(b=>({t:b.textContent,on:b.classList.contains('big'),h:Math.round(b.getBoundingClientRect().height)}));
       const panes=[...document.querySelectorAll('.menuPane')].map(el=>{
         const on=!el.classList.contains('off');
         return {id:el.dataset.mpane,on,h:on?el.scrollHeight:0};
@@ -86,7 +86,8 @@ async function clearUI(p){
     const m=phoneOut[t];
     check(t+' has tabs', m.tabs.length>=2, m.tabs);
     check(t+' phone tab is a thumb target', m.tabs.every(b=>b.h>=44), m.tabs);
-    check(t+' shows one pane', m.panes.filter(p=>p.on).length===1, m.panes.map(p=>p.id+':'+(p.on?1:0)));
+    const listed=t==='codex'||t==='story';
+    check(t+(listed?' opens on its contents':' shows one pane'), m.panes.filter(p=>p.on).length===(listed?0:1), m.panes.map(p=>p.id+':'+(p.on?1:0)));
   }
   const codex=phoneOut.codex;
   check('codex keeps the satoshi line in the page', await phone.p.evaluate(()=>{__g.setMode('play');__g.openSheet('codex',{});return /Vale \(42\)/.test(document.getElementById('sheetIn').textContent)}));
@@ -101,6 +102,7 @@ async function clearUI(p){
       __g.setMode('play');__g.openSheet(key,{});
       const ids=[...document.querySelectorAll('#sheet [data-mside]')].map(b=>b.dataset.mside).filter(s=>s.indexOf(key+':')===0);
       for(const id of ids){
+        const back=document.querySelector('#sheet [data-mlist]');if(back)back.click();
         const b=[...document.querySelectorAll('#sheet [data-mside]')].find(x=>x.dataset.mside===id);
         b.click();
         const body=document.querySelector('#sheet .sheetBody');
@@ -113,6 +115,7 @@ async function clearUI(p){
   sweep.forEach(s=>console.log(s));
   await phone.p.evaluate(()=>{
     __g.setMode('play');__g.openSheet('codex',{});
+    const back=document.querySelector('#sheet [data-mlist]');if(back)back.click();
     const b=[...document.querySelectorAll('[data-mside]')].find(x=>x.dataset.mside==='codex:drops');
     if(!b)throw new Error('no drops tab '+[...document.querySelectorAll('[data-mside]')].map(x=>x.dataset.mside).join(','));
     b.click();

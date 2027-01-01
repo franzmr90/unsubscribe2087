@@ -557,6 +557,18 @@ html[data-ui="touch"] .ssub .menuTabs button{min-height:44px}
   html[data-hand="left"] #sheetIn>.shead.nav{grid-column:1;flex-direction:column;margin:0 6px 0 -8px;border-left:0;border-right:1px solid var(--edge)}
   html[data-hand="left"] #sheetIn>.ssub,html[data-hand="left"] #sheetIn>.sseg{margin:0 -8px 0 0}
 }
+/* stage 3: reading tabs open on their contents; short sub-tab rows stay one row */
+.secList{gap:6px}
+.secList .secRow{min-height:56px;text-align:left}
+.secList .secRow .pr{font-size:20px;color:var(--gold)}
+.ssub.sec{align-items:center;gap:8px}
+.ssub.sec .secBack{flex:0 0 auto;min-height:44px;padding:6px 14px}
+.ssub .secTitle{flex:1;min-width:0;text-align:right;font:700 12px var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--gold);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-hand="left"] .ssub.sec{flex-direction:row-reverse}
+html[data-hand="left"] .ssub .secTitle{text-align:left}
+.ssub.one .menuTabs{flex-wrap:nowrap}
+.ssub.one .menuTabs button{flex:1 1 auto;min-width:0;padding:6px 4px}
+.vendCharms{margin-top:2px}
 /* the slide-up item card (touch): anchored to the bottom, actions stuck to its foot, Close at the thumb end */
 #pop.sheetUp{padding:0;align-items:flex-end;background:rgba(5,4,9,.62)}
 #pop.sheetUp #popX{display:none}
