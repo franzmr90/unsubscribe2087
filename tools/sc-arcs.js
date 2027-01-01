@@ -165,7 +165,8 @@ const row=await p.evaluate(()=>{
   __g.W.ents=(__g.W.ents||[]).filter(e=>!e.person&&e.arc!=='visor');
   return {pell:pell&&pell.name,vis:vis&&vis.name,hp:vis&&vis.max,su:su&&su.name,tg:tg&&tg.person,far,near};
 });
-check('Pell and the visor share the row with the auditor',row.pell==='Pell'&&row.vis==='The Visor Still Employed'&&row.hp<=90&&row.su==='Auditor Prime'&&!row.tg&&row.far===false&&row.near===true,row);
+/* Auditor Prime sits in the Courthouse under the row since the connected world; Pell and the visor still picket the row itself. */
+check('Pell and the visor share the row',row.pell==='Pell'&&row.vis==='The Visor Still Employed'&&row.hp<=90&&!row.tg&&row.far===false&&row.near===true,row);
 
 await wipe();
 await go(5);

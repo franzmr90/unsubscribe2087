@@ -392,10 +392,10 @@ ARCM.overN=MEMOS.length;
 MEMOS.push(['Overwhelming','The truth pays one sat. The three seconds of not being a customer remain.']);
 const QUESTS={
  q1:{n:'Neighbourhood Watch',by:'Gramps',zi:1,d:'Gatewarden HOA-9 patrols the Parcel Moors and turns back anyone without a visor. Destroy it.',rw:'+1 skill point',back:'Gramps'},
- q2:{n:'A Greeting Withdrawn',by:'Brenda',zi:2,d:'Marla the Greeter has welcomed shoppers to the Hollow Galleria for thirty years. None have left. End her shift.',rw:'A rare ring, and Brenda’s prices drop 15%',back:'Brenda'},
- q3:{n:'The Last Librarian',by:'Gramps',zi:3,d:'Marrow, the last librarian, is caged in the Humming Fields under the guard of Defrag. Kill the keeper and open the cage.',rw:'+1 skill point. Marrow identifies items for free.',back:'Gramps'},
- q4:{n:'The Audit',by:'Sister Null',zi:4,d:'Sister Null knows which accounts close tonight. Speak to her, then close the books Auditor Prime keeps on Tribunal Row.',rw:'+5 attribute points',back:'Sister Null',brief:'null'},
- q5:{n:'Exit Interview',by:'Gramps',zi:5,d:'Pryce, the Regional Vice-President, has never met a person he could not buy. He will make you an offer at the top of the Glass Cathedral. Decline it.',rw:'The end of Act I',back:null},
+ q2:{n:'A Greeting Withdrawn',by:'Brenda',zi:37,d:'Marla the Greeter has welcomed shoppers to the Hollow Galleria’s food court for thirty years. None have left. End her shift.',rw:'A rare ring, and Brenda’s prices drop 15%',back:'Brenda'},
+ q3:{n:'The Last Librarian',by:'Gramps',zi:39,d:'Marrow, the last librarian, is caged in the Stacks under the Humming Fields, guarded by Defrag. Kill the keeper and open the cage.',rw:'+1 skill point. Marrow identifies items for free.',back:'Gramps'},
+ q4:{n:'The Audit',by:'Sister Null',zi:41,d:'Sister Null knows which accounts close tonight. Speak to her, then close the books Auditor Prime keeps under Tribunal Row, in the Courthouse.',rw:'+5 attribute points',back:'Sister Null',brief:'null'},
+ q5:{n:'Exit Interview',by:'Gramps',zi:43,d:'Pryce, the Regional Vice-President, has never met a person he could not buy. He will make you an offer at the top of the Glass Cathedral. Decline it.',rw:'The end of Act I',back:null},
  q6:{n:'Going Up',by:'Gramps',zi:7,d:'The lift behind Pryce’s desk opens on the Updraft, where Foreman Ratchet keeps the Cloud aloft. Break him.',rw:'+1 skill point',back:'Gramps'},
  q7:{n:'The Gardener’s Shears',by:'Sister Null',zi:8,d:'In the Sky Gardens a machine called Eden prunes whatever grows the wrong way, people included. Stop the pruning.',rw:'+5 attribute points',back:'Sister Null'},
  q8:{n:'What the Lake Remembers',by:'Marrow',zi:9,d:'A letter is still above the water in the Data Lake. Read it, then destroy Lethe before the rest are gone.',rw:'+1 skill point',back:'Marrow'},

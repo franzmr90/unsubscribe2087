@@ -125,10 +125,10 @@ ok('standing in its vault runs it dry',o.run===1,'reserves '+o.rs);
 /* the twelve front-half lieutenants: each must show the one tell it teaches */
 const W8=(secs,test)=>`const seen=new Set();let n=0;for(let i=0;i<60*${secs};i++){step(1);for(const f of W.fx.concat(W.projs))if(!seen.has(f)){seen.add(f);if(${test})n++}}return{n,dm:e.dm,spd:e.spd}`;
 o=await LT(1,W8(6,"f.k==='warn'&&f.r===1.3&&Math.hypot(f.x-P.x,f.y-P.y)<.1"));ok('HOA-9 writes a citation under you',o.n>=1,'n '+o.n);
-o=await LT(2,W8(5,"f.foe&&f.col==='#ffe36b'"));ok('Marla greets you, all at once',o.n>=8,'shots '+o.n);
-o=await LT(3,`let n=0;for(let i=0;i<60*4;i++){step(1);n=Math.max(n,W.ents.filter(m=>m.minion&&m.k==='tick').length)}return{n}`);ok('Defrag sends the stacks out',o.n>=1,'ticks '+o.n);
-o=await LT(4,W8(10,"f.k==='warn'&&f.r===1.4"));ok('Auditor Prime fines you for standing in its sight',o.n>=1,'n '+o.n);
-o=await LT(4,`let n=0;const seen=new Set();for(let i=0;i<60*10;i++){if(i%30===0)e.hits=(e.hits|0)+1;step(1);for(const f of W.fx)if(!seen.has(f)){seen.add(f);if(f.k==='warn'&&f.r===1.4)n++}}return{n}`);ok('and paying it down keeps you clear',o.n===0,'n '+o.n);
+o=await LT(37,W8(5,"f.foe&&f.col==='#ffe36b'"));ok('Marla greets you, all at once',o.n>=8,'shots '+o.n);
+o=await LT(39,`let n=0;for(let i=0;i<60*4;i++){step(1);n=Math.max(n,W.ents.filter(m=>m.minion&&m.k==='tick').length)}return{n}`);ok('Defrag sends the stacks out',o.n>=1,'ticks '+o.n);
+o=await LT(41,W8(10,"f.k==='warn'&&f.r===1.4"));ok('Auditor Prime fines you for standing in its sight',o.n>=1,'n '+o.n);
+o=await LT(41,`let n=0;const seen=new Set();for(let i=0;i<60*10;i++){if(i%30===0)e.hits=(e.hits|0)+1;step(1);for(const f of W.fx)if(!seen.has(f)){seen.add(f);if(f.k==='warn'&&f.r===1.4)n++}}return{n}`);ok('and paying it down keeps you clear',o.n===0,'n '+o.n);
 o=await LT(7,`let lo=9,hi=0;for(let i=0;i<60*12;i++){step(1);lo=Math.min(lo,e.spd);hi=Math.max(hi,e.spd)}return{r:hi/lo}`);ok('Ratchet works in shifts',o.r>3,'ratio '+o.r.toFixed(1));
 o=await LT(8,W8(7,"f.k==='warn'&&f.dty==='rust'"));ok('Eden prunes in a cross',o.n>=12,'n '+o.n);
 o=await LT(9,W8(4,"f.k==='warn'&&f.r===.8"));ok("Lethe's tide goes out in rings",o.n>=25,'n '+o.n);

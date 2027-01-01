@@ -349,7 +349,7 @@ function buildPre(){W=blankW(PREZ,26);const N=26,room=(cx,cy)=>{for(let y=cy-2;y
   for(const s of PRE_ST)W.npcs.push({id:s.id,x:s.x,y:s.y,name:s.n,col:s.col,term:s.term,act:s.act})}
 function preGoal(){const s=PRE_ST[G.preS||0];return s?{x:s.x,y:s.y}:null}
 function preTalk(id){const i=PRE_ST.findIndex(s=>s.id===id),s=PRE_ST[i],cur=G.preS||0;if(i>cur){toast('Not yet. Follow the arrow.');return}if(W.preNext){toast('The Air Gap is still there.');return}if(i<cur){toast(s.n+'. That part has happened.');return}
-  const next=()=>{G.preS=cur+1;mode='play';if(s.last)preOut(1);else save(true)};
+  const next=()=>{if(s.id==='p2')hourGive();G.preS=cur+1;mode='play';if(s.last)preOut(1);else save(true)};
   playScene(s.sl,()=>{mode='play';if(s.ask)preAsk(next);else if(s.fight)preFight(s,next);else next()})}
 /* the cage is the prequel's one fight: the Air Gap rises between you and the door (Micah, 2026-11-02) */
 function preFight(s,next){const sp=spotNear({x:s.x,y:s.y-1.5},.4);const e=spawn('gap',sp.x,sp.y,{});if(!e){next();return}e.aggro=true;W.preNext=next;sfx('summon')}

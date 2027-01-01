@@ -43,6 +43,12 @@ across in `vendHTML`). `node tools/menu-tidy.js` holds it. Stage 4 (the ? help) 
 two endings and the prequel fights once at the cage. What was built and what is left:
 `notes/BOSSES-back-half.md`, section "As built". Branch `claude/project-thread-32qdsr`, not merged.
 
+**Connected world (2027-01-01):** Act I is now connected areas joined by edges and stairs, with
+waypoint pylons lit on foot (`src/world.js`, zones 34-43), plus the Act I and prequel story tweaks
+(`src/story.js`). Plan: https://claude.ai/artifact/1PqtpKRWUbz7cjZb4v714w; tweaks approved by
+the author: https://claude.ai/artifact/XqWfnRfBgoZohtCGDtsYnS; text in `notes/world/game-text.md`.
+Acts II-V next, tweaks 7 and 20 last. Branch `claude/project-thread-6o7jlw`.
+
 ## Next, if you only do one thing
 
 **Run `node tools/balance-play.js` a second time and see whether run A
