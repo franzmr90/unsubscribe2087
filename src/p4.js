@@ -304,7 +304,7 @@ function hud(){objHud();if(P&&P.dg)setT('dgn',P.dg.n);
   hudSet($('hpF'),'height',clamp(G.hp/S.maxHp*100,0,100)+'%');hudSet($('enF'),'height',clamp(G.en/S.maxEn*100,0,100)+'%');const rec=$('rec');if(rec){if(G.cls==='witness'){rec.hidden=false;hudSet($('recF'),'width',clamp(G.page||0,0,100)+'%')}else rec.hidden=true}const nx=xpNext(G.lvl),banked=!G.act3&&(G.bankXp||0)>0&&G.lvl>=lvlCap();hudSet($('xpb'),'width',(banked?Math.min(100,G.bankXp/nx*100):(G.lvl>=lvlCap()?100:G.xp/nx*100))+'%');const xpw=$('xpw');if(xpw)xpw.title=banked?'Banked '+Math.floor(G.bankXp)+' / '+nx+' until Act III':'';
   setT('hpT',OPT.orbNums?Math.ceil(G.hp):'');setT('enT',OPT.orbNums?Math.floor(G.en):'');setT('cr',fmt(G.credits)+(G.sats?' · '+G.sats+' sats':''));setT('cpi','prices ×'+(G.cpi<100?G.cpi.toFixed(2):fmt(G.cpi).slice(1)));setT('potn',G.stims);
   sbtn.forEach((b,i)=>{const k=G.slots[i];if(k<0||k===undefined||(k>=100?!itemSkillOn(k):!G.sk[k])){b.classList.add('off');return}const s=k>=100?ISK[k]:CLS[G.cls].sk[k];const blank=k>=100?false:!!witBlock(k);b.classList.toggle('off',(k<100&&!!hsBlocked(k))||blank);b.classList.toggle('low',!blank&&!(k<100&&G.cls==='homesteader'&&G.form&&(k===7||(k===1&&G.form==='hound')||(k===4&&G.form==='hull')))&&G.en<s.cost*(S.sp.hoodie?.75:1));const em=b.querySelector('em'),sc='scaleY('+clamp((P.cd[k]||0)/(s.cd*(1-Math.min(.6,S.cdr||0))),0,1)+')';if(em&&em._sc!==sc){em._sc=sc;em.style.transform=sc}});
-  $('bMenu').classList.toggle('pip',G.sp>0||G.ap>0);$('bRecall').hidden=W.z.town;$('bMap').hidden=W.z.town;
+  $('bMenu').classList.toggle('pip',G.sp>0||G.ap>0||(typeof webPts==='function'&&webPts()>0));$('bRecall').hidden=W.z.town;$('bMap').hidden=W.z.town;
   const sw=$('bSwap');if(SWAP&&(SWAP.t-=1/60)>0&&G.bag.includes(SWAP.it)){sw.hidden=false;setT('bSwap',uiSay('Click to equip','Tap to equip')+'\n'+SWAP.it.name)}else{sw.hidden=true;SWAP=null}
   cmpDock();
   const a=$('bAct');if(actTarget){a.hidden=false;setT('bAct',actTarget.label)}else a.hidden=true;
@@ -356,7 +356,7 @@ function mktChart(){const s=mktSeries(),n=s.p.length;if(n<2)return '';
   </svg></div>`}
 const hireCost=()=>80+8*G.lvl,reviveCost=()=>cause()?0:40+4*G.lvl;
 function openSheet(t,c){c=c||{};if(t!=='vend'){const only=c.only;const gamble=t==='gamble'||(!!only&&only.indexOf('gamble')>=0&&only.indexOf('shop')<0);const shop=t==='shop'||(!!only&&only.indexOf('shop')>=0&&only.indexOf('sats')<0);if(gamble||shop)return openVend(gamble?'gamble':'brenda')}if(mode!=='play'&&mode!=='title')return;cmpHide();if(typeof lootShut==='function')lootShut();sheetCtx=c||{};sheetCtx.from=mode;if(t==='web')webVB=null;tab=t;sel=null;mode='sheet';$('sheet').hidden=false;$('sheet').scrollTop=0;J.x=J.y=0;atkHeld=false;MO=null;const pk=$('mPick');if(pk)pk.hidden=true;$('stick').hidden=true;drawSheet()}
-function closeSheet(){$('sheet').hidden=true;$('pop').hidden=true;if(sheetCtx.from==='title'){mode='title';return}mode='play';calc();setSkillButtons();save(true)}
+function closeSheet(){if(mode==='sheet'&&!sheetCtx.only&&NAVMAIN.indexOf(tab)>=0){LASTSEG=[tab,tab==='char'?MENUV.char:null]}$('sheet').hidden=true;$('pop').hidden=true;if(sheetCtx.from==='title'){mode='title';return}mode='play';calc();setSkillButtons();save(true)}
 function hitFactor(s){return (1+(s.dmg||0)/100)*(1+((s&&s.blow)||0)/100)}function pscore(s){const f=hitFactor(s);return{dps:((s.dmin+s.dmax)/2*f+s.shock)*(1+Math.max(-50,s.aspd)/100)*(1+Math.min(100,s.crit)/100*(s.critM-1)),ehp:s.maxHp*(1+s.armor/100)/(1-Math.min(.6,(s.dodge||0)/100))}}
 /* how much stronger (+) or weaker (-) the hero gets by equipping this, as a fraction; null when it cannot be judged */
 function itemDelta(it){if(!it||!it.id||it.charm||it.stim)return null;const A=S,B=statsWith(it.slot,it),a=pscore(A),b=pscore(B);
@@ -677,13 +677,23 @@ function cmpHTML(it,opt){
   else if(ev.merc)note='<div class="ln off">Companion life, damage, and how much of a hit they take.</div>';
   else note=`<div class="ln off">Resists are after the difficulty cut of ${resPen()}.</div>`;
   const alts=opt.off?'':cmpAltsHTML(ev.targets,ev.target&&ev.target.key);
-  return `<div class="cmpView">${alts}<div class="cmpBox">${cmpCol(it,'This')}${cmpCol(wornIt,wornK)}</div><div class="cmpFoot"><div class="kicker">What changes</div>${note}${ev.blocked?'':cmpRowsHTML(ev.rows)}</div></div>`}
+  const full=opt.up&&uiTouch()&&(wornIt||(!ev.blocked&&ev.rows&&ev.rows.length>3))?`<button type="button" class="ghost cmpFullB" data-cmpfull="1">Full compare</button>`:'';
+  return `<div class="cmpView">${alts}<div class="cmpBox">${cmpCol(it,'This')}${cmpCol(wornIt,wornK)}</div><div class="cmpFoot"><div class="kicker">What changes</div>${note}${ev.blocked?'':cmpRowsHTML(ev.rows)}${full}</div></div>`}
 function itemCard(it,btns,worn,nocmp){
   let body;
   if(!it)body='';
   else if(nocmp||(!it.charm&&!it.slot))body=`<div class="card"><div class="cmpHead">${itemImg(it,'cmpIc')}<div class="cmpHeadT"><div class="nm q${it.q}${it.cr?' cr':''}">${esc(it.id?it.name:it.base)}</div><div class="ln off">${qLabel(it)} ${it.id&&it.name!==it.base?esc(it.base):SNAME[it.slot]||''}${gradeTag(it)} · item level ${it.il}</div></div></div>${itemLines(it)}</div>`;
-  else body=cmpHTML(it,{off:!!worn});
-  return `<div class="cmpHost">${body}<div class="row cmpActs" style="margin-top:6px">${btns||''}</div></div>`}
+  else body=cmpHTML(it,{off:!!worn,up:1});
+  return `<div class="cmpHost">${body}${upActsHTML(btns)}</div>`}
+/* On a phone the card slides up from the bottom: the first two actions and Fabricate stay up front,
+   the rest fold under More, and Close sits at the thumb end of the last row. */
+function upActsHTML(btns){
+  if(!uiTouch())return `<div class="row cmpActs" style="margin-top:6px">${btns||''}</div>`;
+  const all=(btns||'').match(/<button[\s\S]*?<\/button>/g)||[],prim=[],more=[];
+  all.forEach((x,i)=>{if(i<2||/data-do="fab"/.test(x))prim.push(x);else more.push(x)});
+  if(more.length===1)prim.push(more.pop());
+  return `<div class="upActs">${prim.length?`<div class="row cmpActs">${prim.join('')}</div>`:''}${more.length?`<div class="moreActs" hidden>${more.join('')}</div>`:''}<div class="row upFoot">${more.length?`<button type="button" class="ghost" data-more="1">More · ${more.length}</button>`:''}<button type="button" class="ghost upX" data-popx="1">Close</button></div></div>`}
+const upFootHTML=()=>`<div class="upActs"><div class="row upFoot"><button type="button" class="ghost upX" data-popx="1">Close</button></div></div>`;
 function cmpSheetPop(){
   if(tab==='stash'&&sel){
     if(sel.st!=null){const it=ACC.stash[sel.st];if(it)return itemCard(it,`<button class="big" data-stmv="${sel.st}">Move to pack</button>`,false,!!(!it.charm&&!it.slot))}
@@ -937,9 +947,10 @@ function vendIdSats(){const n=unidCount();if(!n||G.marrow)return 0;return vendCr
 function vendBoxSats(){return vendCreditSats(boxPrice())}
 function vendList(){
   const tab=VEND.tab||'weapons',out=[];
-  if(vendKind()==='gamble'||tab==='boxes'||tab==='supplies'||tab==='buyback')return out;
-  if(vendKind()==='sat')satShop.forEach((o,i)=>{if(o&&o.it&&vendTabOf(o.it)===tab)out.push({i:i,it:o.it,ask:satPrice(o)})});
-  else shop.forEach((it,i)=>{if(it&&vendTabOf(it)===tab)out.push({i:i,it:it,ask:satCost(it)})});
+  if(vendKind()==='gamble'||tab==='boxes'||tab==='buyback')return out;
+  const want=tab==='weapons'?['weapons','armor','trinkets']:tab==='supplies'?['charms']:[tab];
+  if(vendKind()==='sat')satShop.forEach((o,i)=>{if(o&&o.it&&want.indexOf(vendTabOf(o.it))>=0)out.push({i:i,it:o.it,ask:satPrice(o)})});
+  else shop.forEach((it,i)=>{if(it&&want.indexOf(vendTabOf(it))>=0)out.push({i:i,it:it,ask:satCost(it)})});
   return out;
 }
 function vendPay(ask,label,go){
@@ -1131,7 +1142,9 @@ function cmpPlain(title,lines){
 function vendHTML(){
   const k=vendKind(),gamble=k==='gamble';
   const who=shopVia&&k==='brenda'?'Nonce · Brenda’s goods':(VEND.who||'Brenda');
-  const tabs=gamble?[['boxes','Boxes']]:[['weapons','Weapons'],['armor','Armor'],['trinkets','Trinkets'],['charms','Charms'],['supplies','Supplies'],['buyback','Buyback']];
+  const tabs=gamble?[['boxes','Boxes']]:[['weapons','Gear'],['supplies','Charms & supplies'],['buyback','Buy back']];
+  /* Weapons, armor and trinkets share the Gear bin; charms sit with the supplies. The old names still land there. */
+  const VT={armor:'weapons',trinkets:'weapons',charms:'supplies'};if(!gamble&&VT[VEND.tab])VEND.tab=VT[VEND.tab];
   if(!tabs.some(t=>t[0]===VEND.tab))VEND.tab=tabs[0][0];
   let h='<div class="vendHead"><h2>'+esc(who)+'</h2><p>You hold <strong style="color:#f7931a">'+(G.sats|0)+' sats</strong>.</p>';
   if(shopVia&&k==='brenda')h+='<p>Thirty percent off her price.</p>';
@@ -1160,6 +1173,7 @@ function vendHTML(){
     if(vendKind()==='brenda'&&W&&W.pie){const pieOff=!bagCan({aff:[]});h+='<button type="button" class="cell" data-vpie="1" '+(pieOff?'disabled':'')+'><small>'+esc(EGG.pieName)+'</small><u class="vp">10000 sats</u></button>'}
     h+='</div>';
     h+='<p>A stim restores 45% of your life. You carry '+G.stims+' of '+S.cap+'.</p>';
+    const ch=vendList();if(ch.length)h+='<h3>Charms</h3><div class="grid vendCharms">'+vendOccupy(ch,'vend')+'</div>';
   }else if(VEND.tab==='buyback'){
     const rows=vendBackRows();
     h+='<div class="grid" id="vendGrid">'+vendOccupy(rows,'back')+'</div>';
@@ -1204,13 +1218,61 @@ function vendHTML(){
 }
 function vendRepairHTML(){const items=typeof repairList==='function'?repairList():[];if(!items.length)return '';const n=items.reduce((s,it)=>s+repairQuote(it),0);const worn=['weapon','helm','armor','gloves','boots','belt'].filter(sl=>G.eq&&G.eq[sl]&&repairQuote(G.eq[sl]));const rows=worn.map(sl=>{const it=G.eq[sl],q=repairQuote(it);return '<button type="button" class="ghost" data-vrepair="'+sl+'" '+(satsFree()<q?'disabled':'')+'>'+esc(it.id?it.name:it.base)+' · '+q+' sat'+(q===1?'':'s')+'</button>'}).join('');return '<div class="row vendFoot"><button type="button" class="big" data-repair="all" '+(satsFree()<n?'disabled':'')+'>Repair all · '+n+' sat'+(n===1?'':'s')+'</button>'+rows+'</div>'}
 const MENUV={};
+
+/* ================= the menu shell =================
+   Four places in one row along the thumb edge (a column on the right in landscape; mirrored with
+   OPT.lefty), one row of segments just above it, and Close at the thumb end. A segment is a tab and,
+   for the hero sheet, the pane of it that segment shows. Town screens keep their own tabs and a Done. */
+const NAVMAIN=['char','items','skills','web','party','quests','story','codex','opts'];
+const PLACES=[
+  ['gear','Gear',[['items',null,'Items'],['char','standing','Stats']]],
+  ['build','Build',[['char','points','Points'],['skills',null,'Skills'],['web',null,'Web']]],
+  ['journal','Journal',[['quests',null,'Quests'],['char','people','World'],['story',null,'Story'],['codex',null,'Codex']]],
+  ['opts','Options',[['opts',null,'Options']]],
+  ['party','Party',[['party',null,'Party']]]];
+const PLACEV={};let LASTSEG=null;
+function segOn(s){return tab===s[0]&&(!s[1]||(MENUV[s[0]]||'points')===s[1])}
+function placeOf(){for(const p of PLACES)for(const s of p[2])if(segOn(s))return p;return null}
+function segPts(s){if(!G)return 0;if(s[0]==='char'&&s[1]==='points')return G.ap||0;if(s[0]==='skills')return G.sp||0;if(s[0]==='web')return typeof webPts==='function'?Math.max(0,webPts()):0;if(s[0]==='story')return typeof sdxUnseen==='function'&&sdxUnseen()?1:0;return 0}
+function placePts(p){return p[2].some(s=>segPts(s)>0)}
+/* Build opens where points wait; any other place opens on the segment last used there. */
+function placeSeg(id){const p=PLACES.find(x=>x[0]===id);if(!p)return null;if(id==='build'){const w=p[2].find(s=>segPts(s)>0);if(w)return w}const k=PLACEV[id];return p[2].find(s=>s[0]+':'+s[1]===k)||p[2][0]}
+function openMenu(){let s=null;if(G&&(G.ap>0||G.sp>0||(typeof webPts==='function'&&webPts()>0)))s=placeSeg('build');else if(LASTSEG)s=LASTSEG;else s=['items',null];if(s[1])MENUV[s[0]]=s[1];openSheet(s[0],{})}
+function navHTML(only){
+  const lefty=!!(OPT&&OPT.lefty);document.documentElement.dataset.hand=lefty?'left':'right';
+  const town=!!(sheetCtx.only)&&only.every(t=>NAVMAIN.indexOf(t)<0);
+  if(town||only.some(t=>NAVMAIN.indexOf(t)<0)){
+    const segs=only.length>1?`<div class="sseg">${only.map(t=>`<button class="seg${tab===t?' on':''}" data-tab="${t}">${TABS[t]}</button>`).join('')}</div>`:'';
+    return {h:`<div class="shead nav town"><span class="navTitle">${TABS[tab]||''}</span><button class="tab x" data-close="1">Done</button></div>`+segs,town:true,hoist:false}}
+  const avail=PLACES.filter(p=>p[2].some(s=>only.indexOf(s[0])>=0));
+  const cur=placeOf()||avail[0];if(cur&&cur[2].length>1){const s=cur[2].find(segOn);if(s)PLACEV[cur[0]]=s[0]+':'+s[1]}
+  const nav=avail.map(p=>{const one=p[2].length===1?` data-tab="${p[2][0][0]}"`:'';return `<button class="tab${p===cur?' on':''}${placePts(p)?' pts':''}" data-place="${p[0]}"${one}>${p[1]}</button>`}).join('');
+  const segs=cur&&cur[2].length>1?`<div class="sseg">${cur[2].filter(s=>only.indexOf(s[0])>=0).map(s=>`<button class="seg${segOn(s)?' on':''}${segPts(s)>0?' pts':''}" data-tab="${s[0]}"${s[1]?` data-pane="${s[1]}"`:''}>${s[2]}</button>`).join('')}</div>`:'';
+  return {h:`<div class="shead nav">${nav}<button class="tab x" data-close="1">Close</button></div>${segs}<div class="ssub"></div>`,town:false,hoist:true,hero:tab==='char'}}
+/* A tab's own row of sub-tabs moves down beside the thumb. The hero sheet's row is the segments now. */
+const LISTED={codex:'Codex',story:'The story'},MENULIST={};
+function navHoist(shell){if(!shell||!shell.hoist)return;const body=document.querySelector('#sheetIn .sheetBody'),sub=document.querySelector('#sheetIn .ssub');if(!body||!sub)return;const bar=body.querySelector('.menuTabs');if(!bar){sub.remove();return}
+  const btns=[...bar.querySelectorAll('button')];if(shell.hero||btns.length<2){bar.remove();sub.remove();return}
+  const key=String(btns[0].dataset.mside||'').split(':')[0];
+  if(LISTED[key]){
+    /* A reading tab opens on its contents: one row per section, with the section's first line under it. */
+    if(MENULIST[key]!==false){
+      const rows=btns.map(b=>{const id=b.dataset.mside,pane=body.querySelector('[data-mpane="'+id+'"]');const first=pane?((pane.querySelector('h2,h3,b,p')||pane).textContent||'').replace(/\s+/g,' ').trim():'';
+        return `<button class="li secRow" data-mside="${id}"><div><b>${esc(b.textContent.trim())}</b><span>${esc(first.length>72?first.slice(0,70)+'…':first)}</span></div><span class="pr">›</span></button>`}).join('');
+      const list=document.createElement('div');list.className='list secList';list.innerHTML=rows;bar.replaceWith(list);
+      body.querySelectorAll('.menuPane').forEach(p=>p.classList.add('off'));sub.remove();return}
+    const on=btns.find(b=>b.classList.contains('big'));
+    sub.innerHTML=`<button type="button" class="seg secBack" data-mlist="${key}">‹ ${LISTED[key]}</button><span class="secTitle">${esc(on?on.textContent.trim():'')}</span>`;sub.classList.add('sec');bar.remove();return}
+  const chars=btns.reduce((n,b)=>n+b.textContent.trim().length,0);if(btns.length<=6&&chars<=32)sub.classList.add('one');
+  sub.appendChild(bar)}
 function menuPick(key,tabs,fallback){const ids=tabs.map(t=>t[0]);let cur=MENUV[key];if(ids.indexOf(cur)<0)cur=(fallback&&ids.indexOf(fallback)>=0)?fallback:ids[0];MENUV[key]=cur;return cur}
 function menuBar(key,tabs,fallback){const cur=menuPick(key,tabs,fallback);return '<div class="row menuTabs">'+tabs.map(t=>'<button type="button" class="'+(cur===t[0]?'big':'ghost')+'" data-mside="'+key+':'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'}
 function menuPane(key,id,html){return '<div class="menuPane'+(MENUV[key]===id?'':' off')+'" data-mpane="'+key+':'+id+'">'+html+'</div>'}
 function drawSheet(){
   const only=sheetCtx.only||(mpOn()?['char','items','skills','web','party','quests','story','codex','opts']:['char','items','skills','web','quests','story','codex','opts']);let pop='';$('pop').hidden=true;$('pop').classList.remove('aboveFoot');
   const sheetFit=tab==='items'||tab==='skills';
-  let h=`<div class="shead">${only.map(t=>`<button class="tab${tab===t?' on':''}" data-tab="${t}">${TABS[t]}${t==='skills'&&G&&G.sp?' •':t==='char'&&G&&G.ap?' •':t==='story'&&sdxUnseen()?' •':''}</button>`).join('')}<button class="tab x" data-close="1">Close</button></div><div class="sheetBody${sheetFit?' fit':tab==='web'?' web':' canScroll'}${tab==='items'?' items':''}">`;
+  const shell=navHTML(only);
+  let h=shell.h+`<div class="sheetBody${sheetFit?' fit':tab==='web'?' web':' canScroll'}${tab==='items'?' items':''}">`;
   if(tab==='load'){h+=`<h2>Load a save code</h2><p>Paste a code copied from the Options tab. This replaces the saved wanderer on this device.</p><textarea id="codeIn" placeholder="Paste here"></textarea><button class="big" data-loadcode="1">Load</button></div>`;$('sheetIn').innerHTML=h;return}
   calc();
   if(tab==='char'){const c=CLS[G.cls];
@@ -1236,8 +1298,8 @@ function drawSheet(){
     h+=`<h3>Pack ${gridCells(G.bag)}/${bagMeta().n} · ${G.parts||0} parts</h3><div class="grid${bagMeta().c===5?' g5':''}" id="bagGrid">${gridPack(G.bag,bagMeta().c,bagMeta().r,'bag')}</div>`;
     h+=`<p style="font-size:13.5px">${uiSay('Hover a piece, or click it, to set it beside what you wear. Shift-hover does the same. <strong>Double-click to equip</strong>, <strong>hold to','Tap a piece to set it beside what you wear. <strong>Double-tap to equip</strong>, <strong>hold to')} ${selling()?'sell':'mark as junk'}</strong>.</p>`;
     const it=sel&&(sel.cs!==undefined?(G.cslots||[])[sel.cs]:sel.m?G.merc&&G.merc[sel.m]:sel.eq?G.eq[sel.eq]:G.bag[sel.bag]);
-    if(it&&sel.fab&&typeof fabList==='function'){const L=fabList(it);pop=`<div class="card"><div class="nm" style="color:#e08a3a">Fabricate</div><div class="ln off">${esc(it.id?it.name:it.base)} · you hold ${G.parts||0} parts. Recipes work on this item; a word or parts are spent only when it works.</div><div class="list">${L.map(r=>`<button class="li" data-fab="${r.id}" data-fabx="${r.arg}" ${r.why?'disabled':''}><div><b>${esc(r.label)}</b><span>${r.cost?r.cost+' parts':'Free'}${r.why?' · '+esc(r.why):''}</span></div></button>`).join('')||'<div class="ln off">Nothing here fits this item.</div>'}</div><div class="row"><button class="ghost" data-do="fabback">Back</button></div></div>`}
-    else if(it&&sel.sock){const own=WK.filter(w=>G.words[w]);pop=`<div class="card"><div class="nm" style="color:#f7931a">Socket a word</div><div class="ln off">${esc(it.name)} · ${it.soc-it.words.length} empty. A word cannot be removed once set. Phrases need the right words in the right order: see the Codex.</div><div class="list">${own.length?own.map(w=>`<button class="li" data-word="${w}"><div><b>${w} ×${G.words[w]}</b><span>${wordText(w,it.slot)}</span></div></button>`).join(''):'<div class="ln off">You hold no words. They turn up on torn notes dropped by machines.</div>'}</div></div>`}
+    if(it&&sel.fab&&typeof fabList==='function'){const L=fabList(it);pop=`<div class="card upCard"><div class="nm" style="color:#e08a3a">Fabricate</div><div class="ln off">${esc(it.id?it.name:it.base)} · you hold ${G.parts||0} parts. Recipes work on this item; a word or parts are spent only when it works.</div><div class="list">${L.map(r=>`<button class="li" data-fab="${r.id}" data-fabx="${r.arg}" ${r.why?'disabled':''}><div><b>${esc(r.label)}</b><span>${r.cost?r.cost+' parts':'Free'}${r.why?' · '+esc(r.why):''}</span></div></button>`).join('')||'<div class="ln off">Nothing here fits this item.</div>'}</div><div class="row"><button class="ghost" data-do="fabback">Back</button></div></div>`}
+    else if(it&&sel.sock){const own=WK.filter(w=>G.words[w]);pop=`<div class="card upCard"><div class="nm" style="color:#f7931a">Socket a word</div><div class="ln off">${esc(it.name)} · ${it.soc-it.words.length} empty. A word cannot be removed once set. Phrases need the right words in the right order: see the Codex.</div><div class="list">${own.length?own.map(w=>`<button class="li" data-word="${w}"><div><b>${w} ×${G.words[w]}</b><span>${wordText(w,it.slot)}</span></div></button>`).join(''):'<div class="ln off">You hold no words. They turn up on torn notes dropped by machines.</div>'}</div></div>`}
     else 
     if(it){let b='';if(sel.cs!==undefined){b=`<button class="big" data-csdo="off">Take off</button>`+(selling()?`<button class="ghost" data-csdo="sell">Sell ${fmt(sellValue(it))}</button>`:`<button class="ghost" data-csdo="drop">Drop</button>`)+`<button class="ghost" data-csdo="scrap">Scrap · ${charmParts(it)} parts</button>`}else if(sel.m){b=`<button class="big" data-mtake="${sel.m}">Take it back</button>`}else if(sel.eq){b=`<button class="ghost" data-do="unequip">Take off</button>`;if(W&&W.z&&W.z.town&&repairQuote(it))b+=`<button class="ghost" data-repair="one" ${G.sats<repairQuote(it)?'disabled':''}>Repair · ${repairQuote(it)} sat${repairQuote(it)===1?'':'s'}</button>`;if(it.soc&&it.words.length<it.soc)b+=`<button class="ghost" data-do="sock">Socket a word</button>`}else{b=`<button class="big" data-do="equip" ${(it.stim||it.pie||it.sour||it.hello||(it.charm?it.id&&G.lvl>=(it.req||0):canWear(it)))?'':'disabled'}>${it.stim?STIM.move:it.pie||it.sour?EGG.eat:it.hello?EGG.leaveIt:it.charm?'Put on the belt':'Equip'}</button>`;b+=selling()?`<button class="ghost" data-do="sell">Sell ${fmt(sellValue(it))}</button>`:`<button class="ghost" data-do="drop">Drop</button>`;b+=`<button class="ghost" data-do="junk">${it.junk?'Not junk':'Junk'}</button><button class="ghost" data-do="lock">${it.lock?'Unlock':'Lock'}</button>`;if(it.soc&&it.id&&it.words.length<it.soc)b+=`<button class="ghost" data-do="sock">Socket a word</button>`;if(it.charm)b+=`<button class="ghost" data-do="scrap">Scrap · ${charmParts(it)} parts</button>`;if(it.id&&!it.charm&&!it.free){b+=`<button class="ghost" data-do="scrap">Scrap · ${[1,2,4,8,15][it.q]||1} parts</button>`;if(it.aff.length)b+=`<button class="ghost" data-do="reroll" ${(G.parts||0)<rerollCost(it)?'disabled':''}>Reroll a modifier · ${rerollCost(it)} parts</button>`;if(canSoc(it))b+=`<button class="ghost" data-do="addsoc" ${(G.parts||0)<12?'disabled':''}>Cut a socket · 12 parts</button>`;if(typeof fabList==='function'&&fabList(it).length)b+=`<button class="ghost" data-do="fab">Fabricate…</button>`}if(G.merc&&!G.merc.dead&&it.id&&MSL.includes(it.slot))b+=`<button class="ghost" data-do="mgive">Give to ${esc(G.merc.name)}</button>`}pop=itemCard(it,b,!!sel.eq,!!sel.m)}
     const jn=G.bag.filter(i=>i.junk).length;
@@ -1310,18 +1372,18 @@ function drawSheet(){
     h+=menuPane('codex','guide',guide)+menuPane('codex','drops',drops)+menuPane('codex','fight',fight)+menuPane('codex','money',money)+menuPane('codex','words',words)+menuPane('codex','feats',feats)+menuPane('codex','memos',memos)}
   if(tab==='opts'){
     h+=`<h2>Options</h2><button class="ghost" data-walk="1">Walkthrough</button>${hasCleared(G.diff|0)?'<button class="ghost" data-credits="1">Credits</button>':''}`+scSayHTML();
-    h+=menuBar('opts',[['play','Play'],['fight','Fight'],['disp','Display'],['field','Names'],['hands','Hands'],['who','Characters'],['save','Save']],'play');
+    h+=menuBar('opts',[['loot','Loot'],['hands','Controls'],['disp','Screen & sound'],['game','Game']],'loot');
     let who=`<h3>Characters</h3><div class="list">${[0,1,2].slice(0,NSLOT).map(n=>{const i=n===SLOT?{lvl:G.lvl,cls:G.cls,act:heroAct(G),dead:heroDead(G)}:slotInfo(n);return i&&CLS[i.cls]?`<button class="li${n===SLOT?' on':''}" ${n===SLOT?'':`data-swslot="${n}"`}><i style="background:${CLS[i.cls].col}"></i><div><b>${i.dead?'Hardcore · fallen':'Level '+i.lvl+' '+CLS[i.cls].n}${n===SLOT?' · playing now':''}</b><span>Slot ${n+1} · Act ${actRoman(i.act)}${i.dead?' · begins again':n===SLOT?'':' · '+uiSay('click','tap')+' to switch'}</span></div></button>${n===SLOT?'':`<button class="ghost" data-delslot="${n}" style="margin:-4px 0 8px auto;display:block;font-size:10px;padding:5px 10px;min-height:0">Delete slot ${n+1}</button>`}`:`<button class="li" data-newslot="${n}"><div><b>Slot ${n+1} · empty</b><span>${uiSay('Click to create a new character here','Tap to create a new character here')}</span></div></button>`}).join('')}</div><p class="hint" style="font-size:13.5px">Your current character is saved before you switch. The town lockbox is shared between them.</p>`;
     let fight=`<h3>Difficulty</h3><div class="row">${DIFFS.map((f,i)=>`<button class="${(G.diff||0)===i?'big':'ghost'}" disabled>${f.n}</button>`).join('')}</div><p class="hint" id="diffHint" style="font-size:13.5px">This game is <b>${esc(DIFFS[G.diff||0].n)}</b>, and stays that way until it ends. Hard and Brutal machines have more life and hit harder, and pay more experience to match: every machine’s experience scales with how tough it is. ${diffUnlocked(1)?'':'Hard opens after you clear Act V on Normal. '}${diffUnlocked(2)?'':'Brutal opens after you clear Act V on Hard. '}To play another difficulty, leave for the title and create a new game.</p><button class="tog${G.hc?' on':''}" data-hc="1"><span>Hardcore: one life. If this hero dies, they are gone and a new wanderer starts from nothing. +25% experience and magic find.</span><i>${G.hc?'ON':'OFF'}</i></button>`;
     const LOOK={post:1,dmgOut:1,dmgIn:1,enemyBars:1,orbNums:1,selfBars:1,minimap:1,shake:1,calm:1,sound:1,music:1,obj:1};
-    const HAND={dyn:1,auto:1,autoEq:1,autoStim:1,tapTarget:1,cmpArrow:1};
+    const HAND={lefty:1,dyn:1,auto:1,autoEq:1,autoStim:1,tapTarget:1,cmpArrow:1};
     let disp='<h3>What you see</h3>';
     let field=`${pkRow()}`;
     let hands='';
-    let play=`${lootAutoHTML()}<div class="list optg">`;for(const k in OPT_LBL){const bit=k==='labels'?`<button class="tog${LOOT.always?' on':''}" data-opt="labels"><span>Always show item names on the ground</span><i>${LOOT.always?'ON':'OFF'}</i></button>`:`<button class="tog${OPT[k]?' on':''}" data-opt="${k}"><span>${OPT_LBL[k]}</span><i>${OPT[k]?'ON':'OFF'}</i></button>`;(LOOK[k]?disp+=bit:HAND[k]?hands+=bit:field+=bit)}play+=`<button class="tog${OPT.fx==='thin'?'':' on'}" data-opt="fx"><span>Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.</span><i>${OPT.fx==='full'?'Full':OPT.fx==='thin'?'Thin':'Normal'}</i></button></div>`;hands+=`<button class="tog on" data-opt="aim"><span>Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. ${uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')}</span><i>${OPT.aim==='drag'?'Drag to aim':OPT.aim==='quick'?'Quick cast':'Auto'}</i></button><button class="tog on" data-opt="ui"><span>Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse &amp; keyboard keeps the hotbar.</span><i>${OPT.ui==='touch'?'Touch':OPT.ui==='mouse'?'Mouse & keyboard':'Auto'}</i></button>`;field+=lootOptHTML();
-    if(devOn())play+=`<h3>Testing tools</h3><div class="row"><button class="ghost" data-dev="lvl">+1 level</button><button class="ghost" data-dev="cr">+credits</button><button class="ghost" data-dev="loot">Loot pile</button></div><div class="row"><button class="ghost" data-dev="zones">Unlock zones</button><button class="ghost" data-dev="god">Untouchable ${G.god?'ON':'OFF'}</button><button class="ghost" data-dev="reset">Respawn machines</button></div>`;
+    let play=`${lootAutoHTML()}<div class="list optg">`;for(const k in OPT_LBL){const bit=k==='labels'?`<button class="tog${LOOT.always?' on':''}" data-opt="labels"><span>Always show item names on the ground</span><i>${LOOT.always?'ON':'OFF'}</i></button>`:`<button class="tog${OPT[k]?' on':''}" data-opt="${k}"><span>${OPT_LBL[k]}</span><i>${OPT[k]?'ON':'OFF'}</i></button>`;(LOOK[k]?disp+=bit:HAND[k]?hands+=bit:field+=bit)}const fxB=`<button class="tog${OPT.fx==='thin'?'':' on'}" data-opt="fx"><span>Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.</span><i>${OPT.fx==='full'?'Full':OPT.fx==='thin'?'Thin':'Normal'}</i></button>`;play+=`</div>`;hands+=`<button class="tog on" data-opt="aim"><span>Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. ${uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')}</span><i>${OPT.aim==='drag'?'Drag to aim':OPT.aim==='quick'?'Quick cast':'Auto'}</i></button><button class="tog on" data-opt="ui"><span>Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse &amp; keyboard keeps the hotbar.</span><i>${OPT.ui==='touch'?'Touch':OPT.ui==='mouse'?'Mouse & keyboard':'Auto'}</i></button>`;field+=lootOptHTML();
+    let dev='';if(devOn())dev+=`<h3>Testing tools</h3><div class="row"><button class="ghost" data-dev="lvl">+1 level</button><button class="ghost" data-dev="cr">+credits</button><button class="ghost" data-dev="loot">Loot pile</button></div><div class="row"><button class="ghost" data-dev="zones">Unlock zones</button><button class="ghost" data-dev="god">Untouchable ${G.god?'ON':'OFF'}</button><button class="ghost" data-dev="reset">Respawn machines</button></div>`;
     let save=`<h3>Saving</h3><p>${CL?(clState==='err'?'The last save to your account failed and will be retried. A copy is kept in this browser.':'Saved to your account every ten seconds, on every zone change and when you close this menu. Closing the page mid-zone brings you back to the same spot.'):'Account saving is not available in this view. The game saves in this browser every few seconds.'}</p><div class="row"><button class="big" data-save="1">Save now</button><button class="ghost" data-code="1">Copy save code</button></div><textarea id="codeOut" hidden readonly></textarea><button class="ghost" data-title="1">Save and return to title</button>`;
-    h+=menuPane('opts','play',play)+menuPane('opts','fight',fight)+menuPane('opts','disp',disp)+menuPane('opts','field',field)+menuPane('opts','hands',hands)+menuPane('opts','who',who)+menuPane('opts','save',save);
+    h+=menuPane('opts','loot',play+field)+menuPane('opts','hands',hands)+menuPane('opts','disp',disp+`<div class="list optg">${fxB}</div>`)+menuPane('opts','game',fight+who+save+dev);
     h+=`<div class="row menuFoot"><button type="button" class="big" data-save="1">Save now</button></div>`}
   if(tab==='vend'){const v=vendHTML();h+=v.h;if(v.pop)pop=v.pop}  if(tab==='bounty'){const rows=bounties(),bump=repRank('anon')>=1?1.25:1;h+=`<h2>Bounty board</h2><p>Posted by anons, paid on proof. ${rows.length} contract${rows.length===1?'':'s'} at a time; a new one is pinned up when you claim one. You hold <strong style="color:#f7931a">${G.sats} sats</strong>.</p><div class="list">`;
     rows.forEach((b,i)=>{const dn=b.c>=b.n,sats=Math.ceil(b.sats*bump),pay=Math.floor(b.cr*bump*G.cpi);h+=`<button class="li${dn?' on':''}" data-claim="${i}" ${dn?'':'disabled'}><div><b>${b.n} × ${ET[b.k].n}</b><span>${ZONES[b.zi].n} · ${b.c}/${b.n}${dn?' · tap to claim':''}</span></div><span class="pr" style="color:#f7931a">${sats} sats<br>${fmt(pay)}</span></button>`});if(typeof arcBoardHTML==='function')h+=arcBoardHTML();h+=`</div>`}
@@ -1409,7 +1471,7 @@ function drawSheet(){
     }
     h+=`</div>`;if(gateAct===6&&devOn())h+=`<button class="ghost" data-dev="reset">Respawn all machines</button>`;
     if(G.maxTier>0&&gateAct===6)h+=`<h3>Tier</h3><div class="row"><button class="ghost" data-tier="-1" ${G.tier<=0?'disabled':''}>Easier</button><button class="ghost" disabled>Tier ${G.tier}</button><button class="ghost" data-tier="1" ${G.tier>=G.maxTier?'disabled':''}>Harder</button></div><p>Each tier adds 12 machine levels and raises item levels to match. Changing tier respawns every district.</p>`}
-  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
+  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;navHoist(shell);if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();const up=uiTouch()&&/cmpHost|class="card upCard"/.test(pop);if(up&&pop.indexOf('upActs')<0)pop+=upFootHTML();$('pop').classList.toggle('sheetUp',up);$('pop').classList.remove('full');$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
 const satsOk=()=>G.adopt>=60||(G.wonF&&G.wonF.brenda===1)||shopVia,satCost=it=>Math.max(1,Math.ceil(buyPrice(it)/satRate()));let shopVia=0;const buyPrice=it=>{const her=payTag(it.val*2.5*G.cpi*(G.disc?.85:1)*(repRank('norm')>=3?.8:repRank('norm')>=1?.9:1));return shopVia?payTag(her*.7):her};
 /* Wren's box. Unique 0.4% and set 2%: a box is a long shot on the slot you chose, not a way round the farm. Her items carry no magic find. */
 const BOXODDS={u:.004,s:.02,r:.15};
@@ -1441,7 +1503,9 @@ function stashMoveHTML(){
 $('sheetIn').addEventListener('dragstart',e=>{if(e.target.closest&&e.target.closest('[data-vbag]')){e.preventDefault();return}const box=e.target.closest&&e.target.closest('[data-st],[data-sb]');if(box&&e.dataTransfer&&!uiTouch()){const kind=box.dataset.st!==undefined?'st':'sb';const i=kind==='st'?+box.dataset.st:+box.dataset.sb;e.dataTransfer.setData('text/plain','box:'+kind+':'+i);e.dataTransfer.effectAllowed='move';return}const c=e.target.closest&&e.target.closest('[data-bag]');if(!c||!e.dataTransfer)return;const it=G.bag[+c.dataset.bag];if(!it||!(it.charm||it.stim)){e.preventDefault();return}e.dataTransfer.setData('text/plain',String(+c.dataset.bag));e.dataTransfer.effectAllowed='move'});
 $('sheetIn').addEventListener('dragover',e=>{if(e.target.closest&&(e.target.closest('[data-csocket]')||e.target.closest('[data-bpocket]')||e.target.closest('.stashPane'))){e.preventDefault();if(e.dataTransfer)e.dataTransfer.dropEffect='move'}});
 $('sheetIn').addEventListener('drop',e=>{const raw=e.dataTransfer&&e.dataTransfer.getData('text/plain')||'';if(raw.indexOf('box:')===0){const pane=e.target.closest&&e.target.closest('.stashPane');if(!pane)return;e.preventDefault();const p=raw.split(':'),kind=p[1],i=+p[2],onto=pane.dataset.spanel;stashDragged=true;if(kind==='sb'&&onto==='box')packToStash(i);else if(kind==='st'&&onto==='pack')stashToPack(i);if(mode==='sheet')drawSheet();return}const pocket=e.target.closest&&e.target.closest('[data-bpocket]');const slot=e.target.closest&&e.target.closest('[data-csocket]');if(!pocket&&!slot)return;e.preventDefault();const i=+(e.dataTransfer&&e.dataTransfer.getData('text/plain'));if(!(i>=0)||!G.bag[i])return;const dragged=G.bag[i];if(dragged.stim){if(stimToBelt(i)){toast('On the belt');sel=null}drawSheet();return}if(!slot||!dragged.charm)return;if(charmSocket(i)){toast('On the belt');sel=null}drawSheet()});
-const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.target.closest('button,[data-track],[data-web],[data-webadd]');if(!b||b.disabled)return;const d=b.dataset;sfx('ui');if(d.arc&&typeof arcClick==='function'){arcClick(d.arc);return}
+const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.target.closest('button,[data-track],[data-web],[data-webadd]');if(!b||b.disabled)return;const d=b.dataset;sfx('ui');
+  if(d.more){const m=$('popIn').querySelector('.moreActs');if(m){m.hidden=!m.hidden;b.textContent=m.hidden?'More · '+m.children.length:'Less'}return}
+  if(d.cmpfull){const on=$('pop').classList.toggle('full');b.textContent=on?'Short compare':'Full compare';return}if(d.arc&&typeof arcClick==='function'){arcClick(d.arc);return}
   if(d.try){if(!devOn())return;tryGear(d.try);toast('Test gear. It will not be saved.');drawSheet();return}
   if(d.isk!==undefined){sel={isk:+d.isk};drawSheet();return}
   if(d.iskkey!==undefined){const k=+d.iskkey,i=sel&&sel.isk;if(i>=100&&itemSkillOn(i)){const o=G.slots.indexOf(i);if(o>=0)G.slots[o]=-1;G.slots[k]=i;setSkillButtons()}drawSheet();return}
@@ -1450,7 +1514,8 @@ const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.ta
   if(d.sellq!==undefined){const q=+d.sellq;let t=0,held=false;G.bag=G.bag.filter(i=>{if(typeof tradeHeld==='function'&&tradeHeld(i)){held=true;return true}if(i&&i.lock)return true;if(i&&(i.stim||vendQuest(i)))return true;if(i&&(q===9?i.junk:(q<0||i.q===q))){t+=sellValue(i);return false}return true});G.credits+=t;sel=null;sfx('coin');toast((held?'What is on the table stays. ':'')+'Sold for '+fmt(t))}
   if(d.close)return closeSheet();
   if(d.loadcode){const v=$('codeIn').value;if(!loadCode(v)){const p=document.createElement('p');p.className='red';p.textContent='That code could not be read. Check that all of it was pasted.';$('sheetIn').appendChild(p)}return}
-  if(d.tab){if(d.tab==='web')webVB=null;tab=d.tab;sel=null}
+  if(d.place){const s=placeSeg(d.place);if(s){if(s[0]==='web')webVB=null;tab=s[0];if(s[1])MENUV[s[0]]=s[1];sel=null}}
+  if(d.tab){if(d.tab==='web')webVB=null;tab=d.tab;if(d.pane)MENUV[d.tab]=d.pane;sel=null}
   if(d.eq)sel={eq:d.eq};if(d.vrepair){const n=repairOne(G.eq&&G.eq[d.vrepair]);if(n){sfx('coin');toast('Repaired for '+n+' sat'+(n===1?'':'s'))}}if(d.repair){let it=null;if(d.repair==='one'){if(sel&&sel.eq)it=G.eq[sel.eq];else if(sel&&sel.vbag!==undefined)it=G.bag[sel.vbag];else if(sel&&sel.bag!==undefined)it=G.bag[sel.bag]}const n=d.repair==='all'?repairAll():repairOne(it);if(n){sfx('coin');toast('Repaired for '+n+' sat'+(n===1?'':'s'))}}if(d.corpse)buyCorpse(+d.corpse)
   if(d.cs!==undefined)sel={cs:+d.cs};
   if(d.bpocket!==undefined||d.csocket!==undefined){const bi=sel&&sel.bag,bit=bi!==undefined&&G.bag[bi];if(bit&&bit.stim){if(stimToBelt(bi)){toast('On the belt');sel=null}}else if(d.csocket!==undefined&&bit&&bit.charm){if(charmSocket(bi)){toast('On the belt');sel=null}}else if(d.bpocket!==undefined)toast(STIM.pick);else toast('Choose a charm in the pack.')}
@@ -1485,7 +1550,8 @@ const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.ta
   if(d.claim!==undefined){const b=G.bounties[+d.claim];if(b&&b.c>=b.n){const m=repRank('anon')>=1?1.25:1;b.sats=Math.ceil(b.sats*m);b.cr*=m;addRep('anon',6);if(repRank('anon')>=3){const w=rollWord((G.lvl||1)+(G.tier||0)*12);gotWord(w);toast('A note is pinned to the payment: '+w)}G.sats+=b.sats;/* The board and the paid line print whole credits, so the purse gains that floor. */const pay=Math.floor(b.cr*G.cpi);G.credits+=pay;G.bounties.splice(+d.claim,1);sfx('quest');toast('Paid: '+b.sats+' sats and '+fmt(pay))}}
   if(d.cmpk)CMP_KEY=d.cmpk;
   if(d.sside){STASHV.side=d.sside==='pack'?'pack':'box'}
-  if(d.mside){const parts=String(d.mside).split(':');if(parts[0]&&parts[1])MENUV[parts[0]]=parts.slice(1).join(':')}
+  if(d.mside){const parts=String(d.mside).split(':');if(parts[0]&&parts[1]){MENUV[parts[0]]=parts.slice(1).join(':');MENULIST[parts[0]]=false}}
+  if(d.mlist){MENULIST[d.mlist]=true}
   if(d.smove!==undefined){if(sel&&sel.st!=null)stashToPack(+sel.st);else if(sel&&sel.sb!=null)packToStash(+sel.sb)}
   if(d.stmv!==undefined)stashToPack(+d.stmv);
   if(d.sbmv!==undefined)packToStash(+d.sbmv);
@@ -1624,7 +1690,14 @@ addEventListener('pointerup',e=>{
   if(vendSell(p.i)&&mode==='sheet')drawSheet();
 });
 
-$('pop').addEventListener('click',ev=>{if(ev.target.id==='pop'){sel=null;sfx('ui');drawSheet();return}sheetClick(ev)});
+$('pop').addEventListener('click',ev=>{if(upSwiped&&performance.now()-upSwiped<400){upSwiped=0;return}if(ev.target.id==='pop'){sel=null;sfx('ui');drawSheet();return}sheetClick(ev)});
+/* The slide-up card: a swipe down from its top closes it; a swipe sideways steps through the pack. */
+let upT=null,upSwiped=0;
+function upStep(dir){if(!sel||sel.bag===undefined||sel.fab||sel.sock||!G.bag.length)return false;const n=G.bag.length;sel={bag:(sel.bag+dir+n)%n};drawSheet();return true}
+$('pop').addEventListener('touchstart',e=>{if(!$('pop').classList.contains('sheetUp')||e.touches.length!==1){upT=null;return}const t=e.touches[0],m=$('popIn');upT={x:t.clientX,y:t.clientY,top:(m?m.scrollTop:0)<=0&&$('pop').scrollTop<=0,t:performance.now()}},{passive:true});
+$('pop').addEventListener('touchend',e=>{const s=upT;upT=null;if(!s||mode!=='sheet')return;const t=e.changedTouches[0];if(!t)return;const dx=t.clientX-s.x,dy=t.clientY-s.y;if(performance.now()-s.t>900)return;
+  if(dy>90&&dy>Math.abs(dx)*2&&s.top){upSwiped=performance.now();sel=null;sfx('ui');drawSheet();return}
+  if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*2&&upStep(dx<0?1:-1)){upSwiped=performance.now();sfx('ui')}},{passive:true});
 $('sheet').addEventListener('scroll',()=>{if(!$('pop').hidden)vendFootLift()},true);
 
 function showDeath(){const town=ZONES[HT()]||{n:'town'};const onBody=!G.hc&&lastLaid;const gear=onBody?' What you were wearing is on your body, belt and charms included. The pack stayed with you.':'';const pvp=onBody&&DY.pvp?' Nobody else can pick it up, and nothing was cut from you as a trophy.':'';
@@ -1744,13 +1817,13 @@ if(lootLabs)lootLabs.addEventListener('pointerdown',e=>{const b=e.target.closest
 const lootCard=$('lootCard');
 if(lootCard)lootCard.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('button');if(!b)return;ev.preventDefault();ev.stopPropagation();sfx('ui');const d=LOOT.card;if(b.dataset.lpick){if(d)lootPickup(d);return}if(b.dataset.lcmp&&d)lootCompare(d)});
 $('bSwap').addEventListener('click',()=>{if(!SWAP||mode!=='play')return;const i=G.bag.indexOf(SWAP.it);if(i>=0&&equipFromBag(i))toast('Equipped '+SWAP.it.name);SWAP=null});
-$('bMenu').addEventListener('click',()=>openSheet('items',{}));$('bChars').addEventListener('click',()=>{sfx('ui');
+$('bMenu').addEventListener('click',()=>openMenu());$('bChars').addEventListener('click',()=>{sfx('ui');
   dlg('Leave the game','Your wanderer is saved, and this game ends. Quests and acts you have finished stay finished; the districts are rolled again when you create the next one.',
     [['Save and exit',()=>toTitle()],['Keep playing']],.4)});
 $('bMap').addEventListener('click',()=>{OPT.minimap=!OPT.minimap});
 $('bBug').addEventListener('click',bugAsk);
 $('bRecall').addEventListener('click',openPortal);
-addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC')openSheet('char',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
+addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC'){MENUV.char='points';openSheet('char',{})}if(e.code==='KeyL')openSheet('quests',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
   else if(mode==='scene'&&SC&&SC.back){if(e.code==='ArrowRight'){$('scNext').click();e.preventDefault()}else if(e.code==='ArrowLeft'){$('scBack').click();e.preventDefault()}}else if(mode==='sheet'){if(tab==='web'&&webKey(e)){}else if(e.code==='Escape'||e.code==='KeyB')closeSheet()}});
 addEventListener('keyup',e=>{keys[e.code]=false;keyAimUp(e.code)});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=false;atkHeld=false;MBTN.l=MBTN.r=0;if(MO&&MO.k!=='move')MO=null;aimCancel()});

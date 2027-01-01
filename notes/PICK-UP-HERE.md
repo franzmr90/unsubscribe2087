@@ -30,6 +30,20 @@ full run-throughs, one decent-player setting, adaptive off plus one pass on, sol
 `BOT_STOP_ACT`, `BOT_CLIPS=1`); `tools/bot/rotations.js` holds the hand-written rotations (only Wrecking Crew and
 Chain Reaction so far), `tools/bot/grade.js` the play-quality card. Act I pilot report: `notes/bot/REPORT.md`.
 Runs are not bit-for-bit repeatable (dialog buttons unlock on real time), so read three seeds, not one.
+**Menus (2027-01-01):** plan at https://claude.ai/artifact/AfjoWHFvMQxwcHazbFJyHW. Micah's calls: portrait
+first (landscape still works), right thumb with `OPT.lefty` to mirror, four places, explanations behind a ?,
+Menu opens Build while points wait. Stage 1, the shell, is on `claude/project-thread-mu0vtj`: `navHTML` /
+`PLACES` / `navHoist` / `openMenu` beside `MENUV` in `src/p4.js`. A segment is a tab plus, for the hero sheet, the
+pane it shows (Gear > Stats is `char:standing`, Journal > World is `char:people`); a tab's own `menuBar` is
+moved into `.ssub` above the segments. Town screens (`only` holds no main tab) get a title and Done.
+`node tools/menu-shell.js` holds it; stage 1 is merged and live. Stage 2, the slide-up item card (touch only:
+`upActsHTML` splits an `itemCard`'s buttons into the first two plus Fabricate and More; `#pop.sheetUp` in `src/p0.html`;
+swipes on `#pop`), is held by `node tools/item-sheet.js`. Stage 3 tidies inside the tabs: Options in four panes (`loot hands disp game`), the Codex and the story open
+on a contents list (`LISTED`/`MENULIST` in `navHoist`, `data-mlist` is Back), short sub-tab rows stay one row
+(`.ssub.one`), and Brenda has three bins (`weapons` is Gear, `supplies` holds charms too; old bin names map
+across in `vendHTML`). `node tools/menu-tidy.js` holds it. Stage 4 (the ? help) is not started.
+`sim-nonce` and `price-tag` fail the same way before stage 3.
+`item-compare`, `lockbox-tabs` and `input-layout` fail identically on `main` before this branch.
 
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
 two endings and the prequel fights once at the cage. What was built and what is left:
