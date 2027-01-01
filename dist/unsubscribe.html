@@ -231,6 +231,7 @@ p strong{color:var(--ink);font-weight:600}
 .card{background:rgba(5,4,9,.92);border:1px solid var(--edge);padding:12px;display:flex;flex-direction:column;gap:5px;text-align:center}
 .card .nm{font:700 15px var(--display);letter-spacing:.04em;text-transform:uppercase}
 .card .ln{font-size:14.5px;line-height:1.4}
+.rng{color:#7d7766;font-size:.85em;white-space:nowrap}
 .card .mod{color:var(--q1)}.card .spc{color:var(--q4)}.card .setl{color:var(--q3)}.card .off{color:var(--dim)}
 .card .fl{font-style:italic;color:var(--dim);font-size:13.5px;margin-top:4px}
 .card .cmp{border-top:1px dashed var(--edge);padding-top:6px;margin-top:4px;color:var(--dim);font-size:13px}
@@ -1654,7 +1655,16 @@ function baseStats(it,b,tr){const il=it.il,s=it.slot;
   if(s==='weapon'){it.dmin=Math.round((3+1.6*il)*b.d);it.dmax=Math.round((6+2.6*il)*b.d);it.spd=b.s}
   if(ARMF[s])it.arm=Math.round(ARMF[s][0]+ARMF[s][1]*il);
   if(s==='belt'){it.cap=6+tr*2;it.csl=tr+1}}
-function rollAffix(a,il){const el=a.tiers.filter(t=>t[1]<=il);if(!el.length)return null;const t=Math.random()<.55?el[el.length-1]:pick(el);const f={k:a.k,v:ri(t[2],t[3]),nm:t[0],pre:a.pre?1:0};if(a.grp)f.grp=a.grp;return f}
+/* Diablo-style tier roll. Only the best three tiers the item level opens can roll (Diablo's
+   affix maxlevel: the weakest names stop spawning late). Among those, the best is the rarest:
+   TIERW by distance from the best open tier, times the sheet's freq when it has one. A perfect
+   line is a find, not the usual. The line keeps its tier index (ti) so a card can print the range. */
+const TIERW=[1,2,2.5];
+function rollAffix(a,il){const open=[];a.tiers.forEach((t,i)=>{if(t[1]<=il)open.push(i)});if(!open.length)return null;
+  const win=open.slice(-TIERW.length),ti=wpick(win.map((i,j)=>[i,TIERW[win.length-1-j]*(a.tiers[i][4]||1)])),t=a.tiers[ti];
+  const f={k:a.k,v:ri(t[2],t[3]),nm:t[0],pre:a.pre?1:0,ti};if(a.grp)f.grp=a.grp;return f}
+/* An item asks for the level of its strongest line, or three quarters of its item level, whichever is more. */
+function affReq(it){let r=0;for(const f of it.aff||[]){if(f.ti==null)continue;const a=AFX.concat(AFX2).find(x=>x.k===f.k&&(!x.sl||x.sl.includes(it.slot))&&x.tiers[f.ti]&&x.tiers[f.ti][0]===f.nm);if(a)r=Math.max(r,a.tiers[f.ti][1])}return r}
 /* A unique's band is the monster levels that may still roll it. Missing tc follows item level, so older uniques age out. The late band stays open above 80: a tier replay should still find the chase, and the early names should still be gone. */
 const BANDS={early:[1,18],mid:[19,40],high:[41,60],late:[61,999]};
 function uniqBand(u){if(u.tc&&BANDS[u.tc])return u.tc;const il=u.il||1;if(il<=14)return 'early';if(il<=34)return 'mid';if(il<=60)return 'high';return 'late'}
@@ -1673,22 +1683,32 @@ function moorsBlade(){
   let it=null;
   for(let i=0;i<12;i++){it=makeItem(4,1,'weapon');if(it.dmin>=9&&it.dmax>=16)return it}
   it.dmin=Math.max(it.dmin,10);it.dmax=Math.max(it.dmax,18);return it}
+function setOwned(){const o=new Set(),see=it=>{if(it&&it.set&&it.uid)o.add(it.uid)};if(typeof G!=='undefined'&&G){if(G.eq)for(const k in G.eq)see(G.eq[k]);for(const it of G.bag||[])see(it);for(const it of G.stash||[])see(it)}if(typeof ACC!=='undefined'&&ACC&&ACC.stash)for(const it of ACC.stash)see(it);return o}
 function makeItemCore(il,q,slot){
   il=Math.max(1,Math.round(il));
   if(q===4){const c=UNI.filter(u=>uniqEligible(u,il,slot));if(c.length)return mkFixed(pick(c),il,4);q=2}
-  if(q===3){const c=SETS.striker.items.filter(u=>!slot||u.slot===slot);if(c.length)return mkFixed(pick(c),il,3,'striker');q=2}
+  if(q===3){const c=[];for(const sk in SETS)for(const u of SETS[sk].items)if(!slot||u.slot===slot)c.push([u,sk]);
+    /* A set drop prefers a piece you do not own yet: three times the weight. A finished early set should be normal. */
+    if(c.length){const own=setOwned(),p=wpick(c.map(x=>[x,own.has(x[0].id)?1:3]));return mkFixed(p[0],il,3,p[1])}q=2}
   slot=slot||wpick(Object.entries(SLOTW));
   const tr=tierOf(il),bl=BASE[slot][tr],b=pick(bl),it={slot,il,q,base:b.n,aff:[],id:q<2};baseStats(it,b,tr);
   const ok=AFX.filter(a=>a.sl.includes(slot)&&a.tiers[0][1]<=il);
   if(q===1){const pre=ok.filter(a=>a.pre&&!a.w),suf=ok.filter(a=>!a.pre),r=Math.random();let p=null,s=null;
     if((r<.5||r>=.75)&&pre.length)p=rollAffix(pick(pre),il);if((r>=.5||!p)&&suf.length)s=rollAffix(pick(suf),il);
     if(p)it.aff.push(p);if(s)it.aff.push(s);it.name=(p?p.nm+' ':'')+b.n+(s?' '+s.nm:'')}
-  else if(q===2){const n=ri(3,5),pool=ok.slice();while(it.aff.length<n&&pool.length){const a=wpick(pool.map(x=>[x,x.w||1]));for(let i=pool.length-1;i>=0;i--)if(pool[i]===a||(a.grp&&pool[i].grp===a.grp))pool.splice(i,1);const f=rollAffix(a,il);if(f)it.aff.push(f)}
+  else if(q===2){/* Three to six lines, at most three prefixes and three suffixes, as in Diablo. */
+    const n=ri(3,6),pool=ok.slice(),side={1:0,0:0};while(it.aff.length<n&&pool.length){const a=wpick(pool.map(x=>[x,x.w||1]));for(let i=pool.length-1;i>=0;i--)if(pool[i]===a||(a.grp&&pool[i].grp===a.grp))pool.splice(i,1);const sd=a.pre?1:0;if(side[sd]>=3)continue;const f=rollAffix(a,il);if(f){it.aff.push(f);side[sd]++;if(side[sd]>=3)for(let i=pool.length-1;i>=0;i--)if((pool[i].pre?1:0)===sd)pool.splice(i,1)}}
     it.name=pick(RN1)+' '+pick(RN2[slot])}
   else it.name=b.n;
   if(slot==='weapon'&&q>=1&&q<4&&Math.random()<.3)it.dt=pick(['surge','rust','heat','noise']);
   if(['weapon','helm','armor'].includes(slot)){const mx=slot==='helm'?2:3;if(q===0&&Math.random()<.4){it.soc=ri(1,mx);it.words=[]}else if(q===1&&Math.random()<.15){it.soc=1;it.words=[]}}
-  it.val=(8+il*5)*[1,2,4][q];it.req=Math.max(1,Math.floor(il*.75));stampDura(it);return it}
+  it.val=(8+il*5)*[1,2,4][q];it.req=Math.max(1,Math.floor(il*.75),affReq(it));stampDura(it);return it}
+/* Nonce's stock: 3% unique, 6% set, the rest rare, at 80 / 40 / 15 sats. His uniques come from the next
+   band up, so a unique on his table is a look at tomorrow's gear, not a catalogue of today's. */
+const SATODDS={u:.03,s:.06,price:[0,0,15,40,80]};
+function satStock(){const out=[],il0=(G.lvl||1)+(G.tier||0)*12;for(let i=0;i<(G.adopt<25?2:G.adopt>=60?7:5)+(G.nodeUp?1:0);i++){const r=Math.random(),q=r<SATODDS.u?4:r<SATODDS.u+SATODDS.s?3:2;let il=il0+ri(2,4);
+    if(q===4){const b=BANDS[uniqBand({il})],nx=b&&Object.values(BANDS).find(w=>w[0]===b[1]+1);if(nx)il=nx[0]}
+    const it=makeItem(il,q);it.id=true;out.push({it,price:SATODDS.price[it.q]||15})}return out}
 const mfNow=()=>S.mf+(P&&P.shr&&P.shr.k==='luck'?100:0)+(P&&P.hazMf||0);
 function rollQ(tc,minQ){const c=qChance(tc,mfNow());const q=Math.random()<c.u?4:Math.random()<c.s?3:Math.random()<c.r?2:Math.random()<c.m?1:0;return Math.max(q,minQ||0)}
 function addDrop(d,x,y){let dx=x+rnd(-.9,.9),dy=y+rnd(-.9,.9);if(!walk(dx,dy)){dx=x;dy=y}d.x=dx;d.y=dy;d.t=0;W.drops.push(d);
@@ -1834,7 +1854,7 @@ function buildTown(zi){zi=zi||0;if(ZONES[zi].pre)return buildPre();const act=ZON
   if(G.marrow)W.npcs.push({id:'marrow',x:18.5,y:12.5,name:'Marrow',col:'#8f7cc0'});
   const cols=['#7fa8d0','#d0a488','#a8c890','#c890bc','#d8c070','#90c8c0'];
   for(let i=0;i<(act===1?7:4);i++)W.npcs.push({id:'res',x:rnd(6,19),y:rnd(11,19),col:pick(cols),tx:12,ty:14,wait:rnd(0,3),say:'',st:0,cool:rnd(1,5),ph:rnd(0,6)});
-  satShop=[];const arm=classWeapon((G.lvl||1)+(G.tier||0)*12+3);if(arm)satShop.push({it:arm,price:arm.q>=2?24:12});for(let i=0;i<(G.adopt<25?2:G.adopt>=60?7:5)+(G.nodeUp?1:0);i++){const r=Math.random(),q=r<.15?4:r<.32?3:2,it=makeItem(G.lvl+G.tier*12+ri(2,4),q);it.id=true;satShop.push({it,price:it.q===4?45:it.q===3?30:12})}
+  satShop=[];const arm=classWeapon((G.lvl||1)+(G.tier||0)*12+3);if(arm)satShop.push({it:arm,price:arm.q>=2?24:12});satShop.push(...satStock());
   {const posted=mkCharm((G.lvl||1)+(G.tier||0)*12+2,{sz:Math.random()<.34?'filing':'notice'});if(posted){if((posted.q|0)<2)posted.q=2;satShop.push({it:posted,price:posted.cells>=4?30:18})}}
   shop=[];for(let i=0;i<8;i++)shop.push(Object.assign(makeItem(G.lvl+G.tier*12+ri(0,2),Math.random()<.12?2:1),{id:true}));
   shop.push(mkCharm((G.lvl||1)+(G.tier||0)*12,{sz:'slip'}));if(Math.random()<.5)shop.push(mkCharm((G.lvl||1)+(G.tier||0)*12+1,{sz:'notice'}));
@@ -3810,7 +3830,7 @@ function talkFloat(){const d=G.debt||0,real=d?Math.round(d/G.cpi/(G.debt0/G.debt
    ['Leave']])}
 function craft(it,k){if(it&&it.test){toast('Test gear stays out of the economy');return false}const P_=G.parts||0;
   if(k==='scrap'){if(typeof tradeLocked==='function'&&tradeLocked(it))return false;const n=it.parts||(it.charm?charmParts(it):([1,2,4,8,15][it.q]||1));G.parts=P_+n;if(it.charm&&G.cslots&&G.cslots.indexOf(it)>=0)G.cslots.splice(G.cslots.indexOf(it),1);else{const ix=G.bag.indexOf(it);if(ix>=0)G.bag.splice(ix,1)}sfx('equip');toast('Scrapped for '+n+' part'+(n>1?'s':''));return true}
-  if(k==='reroll'){if(it.charm){toast('A charm is not rerolled. Scrap it, or wear a better one.');return false}const c=rerollCost(it);if(P_<c)return false;const r=rerollMod(it);if(!r)return false;G.parts=P_-c;sfx('learn');toast(AFK[r[0].k].t.replace('{v}',r[0].v)+' → '+AFK[r[1].k].t.replace('{v}',r[1].v));calc();return false}
+  if(k==='reroll'){if(it.charm){toast('A charm is not rerolled. Scrap it, or wear a better one.');return false}const c=rerollCost(it);if(P_<c)return false;const r=rerollMod(it);if(!r)return false;it.req=Math.max(it.req||1,affReq(it));G.parts=P_-c;sfx('learn');toast(AFK[r[0].k].t.replace('{v}',r[0].v)+' → '+AFK[r[1].k].t.replace('{v}',r[1].v));calc();return false}
   if(k==='addsoc'){if(P_<12)return false;G.parts=P_-12;it.soc=(it.soc||0)+1;it.words=it.words||[];sfx('learn');toast('A socket is cut into '+it.name);return false}}
 const rerollCost=it=>5+Math.floor(it.il/4);
 const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&(it.soc||0)<(it.slot==='helm'?2:3);
@@ -8147,6 +8167,15 @@ function bestAsk(){const p=planBest();if(!p.moves.length){toast('Nothing better 
   $('popIn').innerHTML=pop;$('pop').hidden=false;$('pop').scrollTop=0}
 const DOLL={helm:'2/1',amulet:'3/1',weapon:'1/2',armor:'2/2',ring:'3/2',gloves:'1/3',belt:'2/3',boots:'2/4'};
 function affText(a){if(a&&a.k==='csk'){const sk=a.cls&&CLS[a.cls]&&CLS[a.cls].sk[a.i];return '+'+a.v+' to '+(sk?sk.n:'a skill')+(a.cls&&CLS[a.cls]?' ('+CLS[a.cls].n+')':'')}if(a&&a.k==='en'&&a.v<0)return a.v+' to Energy';const spec=a&&AFK[a.k];return spec&&spec.t?spec.t.replace('{v}',a.v):'+'+(a?a.v:'')+' '+(a?a.k:'')}
+/* Where a line could have rolled: its tier's range for a magic or rare line, the unique's own range
+   (scaled as mkFixed scales it) for a unique or set piece. Null when the roll was fixed or unknown. */
+function lineRange(it,a){if(!it||!a||a.w)return null;const AF=AFX.concat(AFX2);
+  if(a.ti!=null){for(const x of AF){const t=x.k===a.k&&(!x.sl||x.sl.includes(it.slot))&&x.tiers&&x.tiers[a.ti];if(t&&t[0]===a.nm)return t[3]>t[2]?[t[2],t[3]]:null}}
+  if(a.nm&&!(it.q>=3)){for(const x of AF){if(x.k!==a.k||!x.tiers||(x.sl&&!x.sl.includes(it.slot)))continue;for(let i=x.tiers.length-1;i>=0;i--){const t=x.tiers[i];if(t[0]===a.nm&&a.v>=t[2]&&a.v<=t[3])return t[3]>t[2]?[t[2],t[3]]:null}}return null}
+  if(it.uid&&it.q>=3){let u=null;if(it.set&&SETS[it.set])u=SETS[it.set].items.find(x=>x.id===it.uid);else u=UNI.find(x=>x.id===it.uid);const m=u&&u.mods&&u.mods[a.k];if(!m||m[0]===m[1])return null;
+    const sc=['dmg','hp','shock','thorns','armor','en','armorP'].includes(a.k)?1+((it.il||u.il)-u.il)*.04:1,lo=Math.round(m[0]*sc),hi=Math.round(m[1]*sc);return a.v>=lo&&a.v<=hi?[lo,hi]:null}
+  return null}
+const rngTag=(it,a)=>{const r=lineRange(it,a);return r?` <span class="rng">[${r[0]}-${r[1]}]</span>`:''};
 function itemLines(it){let h='';
   if(it.dmin)h+=`<div class="ln">Damage: ${it.dmin} to ${it.dmax}</div><div class="ln">${it.spd>0?'Fast':it.spd<0?'Slow':'Normal'} attack speed</div>`;
   if(it.arm)h+=`<div class="ln">Armor: ${it.arm}</div>`;if(it.slot==='belt'){const b=beltBudget(it);h+=`<div class="ln">Holds ${b.stims} stims · ${b.slots} charm slot${b.slots===1?'':'s'}</div>`}else if(it.cap)h+=`<div class="ln">Holds ${it.cap} stims</div>`;if(it.indestruct)h+=`<div class="ln">Indestructible</div>`;else if(it.duraMax){const thin=it.dura>0&&it.dura<=it.duraMax*.25;h+=`<div class="ln${it.dura<=0?' red':''}"${thin?' style="color:#e0b03a"':''}>Durability: ${it.dura|0} of ${it.duraMax}${it.dura<=0?' · broken. It gives nothing until it is repaired.':(it.aff&&it.aff.some(a=>a&&a.k==='patch')?' · self-patching':'')}</div>`}if(it.loan)h+=`<div class="ln">A loaner. It stays in your hands when you fall, until your own weapon is back.</div>`
@@ -8156,7 +8185,7 @@ function itemLines(it){let h='';
   if(it.dt&&it.id)h+=`<div class="ln" style="color:${DTY[it.dt].c}">Infused: your attacks deal ${DTY[it.dt].n} damage</div>`;
   if(it.soc)h+=`<div class="ln" style="color:#f7931a">Sockets: ${Array.from({length:it.soc},(_,i)=>it.words[i]?'['+it.words[i]+']':'[ empty ]').join(' ')}</div>`;
   if(!it.id)return h+`<div class="ln red">Unidentified</div><div class="ln off">Its magic properties are hidden. ${G.marrow?'Marrow identifies items for free.':'Brenda appraises items for a fee, under Trade.'}</div>`;
-  for(const a of it.aff)h+=`<div class="ln mod"${a.w?' style="color:#f7931a"':''}>${affText(a)}${a.w?' · '+a.w:''}</div>`;const allR=it.aff&&it.aff.find(a=>a.k==='r_all');if(allR)h+=`<div class="ln off">All resist is +${allR.v} on Normal, ${allR.v-20} on Hard, and ${allR.v-50} on Brutal, before other gear and before the cap.</div>`;
+  for(const a of it.aff)h+=`<div class="ln mod"${a.w?' style="color:#f7931a"':''}>${affText(a)}${a.w?' · '+a.w:''}${it.id?rngTag(it,a):''}</div>`;const allR=it.aff&&it.aff.find(a=>a.k==='r_all');if(allR)h+=`<div class="ln off">All resist is +${allR.v} on Normal, ${allR.v-20} on Hard, and ${allR.v-50} on Brutal, before other gear and before the cap.</div>`;
   if(it.uid&&UNIK[it.uid]&&UNIK[it.uid].per){const per=UNIK[it.uid].per;for(const k in per)h+=`<div class="ln mod">+${per[k]} ${k==='mgt'?'Might':k==='mf'?'% magic find':k} per level</div>`}
   if(it.spT)h+=`<div class="ln spc"${uOk(it)?'':' style="opacity:.5"'}>${esc(it.spT)}${uOk(it)?'':' (dormant: not your class)'}</div>`;
   if(it.set){const s=SETS[it.set],n=S.set&&S.set[it.set]||0;h+=`<div class="ln setl" style="margin-top:4px">${esc(s.n)}</div>`+s.items.map(x=>`<div class="ln ${Object.values(G.eq).some(e=>e&&e.uid===x.id)?'setl':'off'}">${esc(x.n)}</div>`).join('')+`<div class="ln ${n>=2?'setl':'off'}">${s.b2}</div><div class="ln ${n>=3?'setl':'off'}">${s.b3}</div>`}
@@ -8609,7 +8638,7 @@ $('sheet').addEventListener('pointerover',e=>{
   if(e.clientX!=null)cmpXY={x:e.clientX,y:e.clientY};
   clearTimeout(cmpLeave);
   if(el.dataset.vstim!==undefined){const ask=vendStimSats();cmpPlain('Stim',['Restores 45% of your life.','You carry '+G.stims+' of '+S.cap+'.',ask+(ask===1?' sat':' sats')]);return}
-  if(el.dataset.vbox!==undefined){const ask=vendBoxSats(),il=(G.lvl||1)+(G.tier||0)*12;cmpPlain((SNAME[el.dataset.vbox]||'Gear')+' box',['Sealed. Unique 1.5%, set 2%, rare 15%, the rest magic.','Item level '+il+'.',ask+' sats']);return}
+  if(el.dataset.vbox!==undefined){const ask=vendBoxSats(),il=(G.lvl||1)+(G.tier||0)*12;cmpPlain((SNAME[el.dataset.vbox]||'Gear')+' box',['Sealed. Unique 0.4%, set 2%, rare 15%, the rest magic.','Item level '+il+'.',ask+' sats']);return}
   let note='';
   if(el.dataset.vend!==undefined){const row=vendRow(+el.dataset.vend);note=row?row.ask+' sats':''}
   else if(el.dataset.vbag!==undefined){const it=G.bag[+el.dataset.vbag];const b=it?vendBid(it):0;note=b?b+' sats':'No price'}
@@ -8754,9 +8783,8 @@ function vendBox(slot){
   return vendPay(ask,(SNAME[slot]||'Gear')+' box',()=>{
     if(!bagCan({slot:slot})){toast('Your pack is full');sfx('err');return}
     if(!spendSats(ask)){eggPoor();return}
-    const r=Math.random(),q=r<.015?4:r<.035?3:r<.185?2:1;
-    const it=makeItem(G.lvl+ri(-1,2)+G.tier*12,q,slot);it.id=true;
-    G.bag.push(it);lastBox=it;sfx(q===4?'unique':q>=2?'rare':'drop');
+    const it=boxRoll(slot);
+    G.bag.push(it);lastBox=it;sfx(it.q===4?'unique':it.q>=2?'rare':'drop');
     if(mode==='sheet')drawSheet();
   });
 }
@@ -8894,7 +8922,7 @@ function vendHTML(){
   if(k==='sat')h+='<p>Credits rot. These do not. Rare, set and unique pieces, and a stim for one sat.</p>';
   if(gamble){
     const il=(G.lvl||1)+(G.tier||0)*12;
-    h+='<p>Sealed at the factory. Posted odds: <span class="q4">unique 1.5%</span>, <span class="q3">set 2%</span>, <span class="q2">rare 15%</span>, the rest <span class="q1">magic</span>. Centered on item level '+il+'.</p>';
+    h+='<p>Sealed at the factory. Posted odds: <span class="q4">unique 0.4%</span>, <span class="q3">set 2%</span>, <span class="q2">rare 15%</span>, the rest <span class="q1">magic</span>. Centered on item level '+il+'.</p>';
   }
   h+='<div class="row vendTabs">'+tabs.map(t=>'<button type="button" class="'+(VEND.tab===t[0]?'big':'ghost')+'" data-vtab="'+t[0]+'">'+t[1]+'</button>').join('')+'</div>';
   h+='<div class="row vendToggle"><button type="button" class="'+(VEND.side!=='you'?'big':'ghost')+'" data-vside="them">Merchant</button><button type="button" class="'+(VEND.side==='you'?'big':'ghost')+'" data-vside="you">You</button></div></div>';
@@ -9165,6 +9193,9 @@ function drawSheet(){
     if(G.maxTier>0&&gateAct===6)h+=`<h3>Tier</h3><div class="row"><button class="ghost" data-tier="-1" ${G.tier<=0?'disabled':''}>Easier</button><button class="ghost" disabled>Tier ${G.tier}</button><button class="ghost" data-tier="1" ${G.tier>=G.maxTier?'disabled':''}>Harder</button></div><p>Each tier adds 12 machine levels and raises item levels to match. Changing tier respawns every district.</p>`}
   h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
 const satsOk=()=>G.adopt>=60||(G.wonF&&G.wonF.brenda===1)||shopVia,satCost=it=>Math.max(1,Math.ceil(buyPrice(it)/satRate()));let shopVia=0;const buyPrice=it=>{const her=payTag(it.val*2.5*G.cpi*(G.disc?.85:1)*(repRank('norm')>=3?.8:repRank('norm')>=1?.9:1));return shopVia?payTag(her*.7):her};
+/* Wren's box. Unique 0.4% and set 2%: a box is a long shot on the slot you chose, not a way round the farm. Her items carry no magic find. */
+const BOXODDS={u:.004,s:.02,r:.15};
+function boxRoll(slot){const r=Math.random(),q=r<BOXODDS.u?4:r<BOXODDS.u+BOXODDS.s?3:r<BOXODDS.u+BOXODDS.s+BOXODDS.r?2:1;const it=makeItem(G.lvl+ri(-1,2)+G.tier*12,q,slot);it.id=true;return it}
 const boxPrice=()=>payTag((8+G.lvl*5)*9*G.cpi);
 /* The sell line prints whole credits, so the purse gains the floor of two fifths. */
 function sellValue(it){if(it&&it.test)return 0;return Math.floor((it.val||0)*.4*G.cpi)}
@@ -9730,7 +9761,7 @@ uiBoot();
 showDisc();
 cloudInit();
 function devOn(){try{if(window.__DEBUG)return true;var h=location.hostname;if(h==='localhost'||h==='127.0.0.1'||h==='::1')return true;if(location.protocol==='file:'||location.protocol==='about:')return true}catch(e){}return false}
-if(devOn())window.__g={postWave,get PG(){return PG},perfInit,perfPaint,get PERF(){return PERF},gameOver,creditSlides,toTitle,openCreate,closeCreate,createGame,endGame,beginDifficulty,markCleared,hasCleared,aiDecide,aiDelay,recSet,recGet,get AURACOL(){return AURACOL},itemArt,itemArtFor,itemImg,itemArch,itemTint,itemHead,itemSeed,get ITART(){return ITART},fxSheet,fxBlit,fxPairs,fxWarm,fxLoad,get FXART(){return FXART},get FXC(){return FXC},get MOBMARK(){return MOBMARK},get STY(){return STY},buildTextures,get DEADC(){return DEADC},get DEAD(){return DEAD},get TX(){return TX},get MAT(){return MAT},get BGK(){return BGK},migrateDiff,flushBank,diffUnlocked,heroAct,actRoman,heroDead,startPlay,slotInfo,drawSlots,get CLD(){return CLD},skipDisc,boonRefund,applySave,spawn,schemaAsk,setMode(m){mode=m},maxiCheck,maxiOn,drawCls,maxiAura,maxiBuff,drawSheet,webPts,webNext,DTY,RES,SKF,BUILDS,mktQuote,mktTrade,mktAfford,mktPost,mktCancel,mktTick,mktFair,mktMid,mktBid,mktAsk,mktSpread,mktDepth,mktNews,mktBorrow,mktRepay,mktInit,scenes(){const o={INTRO,RESCUE,ENDING1:endingSlides(),INTRO2,ENDING2,INTRO3,ENDING3,END_LEAVE,END_WAKE,RESERVE,STALE,FAIL};for(const k in SQ)SQ[k].steps.forEach((st,i)=>{if(st.scene)o['sq_'+k+i]=st.scene});return o},get G(){return G},get W(){return W},get P(){return P},get S(){return S},get mode(){return mode},get shake(){return shake},set shake(v){shake=v},get hitStop(){return hitStop},get flashT(){return flashT},juice,get fck(){return FCK},JT,poseNow,hitSpark,ZONES,QUESTS,storyStep,actBriefHold,actBriefMigrate,quest,actOf,townOf,finalChoice,PREZ,tagRender,tagMenu,tagDismiss,SQ,sqOpen,recOk,ltEnd,BUILDS,get ACC(){return ACC},bullStart,legTake,mkFixed,UNI,sl,hit,setDT(v){DT=v},RES,fateOf,campStart,sway,setShill(v){shillT=v},update,attack,stim,stimPackItem,giveStim,stimToBelt,CLS,ET,ZONES,subStart,powStart,mkCharm,dodge,talkFloat,simChoice,craft,get SB(){return SB},repop,usePortal,closeSheet,dmgEnemy,kill,evStart,socketWord,addAdopt,get EV(){return EV},SQ,sqUse,useObj,shapeShift,bounties,SKF,tanks,get satShop(){return satShop},set satShop(v){satShop=v},get shop(){return shop},set shop(v){shop=v},itemDelta,equipBest,get SWAP(){return SWAP},hurt,hurtAlly,sfx,music,get AC(){return AC},get MU(){return MU},enter,cast,newGame,keys,openSheet,makeItem,calc,gainXp,save,openPortal,talkTo,playScene,ENDING,endingSlides,goalPt,INTRO2,ENDING2,ZS:()=>ZS,get OPT(){return OPT},mouseClick,hotBind,hotUse,cycleRight,assignMouse,openPick,pathFind,pickAt,pickScreen,get MO(){return MO},get HOVER(){return HOVER},ensureMouse,LEFTSK,learnedAct,leftOk,fxPatch,fxTrail,fxMark,fxOrbit,fxTrim,fxBind,parts,light,render,hud,buildApply,fxShow,get LIGHTS(){return LIGHTS},get LBOX(){return LBOX},adaptGearless,adaptSpawn,adaptDeath,nanReport,get LOOT_BOX(){return LOOT_BOX},lootShowAll,lootPrefs,SKV,skvOf,skvPlay,glyph,setSkillButtons,stateMarks,maxiSet,anonDump,auraVisR,get MP(){return MP},mpZone,mpMovePkt,mpNoteCast,mpNoteSwing,toxicSwing,nearbyAllies,auraFoes,nodeMul,actDone,mpRecv,dropWeights,partyDropN,WALK,walkChoose,walkOffer,walkState,resOf,resPen,resEff,resClamp,mercResOf,affText,itemLines,migrateItem,RTK,MERCS,fillSlide,tryGear,itemSkillOn,saveObj,castIndex,blinkCast,itemSkillTick,uniqEligible,uniqBand,remoteStep,dropFrom,get ISK(){return ISK},mapPrint,withMapRng,debugHits,worldAt,screenAt,aimSpec,aimDefault,walk,castSpot,aimClamp,beginAim,aimMove,aimSet,aimRelease,aimCancel,wantDrag,aimStickMetrics,aimThumbWorld,aimThumb,aimCommit,aimAcquire,aimTapPoint,aimHopPoint,aimPlace,blinkEnd,hedgePts,faultPts,get AIMING(){return AIMING},get J(){return J},AIM_TAP_MS,AIM,uiTouch,noteInput,uiApply,uiBoot,slideLine,uiProbe,slotKeyLabel,uiSay,beltBudget,charmMigrate,charmOnKill,charmFrom,bagCan,gridCan,gridPlace,charmNormalize,charmRanks,charmBonus,charmSocket,charmTakeOff,charmRefit,mkLetter,mkChurn,charmOdds,pvpLifeMul,gridCells,charmParts,cmpEval,cmpTargets,cmpHTML,sheetSwap,strictUp,strikeInfo,itemHands,statsWith,openVend,vendAsk,vendBid,vendBuy,vendSell,vendBuyback,vendBuyStim,vendIdentify,vendBox,vendTabOf,buyPrice,sellValue,satCost,satPrice,boxPrice,get VEND(){return VEND},get BUYBACK(){return BUYBACK},get shopVia(){return shopVia},setShopVia(v){shopVia=+v||0},vendFlipLock,vendSellPlan,vendSellCommit,vendSellOpen,sellFilters,vendQuest,lootPasses,lootAuto,lootMigrate,lootLayout,lootName,lootPickup,lootOpen,lootCompare,lootPrefs,lootSave,lootLoad,layCorpse,reclaimCorpse,buyCorpse,corpseFee,repairQuote,repairOne,repairAll,repairList,wearWeapon,wearArmor,wearSlot,itemBroken,stampDura,migrateDurability,placeCorpses,deathCreditPct,encW,loanerWeapon,calmNearCorpse,resetZones,stampReq,canWear,blowPct,blowSpec,swingBlow,gearLive,gearQuiet,reqShortfall,cantEquipText,attrTip,driveStat,witImpact,pdmg,classWeapon,weaponRole};
+if(devOn())window.__g={postWave,get PG(){return PG},perfInit,perfPaint,get PERF(){return PERF},gameOver,creditSlides,toTitle,openCreate,closeCreate,createGame,endGame,beginDifficulty,markCleared,hasCleared,aiDecide,aiDelay,recSet,recGet,get AURACOL(){return AURACOL},itemArt,itemArtFor,itemImg,itemArch,itemTint,itemHead,itemSeed,get ITART(){return ITART},fxSheet,fxBlit,fxPairs,fxWarm,fxLoad,get FXART(){return FXART},get FXC(){return FXC},get MOBMARK(){return MOBMARK},get STY(){return STY},buildTextures,get DEADC(){return DEADC},get DEAD(){return DEAD},get TX(){return TX},get MAT(){return MAT},get BGK(){return BGK},migrateDiff,flushBank,diffUnlocked,heroAct,actRoman,heroDead,startPlay,slotInfo,drawSlots,get CLD(){return CLD},skipDisc,boonRefund,applySave,spawn,schemaAsk,setMode(m){mode=m},maxiCheck,maxiOn,drawCls,maxiAura,maxiBuff,drawSheet,webPts,webNext,DTY,RES,SKF,BUILDS,mktQuote,mktTrade,mktAfford,mktPost,mktCancel,mktTick,mktFair,mktMid,mktBid,mktAsk,mktSpread,mktDepth,mktNews,mktBorrow,mktRepay,mktInit,scenes(){const o={INTRO,RESCUE,ENDING1:endingSlides(),INTRO2,ENDING2,INTRO3,ENDING3,END_LEAVE,END_WAKE,RESERVE,STALE,FAIL};for(const k in SQ)SQ[k].steps.forEach((st,i)=>{if(st.scene)o['sq_'+k+i]=st.scene});return o},get G(){return G},get W(){return W},get P(){return P},get S(){return S},get mode(){return mode},get shake(){return shake},set shake(v){shake=v},get hitStop(){return hitStop},get flashT(){return flashT},juice,get fck(){return FCK},JT,poseNow,hitSpark,ZONES,QUESTS,storyStep,actBriefHold,actBriefMigrate,quest,actOf,townOf,finalChoice,PREZ,tagRender,tagMenu,tagDismiss,SQ,sqOpen,recOk,ltEnd,BUILDS,get ACC(){return ACC},bullStart,legTake,mkFixed,UNI,sl,hit,setDT(v){DT=v},RES,fateOf,campStart,sway,setShill(v){shillT=v},update,attack,stim,stimPackItem,giveStim,stimToBelt,CLS,ET,ZONES,subStart,powStart,mkCharm,dodge,talkFloat,simChoice,craft,get SB(){return SB},repop,usePortal,closeSheet,dmgEnemy,kill,evStart,socketWord,addAdopt,get EV(){return EV},SQ,sqUse,useObj,shapeShift,bounties,SKF,tanks,get satShop(){return satShop},set satShop(v){satShop=v},get shop(){return shop},set shop(v){shop=v},itemDelta,equipBest,get SWAP(){return SWAP},hurt,hurtAlly,sfx,music,get AC(){return AC},get MU(){return MU},enter,cast,newGame,keys,openSheet,makeItem,calc,gainXp,save,openPortal,talkTo,playScene,ENDING,endingSlides,goalPt,INTRO2,ENDING2,ZS:()=>ZS,get OPT(){return OPT},mouseClick,hotBind,hotUse,cycleRight,assignMouse,openPick,pathFind,pickAt,pickScreen,get MO(){return MO},get HOVER(){return HOVER},ensureMouse,LEFTSK,learnedAct,leftOk,fxPatch,fxTrail,fxMark,fxOrbit,fxTrim,fxBind,parts,light,render,hud,buildApply,fxShow,get LIGHTS(){return LIGHTS},get LBOX(){return LBOX},adaptGearless,adaptSpawn,adaptDeath,nanReport,get LOOT_BOX(){return LOOT_BOX},lootShowAll,lootPrefs,SKV,skvOf,skvPlay,glyph,setSkillButtons,stateMarks,maxiSet,anonDump,auraVisR,get MP(){return MP},mpZone,mpMovePkt,mpNoteCast,mpNoteSwing,toxicSwing,nearbyAllies,auraFoes,nodeMul,actDone,mpRecv,dropWeights,partyDropN,WALK,walkChoose,walkOffer,walkState,resOf,resPen,resEff,resClamp,mercResOf,affText,itemLines,migrateItem,RTK,MERCS,fillSlide,tryGear,itemSkillOn,saveObj,castIndex,blinkCast,itemSkillTick,uniqEligible,uniqBand,remoteStep,dropFrom,get ISK(){return ISK},mapPrint,withMapRng,debugHits,worldAt,screenAt,aimSpec,aimDefault,walk,castSpot,aimClamp,beginAim,aimMove,aimSet,aimRelease,aimCancel,wantDrag,aimStickMetrics,aimThumbWorld,aimThumb,aimCommit,aimAcquire,aimTapPoint,aimHopPoint,aimPlace,blinkEnd,hedgePts,faultPts,get AIMING(){return AIMING},get J(){return J},AIM_TAP_MS,AIM,uiTouch,noteInput,uiApply,uiBoot,slideLine,uiProbe,slotKeyLabel,uiSay,beltBudget,charmMigrate,charmOnKill,charmFrom,bagCan,gridCan,gridPlace,charmNormalize,charmRanks,charmBonus,charmSocket,charmTakeOff,charmRefit,mkLetter,mkChurn,charmOdds,pvpLifeMul,gridCells,charmParts,cmpEval,cmpTargets,cmpHTML,sheetSwap,strictUp,strikeInfo,itemHands,statsWith,openVend,vendAsk,vendBid,vendBuy,vendSell,vendBuyback,vendBuyStim,vendIdentify,vendBox,vendTabOf,buyPrice,sellValue,satCost,satPrice,boxPrice,get VEND(){return VEND},get BUYBACK(){return BUYBACK},get shopVia(){return shopVia},setShopVia(v){shopVia=+v||0},vendFlipLock,vendSellPlan,vendSellCommit,vendSellOpen,sellFilters,vendQuest,lootPasses,lootAuto,lootMigrate,lootLayout,lootName,lootPickup,lootOpen,lootCompare,lootPrefs,lootSave,lootLoad,layCorpse,reclaimCorpse,buyCorpse,corpseFee,repairQuote,repairOne,repairAll,repairList,wearWeapon,wearArmor,wearSlot,itemBroken,stampDura,migrateDurability,placeCorpses,deathCreditPct,encW,loanerWeapon,calmNearCorpse,resetZones,stampReq,canWear,blowPct,blowSpec,swingBlow,gearLive,gearQuiet,reqShortfall,cantEquipText,attrTip,driveStat,witImpact,pdmg,classWeapon,weaponRole,AFX,AFX2,SETS,satStock:typeof satStock==='function'?satStock:null,boxRoll:typeof boxRoll==='function'?boxRoll:null};
 /* late additions that need the dialogue tables */
 QRW.push(
  ['q16','gramps','“I do not remember the nine years after I clicked.” You gain 1 skill point.',()=>G.sp++,'Gramps'],

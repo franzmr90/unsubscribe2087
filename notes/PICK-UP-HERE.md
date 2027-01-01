@@ -9,6 +9,11 @@ Last true as of **2026-10-13**. `main` is at `b0658cc`; twelve commits ahead of
 it on `claude/unsubscribe-2087-story-fb99ov`, all pushed, nothing uncommitted.
 That branch has not been merged -- merging is the author's call.
 
+**Items (2027-01-01):** plan at https://claude.ai/artifact/RWQLY8nW9ZxDqeJH4CTJDg. Stage A (Diablo-style
+tier rolls, 3-6 line rares with a 3/3 cap, roll ranges on the card, Nonce 3% / Wren 0.4% uniques, set drops
+prefer a missing piece) is on branch `claude/project-thread-rlxv4c`. `node tools/loot-sim.js` is the yardstick
+(before/after in `notes/loot-sim-*.md`), `node tools/rolls-check.js` holds it. The knob is `TIERW` in `src/p2.js`.
+
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
 two endings and the prequel fights once at the cage. What was built and what is left:
 `notes/BOSSES-back-half.md`, section "As built". Branch `claude/project-thread-32qdsr`, not merged.

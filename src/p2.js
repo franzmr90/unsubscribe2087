@@ -152,7 +152,16 @@ function baseStats(it,b,tr){const il=it.il,s=it.slot;
   if(s==='weapon'){it.dmin=Math.round((3+1.6*il)*b.d);it.dmax=Math.round((6+2.6*il)*b.d);it.spd=b.s}
   if(ARMF[s])it.arm=Math.round(ARMF[s][0]+ARMF[s][1]*il);
   if(s==='belt'){it.cap=6+tr*2;it.csl=tr+1}}
-function rollAffix(a,il){const el=a.tiers.filter(t=>t[1]<=il);if(!el.length)return null;const t=Math.random()<.55?el[el.length-1]:pick(el);const f={k:a.k,v:ri(t[2],t[3]),nm:t[0],pre:a.pre?1:0};if(a.grp)f.grp=a.grp;return f}
+/* Diablo-style tier roll. Only the best three tiers the item level opens can roll (Diablo's
+   affix maxlevel: the weakest names stop spawning late). Among those, the best is the rarest:
+   TIERW by distance from the best open tier, times the sheet's freq when it has one. A perfect
+   line is a find, not the usual. The line keeps its tier index (ti) so a card can print the range. */
+const TIERW=[1,2,2.5];
+function rollAffix(a,il){const open=[];a.tiers.forEach((t,i)=>{if(t[1]<=il)open.push(i)});if(!open.length)return null;
+  const win=open.slice(-TIERW.length),ti=wpick(win.map((i,j)=>[i,TIERW[win.length-1-j]*(a.tiers[i][4]||1)])),t=a.tiers[ti];
+  const f={k:a.k,v:ri(t[2],t[3]),nm:t[0],pre:a.pre?1:0,ti};if(a.grp)f.grp=a.grp;return f}
+/* An item asks for the level of its strongest line, or three quarters of its item level, whichever is more. */
+function affReq(it){let r=0;for(const f of it.aff||[]){if(f.ti==null)continue;const a=AFX.concat(AFX2).find(x=>x.k===f.k&&(!x.sl||x.sl.includes(it.slot))&&x.tiers[f.ti]&&x.tiers[f.ti][0]===f.nm);if(a)r=Math.max(r,a.tiers[f.ti][1])}return r}
 /* A unique's band is the monster levels that may still roll it. Missing tc follows item level, so older uniques age out. The late band stays open above 80: a tier replay should still find the chase, and the early names should still be gone. */
 const BANDS={early:[1,18],mid:[19,40],high:[41,60],late:[61,999]};
 function uniqBand(u){if(u.tc&&BANDS[u.tc])return u.tc;const il=u.il||1;if(il<=14)return 'early';if(il<=34)return 'mid';if(il<=60)return 'high';return 'late'}
@@ -171,22 +180,32 @@ function moorsBlade(){
   let it=null;
   for(let i=0;i<12;i++){it=makeItem(4,1,'weapon');if(it.dmin>=9&&it.dmax>=16)return it}
   it.dmin=Math.max(it.dmin,10);it.dmax=Math.max(it.dmax,18);return it}
+function setOwned(){const o=new Set(),see=it=>{if(it&&it.set&&it.uid)o.add(it.uid)};if(typeof G!=='undefined'&&G){if(G.eq)for(const k in G.eq)see(G.eq[k]);for(const it of G.bag||[])see(it);for(const it of G.stash||[])see(it)}if(typeof ACC!=='undefined'&&ACC&&ACC.stash)for(const it of ACC.stash)see(it);return o}
 function makeItemCore(il,q,slot){
   il=Math.max(1,Math.round(il));
   if(q===4){const c=UNI.filter(u=>uniqEligible(u,il,slot));if(c.length)return mkFixed(pick(c),il,4);q=2}
-  if(q===3){const c=SETS.striker.items.filter(u=>!slot||u.slot===slot);if(c.length)return mkFixed(pick(c),il,3,'striker');q=2}
+  if(q===3){const c=[];for(const sk in SETS)for(const u of SETS[sk].items)if(!slot||u.slot===slot)c.push([u,sk]);
+    /* A set drop prefers a piece you do not own yet: three times the weight. A finished early set should be normal. */
+    if(c.length){const own=setOwned(),p=wpick(c.map(x=>[x,own.has(x[0].id)?1:3]));return mkFixed(p[0],il,3,p[1])}q=2}
   slot=slot||wpick(Object.entries(SLOTW));
   const tr=tierOf(il),bl=BASE[slot][tr],b=pick(bl),it={slot,il,q,base:b.n,aff:[],id:q<2};baseStats(it,b,tr);
   const ok=AFX.filter(a=>a.sl.includes(slot)&&a.tiers[0][1]<=il);
   if(q===1){const pre=ok.filter(a=>a.pre&&!a.w),suf=ok.filter(a=>!a.pre),r=Math.random();let p=null,s=null;
     if((r<.5||r>=.75)&&pre.length)p=rollAffix(pick(pre),il);if((r>=.5||!p)&&suf.length)s=rollAffix(pick(suf),il);
     if(p)it.aff.push(p);if(s)it.aff.push(s);it.name=(p?p.nm+' ':'')+b.n+(s?' '+s.nm:'')}
-  else if(q===2){const n=ri(3,5),pool=ok.slice();while(it.aff.length<n&&pool.length){const a=wpick(pool.map(x=>[x,x.w||1]));for(let i=pool.length-1;i>=0;i--)if(pool[i]===a||(a.grp&&pool[i].grp===a.grp))pool.splice(i,1);const f=rollAffix(a,il);if(f)it.aff.push(f)}
+  else if(q===2){/* Three to six lines, at most three prefixes and three suffixes, as in Diablo. */
+    const n=ri(3,6),pool=ok.slice(),side={1:0,0:0};while(it.aff.length<n&&pool.length){const a=wpick(pool.map(x=>[x,x.w||1]));for(let i=pool.length-1;i>=0;i--)if(pool[i]===a||(a.grp&&pool[i].grp===a.grp))pool.splice(i,1);const sd=a.pre?1:0;if(side[sd]>=3)continue;const f=rollAffix(a,il);if(f){it.aff.push(f);side[sd]++;if(side[sd]>=3)for(let i=pool.length-1;i>=0;i--)if((pool[i].pre?1:0)===sd)pool.splice(i,1)}}
     it.name=pick(RN1)+' '+pick(RN2[slot])}
   else it.name=b.n;
   if(slot==='weapon'&&q>=1&&q<4&&Math.random()<.3)it.dt=pick(['surge','rust','heat','noise']);
   if(['weapon','helm','armor'].includes(slot)){const mx=slot==='helm'?2:3;if(q===0&&Math.random()<.4){it.soc=ri(1,mx);it.words=[]}else if(q===1&&Math.random()<.15){it.soc=1;it.words=[]}}
-  it.val=(8+il*5)*[1,2,4][q];it.req=Math.max(1,Math.floor(il*.75));stampDura(it);return it}
+  it.val=(8+il*5)*[1,2,4][q];it.req=Math.max(1,Math.floor(il*.75),affReq(it));stampDura(it);return it}
+/* Nonce's stock: 3% unique, 6% set, the rest rare, at 80 / 40 / 15 sats. His uniques come from the next
+   band up, so a unique on his table is a look at tomorrow's gear, not a catalogue of today's. */
+const SATODDS={u:.03,s:.06,price:[0,0,15,40,80]};
+function satStock(){const out=[],il0=(G.lvl||1)+(G.tier||0)*12;for(let i=0;i<(G.adopt<25?2:G.adopt>=60?7:5)+(G.nodeUp?1:0);i++){const r=Math.random(),q=r<SATODDS.u?4:r<SATODDS.u+SATODDS.s?3:2;let il=il0+ri(2,4);
+    if(q===4){const b=BANDS[uniqBand({il})],nx=b&&Object.values(BANDS).find(w=>w[0]===b[1]+1);if(nx)il=nx[0]}
+    const it=makeItem(il,q);it.id=true;out.push({it,price:SATODDS.price[it.q]||15})}return out}
 const mfNow=()=>S.mf+(P&&P.shr&&P.shr.k==='luck'?100:0)+(P&&P.hazMf||0);
 function rollQ(tc,minQ){const c=qChance(tc,mfNow());const q=Math.random()<c.u?4:Math.random()<c.s?3:Math.random()<c.r?2:Math.random()<c.m?1:0;return Math.max(q,minQ||0)}
 function addDrop(d,x,y){let dx=x+rnd(-.9,.9),dy=y+rnd(-.9,.9);if(!walk(dx,dy)){dx=x;dy=y}d.x=dx;d.y=dy;d.t=0;W.drops.push(d);
@@ -332,7 +351,7 @@ function buildTown(zi){zi=zi||0;if(ZONES[zi].pre)return buildPre();const act=ZON
   if(G.marrow)W.npcs.push({id:'marrow',x:18.5,y:12.5,name:'Marrow',col:'#8f7cc0'});
   const cols=['#7fa8d0','#d0a488','#a8c890','#c890bc','#d8c070','#90c8c0'];
   for(let i=0;i<(act===1?7:4);i++)W.npcs.push({id:'res',x:rnd(6,19),y:rnd(11,19),col:pick(cols),tx:12,ty:14,wait:rnd(0,3),say:'',st:0,cool:rnd(1,5),ph:rnd(0,6)});
-  satShop=[];const arm=classWeapon((G.lvl||1)+(G.tier||0)*12+3);if(arm)satShop.push({it:arm,price:arm.q>=2?24:12});for(let i=0;i<(G.adopt<25?2:G.adopt>=60?7:5)+(G.nodeUp?1:0);i++){const r=Math.random(),q=r<.15?4:r<.32?3:2,it=makeItem(G.lvl+G.tier*12+ri(2,4),q);it.id=true;satShop.push({it,price:it.q===4?45:it.q===3?30:12})}
+  satShop=[];const arm=classWeapon((G.lvl||1)+(G.tier||0)*12+3);if(arm)satShop.push({it:arm,price:arm.q>=2?24:12});satShop.push(...satStock());
   {const posted=mkCharm((G.lvl||1)+(G.tier||0)*12+2,{sz:Math.random()<.34?'filing':'notice'});if(posted){if((posted.q|0)<2)posted.q=2;satShop.push({it:posted,price:posted.cells>=4?30:18})}}
   shop=[];for(let i=0;i<8;i++)shop.push(Object.assign(makeItem(G.lvl+G.tier*12+ri(0,2),Math.random()<.12?2:1),{id:true}));
   shop.push(mkCharm((G.lvl||1)+(G.tier||0)*12,{sz:'slip'}));if(Math.random()<.5)shop.push(mkCharm((G.lvl||1)+(G.tier||0)*12+1,{sz:'notice'}));

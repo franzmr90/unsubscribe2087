@@ -247,7 +247,11 @@ function items() {
       cur.tiers = [];
       (r.list === 'AFX' ? AFX : AFX2).push(cur);
     } else if (!cur) throw new Error(`${file} row ${r._row}: a tier row before any affix`);
-    cur.tiers.push([r.tier_name, need(file, r, 'tier_level'), need(file, r, 'min'), need(file, r, 'max')]);
+    /* freq, optional, is how often the tier rolls against the other open tiers (Diablo's affix frequency). Blank uses the game's default by distance from the best open tier. */
+    const tier = [r.tier_name, need(file, r, 'tier_level'), need(file, r, 'min'), need(file, r, 'max')];
+    const fq = numOr(file, r, 'freq');
+    if (fq !== undefined) { if (!(fq > 0)) throw new Error(`${file} row ${r._row}: freq must be above 0`); tier.push(fq); }
+    cur.tiers.push(tier);
   }
 
   file = 'data/uniques.tsv';

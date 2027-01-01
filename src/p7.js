@@ -152,7 +152,7 @@ function talkFloat(){const d=G.debt||0,real=d?Math.round(d/G.cpi/(G.debt0/G.debt
    ['Leave']])}
 function craft(it,k){if(it&&it.test){toast('Test gear stays out of the economy');return false}const P_=G.parts||0;
   if(k==='scrap'){if(typeof tradeLocked==='function'&&tradeLocked(it))return false;const n=it.parts||(it.charm?charmParts(it):([1,2,4,8,15][it.q]||1));G.parts=P_+n;if(it.charm&&G.cslots&&G.cslots.indexOf(it)>=0)G.cslots.splice(G.cslots.indexOf(it),1);else{const ix=G.bag.indexOf(it);if(ix>=0)G.bag.splice(ix,1)}sfx('equip');toast('Scrapped for '+n+' part'+(n>1?'s':''));return true}
-  if(k==='reroll'){if(it.charm){toast('A charm is not rerolled. Scrap it, or wear a better one.');return false}const c=rerollCost(it);if(P_<c)return false;const r=rerollMod(it);if(!r)return false;G.parts=P_-c;sfx('learn');toast(AFK[r[0].k].t.replace('{v}',r[0].v)+' → '+AFK[r[1].k].t.replace('{v}',r[1].v));calc();return false}
+  if(k==='reroll'){if(it.charm){toast('A charm is not rerolled. Scrap it, or wear a better one.');return false}const c=rerollCost(it);if(P_<c)return false;const r=rerollMod(it);if(!r)return false;it.req=Math.max(it.req||1,affReq(it));G.parts=P_-c;sfx('learn');toast(AFK[r[0].k].t.replace('{v}',r[0].v)+' → '+AFK[r[1].k].t.replace('{v}',r[1].v));calc();return false}
   if(k==='addsoc'){if(P_<12)return false;G.parts=P_-12;it.soc=(it.soc||0)+1;it.words=it.words||[];sfx('learn');toast('A socket is cut into '+it.name);return false}}
 const rerollCost=it=>5+Math.floor(it.il/4);
 const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&(it.soc||0)<(it.slot==='helm'?2:3);

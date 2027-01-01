@@ -1,4 +1,4 @@
-list	stat	prefix	text	slots	weight	group	tier_name	tier_level	min	max
+list	stat	prefix	text	slots	weight	group	tier_name	tier_level	min	max	freq
 AFX	dmg	1	+{v}% Enhanced Damage	weapon gloves ring amulet			Jagged	1	8	15
 							Vicious	5	16	28
 							Brutal	10	29	45
