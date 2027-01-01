@@ -24,6 +24,15 @@ phrases, the new ones naming a base kind and sometimes an elite base (`phraseFit
 `node tools/sets-words-check.js` hold C and D. `node tools/loot-sim.js` is the yardstick
 (before/after in `notes/loot-sim-*.md`), `node tools/rolls-check.js` holds it. The knob is `TIERW` in `src/p2.js`.
 
+**Menus (2027-01-01):** plan at https://claude.ai/artifact/AfjoWHFvMQxwcHazbFJyHW. Micah's calls: portrait
+first (landscape still works), right thumb with `OPT.lefty` to mirror, four places, explanations behind a ?,
+Menu opens Build while points wait. Stage 1, the shell, is on `claude/project-thread-mu0vtj`: `navHTML` /
+`PLACES` / `navHoist` / `openMenu` beside `MENUV` in `src/p4.js`. A segment is a tab plus, for the hero sheet, the
+pane it shows (Gear > Stats is `char:standing`, Journal > World is `char:people`); a tab's own `menuBar` is
+moved into `.ssub` above the segments. Town screens (`only` holds no main tab) get a title and Done.
+`node tools/menu-shell.js` holds it. Stages 2-4 (item card sheet, the merges, the ? help) are not started.
+`item-compare`, `lockbox-tabs` and `input-layout` fail identically on `main` before this branch.
+
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
 two endings and the prequel fights once at the cage. What was built and what is left:
 `notes/BOSSES-back-half.md`, section "As built". Branch `claude/project-thread-32qdsr`, not merged.

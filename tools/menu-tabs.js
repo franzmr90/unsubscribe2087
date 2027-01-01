@@ -57,13 +57,14 @@ async function clearUI(p){
       const port=document.getElementById('uiPortX');if(port)port.click();
       g.setMode('play');
     }, touch);
+    await p.waitForFunction(()=>{const l=document.getElementById('load');return !l||l.hidden},null,{timeout:15000});
     return {p,errs};
   }
   async function measure(p, tab){
     return p.evaluate(tab=>{
       __g.closeSheet();__g.setMode('play');__g.openSheet(tab,{});
       const body=document.querySelector('#sheet .sheetBody');
-      const tabs=[...document.querySelectorAll('.menuTabs button')].map(b=>({t:b.textContent,on:b.classList.contains('big'),h:Math.round(b.getBoundingClientRect().height)}));
+      const tabs=[...document.querySelectorAll(tab==='char'?'#sheet .sseg .seg':'.menuTabs button')].map(b=>({t:b.textContent,on:b.classList.contains('big'),h:Math.round(b.getBoundingClientRect().height)}));
       const panes=[...document.querySelectorAll('.menuPane')].map(el=>{
         const on=!el.classList.contains('off');
         return {id:el.dataset.mpane,on,h:on?el.scrollHeight:0};

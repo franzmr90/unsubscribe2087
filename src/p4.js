@@ -304,7 +304,7 @@ function hud(){objHud();if(P&&P.dg)setT('dgn',P.dg.n);
   hudSet($('hpF'),'height',clamp(G.hp/S.maxHp*100,0,100)+'%');hudSet($('enF'),'height',clamp(G.en/S.maxEn*100,0,100)+'%');const rec=$('rec');if(rec){if(G.cls==='witness'){rec.hidden=false;hudSet($('recF'),'width',clamp(G.page||0,0,100)+'%')}else rec.hidden=true}const nx=xpNext(G.lvl),banked=!G.act3&&(G.bankXp||0)>0&&G.lvl>=lvlCap();hudSet($('xpb'),'width',(banked?Math.min(100,G.bankXp/nx*100):(G.lvl>=lvlCap()?100:G.xp/nx*100))+'%');const xpw=$('xpw');if(xpw)xpw.title=banked?'Banked '+Math.floor(G.bankXp)+' / '+nx+' until Act III':'';
   setT('hpT',OPT.orbNums?Math.ceil(G.hp):'');setT('enT',OPT.orbNums?Math.floor(G.en):'');setT('cr',fmt(G.credits)+(G.sats?' · '+G.sats+' sats':''));setT('cpi','prices ×'+(G.cpi<100?G.cpi.toFixed(2):fmt(G.cpi).slice(1)));setT('potn',G.stims);
   sbtn.forEach((b,i)=>{const k=G.slots[i];if(k<0||k===undefined||(k>=100?!itemSkillOn(k):!G.sk[k])){b.classList.add('off');return}const s=k>=100?ISK[k]:CLS[G.cls].sk[k];const blank=k>=100?false:!!witBlock(k);b.classList.toggle('off',(k<100&&!!hsBlocked(k))||blank);b.classList.toggle('low',!blank&&!(k<100&&G.cls==='homesteader'&&G.form&&(k===7||(k===1&&G.form==='hound')||(k===4&&G.form==='hull')))&&G.en<s.cost*(S.sp.hoodie?.75:1));const em=b.querySelector('em'),sc='scaleY('+clamp((P.cd[k]||0)/(s.cd*(1-Math.min(.6,S.cdr||0))),0,1)+')';if(em&&em._sc!==sc){em._sc=sc;em.style.transform=sc}});
-  $('bMenu').classList.toggle('pip',G.sp>0||G.ap>0);$('bRecall').hidden=W.z.town;$('bMap').hidden=W.z.town;
+  $('bMenu').classList.toggle('pip',G.sp>0||G.ap>0||(typeof webPts==='function'&&webPts()>0));$('bRecall').hidden=W.z.town;$('bMap').hidden=W.z.town;
   const sw=$('bSwap');if(SWAP&&(SWAP.t-=1/60)>0&&G.bag.includes(SWAP.it)){sw.hidden=false;setT('bSwap',uiSay('Click to equip','Tap to equip')+'\n'+SWAP.it.name)}else{sw.hidden=true;SWAP=null}
   cmpDock();
   const a=$('bAct');if(actTarget){a.hidden=false;setT('bAct',actTarget.label)}else a.hidden=true;
@@ -356,7 +356,7 @@ function mktChart(){const s=mktSeries(),n=s.p.length;if(n<2)return '';
   </svg></div>`}
 const hireCost=()=>80+8*G.lvl,reviveCost=()=>cause()?0:40+4*G.lvl;
 function openSheet(t,c){c=c||{};if(t!=='vend'){const only=c.only;const gamble=t==='gamble'||(!!only&&only.indexOf('gamble')>=0&&only.indexOf('shop')<0);const shop=t==='shop'||(!!only&&only.indexOf('shop')>=0&&only.indexOf('sats')<0);if(gamble||shop)return openVend(gamble?'gamble':'brenda')}if(mode!=='play'&&mode!=='title')return;cmpHide();if(typeof lootShut==='function')lootShut();sheetCtx=c||{};sheetCtx.from=mode;if(t==='web')webVB=null;tab=t;sel=null;mode='sheet';$('sheet').hidden=false;$('sheet').scrollTop=0;J.x=J.y=0;atkHeld=false;MO=null;const pk=$('mPick');if(pk)pk.hidden=true;$('stick').hidden=true;drawSheet()}
-function closeSheet(){$('sheet').hidden=true;$('pop').hidden=true;if(sheetCtx.from==='title'){mode='title';return}mode='play';calc();setSkillButtons();save(true)}
+function closeSheet(){if(mode==='sheet'&&!sheetCtx.only&&NAVMAIN.indexOf(tab)>=0){LASTSEG=[tab,tab==='char'?MENUV.char:null]}$('sheet').hidden=true;$('pop').hidden=true;if(sheetCtx.from==='title'){mode='title';return}mode='play';calc();setSkillButtons();save(true)}
 function hitFactor(s){return (1+(s.dmg||0)/100)*(1+((s&&s.blow)||0)/100)}function pscore(s){const f=hitFactor(s);return{dps:((s.dmin+s.dmax)/2*f+s.shock)*(1+Math.max(-50,s.aspd)/100)*(1+Math.min(100,s.crit)/100*(s.critM-1)),ehp:s.maxHp*(1+s.armor/100)/(1-Math.min(.6,(s.dodge||0)/100))}}
 /* how much stronger (+) or weaker (-) the hero gets by equipping this, as a fraction; null when it cannot be judged */
 function itemDelta(it){if(!it||!it.id||it.charm||it.stim)return null;const A=S,B=statsWith(it.slot,it),a=pscore(A),b=pscore(B);
@@ -1204,13 +1204,47 @@ function vendHTML(){
 }
 function vendRepairHTML(){const items=typeof repairList==='function'?repairList():[];if(!items.length)return '';const n=items.reduce((s,it)=>s+repairQuote(it),0);const worn=['weapon','helm','armor','gloves','boots','belt'].filter(sl=>G.eq&&G.eq[sl]&&repairQuote(G.eq[sl]));const rows=worn.map(sl=>{const it=G.eq[sl],q=repairQuote(it);return '<button type="button" class="ghost" data-vrepair="'+sl+'" '+(satsFree()<q?'disabled':'')+'>'+esc(it.id?it.name:it.base)+' · '+q+' sat'+(q===1?'':'s')+'</button>'}).join('');return '<div class="row vendFoot"><button type="button" class="big" data-repair="all" '+(satsFree()<n?'disabled':'')+'>Repair all · '+n+' sat'+(n===1?'':'s')+'</button>'+rows+'</div>'}
 const MENUV={};
+
+/* ================= the menu shell =================
+   Four places in one row along the thumb edge (a column on the right in landscape; mirrored with
+   OPT.lefty), one row of segments just above it, and Close at the thumb end. A segment is a tab and,
+   for the hero sheet, the pane of it that segment shows. Town screens keep their own tabs and a Done. */
+const NAVMAIN=['char','items','skills','web','party','quests','story','codex','opts'];
+const PLACES=[
+  ['gear','Gear',[['items',null,'Items'],['char','standing','Stats']]],
+  ['build','Build',[['char','points','Points'],['skills',null,'Skills'],['web',null,'Web']]],
+  ['journal','Journal',[['quests',null,'Quests'],['char','people','World'],['story',null,'Story'],['codex',null,'Codex']]],
+  ['opts','Options',[['opts',null,'Options']]],
+  ['party','Party',[['party',null,'Party']]]];
+const PLACEV={};let LASTSEG=null;
+function segOn(s){return tab===s[0]&&(!s[1]||(MENUV[s[0]]||'points')===s[1])}
+function placeOf(){for(const p of PLACES)for(const s of p[2])if(segOn(s))return p;return null}
+function segPts(s){if(!G)return 0;if(s[0]==='char'&&s[1]==='points')return G.ap||0;if(s[0]==='skills')return G.sp||0;if(s[0]==='web')return typeof webPts==='function'?Math.max(0,webPts()):0;if(s[0]==='story')return typeof sdxUnseen==='function'&&sdxUnseen()?1:0;return 0}
+function placePts(p){return p[2].some(s=>segPts(s)>0)}
+/* Build opens where points wait; any other place opens on the segment last used there. */
+function placeSeg(id){const p=PLACES.find(x=>x[0]===id);if(!p)return null;if(id==='build'){const w=p[2].find(s=>segPts(s)>0);if(w)return w}const k=PLACEV[id];return p[2].find(s=>s[0]+':'+s[1]===k)||p[2][0]}
+function openMenu(){let s=null;if(G&&(G.ap>0||G.sp>0||(typeof webPts==='function'&&webPts()>0)))s=placeSeg('build');else if(LASTSEG)s=LASTSEG;else s=['items',null];if(s[1])MENUV[s[0]]=s[1];openSheet(s[0],{})}
+function navHTML(only){
+  const lefty=!!(OPT&&OPT.lefty);document.documentElement.dataset.hand=lefty?'left':'right';
+  const town=!!(sheetCtx.only)&&only.every(t=>NAVMAIN.indexOf(t)<0);
+  if(town||only.some(t=>NAVMAIN.indexOf(t)<0)){
+    const segs=only.length>1?`<div class="sseg">${only.map(t=>`<button class="seg${tab===t?' on':''}" data-tab="${t}">${TABS[t]}</button>`).join('')}</div>`:'';
+    return {h:`<div class="shead nav town"><span class="navTitle">${TABS[tab]||''}</span><button class="tab x" data-close="1">Done</button></div>`+segs,town:true,hoist:false}}
+  const avail=PLACES.filter(p=>p[2].some(s=>only.indexOf(s[0])>=0));
+  const cur=placeOf()||avail[0];if(cur&&cur[2].length>1){const s=cur[2].find(segOn);if(s)PLACEV[cur[0]]=s[0]+':'+s[1]}
+  const nav=avail.map(p=>{const one=p[2].length===1?` data-tab="${p[2][0][0]}"`:'';return `<button class="tab${p===cur?' on':''}${placePts(p)?' pts':''}" data-place="${p[0]}"${one}>${p[1]}</button>`}).join('');
+  const segs=cur&&cur[2].length>1?`<div class="sseg">${cur[2].filter(s=>only.indexOf(s[0])>=0).map(s=>`<button class="seg${segOn(s)?' on':''}${segPts(s)>0?' pts':''}" data-tab="${s[0]}"${s[1]?` data-pane="${s[1]}"`:''}>${s[2]}</button>`).join('')}</div>`:'';
+  return {h:`<div class="shead nav">${nav}<button class="tab x" data-close="1">Close</button></div>${segs}<div class="ssub"></div>`,town:false,hoist:true,hero:tab==='char'}}
+/* A tab's own row of sub-tabs moves down beside the thumb. The hero sheet's row is the segments now. */
+function navHoist(shell){if(!shell||!shell.hoist)return;const body=document.querySelector('#sheetIn .sheetBody'),sub=document.querySelector('#sheetIn .ssub');if(!body||!sub)return;const bar=body.querySelector('.menuTabs');if(!bar){sub.remove();return}if(shell.hero||bar.querySelectorAll('button').length<2){bar.remove();sub.remove();return}sub.appendChild(bar)}
 function menuPick(key,tabs,fallback){const ids=tabs.map(t=>t[0]);let cur=MENUV[key];if(ids.indexOf(cur)<0)cur=(fallback&&ids.indexOf(fallback)>=0)?fallback:ids[0];MENUV[key]=cur;return cur}
 function menuBar(key,tabs,fallback){const cur=menuPick(key,tabs,fallback);return '<div class="row menuTabs">'+tabs.map(t=>'<button type="button" class="'+(cur===t[0]?'big':'ghost')+'" data-mside="'+key+':'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'}
 function menuPane(key,id,html){return '<div class="menuPane'+(MENUV[key]===id?'':' off')+'" data-mpane="'+key+':'+id+'">'+html+'</div>'}
 function drawSheet(){
   const only=sheetCtx.only||(mpOn()?['char','items','skills','web','party','quests','story','codex','opts']:['char','items','skills','web','quests','story','codex','opts']);let pop='';$('pop').hidden=true;$('pop').classList.remove('aboveFoot');
   const sheetFit=tab==='items'||tab==='skills';
-  let h=`<div class="shead">${only.map(t=>`<button class="tab${tab===t?' on':''}" data-tab="${t}">${TABS[t]}${t==='skills'&&G&&G.sp?' •':t==='char'&&G&&G.ap?' •':t==='story'&&sdxUnseen()?' •':''}</button>`).join('')}<button class="tab x" data-close="1">Close</button></div><div class="sheetBody${sheetFit?' fit':tab==='web'?' web':' canScroll'}${tab==='items'?' items':''}">`;
+  const shell=navHTML(only);
+  let h=shell.h+`<div class="sheetBody${sheetFit?' fit':tab==='web'?' web':' canScroll'}${tab==='items'?' items':''}">`;
   if(tab==='load'){h+=`<h2>Load a save code</h2><p>Paste a code copied from the Options tab. This replaces the saved wanderer on this device.</p><textarea id="codeIn" placeholder="Paste here"></textarea><button class="big" data-loadcode="1">Load</button></div>`;$('sheetIn').innerHTML=h;return}
   calc();
   if(tab==='char'){const c=CLS[G.cls];
@@ -1314,7 +1348,7 @@ function drawSheet(){
     let who=`<h3>Characters</h3><div class="list">${[0,1,2].slice(0,NSLOT).map(n=>{const i=n===SLOT?{lvl:G.lvl,cls:G.cls,act:heroAct(G),dead:heroDead(G)}:slotInfo(n);return i&&CLS[i.cls]?`<button class="li${n===SLOT?' on':''}" ${n===SLOT?'':`data-swslot="${n}"`}><i style="background:${CLS[i.cls].col}"></i><div><b>${i.dead?'Hardcore · fallen':'Level '+i.lvl+' '+CLS[i.cls].n}${n===SLOT?' · playing now':''}</b><span>Slot ${n+1} · Act ${actRoman(i.act)}${i.dead?' · begins again':n===SLOT?'':' · '+uiSay('click','tap')+' to switch'}</span></div></button>${n===SLOT?'':`<button class="ghost" data-delslot="${n}" style="margin:-4px 0 8px auto;display:block;font-size:10px;padding:5px 10px;min-height:0">Delete slot ${n+1}</button>`}`:`<button class="li" data-newslot="${n}"><div><b>Slot ${n+1} · empty</b><span>${uiSay('Click to create a new character here','Tap to create a new character here')}</span></div></button>`}).join('')}</div><p class="hint" style="font-size:13.5px">Your current character is saved before you switch. The town lockbox is shared between them.</p>`;
     let fight=`<h3>Difficulty</h3><div class="row">${DIFFS.map((f,i)=>`<button class="${(G.diff||0)===i?'big':'ghost'}" disabled>${f.n}</button>`).join('')}</div><p class="hint" id="diffHint" style="font-size:13.5px">This game is <b>${esc(DIFFS[G.diff||0].n)}</b>, and stays that way until it ends. Hard and Brutal machines have more life and hit harder, and pay more experience to match: every machine’s experience scales with how tough it is. ${diffUnlocked(1)?'':'Hard opens after you clear Act V on Normal. '}${diffUnlocked(2)?'':'Brutal opens after you clear Act V on Hard. '}To play another difficulty, leave for the title and create a new game.</p><button class="tog${G.hc?' on':''}" data-hc="1"><span>Hardcore: one life. If this hero dies, they are gone and a new wanderer starts from nothing. +25% experience and magic find.</span><i>${G.hc?'ON':'OFF'}</i></button>`;
     const LOOK={post:1,dmgOut:1,dmgIn:1,enemyBars:1,orbNums:1,selfBars:1,minimap:1,shake:1,calm:1,sound:1,music:1,obj:1};
-    const HAND={dyn:1,auto:1,autoEq:1,autoStim:1,tapTarget:1,cmpArrow:1};
+    const HAND={lefty:1,dyn:1,auto:1,autoEq:1,autoStim:1,tapTarget:1,cmpArrow:1};
     let disp='<h3>What you see</h3>';
     let field=`${pkRow()}`;
     let hands='';
@@ -1409,7 +1443,7 @@ function drawSheet(){
     }
     h+=`</div>`;if(gateAct===6&&devOn())h+=`<button class="ghost" data-dev="reset">Respawn all machines</button>`;
     if(G.maxTier>0&&gateAct===6)h+=`<h3>Tier</h3><div class="row"><button class="ghost" data-tier="-1" ${G.tier<=0?'disabled':''}>Easier</button><button class="ghost" disabled>Tier ${G.tier}</button><button class="ghost" data-tier="1" ${G.tier>=G.maxTier?'disabled':''}>Harder</button></div><p>Each tier adds 12 machine levels and raises item levels to match. Changing tier respawns every district.</p>`}
-  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
+  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;navHoist(shell);if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
 const satsOk=()=>G.adopt>=60||(G.wonF&&G.wonF.brenda===1)||shopVia,satCost=it=>Math.max(1,Math.ceil(buyPrice(it)/satRate()));let shopVia=0;const buyPrice=it=>{const her=payTag(it.val*2.5*G.cpi*(G.disc?.85:1)*(repRank('norm')>=3?.8:repRank('norm')>=1?.9:1));return shopVia?payTag(her*.7):her};
 /* Wren's box. Unique 0.4% and set 2%: a box is a long shot on the slot you chose, not a way round the farm. Her items carry no magic find. */
 const BOXODDS={u:.004,s:.02,r:.15};
@@ -1450,7 +1484,8 @@ const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.ta
   if(d.sellq!==undefined){const q=+d.sellq;let t=0,held=false;G.bag=G.bag.filter(i=>{if(typeof tradeHeld==='function'&&tradeHeld(i)){held=true;return true}if(i&&i.lock)return true;if(i&&(i.stim||vendQuest(i)))return true;if(i&&(q===9?i.junk:(q<0||i.q===q))){t+=sellValue(i);return false}return true});G.credits+=t;sel=null;sfx('coin');toast((held?'What is on the table stays. ':'')+'Sold for '+fmt(t))}
   if(d.close)return closeSheet();
   if(d.loadcode){const v=$('codeIn').value;if(!loadCode(v)){const p=document.createElement('p');p.className='red';p.textContent='That code could not be read. Check that all of it was pasted.';$('sheetIn').appendChild(p)}return}
-  if(d.tab){if(d.tab==='web')webVB=null;tab=d.tab;sel=null}
+  if(d.place){const s=placeSeg(d.place);if(s){if(s[0]==='web')webVB=null;tab=s[0];if(s[1])MENUV[s[0]]=s[1];sel=null}}
+  if(d.tab){if(d.tab==='web')webVB=null;tab=d.tab;if(d.pane)MENUV[d.tab]=d.pane;sel=null}
   if(d.eq)sel={eq:d.eq};if(d.vrepair){const n=repairOne(G.eq&&G.eq[d.vrepair]);if(n){sfx('coin');toast('Repaired for '+n+' sat'+(n===1?'':'s'))}}if(d.repair){let it=null;if(d.repair==='one'){if(sel&&sel.eq)it=G.eq[sel.eq];else if(sel&&sel.vbag!==undefined)it=G.bag[sel.vbag];else if(sel&&sel.bag!==undefined)it=G.bag[sel.bag]}const n=d.repair==='all'?repairAll():repairOne(it);if(n){sfx('coin');toast('Repaired for '+n+' sat'+(n===1?'':'s'))}}if(d.corpse)buyCorpse(+d.corpse)
   if(d.cs!==undefined)sel={cs:+d.cs};
   if(d.bpocket!==undefined||d.csocket!==undefined){const bi=sel&&sel.bag,bit=bi!==undefined&&G.bag[bi];if(bit&&bit.stim){if(stimToBelt(bi)){toast('On the belt');sel=null}}else if(d.csocket!==undefined&&bit&&bit.charm){if(charmSocket(bi)){toast('On the belt');sel=null}}else if(d.bpocket!==undefined)toast(STIM.pick);else toast('Choose a charm in the pack.')}
@@ -1744,13 +1779,13 @@ if(lootLabs)lootLabs.addEventListener('pointerdown',e=>{const b=e.target.closest
 const lootCard=$('lootCard');
 if(lootCard)lootCard.addEventListener('click',ev=>{const b=ev.target.closest&&ev.target.closest('button');if(!b)return;ev.preventDefault();ev.stopPropagation();sfx('ui');const d=LOOT.card;if(b.dataset.lpick){if(d)lootPickup(d);return}if(b.dataset.lcmp&&d)lootCompare(d)});
 $('bSwap').addEventListener('click',()=>{if(!SWAP||mode!=='play')return;const i=G.bag.indexOf(SWAP.it);if(i>=0&&equipFromBag(i))toast('Equipped '+SWAP.it.name);SWAP=null});
-$('bMenu').addEventListener('click',()=>openSheet('items',{}));$('bChars').addEventListener('click',()=>{sfx('ui');
+$('bMenu').addEventListener('click',()=>openMenu());$('bChars').addEventListener('click',()=>{sfx('ui');
   dlg('Leave the game','Your wanderer is saved, and this game ends. Quests and acts you have finished stay finished; the districts are rolled again when you create the next one.',
     [['Save and exit',()=>toTitle()],['Keep playing']],.4)});
 $('bMap').addEventListener('click',()=>{OPT.minimap=!OPT.minimap});
 $('bBug').addEventListener('click',bugAsk);
 $('bRecall').addEventListener('click',openPortal);
-addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC')openSheet('char',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
+addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC'){MENUV.char='points';openSheet('char',{})}if(e.code==='KeyL')openSheet('quests',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
   else if(mode==='scene'&&SC&&SC.back){if(e.code==='ArrowRight'){$('scNext').click();e.preventDefault()}else if(e.code==='ArrowLeft'){$('scBack').click();e.preventDefault()}}else if(mode==='sheet'){if(tab==='web'&&webKey(e)){}else if(e.code==='Escape'||e.code==='KeyB')closeSheet()}});
 addEventListener('keyup',e=>{keys[e.code]=false;keyAimUp(e.code)});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=false;atkHeld=false;MBTN.l=MBTN.r=0;if(MO&&MO.k!=='move')MO=null;aimCancel()});
