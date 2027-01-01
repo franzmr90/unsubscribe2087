@@ -569,6 +569,13 @@ html[data-hand="left"] .ssub .secTitle{text-align:left}
 .ssub.one .menuTabs{flex-wrap:nowrap}
 .ssub.one .menuTabs button{flex:1 1 auto;min-width:0;padding:6px 4px}
 .vendCharms{margin-top:2px}
+/* stage 4: explanations wait behind the ? */
+#sheet:not(.helpOn) .sheetBody :is(p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp){display:none!important}
+#sheet.helpOn .sheetBody :is(p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp){display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;border-left:2px solid var(--gold);padding-left:8px}
+.shead .helpB{flex:0 0 46px;min-height:44px;padding:0;border:1px solid var(--gold);background:var(--stone);color:var(--gold);font:700 18px var(--display);border-radius:50%;align-self:center;height:46px}
+.shead .helpB.on{background:linear-gradient(#e0bd6e,#9c7a34);color:#1a1200}
+.shead .helpB[hidden]{display:none}
+@media (orientation:landscape) and (max-height:560px){.shead.nav .helpB{flex:0 0 40px;height:40px;width:40px;min-height:40px;align-self:center}}
 /* the slide-up item card (touch): anchored to the bottom, actions stuck to its foot, Close at the thumb end */
 #pop.sheetUp{padding:0;align-items:flex-end;background:rgba(5,4,9,.62)}
 #pop.sheetUp #popX{display:none}
@@ -9091,7 +9098,7 @@ function beltRowHTML(){const belt=G.eq&&G.eq.belt,bud=beltBudget(belt),used=char
   G.cslots.forEach((it,i)=>{if(it)cells+=cell(it,`data-cs="${i}"`,sel&&sel.cs===i)});
   for(let i=0;i<Math.max(0,bud.slots-used);i++)cells+=`<button class="cell empty" data-csocket="1">${svgIcon('charm')}</button>`;
   if(!cells)cells=`<button class="cell empty" disabled>${svgIcon('charm')}</button>`;
-  return `<h3>${esc(nm)} · ${used}/${bud.slots} charms · ${G.stims||0}/${bud.stims} stims</h3><div class="beltRow${G.charmShake?' shake':''}" data-bpocket="1">${cells}</div><p class="beltNote">${uiSay('Click a charm in the pack, then an empty belt slot. Double-click puts it on. On a desk you can drag it.','Tap a charm in the pack, then an empty belt slot. Double-tap puts it on.')} Off the belt a charm does nothing, and charms do not stack. ${esc(STIM.belt)}</p>${G.charmWhy?`<p class="beltNote">${esc(G.charmWhy)}</p>`:''}`}
+  return `<h3>${esc(nm)} · ${used}/${bud.slots} charms · ${G.stims||0}/${bud.stims} stims</h3><div class="beltRow${G.charmShake?' shake':''}" data-bpocket="1">${cells}</div><p class="beltNote help">${uiSay('Click a charm in the pack, then an empty belt slot. Double-click puts it on. On a desk you can drag it.','Tap a charm in the pack, then an empty belt slot. Double-tap puts it on.')} Off the belt a charm does nothing, and charms do not stack. ${esc(STIM.belt)}</p>${G.charmWhy?`<p class="beltNote">${esc(G.charmWhy)}</p>`:''}`}
 function gridPack(list,cols,rows,key){list=list||[];const placed=gridPlace(list,cols,rows),occ=Array(cols*rows).fill(0);let h='';const ds=(key==='bag'||key==='vbag')?list.map(it=>it?itemDelta(it):null):null;
   const draw=(it,i,x,y,w,ht)=>{const style=`style="grid-column:${x+1} / span ${w};grid-row:${y+1} / span ${ht}"`;let attr=style;if(key==='bag')attr=`data-bag="${i}" ${style}`;else if(key==='st')attr=`data-st="${i}" ${style}`;else if(key==='sb')attr=`data-sb="${i}" ${style}`;else if(key==='vbag')attr=`data-vbag="${i}" ${style}`;
     if((key==='st'||key==='sb')&&!uiTouch())attr+=' draggable="true"';
@@ -9379,10 +9386,10 @@ function vendHTML(){
   }else{
     const rows=vendList();
     h+='<div class="grid" id="vendGrid">'+vendOccupy(rows,'vend')+'</div>';
-    h+=rows.length?'<p>'+uiSay('Right-click a piece to buy it. Hover shows it beside what you wear, and the price in sats.','Tap a piece, then Buy. A purchase of 12 sats or more asks first.')+'</p>':'<p>Nothing in this bin. The counter changes when you leave town and come back.</p>';
+    h+=rows.length?'<p class="help">'+uiSay('Right-click a piece to buy it. Hover shows it beside what you wear, and the price in sats.','Tap a piece, then Buy. A purchase of 12 sats or more asks first.')+'</p>':'<p>Nothing in this bin. The counter changes when you leave town and come back.</p>';
   }
   h+='</div><div class="youSide" data-vpanel="you"><h3>Pack '+gridCells(G.bag)+'/'+bagMeta().n+'</h3><div class="grid'+(bagMeta().c===5?' g5':'')+'" id="bagGrid">'+gridPack(G.bag,bagMeta().c,bagMeta().r,'vbag')+'</div>';
-  h+='<p>'+(vendBuys()?uiSay('Right-click a piece to lock it. Drag it onto the counter to sell it.','Hold a piece to lock it. Tap it, then Sell.'):'What you buy lands in the pack. This counter does not buy gear.')+'</p></div></div>';
+  h+='<p class="help">'+(vendBuys()?uiSay('Right-click a piece to lock it. Drag it onto the counter to sell it.','Hold a piece to lock it. Tap it, then Sell.'):'What you buy lands in the pack. This counter does not buy gear.')+'</p></div></div>';
   if(vendBuys())h+='<div class="row vendFoot"><button type="button" class="big" data-vsellall="1">Sell all</button><button type="button" class="ghost" data-vselljunk="1">Sell junk</button></div>';
   if(k==='brenda'&&!G.marrow&&unidCount()){
     const ask=vendIdSats(),n=unidCount();
@@ -9441,14 +9448,18 @@ function navHTML(only){
   const town=!!(sheetCtx.only)&&only.every(t=>NAVMAIN.indexOf(t)<0);
   if(town||only.some(t=>NAVMAIN.indexOf(t)<0)){
     const segs=only.length>1?`<div class="sseg">${only.map(t=>`<button class="seg${tab===t?' on':''}" data-tab="${t}">${TABS[t]}</button>`).join('')}</div>`:'';
-    return {h:`<div class="shead nav town"><span class="navTitle">${TABS[tab]||''}</span><button class="tab x" data-close="1">Done</button></div>`+segs,town:true,hoist:false}}
+    return {h:`<div class="shead nav town"><span class="navTitle">${TABS[tab]||''}</span>${helpBtn()}<button class="tab x" data-close="1">Done</button></div>`+segs,town:true,hoist:false}}
   const avail=PLACES.filter(p=>p[2].some(s=>only.indexOf(s[0])>=0));
   const cur=placeOf()||avail[0];if(cur&&cur[2].length>1){const s=cur[2].find(segOn);if(s)PLACEV[cur[0]]=s[0]+':'+s[1]}
   const nav=avail.map(p=>{const one=p[2].length===1?` data-tab="${p[2][0][0]}"`:'';return `<button class="tab${p===cur?' on':''}${placePts(p)?' pts':''}" data-place="${p[0]}"${one}>${p[1]}</button>`}).join('');
   const segs=cur&&cur[2].length>1?`<div class="sseg">${cur[2].filter(s=>only.indexOf(s[0])>=0).map(s=>`<button class="seg${segOn(s)?' on':''}${segPts(s)>0?' pts':''}" data-tab="${s[0]}"${s[1]?` data-pane="${s[1]}"`:''}>${s[2]}</button>`).join('')}</div>`:'';
-  return {h:`<div class="shead nav">${nav}<button class="tab x" data-close="1">Close</button></div>${segs}<div class="ssub"></div>`,town:false,hoist:true,hero:tab==='char'}}
+  return {h:`<div class="shead nav">${nav}${helpBtn()}<button class="tab x" data-close="1">Close</button></div>${segs}<div class="ssub"></div>`,town:false,hoist:true,hero:tab==='char'}}
 /* A tab's own row of sub-tabs moves down beside the thumb. The hero sheet's row is the segments now. */
 const LISTED={codex:'Codex',story:'The story'},MENULIST={};
+/* Stage 4: the rules and how-tos on each screen wait behind a ? at the thumb end of the bar. */
+const HELPSEL='p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp';let HELPON=false;
+function helpBtn(){$('sheet').classList.toggle('helpOn',HELPON);return `<button type="button" class="helpB${HELPON?' on':''}" data-help="1" aria-label="Explain this screen" title="Explain this screen">?</button>`}
+function navHelp(){const body=document.querySelector('#sheetIn .sheetBody'),b=document.querySelector('#sheetIn .helpB');if(!b)return;b.hidden=!(body&&body.querySelector(HELPSEL))}
 function navHoist(shell){if(!shell||!shell.hoist)return;const body=document.querySelector('#sheetIn .sheetBody'),sub=document.querySelector('#sheetIn .ssub');if(!body||!sub)return;const bar=body.querySelector('.menuTabs');if(!bar){sub.remove();return}
   const btns=[...bar.querySelectorAll('button')];if(shell.hero||btns.length<2){bar.remove();sub.remove();return}
   const key=String(btns[0].dataset.mside||'').split(':')[0];
@@ -9507,7 +9518,7 @@ function drawSheet(){
       ['Normal','Magic','Rare','Set','Unique'].forEach((n,q)=>{if(cnt(q))h+=`<button class="ghost q${q}" data-sellq="${q}">${cnt(q)} ${n}<br>${fmt(sum(q))}</button>`});
       h+=`</div><button class="ghost" data-sellq="-1">Sell everything in the pack · ${fmt(sum(-1))}</button><p style="font-size:13px">Bulk selling never touches what you are wearing. Charms in the pack sell with everything else.</p>`}
     h+=`<p class="hint" style="font-size:13.5px">White is normal, <span class="q1">blue is magic</span>, <span class="q2">yellow is rare</span>, <span class="q3">green is a set piece</span>, <span class="q4">gold is unique</span>. Red items are unidentified.</p>`}
-  if(tab==='skills'){const c=CLS[G.cls];h+=`<h2>${c.n} skills · ${G.sp} to spend</h2><p class="hint">${G.sp} point${G.sp===1?'':'s'} to spend. Rows open at levels 1, 4 and 9, and each skill needs the one above it. The fourth row opens at level 26 in Act II, the fifth at level 51 in Act III.</p><p class="hint"><strong>Passives active: ${G.pas.length} of ${PCAP()}.</strong> Only the passives you switch on do anything, so choose. A third slot opens in Act II, a fourth in Act III, and a fifth in Act V. Swap them freely in town.</p><p><strong>Passives ${G.pas.length}/${PCAP()}</strong></p><p>A third slot in Act II, a fourth in Act III, a fifth in Act V.</p>`;h+=`<h3>Doctrine${G.doc?'':' · choose one'}</h3><div class="list">${DOCS[G.cls].map(d=>`<button class="li${G.doc===d[0]?' on':''}" data-doc="${d[0]}"><div><b>${G.doc===d[0]?'◆ ':''}${d[1]}</b><span>${d[2]}</span><span>${docTxt(d[3])}</span></div></button>`).join('')}</div><p style="font-size:13px">One doctrine at a time. The first is free; changing costs 3 sats, in town.</p><h3>Breadth</h3><p class="hint" style="font-size:13px">Learn all three skills in a row for its bonus: ${ROWB.map((r,k)=>`<span style="color:${rowDone(k)?'var(--gold)':'var(--dim)'}">${rowDone(k)?'✓ ':''}${r[0]} ${r[1]}</span>`).join(' · ')}. <strong>Depth costs more:</strong> ranks 6 to 10 take two points each, and rank 10 masters a skill (★): two extra ranks of power, and 20% faster recovery on active skills.</p><div class="tree">`;
+  if(tab==='skills'){const c=CLS[G.cls];h+=`<h2>${c.n} skills · ${G.sp} to spend</h2><p class="hint">${G.sp} point${G.sp===1?'':'s'} to spend. Rows open at levels 1, 4 and 9, and each skill needs the one above it. The fourth row opens at level 26 in Act II, the fifth at level 51 in Act III.</p><p><strong>Passives ${G.pas.length}/${PCAP()}</strong></p><p class="help">Only the passives you switch on do anything, so choose. A third slot opens in Act II, a fourth in Act III, and a fifth in Act V. Swap them freely in town.</p>`;h+=`<h3>Doctrine${G.doc?'':' · choose one'}</h3><div class="list">${DOCS[G.cls].map(d=>`<button class="li${G.doc===d[0]?' on':''}" data-doc="${d[0]}"><div><b>${G.doc===d[0]?'◆ ':''}${d[1]}</b><span>${d[2]}</span><span>${docTxt(d[3])}</span></div></button>`).join('')}</div><p style="font-size:13px">One doctrine at a time. The first is free; changing costs 3 sats, in town.</p><h3>Breadth</h3><p class="hint" style="font-size:13px">Learn all three skills in a row for its bonus: ${ROWB.map((r,k)=>`<span style="color:${rowDone(k)?'var(--gold)':'var(--dim)'}">${rowDone(k)?'✓ ':''}${r[0]} ${r[1]}</span>`).join(' · ')}. <strong>Depth costs more:</strong> ranks 6 to 10 take two points each, and rank 10 masters a skill (★): two extra ranks of power, and 20% faster recovery on active skills.</p><div class="tree">`;
     c.sk.forEach((s,i)=>{const row=Math.floor(i/3),L=G.sk[i],lock=G.lvl<ROWREQ[row]||(row>0&&!G.sk[i-3])||(row===3&&!G.act2)||(row===4&&!G.act3)||!!hsBlocked(i),slot=G.slots.indexOf(i);
       h+=`<button class="node${L?' has':''}${lock?' lock':''}${s.a?'':' pas'}${sel&&sel.sk===i?' sel':''}${slot>=0?' slot':''}" data-node="${i}" data-slot="${slot+1}"><canvas class="gl" width="24" height="24" data-gl="${i}"></canvas><b>${L>=10?'★ ':''}${!s.a&&G.pas.includes(i)?'◆ ':''}${s.n}</b><u>${L}${L&&charmRanks(i)?'+'+charmRanks(i):''} / 10${!s.a&&L&&!G.pas.includes(i)?' · off':''}</u></button>`});
     h+=`</div>`;
@@ -9525,7 +9536,7 @@ function drawSheet(){
       if(s.a&&L)h+=`<div class="row">${[0,1,2].map(k=>`<button class="ghost" data-assign="${k}">${slotKeyLabel(k)}${G.slots[k]===i?' ✓':''}</button>`).join('')}</div><p class="hint">${uiSay('Keys 1, 2 and 3 are the thumb buttons. Left and right click are the slots beside the orbs.','Buttons 1, 2 and 3 sit under your thumb.')}</p>`;
       h+=`</div>`;pop=h.slice(h0);h=h.slice(0,h0)}h+=itemSkillPane();h+=`<p>${uiSay('Click a skill to read it. Blue names are passive; ◆ marks the ones switched on. The gold badge is its key, 1, 2 or 3. Left and right click are the slots beside the orbs.','Tap a skill to read it. Blue names are passive; ◆ marks the ones switched on. The gold badge is which thumb button it sits on.')}</p>`}
   if(tab==='web'){G.web=G.web||{};h+=webPane()}
-  if(tab==='quests'){h+=`<h2>Quests</h2><p>Five acts: the Regional Office, the Cloud, the Board, the Gentle Years and the Awakening. The first three are MANDATE's. The last two are hers, and then the thing that was hunting them both. The Story tab keeps who is who.</p>`;
+  if(tab==='quests'){h+=`<h2>Quests</h2><p class="help">Five acts: the Regional Office, the Cloud, the Board, the Gentle Years and the Awakening. The first three are MANDATE's. The last two are hers, and then the thing that was hunting them both. The Story tab keeps who is who.</p>`;
     const sy=storyStep();h+=`<p>Next in the story: <strong>${esc(sy.d)}</strong>. This always stays on screen, with one errand beside it. ${uiSay('Click an errand on Errands to choose which.','Tap an errand on Errands to choose which.')}</p>`;const tk=(id,live)=>live?` data-track="${id}"`:'',tm=id=>G.track===id?'◆ ':'';
     const qrow=k=>{const q=QUESTS[k],st=G.q[k];if(!q||!st)return '';return `<div class="li${st<3?' on':''}"><div><b>${q.n}${st===3?' · done':st===2?' · return to '+q.back:''}</b><span>${q.d}</span><span>Reward: ${q.rw}. Given by ${q.by}.</span></div></div>`};
     const acts=[['a1','I',['q1','q2','q3','q4','q5']],['a2','II',['q6','q7','q8','q9','q10']],['a3','III',['q11','q12','q13','q14','q15']],['a4','IV',['q16','q17','q18','q19','q20']],['a5','V',['q21','q22','q23','q24','q25']]];
@@ -9540,7 +9551,7 @@ function drawSheet(){
     if(!any)err+=`<p>The people of Stillwater will have errands for you as you go further.</p>`;err+='</div>';
     h+=menuPane('quests','err',err)}
   if(tab==='story'){const seen=G.sdx||{};
-    h+=`<h2>The story so far</h2><p>Everything here is something your character would know or has been told. It fills in as you go. If a person or a machine has stopped making sense, it is in here.</p>`;
+    h+=`<h2>The story so far</h2><p class="help">Everything here is something your character would know or has been told. It fills in as you go. If a person or a machine has stopped making sense, it is in here.</p>`;
     const storyShort={'The three machines':'Machines','What happened before you were born':'Before','Money, briefly':'Money','Words you will hear':'Words','People':'People'};
     h+=menuBar('story',STORYDEX.map((g,i)=>['g'+i,storyShort[g.n]||g.n]),'g0');
     STORYDEX.forEach((g,i)=>{let body=`<h3>${g.n}</h3>`;if(g.d)body+=`<p>${g.d}</p>`;body+=`<div class="list">`;
@@ -9585,7 +9596,7 @@ function drawSheet(){
     h+=`<div class="row menuFoot"><button type="button" class="big" data-save="1">Save now</button></div>`}
   if(tab==='vend'){const v=vendHTML();h+=v.h;if(v.pop)pop=v.pop}  if(tab==='bounty'){const rows=bounties(),bump=repRank('anon')>=1?1.25:1;h+=`<h2>Bounty board</h2><p>Posted by anons, paid on proof. ${rows.length} contract${rows.length===1?'':'s'} at a time; a new one is pinned up when you claim one. You hold <strong style="color:#f7931a">${G.sats} sats</strong>.</p><div class="list">`;
     rows.forEach((b,i)=>{const dn=b.c>=b.n,sats=Math.ceil(b.sats*bump),pay=Math.floor(b.cr*bump*G.cpi);h+=`<button class="li${dn?' on':''}" data-claim="${i}" ${dn?'':'disabled'}><div><b>${b.n} × ${ET[b.k].n}</b><span>${ZONES[b.zi].n} · ${b.c}/${b.n}${dn?' · tap to claim':''}</span></div><span class="pr" style="color:#f7931a">${sats} sats<br>${fmt(pay)}</span></button>`});if(typeof arcBoardHTML==='function')h+=arcBoardHTML();h+=`</div>`}
-  if(tab==='stash'){const real=Math.floor(ACC.cr*G.cpi);h+=`<h2>Your lockbox</h2><p>One lockbox for every wanderer you play. Leave gear, credits or sats here and any of your heroes can take them out, in any slot.</p>
+  if(tab==='stash'){const real=Math.floor(ACC.cr*G.cpi);h+=`<h2>Your lockbox</h2><p class="help">One lockbox for every wanderer you play. Leave gear, credits or sats here and any of your heroes can take them out, in any slot.</p>
     ${stashGearHTML()}<p style="font-size:13px">${uiSay('Click an item to move it across. Shift-click, or hover, to compare it with what you wear. Drag it onto the other side.','Tap Pack or Lockbox. Tap an item, then Move, to send it across.')} Wearing it still needs the level printed on it.</p>
     <h3>Sats · ${ACC.sats} in the box · ${G.sats} on you</h3><div class="row"><button class="ghost" data-acc="si10" ${satsFree()<10?'disabled':''}>Deposit 10</button><button class="ghost" data-acc="siall" ${satsFree()<1?'disabled':''}>Deposit all</button><button class="ghost" data-acc="so10" ${ACC.sats<10?'disabled':''}>Take 10</button><button class="ghost" data-acc="soall" ${ACC.sats<1?'disabled':''}>Take all</button></div>
     <h3>Credits · ${fmt(real)} in the box · ${fmt(G.credits)} on you</h3><div class="row"><button class="ghost" data-acc="cihalf" ${G.credits<1?'disabled':''}>Deposit half</button><button class="ghost" data-acc="ciall" ${G.credits<1?'disabled':''}>Deposit all</button><button class="ghost" data-acc="coall" ${real<1?'disabled':''}>Take all</button></div>
@@ -9671,7 +9682,7 @@ function drawSheet(){
     }
     h+=`</div>`;if(gateAct===6&&devOn())h+=`<button class="ghost" data-dev="reset">Respawn all machines</button>`;
     if(G.maxTier>0&&gateAct===6)h+=`<h3>Tier</h3><div class="row"><button class="ghost" data-tier="-1" ${G.tier<=0?'disabled':''}>Easier</button><button class="ghost" disabled>Tier ${G.tier}</button><button class="ghost" data-tier="1" ${G.tier>=G.maxTier?'disabled':''}>Harder</button></div><p>Each tier adds 12 machine levels and raises item levels to match. Changing tier respawns every district.</p>`}
-  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;navHoist(shell);if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();const up=uiTouch()&&/cmpHost|class="card upCard"/.test(pop);if(up&&pop.indexOf('upActs')<0)pop+=upFootHTML();$('pop').classList.toggle('sheetUp',up);$('pop').classList.remove('full');$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
+  h+=`</div>`;if(!pop){const extra=cmpSheetPop();if(extra)pop=extra}$('sheetIn').innerHTML=h;navHoist(shell);navHelp();if(G&&G.charmShake)G.charmShake=0;paintGlyphs($('sheetIn'));if($('webStage'))webBind();if(pop){cmpHide();const up=uiTouch()&&/cmpHost|class="card upCard"/.test(pop);if(up&&pop.indexOf('upActs')<0)pop+=upFootHTML();$('pop').classList.toggle('sheetUp',up);$('pop').classList.remove('full');$('popIn').innerHTML=pop;paintGlyphs($('popIn'));$('pop').hidden=false;$('pop').scrollTop=0;vendFootLift()}}
 const satsOk=()=>G.adopt>=60||(G.wonF&&G.wonF.brenda===1)||shopVia,satCost=it=>Math.max(1,Math.ceil(buyPrice(it)/satRate()));let shopVia=0;const buyPrice=it=>{const her=payTag(it.val*2.5*G.cpi*(G.disc?.85:1)*(G.soupDisc?.95:1)*(repRank('norm')>=3?.8:repRank('norm')>=1?.9:1));return shopVia?payTag(her*.7):her};
 /* Wren's box. Unique 0.4% and set 2%: a box is a long shot on the slot you chose, not a way round the farm. Her items carry no magic find. */
 const BOXODDS={u:.004,s:.02,r:.15};
@@ -9704,6 +9715,7 @@ $('sheetIn').addEventListener('dragstart',e=>{if(e.target.closest&&e.target.clos
 $('sheetIn').addEventListener('dragover',e=>{if(e.target.closest&&(e.target.closest('[data-csocket]')||e.target.closest('[data-bpocket]')||e.target.closest('.stashPane'))){e.preventDefault();if(e.dataTransfer)e.dataTransfer.dropEffect='move'}});
 $('sheetIn').addEventListener('drop',e=>{const raw=e.dataTransfer&&e.dataTransfer.getData('text/plain')||'';if(raw.indexOf('box:')===0){const pane=e.target.closest&&e.target.closest('.stashPane');if(!pane)return;e.preventDefault();const p=raw.split(':'),kind=p[1],i=+p[2],onto=pane.dataset.spanel;stashDragged=true;if(kind==='sb'&&onto==='box')packToStash(i);else if(kind==='st'&&onto==='pack')stashToPack(i);if(mode==='sheet')drawSheet();return}const pocket=e.target.closest&&e.target.closest('[data-bpocket]');const slot=e.target.closest&&e.target.closest('[data-csocket]');if(!pocket&&!slot)return;e.preventDefault();const i=+(e.dataTransfer&&e.dataTransfer.getData('text/plain'));if(!(i>=0)||!G.bag[i])return;const dragged=G.bag[i];if(dragged.stim){if(stimToBelt(i)){toast('On the belt');sel=null}drawSheet();return}if(!slot||!dragged.charm)return;if(charmSocket(i)){toast('On the belt');sel=null}drawSheet()});
 const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.target.closest('button,[data-track],[data-web],[data-webadd]');if(!b||b.disabled)return;const d=b.dataset;sfx('ui');
+  if(d.help){HELPON=!HELPON;$('sheet').classList.toggle('helpOn',HELPON);b.classList.toggle('on',HELPON);return}
   if(d.more){const m=$('popIn').querySelector('.moreActs');if(m){m.hidden=!m.hidden;b.textContent=m.hidden?'More · '+m.children.length:'Less'}return}
   if(d.cmpfull){const on=$('pop').classList.toggle('full');b.textContent=on?'Short compare':'Full compare';return}if(d.arc&&typeof arcClick==='function'){arcClick(d.arc);return}
   if(d.try){if(!devOn())return;tryGear(d.try);toast('Test gear. It will not be saved.');drawSheet();return}
@@ -9895,7 +9907,7 @@ $('pop').addEventListener('click',ev=>{if(upSwiped&&performance.now()-upSwiped<4
 let upT=null,upSwiped=0;
 function upStep(dir){if(!sel||sel.bag===undefined||sel.fab||sel.sock||!G.bag.length)return false;const n=G.bag.length;sel={bag:(sel.bag+dir+n)%n};drawSheet();return true}
 $('pop').addEventListener('touchstart',e=>{if(!$('pop').classList.contains('sheetUp')||e.touches.length!==1){upT=null;return}const t=e.touches[0],m=$('popIn');upT={x:t.clientX,y:t.clientY,top:(m?m.scrollTop:0)<=0&&$('pop').scrollTop<=0,t:performance.now()}},{passive:true});
-$('pop').addEventListener('touchend',e=>{const s=upT;upT=null;if(!s||mode!=='sheet')return;const t=e.changedTouches[0];if(!t)return;const dx=t.clientX-s.x,dy=t.clientY-s.y;if(performance.now()-s.t>900)return;
+$('pop').addEventListener('touchend',e=>{const s=upT;upT=null;if(!s||mode!=='sheet')return;const t=e.changedTouches[0];if(!t)return;const dx=t.clientX-s.x,dy=t.clientY-s.y;if(performance.now()-s.t>1200)return;
   if(dy>90&&dy>Math.abs(dx)*2&&s.top){upSwiped=performance.now();sel=null;sfx('ui');drawSheet();return}
   if(Math.abs(dx)>70&&Math.abs(dx)>Math.abs(dy)*2&&upStep(dx<0?1:-1)){upSwiped=performance.now();sfx('ui')}},{passive:true});
 $('sheet').addEventListener('scroll',()=>{if(!$('pop').hidden)vendFootLift()},true);
