@@ -3520,7 +3520,8 @@ function routeHop(){if(!W||!isArea(W.zi))return null;const g=routeGoalZone(actOf
 function wpLit(zi){if(isArea(zi)&&zi===FIRST[actOf(zi)])return true;return Array.isArray(G.wp)&&G.wp.includes(zi)}
 function wpLight(zi){if(!Array.isArray(G.wp))G.wp=[];if(G.wp.includes(zi))return false;G.wp.push(zi);return true}
 /* A save from before waypoints lights every pylon up to the furthest district it reached. */
-function wpMigrate(){const out=[],u=G.unlocked||1;ZONES.forEach((z,i)=>{if(z.wp&&(i<=33?i<=u&&u>1:regionOf(i)<u))out.push(i)});return out}
+/* A new area before its district on the route (a shore before the lake) was walked by anyone who reached that district. */
+function wpMigrate(){const out=[],u=G.unlocked||1;ZONES.forEach((z,i)=>{if(!z.wp)return;const r=regionOf(i);const before=i>33&&routeIx(i)<routeIx(r);if(i<=33?i<=u&&u>1:(before?r<=u:r<u))out.push(i)});return out}
 function wpOpen(){openSheet('travel',{only:['travel'],gFresh:1})}
 /* Rows for the Transit Gate: an act built as areas lists its pylons in route order. */
 function gateActAreas(a){return actRoute(a).length>0}
