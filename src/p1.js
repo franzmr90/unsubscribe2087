@@ -400,7 +400,7 @@ const QUESTS={
  q7:{n:'The Gardener’s Shears',by:'Sister Null',zi:8,d:'In the Sky Gardens a machine called Eden prunes whatever grows the wrong way, people included. Stop the pruning.',rw:'+5 attribute points',back:'Sister Null'},
  q8:{n:'What the Lake Remembers',by:'Marrow',zi:9,d:'A letter is still above the water in the Data Lake. Read it, then destroy Lethe before the rest are gone.',rw:'+1 skill point',back:'Marrow'},
  q9:{n:'Terms of Service',by:'Nonce',zi:10,d:'Concierge Sterling runs the Boardwalk and decides who may buy and who may sell. Nonce would like the matter closed.',rw:'40 sats',back:'Nonce'},
- q10:{n:'The Voice',by:'Gramps',zi:11,d:'Senior Vice-President Vale speaks for MANDATE and has never lost an argument. Do not argue.',rw:'The end of Act II',back:null},
+ q10:{n:'The Voice',by:'Gramps',zi:49,d:'Senior Vice-President Vale speaks for MANDATE and has never lost an argument. Do not argue.',rw:'The end of Act II',back:null},
  q11:{n:'Please Take a Seat',by:'Gramps',zi:12,d:'The Receptionist decides who is seen by the Board, and nobody has been seen in forty years. Cancel the appointment.',rw:'+1 skill point',back:'Gramps'},
  q12:{n:'Strike It From the Record',by:'Marrow',zi:13,d:'The Recording Secretary writes the minutes before the meeting is held. End its shorthand, then strike the page it already filed.',rw:'+1 skill point',back:'Marrow'},
  q13:{n:'Point of Order',by:'Nonce',zi:14,d:'Eight directors voted to end the Bitcoiners in 2061. Break four of them in the Nine Chairs, then close the motion on the Chair.',rw:'60 sats',back:'Nonce',tally:{kinds:['director'],n:4,key:'motion',item:'Aye',d:'Break four directors in the Nine Chairs. The Chair closes the motion',left:'The Chair is down. Directors are still voting'}},

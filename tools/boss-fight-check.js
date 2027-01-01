@@ -102,7 +102,7 @@ ok('a reorg undoes the last three seconds of damage',o.undo===1);
 ok('a deep reorg takes the player back too',o.back===1);
 /* the other six lieutenants, each against its one rule */
 const LT=async(zi,body)=>{await run(zi,{k:'mech',f:1,secs:0});return p.evaluate(([zi,body])=>{const g=__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;W.projs.length=0;
-  const su=g.ZONES[zi].su;let e=null;for(let i=0;i<12&&!e;i++)e=g.spawn(su.k,P.x+2+i*.3,P.y+(i%3-1),{su});e.aggro=true;
+  const su=g.ZONES[zi].su;let e=null;for(let i=0;i<12&&!e;i++)e=g.spawn(su.k,P.x+2+i*.3,P.y+(i%3-1),{su});for(let r=2;r<8&&!e;r++){const f=g.floorNear(P.x+r,P.y,6);if(f)e=g.spawn(su.k,f.x,f.y,{su})}e.aggro=true;
   const step=n=>{for(let i=0;i<n;i++){e.stun=0;g.update(1/60)}};return (new Function('g','W','P','e','step',body))(g,W,P,e,step)},[zi,body])};
 o=await LT(22,`step(2);const d0=e.dm;P.x+=8;for(let i=0;i<4;i++){e.hits=(e.hits|0)+4;step(1)}P.x-=8;const n=e.fl.length;for(const f of e.fl.slice()){P.x=f.x;P.y=f.y;step(2)}return{d0,n,dm:e.dm,op:e.op>0}`);
 ok('the Update is shielded while its paragraphs hold',o.d0===.25,'dm '+o.d0);

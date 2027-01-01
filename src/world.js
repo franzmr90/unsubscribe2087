@@ -54,15 +54,15 @@ function gateAreaRows(a,row){let h='';for(const zi of actRoute(a))if(ZONES[zi].w
 
 /* ---------- each frame ---------- */
 let areaT=0;
-function areaTick(dt){if(!W||!P||mode!=='play')return;const z=W.z;storyTick();
+function areaTick(dt){if(!W||!P||mode!=='play')return;const z=W.z;storyTick(dt);
   if(isArea(W.zi)){
     for(const o of W.objs)if(o.k==='wp'&&Math.hypot(o.x-P.x,o.y-P.y)<2.4&&wpLight(W.zi)){toast('Waypoint found: '+z.n);sfx('shrine');parts(o.x,o.y,22,['#59e0e6','#fff'],2.4,1.4)}
     /* An edge is walked off, not clicked. It arms once you have stepped away from it, so
        arriving on one does not send you straight back. */
     for(const p of W.portals){if(p.kind!=='link'||!p.edge)continue;const d=Math.hypot(p.x-P.x,p.y-P.y);if(d>2.6)p.armed=1;else if(p.armed&&d<1.05){p.armed=0;usePortal(p);return}}}
   /* Nothing belongs inside rock. Knockback and a shove can still leave something there,
-     so every half second anything standing in a wall is put back on the nearest floor. */
-  areaT-=dt;if(areaT<=0){areaT=.5;const N=W.N;for(const e of W.ents){if(e.hp<=0)continue;const t=W.map[(e.y|0)*N+(e.x|0)];if(t===0){const f=nearFree(e,1);if(!free(f.x,f.y,.3)){const g=floorNear(e.x,e.y,6);if(g){e.x=g.x;e.y=g.y}}else{e.x=f.x;e.y=f.y}}}}}
+     so every half second anything standing in a wall or a prop is put back on the nearest floor. */
+  areaT-=dt;if(areaT<=0){areaT=.5;const N=W.N;for(const e of W.ents){if(e.hp<=0)continue;const t=W.map[(e.y|0)*N+(e.x|0)];if(t!==1){const f=nearFree(e,1);if(!free(f.x,f.y,.3)){const g=floorNear(e.x,e.y,6);if(g){e.x=g.x;e.y=g.y}}else{e.x=f.x;e.y=f.y}}}}}
 function floorNear(x,y,R){const N=W.N,cx=x|0,cy=y|0;for(let r=1;r<=R;r++)for(let j=-r;j<=r;j++)for(let i=-r;i<=r;i++){if(Math.max(Math.abs(i),Math.abs(j))!==r)continue;const X=cx+i,Y=cy+j;if(X<1||Y<1||X>N-2||Y>N-2)continue;if(W.map[Y*N+X]===1)return{x:X+.5,y:Y+.5}}return null}
 
 /* ---------- reachability ---------- */

@@ -51,7 +51,9 @@ function storyKill(e){if(!e)return;
   if((W.zi===40||W.zi===41)&&!e.minion&&Math.random()<.35){G.soup=(G.soup|0)+1;float(e.x,e.y,'+1 Instant Soup','#e0c890',0)}}
 function storyEnter(zi){if(!G||!W)return;if(!G.memos.includes(MEMO_LENDER))G.memos.push(MEMO_LENDER);if(W.z.town)storyTown(zi);
   if(zi===41)eduEnter();
-  if(zi===2)heldDoorPlace();
+  if(HELD_AT.includes(zi))heldDoorPlace();
+  if(ARRIVE[zi]){G.arr=G.arr||{};if(!G.arr[zi]){G.arr[zi]=1;setTimeout(()=>toast(ARRIVE[zi]),900)}}
+  if(zi===8)skyEnter();
   if(W.z.town&&G.soupQ===3&&!G.soupGramps&&zi===0){G.soupGramps=1;setTimeout(()=>toast('Gramps: “You paid off a boy’s soup debt and learned the interest rate. Most people learn it the other way round.”'),1200)}}
 function storyTown(zi){if(zi!==0)return;const g=W.npcs.find(n=>n.id==='gate');const x=g?g.x+1.6:13.5,y=g?g.y+.6:20.5;W.objs.push({k:'tin',x,y})}
 function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];return null}
@@ -61,7 +63,8 @@ function tinTalk(){const give=n=>{if(!(n>0))return;if(!spendSats(n,'Not enough s
   dlg('A tin box','“A tin box bolted to the wall. No name on it, no receipt, no promise. Somebody scratched three words into the lid a long time ago: FOR THE UPKEEP.”',[['Give 19 sats',()=>give(19)],['Give what you like',()=>dlg('A tin box','No name, no receipt. How much?',[1,5,50,100].map(n=>['Give '+n+' sats',()=>give(n)]).concat([['Walk on']]))],['Walk on']])}
 const GRAMPS_TIN='“You put sats in the tin? Nobody knows who empties it. My mother said it was the only honest box in the district, because it never told you what you were buying.”';
 
-/* ---------- tweak 3: the held door (Act I: the Hollow Galleria) ---------- */
+/* ---------- tweak 3: the held door, one per act: the Hollow Galleria, the Updraft ---------- */
+const HELD_AT=[2,7];
 /* A shutter on the way through. It lifts a beat before you reach it. Nothing announces it. */
 function heldDoorPlace(){if(W.objs.some(o=>o.k==='hdoor'))return;const fw=W.portals.find(p=>p.kind==='link'&&p.fwd);if(!fw||!W.start)return;
   const N=W.N,seen=new Int32Array(N*N).fill(-1),q=[(W.start.y|0)*N+(W.start.x|0)];seen[q[0]]=0;
@@ -90,5 +93,17 @@ function eduTalk(id){const L=EDU[id],q=G.soupQ|0,soup=G.soup|0;
     return dlg(L.n,pick(L.say),[['Leave']])}
   if(id==='dray'){if(q>=2)return dlg(L.n,'“I read the statement twice. I understood it. Nobody has ever done that to me before.”',[['Leave']]);return dlg(L.n,pick(L.say),[['Leave']])}}
 
-function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
-function storyTick(){if(W&&W.objs)heldDoorTick()}
+function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
+function storyTick(dt){if(W&&W.objs)heldDoorTick();if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
+
+/* ---------- tweak 8: the greenhouses (Act II) ---------- */
+/* Arrival lines for areas whose sheet intro says something else. */
+const ARRIVE={8:'The Sky Gardens. Heated from below by the racks. Tomatoes grew here in January once.'};
+const MEMO_PERMIT=memoAdd('Permit Condition 14','Waste heat from the facility shall be piped to the municipal greenhouses at no charge, in perpetuity. Approved within the hour. Signed for the county by a hydrologist who said afterward that a fight would have frightened her less.');
+LTAUNT.q7+=' Everything here is growing the wrong way. I have been asked to help.';
+const GARDENER={n:'The Gardener',col:'#7fae6a',say:'“The shears stopped. First tomatoes in January in sixty years. Do not tell the Board. They will want them rated.”'};
+const tomPrice=()=>Math.max(8,Math.round(12*(G.cpi||1)));
+function skyEnter(){const a=W.start;if(!a)return;
+  if(!G.memos.includes(MEMO_PERMIT)&&!W.objs.some(o=>o.k==='memo'&&o.id===MEMO_PERMIT)){const f=floorNear(a.x+3,a.y-2,6)||a;W.objs.push({k:'memo',x:f.x,y:f.y,id:MEMO_PERMIT})}
+  if((G.q.q7|0)>=2&&!W.npcs.some(n=>n.id==='gardener')){const f=floorNear(a.x-2,a.y+1.5,5)||a;W.npcs.push({id:'gardener',x:f.x,y:f.y,name:GARDENER.n,col:GARDENER.col,act:'Talk to the Gardener'})}}
+function gardenerTalk(){const c=tomPrice();dlg(GARDENER.n,GARDENER.say,[['Eat a January Tomato ('+c+' cr)',()=>{if((G.credits|0)<c){toast('Not enough credits');sfx('err');return}G.credits-=c;P.tom=10;sfx('coin');float(P.x,P.y,'January Tomato','#e0704a',0);toast('Grown on heat somebody else wanted to throw away.')}],['Leave']])}

@@ -183,6 +183,9 @@ await wipe();
 await go(11);
 await p.waitForTimeout(1600);
 const launch11=await log();
+/* Vale now waits two floors up, in the Cloud; the notice still greets you on the Mezzanine. */
+await go(49);
+await p.waitForTimeout(600);
 const vale=await p.evaluate(()=>{
   const b=(__g.W.ents||[]).find(e=>e.k==='boss2');
   return {name:b&&b.name,bars:(__g.W.ents||[]).filter(e=>e.k==='boss2').length,q:__g.G.q.q10};

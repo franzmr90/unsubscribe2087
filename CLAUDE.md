@@ -36,7 +36,7 @@ All files share one scope, so load order decides what a top-level statement may 
 | p13 | games, parties, hostility, chat, proximity voice, the bug reporter — inert without the account server |
 | offsite | the All-Hands cabinet in the back of the Simulator. Last, and calls no combat function |
 
-Zones: 0 Stillwater, 1-5 Act I, 6 Simulator, 7-11 Act II, 12-16 Act III, 17/18 towns II/III, 19 subpoena, 20 Bull Run, 21-33 see p11. 34-43 are Act I's connected areas (see `region` in levels.tsv); acts II-V still use the old stacked districts.
+Zones: 0 Stillwater, 1-5 Act I, 6 Simulator, 7-11 Act II, 12-16 Act III, 17/18 towns II/III, 19 subpoena, 20 Bull Run, 21-33 see p11. 34-43 are Act I's connected areas, 44-49 Act II's (see `region` in levels.tsv); acts III-V still use the old stacked districts.
 
 ## Merging
 Merge to `main` every three to five commits with `--ff-only`, never in a batch at the end of a

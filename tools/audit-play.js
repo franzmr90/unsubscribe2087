@@ -601,8 +601,8 @@ function bootHtml(page) {
       e.hp = 1; __g.kill(e);
       out.push({ kind, hp, q: __g.G.q[q], dead: e.hp <= 0 });
     };
-    run(5, 'boss', 'q5');
-    run(11, 'boss2', 'q10');
+    run(43, 'boss', 'q5');
+    run(49, 'boss2', 'q10');
     run(16, 'boss3', 'q15');
     run(26, 'boss4', 'q20');
     run(32, 'boss5', 'q25');
