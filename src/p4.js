@@ -224,8 +224,10 @@ $('scBack').onclick=()=>{if(!SC||!SC.back||SC.i<1)return;sfx('ui');SC.i--;showSl
 
 /* ================= dialogs and townsfolk ================= */
 let dlgPrev='play';
+/* A memo may carry a word in **bold**: escape first, then mark it. */
+function boldText(t){return esc(String(t)).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>')}
 let gateAct=0;let dlgIn=0,dlgLockT=0;function dlg(t,p,btns,lock){if(curNpc){const n=curNpc;curNpc=null;btns=(btns||[['Continue']]).concat([['Talk about money',()=>convo(n)]])}
-  if(mode==='scene'||mode==='dying'||(mode==='dlg'&&!$('dlg').hidden&&!dlgIn)){dlgQ.push([t,p,btns,lock]);return}$('dT').textContent=t;$('dP').textContent=p;const b=$('dBtns');b.innerHTML='';const prev=mode==='dlg'?dlgPrev:mode;dlgPrev=prev;mode='dlg';$('dlg').hidden=false;sfx('talk');J.x=J.y=0;atkHeld=false;$('stick').hidden=true;
+  if(mode==='scene'||mode==='dying'||(mode==='dlg'&&!$('dlg').hidden&&!dlgIn)){dlgQ.push([t,p,btns,lock]);return}$('dT').textContent=t;if(/\*\*/.test(p))$('dP').innerHTML=boldText(p);else $('dP').textContent=p;const b=$('dBtns');b.innerHTML='';const prev=mode==='dlg'?dlgPrev:mode;dlgPrev=prev;mode='dlg';$('dlg').hidden=false;sfx('talk');J.x=J.y=0;atkHeld=false;$('stick').hidden=true;
   (btns||[['Continue']]).forEach(([l,fn],i)=>{const el=document.createElement('button');el.className=i===0?'big':'ghost';el.textContent=l;el.onclick=()=>{$('dlg').hidden=true;mode=prev==='title'||prev==='scene'?'play':prev;sfx('ui');dlgIn=1;try{if(fn)fn()}finally{dlgIn=0}setTimeout(flushQ,60)};b.appendChild(el)});
   /* nothing can be tapped by accident: a dialog that interrupts a fight holds its buttons shut for a moment, and a story decision for longer */
   clearInterval(dlgLockT);let left=lock||(prev==='play'&&W&&!W.z.town?.8:0);if(left>0){const els=[...b.children],note=document.createElement('div');note.className='ln off';note.style.textAlign='center';b.prepend(note);els.forEach(e=>e.disabled=true);const tick=()=>{if(left<=.01){clearInterval(dlgLockT);note.remove();els.forEach(e=>e.disabled=false);return}note.textContent=lock?'The fight is paused. This choice changes the story. You can answer in '+Math.ceil(left)+'…':'…';left-=.2};tick();dlgLockT=setInterval(tick,200)}}
@@ -1366,7 +1368,7 @@ function drawSheet(){
       <div class="list">${PHRASES.map(p=>`<div class="li"><div><b style="color:#f7931a">${p.n} · ${phraseBase(p)}</b><span>${p.w.join(' → ')}</span><span>${Object.keys(p.mods).map(k=>AFK[k].t.replace('{v}',p.mods[k])).join(' · ')}</span></div></div>`).join('')}</div>`;
     feats+=`<h2>Feats · ${Object.keys(G.ach).length}/${ACH.length}</h2><div class="list">${ACH.map(a=>`<div class="li${G.ach[a[0]]?' on':''}"><div><b>${G.ach[a[0]]?'✓ ':''}${a[1]}</b><span>${a[2]}</span></div></div>`).join('')}</div>`;
     memos+=`<h2>Memos · ${G.memos.length}/${MEMOS.length}</h2>`;if(!G.memos.length)memos+=`<p>Papers lie about the districts. Read them and they are kept here.</p>`;
-    for(const i of G.memos)memos+=`<div class="memo"><b>${esc(MEMOS[i][0])}</b><p>${esc(MEMOS[i][1])}</p>${eggMemoBtn(i)}</div>`
+    for(const i of G.memos)memos+=`<div class="memo"><b>${esc(MEMOS[i][0])}</b><p>${boldText(MEMOS[i][1])}</p>${eggMemoBtn(i)}</div>`
     if(typeof offsiteMemo==='function')memos+=offsiteMemo();
     h+=menuBar('codex',[['guide','Guide'],['drops','Drops'],['fight','Fight'],['money','Money'],['words','Words'],['feats','Feats'],['memos','Memos']],'guide');
     h+=menuPane('codex','guide',guide)+menuPane('codex','drops',drops)+menuPane('codex','fight',fight)+menuPane('codex','money',money)+menuPane('codex','words',words)+menuPane('codex','feats',feats)+menuPane('codex','memos',memos)}

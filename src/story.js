@@ -45,6 +45,7 @@ BINTRO.boss.again.push('“You again. I raised the offer. It is worth less than 
 
 /* ---------- hooks from the game ---------- */
 function storyKill(e){if(!e)return;
+  roundKill(e);
   if(e.su&&e.q==='q13')toast('The Chair: “Let the minutes show that we agreed with you throughout.”');
   if(e.su&&e.q==='q23'){toast('The Eleventh Custodian: “Paid in full. In the thing they can make.”');if(!G.memos.includes(MEMO_411))G.memos.push(MEMO_411)}
   if(e.k==='boss5')endingCards();
@@ -66,9 +67,11 @@ function storyEnter(zi){if(!G||!W)return;if(!G.memos.includes(MEMO_LENDER))G.mem
   if(zi===24&&(G.q.q18|0)>=2)taroDock();
   if(zi===55)lightPlace();
   if(zi===59)driftPlace();
+  if(zi===47)copierPlace();
+  if(BOLD_AT[zi]!=null)boldPlace(BOLD_AT[zi]);
   if(zi===31)feeLedger();
   if(W.z.town&&G.soupQ===3&&!G.soupGramps&&zi===0){G.soupGramps=1;setTimeout(()=>toast('Gramps: “You paid off a boy’s soup debt and learned the interest rate. Most people learn it the other way round.”'),1200)}}
-function storyTown(zi){if(zi!==0)return;const g=W.npcs.find(n=>n.id==='gate');const x=g?g.x+1.6:13.5,y=g?g.y+.6:20.5;W.objs.push({k:'tin',x,y})}
+function storyTown(zi){if(zi===17)luciaPlace();if(zi===0&&G.walletOpen)petePlace();if(zi!==0)return;const g=W.npcs.find(n=>n.id==='gate');const x=g?g.x+1.6:13.5,y=g?g.y+.6:20.5;W.objs.push({k:'tin',x,y})}
 function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];if(o.k==='pages')return['Take the pages',()=>{W.objs.splice(W.objs.indexOf(o),1);G.pages=1;sfx('pickup');toast('Eleven Pages. A graduate student’s argument about saving, printed double-sided.')}];if(o.k==='dsign')return['Read the sign',()=>dlg('A sign on the dock','TARO-9. DO NOT UNPLUG. HE IS SAVING. A cat is asleep under the charging rig.',[['Leave it be']])];if(o.k==='term')return['Read the terminal',()=>dlg('An old terminal','A game server, still running. Two players built this in 2017. The log says it took nineteen days. On day six one of them said they should give up.',[['Walk on']])];if(o.k==='drift')return['Look at the paper',()=>dlg('Paper','“Proposals. Four hundred thousand pages a year, all excellent, and nine hundred readers, all of them paid to read.”',[['Walk on']])];if(o.k==='lhouse'&&(G.light|0)<3)return['Turn the light',()=>lightTurn(o)];if(o.k==='arch')return['Read the inscription',()=>dlg('An inscription','SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE. Underneath, smaller: “Someone named a program that follows people after this verse. Then, presumably, they went to lunch.”',[['Walk on']])];return null}
 
 /* ---------- tweak 17: the collection box (Act I half) ---------- */
@@ -106,9 +109,9 @@ function eduTalk(id){const L=EDU[id],q=G.soupQ|0,soup=G.soup|0;
     return dlg(L.n,pick(L.say),[['Leave']])}
   if(id==='dray'){if(q>=2)return dlg(L.n,'“I read the statement twice. I understood it. Nobody has ever done that to me before.”',[['Leave']]);return dlg(L.n,pick(L.say),[['Leave']])}}
 
-function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='drive'&&driveTalk())return true;if(id==='taro'){dlg('TARO-9',pick(['“I AM SAVING. THE CAT IS NOT PART OF THE ARGUMENT. THE CAT WAS HERE.”','“WHAT WOULD YOU RECOMMEND THAT I WANT? TAKE YOUR TIME. I HAVE NOTHING BUT.”']),[['Leave']]);return true}if(id==='hale'&&G.q.q20===3&&!G.bag12){haleBag();return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
+function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='pete'){peteTalk();return true}if(id==='nonce'&&G.q.q25===3&&!G.walletOpen&&BOLD.every(m=>G.memos.includes(m))){walletOpen();return true}if(id==='lucia'){luciaTalk();return true}if(id==='drive'&&driveTalk())return true;if(id==='taro'){dlg('TARO-9',pick(['“I AM SAVING. THE CAT IS NOT PART OF THE ARGUMENT. THE CAT WAS HERE.”','“WHAT WOULD YOU RECOMMEND THAT I WANT? TAKE YOUR TIME. I HAVE NOTHING BUT.”']),[['Leave']]);return true}if(id==='hale'&&G.q.q20===3&&!G.bag12){haleBag();return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
 let storyQT=0;
-function storyTick(dt){if(W&&W.objs)heldDoorTick();if(STORY_Q.length&&mode==='play'){storyQT+=dt||0;if(storyQT>1.2){storyQT=0;STORY_Q.shift()()}}else storyQT=0;if(W&&W.zi===14)boardTick(dt||0);if(W&&W.zi===24)taroTick(dt||0);if(W&&W.zi===26)tableTick();if(W&&W.zi===30)vaultTick(dt||0);if(W&&W.zi===32)roomTick();if(G.sameTime&&W.merc&&W.merc.hp>0&&Math.hypot(W.merc.x-P.x,W.merc.y-P.y)<5)heal(S.maxHp*.006*(dt||0));if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
+function storyTick(dt){if(W&&W.objs)heldDoorTick();if(STORY_Q.length&&mode==='play'){storyQT+=dt||0;if(storyQT>1.2){storyQT=0;STORY_Q.shift()()}}else storyQT=0;if(W&&W.zi===14)boardTick(dt||0);if(W&&W.zi===24)taroTick(dt||0);if(W&&W.zi===26)tableTick();if(W&&W.zi===30)vaultTick(dt||0);roundTick(dt||0);if(W&&W.zi===32)roomTick();if(G.sameTime&&W.merc&&W.merc.hp>0&&Math.hypot(W.merc.x-P.x,W.merc.y-P.y)<5)heal(S.maxHp*.006*(dt||0));if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
 
 /* ---------- tweak 8: the greenhouses (Act II) ---------- */
 /* Arrival lines for areas whose sheet intro says something else. */
@@ -238,3 +241,57 @@ function roomTick(){}
   {art:'title',text:'Written into the one surface nothing can be removed from, addressed to nobody, on the off chance.'})}
 function endingCards(){const c=ENDING5.find(x=>x.k11);if(!c)return;const all=MEMO_HALLORAN.every(m=>G.memos.includes(m));
   c.text='It stops. A thing that size does not go, but it stops. In a box of four notebooks there is a line in a dead man’s handwriting: we are safe from it exactly as long as we are not free. You are free. You will have to keep checking.'+(all?' You have read every page he wrote. Somebody finally did.':'')}
+
+/* ---------- tweak 7: the Round, and the Copier (Act II) ---------- */
+const LUCIA={n:'Lucía Ocampo',col:'#c8a0b8',say:['My father fixed air conditioners and explained money at dinner until my mother left the table. His favourite story was about a game.',
+  'In the game the gold was free. You killed a thing and gold fell out. So nobody took gold for anything. The players found their own money, a ring, because everybody wanted one and nobody could make one. Nobody organised it.',
+  'Then someone learned to copy the ring. Eight months later it was worth nothing and they went back to swapping. He said that was all of monetary history, in a game about killing a cow.',
+  'Up here the credits are free too. So people took to Rounds. You see where this is going.']};
+const ROUND_Q={n:'Identical to Every Other One',d:'Somebody in the Service Corridors has learned to copy Rounds. Every copy makes every real one worth less. Find the Copier before the Boardwalk stops taking them.',rw:'Nonce and Wren take Rounds as payment from now on'};
+LTAUNT.qc='Why have one when you could have two? Why have two?';
+const COPIER_BARK=['Supply is a policy.','Look, I made more of you.','Nothing is lost. It is only spread thinner.'];
+const STERLING_BARK=['Rounds are welcome here. Any number of them.','Whose ring is that? Mine, it turns out. Also mine.'];
+function luciaPlace(){if(W.npcs.some(n=>n.id==='lucia'))return;const a=W.start||{x:12,y:12};const f=floorNear(a.x-2.2,a.y-1.4,6)||a;W.npcs.push({id:'lucia',x:f.x,y:f.y,name:'Lucía',col:LUCIA.col,act:'Talk to Lucía'})}
+function luciaTalk(){const L=LUCIA,q=G.roundQ|0;
+  if(q===0)return dlg(L.n,'“'+L.say[0]+'” “'+L.say[1]+'”',[['Go on',()=>dlg(L.n,'“'+L.say[2]+'” “'+L.say[3]+'”',[['What do you need?',()=>{G.roundQ=1;sfx('questnew');toast('New quest: '+ROUND_Q.n);dlg(ROUND_Q.n,ROUND_Q.d,[['I will find it']])}],['Leave']])],['Leave']]);
+  if(q===1)return dlg(L.n,'“The Copier is still in the Service Corridors, behind the Boardwalk. Every day it works, the real ones are worth a little less.”',[['Leave']]);
+  if(q===2){G.roundQ=3;sfx('quest');const it=mkFixed(UNIK.round,Math.max(15,W.ml||15),4);G.bag.push(it);GOSSIP.nonce.push('I take Rounds now. Not because they are pretty. Because there are only ever as many as there are.');
+    return dlg(L.n,'“My father paid seven real dollars once for a hammer that did not exist, because it saved him three months of nights. He said that was the sanest thing he ever bought. Keep your Round. It is worth exactly what it was yesterday. That is all money ever has to do.”',[['Thank you',()=>toast('Quest complete: '+ROUND_Q.n+'. '+ROUND_Q.rw+'.')]])}
+  return dlg(L.n,'“'+pick(L.say)+'”',[['Leave']])}
+/* The Copier waits at the far end of the Service Corridors while the quest is open. */
+function farFloor(){const N=W.N,seen=new Int32Array(N*N).fill(-1),s0=(W.start.y|0)*N+(W.start.x|0),q=[s0];seen[s0]=0;let last=s0;
+  for(let h=0;h<q.length;h++){const k=q[h];last=k;const cx=k%N,cy=(k/N)|0;for(const[dx,dy]of[[1,0],[-1,0],[0,1],[0,-1]]){const j=(cy+dy)*N+cx+dx;if(seen[j]<0&&W.map[j]===1){seen[j]=seen[k]+1;q.push(j)}}}
+  return{x:last%N+.5,y:((last/N)|0)+.5}}
+function copierPlace(){if((G.roundQ|0)!==1||W.ents.some(e=>e.q==='qc'))return;const f=farFloor();const o=floorNear(f.x,f.y,4)||f;
+  const e=spawn('splitter',o.x,o.y,{su:{k:'splitter',n:'The Copier',mods:['fast','leech'],q:'qc'}});if(e)W.suAt={x:o.x,y:o.y}}
+let roundT=0,barkT=0,townRoundT=90;
+function roundTick(dt){
+  if(W.zi===47){const c=W.ents.find(e=>e.q==='qc'&&e.hp>0);if(c&&Math.hypot(c.x-P.x,c.y-P.y)<10){barkT-=dt;if(barkT<=0){barkT=6;float(c.x,c.y-.8,COPIER_BARK[(Math.random()*3)|0],'#d8d0f0',0);
+      if(W.ents.filter(e=>e.copy&&e.hp>0).length<6){const f=floorNear(c.x+rnd(-1.5,1.5),c.y+rnd(-1.5,1.5),3);if(f){const m=spawn('splitter',f.x,f.y,{});if(m){m.copy=1;m.minion=1}}}}}}
+  if(W.zi===10){const st=W.ents.find(e=>e.su&&e.q==='q9'&&e.hp>0);if(st&&Math.hypot(st.x-P.x,st.y-P.y)<9){roundT-=dt;if(roundT<=0){roundT=9;float(st.x,st.y-.8,STERLING_BARK[(Math.random()*2)|0],'#e8e0c8',0)}}}
+  if((G.roundQ|0)===1&&W.z.town&&actOf(W.zi)===2){townRoundT-=dt;if(townRoundT<=0){townRoundT=180;toast('A Round changes hands on the Boardwalk. The buyer bites it twice.')}}}
+function roundKill(e){if(e.q==='qc'){G.roundQ=2;toast('The Copier: “There were... how many of me?”');setTimeout(()=>toast('Quest: tell Lucía Ocampo in the Landing'),1200);return}
+  if(!W||W.z.sim||e.minion&&!e.copy)return;const a=actOf(W.zi);if(a<2)return;
+  if(e.copy){if(Math.random()<.15){const it=mkFixed(UNIK.cround,Math.max(15,W.ml||15),4);addDrop({it},e.x,e.y)}return}
+  if(Math.random()<(e.su||e.champ?.03:.002)){const it=mkFixed(UNIK.round,Math.max(15,W.ml||15),4);addDrop({it},e.x,e.y)}}
+/* A copy is worth a credit. A real one, once the Copier is gone, is worth what it was yesterday. */
+{const sv=sellValue;sellValue=function(it){if(it&&it.uid==='cround')return 1;if(it&&it.uid==='round'&&(G.roundQ|0)===3)return Math.max(sv(it),Math.floor(60*(G.cpi||1)));return sv(it)}}
+
+/* ---------- tweak 20: twenty-four bold words ---------- */
+/* Twenty-four words from the standard list, in order, with a valid checksum: five or four to an
+   act, each in bold inside a memo nobody asked for. Use them exactly as listed. */
+const BOLD=[
+ memoAdd('Unity Lifestyle Digest, issue 4,412','Start every **morning** right! Set your **alarm** ten minutes early, hang your **clock** where you can see it, and take the stairs, not the **ladder**. Lunch idea: **soup**. You deserve it.'),
+ memoAdd('Unity Lifestyle Digest, issue 4,413','Bring the **garden** indoors! Fresh **water** twice a day keeps your greens glowing all **winter**, and your allotment is ready to **harvest**. Weekend idea: a walk by the **river**. You have earned it.'),
+ memoAdd('Unity Lifestyle Digest, issue 4,414','Declutter your desk! Clear the **table**, recycle every **paper**, and sit where you can see a **window**. Queueing? Keep your **ticket** handy. Commuters: the **bridge** is lovely at dusk. You are exactly where you should be.'),
+ memoAdd('Unity Lifestyle Digest, issue 4,415','Make the **kitchen** the heart of your home! Let your household **robot** do the dishes, feed the **cat** on time, and book your check-up: the **nurse** will see you now. Be **patient** with yourself. You are doing great.'),
+ memoAdd('Unity Lifestyle Digest, issue 4,416','Tidy that **garage** this weekend! Swap every bulb for warm **light**, rehome any **orphan** socks, and make sure your storage arrives **intact**. Nothing is ever lost with Unity.')];
+/* one issue per act, near the way in of an area off the main pull of the story */
+const BOLD_AT={34:0,10:1,50:2,23:3,29:4};
+function boldPlace(n){const id=BOLD[n];if(G.memos.includes(id)||W.objs.some(o=>o.k==='memo'&&o.id===id))return;const a=W.start;if(!a)return;const f=floorNear(a.x-2.5,a.y+2,6)||a;W.objs.push({k:'memo',x:f.x,y:f.y,id})}
+function walletOpen(){dlg('Nonce','“Twenty-four words. Two thousand and forty-eight on the list, eleven switches each. Take off the last eight. What is left is two hundred and fifty-six long. That is not a wallet. That is a key, from before anybody made lists. Let us see what it fits.”',[['Try it',()=>{
+  G.walletOpen=1;sfx('quest');const it=mkFixed(UNIK.fifty,Math.max(70,W.ml||70),4);G.bag.push(it);dlg('The wallet','It fits the first block after the first block. Fifty coins. Never moved. There is no note.',[['Keep it',()=>toast('You receive '+it.name+'.')]])}],['Not yet']])}
+const PETE={n:'Pete',col:'#b0a890',texts:['saw the news about the old coins','so you can pay me back now','(joke) (unless)','sent this to like eleven people. you are the only one who has not answered. very suspicious']};
+function petePlace(){if(W.npcs.some(n=>n.id==='pete'))return;const a=W.start||{x:12,y:12};const f=floorNear(a.x+2.4,a.y-1.8,6)||a;W.npcs.push({id:'pete',x:f.x,y:f.y,name:'Pete',col:PETE.col,act:'Read Pete’s texts'})}
+function peteTalk(){if(G.petePaid)return dlg('Pete','you remembered the coffee.',[['Leave']]);
+  dlg('Pete',PETE.texts.join(' · '),[['Pay Pete back (40 sats)',()=>{if(!spendSats(40,'Not enough sats'))return;G.petePaid=1;sfx('coin');dlg('Pete','HOLY SHIT. and a coffee?',[['Leave']])}],['Leave him on read']])}
