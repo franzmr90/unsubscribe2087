@@ -13,7 +13,10 @@ That branch has not been merged -- merging is the author's call.
 tier rolls, 3-6 line rares with a 3/3 cap, roll ranges on the card, Nonce 3% / Wren 0.4% uniques, set drops
 prefer a missing piece) is merged (PR 142). Stage B, real bases (99 bases in `data/itemtypes.tsv`: normal /
 exceptional / elite, fixed damage or an armor range, a drop level, a socket cap; superior and cracked whites), is
-on branch `claude/project-thread-rlxv4c`. Uniques and set pieces keep item-level scaling on purpose. `node tools/loot-sim.js` is the yardstick
+merged (PR 143). Uniques and set pieces keep item-level scaling on purpose. Stage C, the Fabricator (`fabList` /
+`fabRun` at the end of `src/p7.js`: combine three magic, reforge a rare, upgrade a grade, four crafted families,
+targeted reroll behind `FAB_TARGETED`, pull words; `wordUp` for three words into the next), is on
+`claude/project-thread-rlxv4c`; `node tools/fab-check.js` holds it. `node tools/loot-sim.js` is the yardstick
 (before/after in `notes/loot-sim-*.md`), `node tools/rolls-check.js` holds it. The knob is `TIERW` in `src/p2.js`.
 
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has

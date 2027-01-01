@@ -152,7 +152,7 @@ function wake(e){if(e.aggro)return;e.aggro=true;partyWake(e);if(e.k==='gob'){sfx
    range. scale=true is the old rule, numbers from item level, which uniques and set pieces keep so an early
    name still holds up in its band. */
 function baseStats(it,b,tr,scale){const il=it.il,s=it.slot;
-  if(b&&b.g!=null)it.gr=b.g;if(b&&b.q!=null&&!scale)it.ql=b.q;if(b&&b.soc!=null)it.socM=b.soc;it.tr=tr;
+  if(b&&b.g!=null)it.gr=b.g;if(b&&b.q!=null&&!scale)it.ql=b.q;if(b&&b.soc!=null)it.socM=b.soc;if(b&&b.n)it.bn=b.n;it.tr=tr;
   if(s==='weapon'){if(!scale&&b.lo){it.dmin=b.lo;it.dmax=b.hi}else{it.dmin=Math.round((3+1.6*il)*(b.d||1));it.dmax=Math.round((6+2.6*il)*(b.d||1))}it.spd=b.s||0}
   if(ARMF[s])it.arm=!scale&&b.a?ri(b.a[0],b.a[1]):Math.round(ARMF[s][0]+ARMF[s][1]*il);
   if(s==='belt'){it.cap=6+tr*2;it.csl=tr+1}}
@@ -190,7 +190,7 @@ function moorsBlade(){
 const BASE_RECENT=18,BASE_OLDW=.2;
 function pickBase(slot,il){const c=[];(BASE[slot]||[]).forEach((tl,tr)=>tl.forEach(b=>{const q=b.q||1;if(q<=il)c.push([[b,tr],q>=il-BASE_RECENT?1:BASE_OLDW])}));
   if(!c.length){const tl=(BASE[slot]||[])[0]||[{n:slot,d:1,s:0}];return [tl[0],0]}return wpick(c)}
-function baseOf(it){if(!it||!it.base)return null;for(const tl of BASE[it.slot]||[])for(const b of tl)if(b.n===it.base)return b;return null}
+function baseOf(it){const n=it&&(it.bn||it.base);if(!n)return null;for(const tl of BASE[it.slot]||[])for(const b of tl)if(b.n===n)return b;return null}
 const GRADEN=['Normal','Exceptional','Elite'];
 /* The most sockets an item can hold: its base's cap, one on a unique, the old 3 (helm 2) for a base with no cap. */
 function socMax(it){if(!it)return 0;if(it.q===4)return 1;if(it.socM!=null)return it.socM;const b=baseOf(it);if(b&&b.soc!=null)return b.soc;return it.slot==='helm'?2:3}

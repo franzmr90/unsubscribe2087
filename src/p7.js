@@ -156,3 +156,52 @@ function craft(it,k){if(it&&it.test){toast('Test gear stays out of the economy')
   if(k==='addsoc'){if(P_<12)return false;G.parts=P_-12;it.soc=(it.soc||0)+1;it.words=it.words||[];sfx('learn');toast('A socket is cut into '+it.name);return false}}
 const rerollCost=it=>5+Math.floor(it.il/4);
 const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&!it.crk&&(it.soc||0)<socMax(it);
+
+/* ================= the Fabricator: Diablo's cube, as recipes on an item =================
+   Every recipe works on the item you have open. Parts come from scrapping; words are seed words.
+   FAB_TARGETED turns the one modern convenience, choosing which line to reroll, on or off. */
+const FAB_TARGETED=true;
+const FAMC={blood:{n:'Blood',w:'hollow',noun:'Bloodletter',lines:il=>[['leech',ri(3,5)+Math.floor(il/25)],['hp',ri(10,20)+il]]},
+  caster:{n:'Caster',w:'candle',noun:'Conduit',lines:il=>[['cdr',ri(5,10)],['en',ri(10,20)+Math.floor(il/2)]]},
+  hit:{n:'Hit power',w:'kernel',noun:'Breaker',lines:il=>[['stun',ri(5,10)],['crit',ri(3,6)]]},
+  safety:{n:'Safety',w:'anchor',noun:'Bulwark',lines:il=>[['r_all',ri(5,10)+Math.floor(il/20)],['armorP',ri(20,40)+il]]}};
+const fabParts=n=>(G.parts||0)>=n;
+const fabPay=n=>{G.parts=(G.parts||0)-n};
+const fabCost={cube:()=>2,reforge:it=>6+Math.floor(it.il/3),grade:it=>(it.gr|0)===0?20:40,craft:()=>10,retune:it=>rerollCost(it)*(1+(it.rr||0))};
+/* Three magic items of one slot become one new magic item of that slot, at their average item level. */
+function fabMates(it){return (G.bag||[]).filter(x=>x&&x!==it&&x.q===1&&!x.cr&&x.slot===it.slot&&x.id&&!x.lock&&!x.charm&&!(typeof tradeHeld==='function'&&tradeHeld(x))).sort((a,b)=>(a.val||0)-(b.val||0)).slice(0,2)}
+/* The next grade of a base: same slot, same shape (speed factor for a weapon, weight for armor), the first base of the grade above. */
+function nextBase(it){const b=baseOf(it);if(!b||b.g==null||b.g>=2)return null;let best=null,tr=0;(BASE[it.slot]||[]).forEach((tl,t)=>tl.forEach(x=>{if(x.g!==b.g+1)return;if(it.slot==='weapon'?(x.d!==b.d||x.s!==b.s):((x.wt||'')!==(b.wt||'')))return;if(!best||x.q<best.q){best=x;tr=t}}));return best?[best,tr]:null}
+function fabList(it){
+  const out=[];if(!it||!it.id||it.charm||it.stim||it.free||it.test)return out;
+  const add=(id,label,cost,why,arg)=>out.push({id,label,cost,why:why||'',arg:arg==null?'':arg});
+  if(it.q===1&&!it.cr){const m=fabMates(it);add('cube','Combine with two other magic '+(SNAME[it.slot]||it.slot).toLowerCase()+'s into a new one',fabCost.cube(),m.length<2?'Needs two more identified magic pieces of this slot in the pack':(!fabParts(fabCost.cube())?'Not enough parts':''))}
+  if(it.q===2&&!it.cr&&!it.uid){add('reforge','Reforge every line, keeping the base and item level',fabCost.reforge(it),fabParts(fabCost.reforge(it))?'':'Not enough parts')}
+  if(it.gr!=null&&it.gr<2&&['weapon','helm','armor','gloves','boots','belt'].includes(it.slot)){const nb=it.uid?null:nextBase(it),w=fabWord();
+    const label=it.uid?'Raise to '+GRADEN[(it.gr|0)+1]+' (+15 item level)':nb?'Upgrade to '+GRADEN[nb[0].g]+': '+nb[0].n:'';
+    if(label)add('grade',label+' · keeps every line · a seed word',fabCost.grade(it),!w?'Needs a seed word':!fabParts(fabCost.grade(it))?'Not enough parts':'')}
+  if(it.q===1&&!it.cr)for(const k in FAMC){const F=FAMC[k];add('craft','Craft '+F.n+' · the word “'+F.w+'” · '+F.lines(it.il).map(l=>AFK[l[0]]?AFK[l[0]].t.replace('{v}','…'):l[0]).join(', ')+' plus 1-3 random lines',fabCost.craft(),!(G.words&&G.words[F.w])?'Needs the word “'+F.w+'”':!fabParts(fabCost.craft())?'Not enough parts':'',k)}
+  if(FAB_TARGETED&&it.q>=1&&it.q<=2)it.aff.forEach((a,i)=>{if(a.w||a.ti==null&&!(AFK[a.k]&&AFK[a.k].tiers))return;add('retune','Reroll only: '+affText(a),fabCost.retune(it),fabParts(fabCost.retune(it))?'':'Not enough parts',i)});
+  if((it.words||[]).length&&!it.pw)add('unsock','Pull the words out. They are destroyed; the sockets are free again',0,'');
+  return out}
+function fabWord(){let b=null;for(const w of WK)if(G.words&&G.words[w]>0&&(!b||G.words[w]>G.words[b]))b=w;return b}
+function fabRun(it,id,arg){const r=fabList(it).find(x=>x.id===id&&String(x.arg)===String(arg==null?'':arg));if(!r||r.why){toast(r?r.why:'That recipe does not fit this item');sfx('err');return null}
+  const cost=r.cost;
+  if(id==='cube'){const m=fabMates(it),il=Math.round((it.il+m[0].il+m[1].il)/3);for(const x of [it,...m]){const ix=G.bag.indexOf(x);if(ix>=0)G.bag.splice(ix,1)}fabPay(cost);const n=makeItem(il,1,it.slot);n.id=true;G.bag.push(n);sfx('learn');toast('Three became one: '+n.name);return n}
+  if(id==='reforge'){fabPay(cost);const keep=it.aff.filter(a=>a.w);const fresh=makeItem(it.il,2,it.slot);it.aff=fresh.aff.concat(keep);it.name=fresh.name;it.req=Math.max(Math.floor(it.il*.75),affReq(it),1);sfx('learn');toast('Reforged: '+it.name);calc();return it}
+  if(id==='grade'){const w=fabWord();G.words[w]--;fabPay(cost);
+    if(it.uid){it.il+=15;it.gr=Math.min(2,(it.gr|0)+1);const b=baseOf(it)||{d:1,s:it.spd||0};if(it.slot==='weapon'){it.dmin=Math.round((3+1.6*it.il)*(b.d||1));it.dmax=Math.round((6+2.6*it.il)*(b.d||1))}if(ARMF[it.slot])it.arm=Math.round(ARMF[it.slot][0]+ARMF[it.slot][1]*it.il);it.req=(it.req||1)+11}
+    else{const [nb,tr]=nextBase(it),old=it.base,oldN=it.bn||old,fam=it.fam&&FAM[it.fam];const keepSup=it.sup?1+it.sup/100:1;
+      it.bn=nb.n;it.gr=nb.g;it.ql=nb.q;it.tr=tr;if(nb.soc!=null)it.socM=nb.soc;
+      if(it.slot==='weapon'){it.dmin=Math.round(nb.lo*keepSup*(fam?fam.dm:1));it.dmax=Math.round(nb.hi*keepSup*(fam?fam.dm:1))}if(nb.a)it.arm=Math.round(ri(nb.a[0],nb.a[1])*keepSup);
+      if(fam){const nm=fam.bases[tr];if(it.name&&it.name.includes(old))it.name=it.name.replace(old,nm);it.base=nm}else{if(it.name&&it.name.includes(old))it.name=it.name.replace(old,nb.n);it.base=nb.n}
+      if(typeof stampReq==='function')stampReq(it)}
+    it.val=Math.round((it.val||1)*1.6);sfx('unique');toast(it.name+' is now '+GRADEN[it.gr]);calc();return it}
+  if(id==='craft'){const F=FAMC[arg];G.words[F.w]--;fabPay(cost);const fixed=F.lines(it.il).map(([k,v])=>{const o={k,v,cr:1};if(AFK[k]&&AFK[k].grp)o.grp=AFK[k].grp;return o});const extra=makeItem(it.il,2,it.slot).aff.filter(a=>!fixed.some(f=>f.k===a.k||(a.grp&&AFK[f.k]&&AFK[f.k].grp===a.grp)));
+    it.aff=fixed.concat(extra.slice(0,ri(1,3))).concat(it.aff.filter(a=>a.w));it.q=2;it.cr=arg;it.name=F.noun+' '+pick(RN2[it.slot]||['Piece']);it.req=Math.max(it.req||1,affReq(it));it.val=(it.val||1)*3;sfx('rare');toast('Crafted: '+it.name);calc();return it}
+  if(id==='retune'){const i=+arg,old=it.aff[i],pool=AFX.filter(a=>a.tiers&&(!a.sl||a.sl.includes(it.slot))&&!it.aff.some((x,j)=>j!==i&&(x.k===a.k||(a.grp&&x.grp===a.grp))));let n=null;for(let t=0;t<12&&!n;t++)n=rollAffix(pool.length?pick(pool):AFK[old.k],it.il);if(!n){toast('Nothing else fits that line');return null}
+    fabPay(cost);n.pre=old.pre;it.aff[i]=n;fixTypes(it);it.rr=(it.rr||0)+1;it.req=Math.max(it.req||1,affReq(it));sfx('learn');toast(affText(old)+' → '+affText(it.aff[i]));calc();return it}
+  if(id==='unsock'){it.aff=it.aff.filter(a=>!a.w);it.words=[];sfx('equip');toast('The words are gone. '+it.soc+' empty socket'+(it.soc===1?'':'s')+'.');calc();return it}
+  return null}
+/* Three of one seed word make the next word in the list. The last word has nothing after it. */
+function wordUp(w){const i=WK.indexOf(w);if(i<0||i>=WK.length-1||!G.words||(G.words[w]|0)<3){sfx('err');return false}G.words[w]-=3;const n=WK[i+1];G.words[n]=(G.words[n]|0)+1;G.st=G.st||{};G.st.wf=G.st.wf||{};G.st.wf[n]=1;sfx('learn');toast('Three “'+w+'” became one “'+n+'”');return true}
