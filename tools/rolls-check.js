@@ -47,6 +47,24 @@ const r=await p.evaluate(()=>{
   G.bag=[];for(const sl in G.eq)G.eq[sl]=null;const first=g.SETS.striker.items[0];const own=g.mkFixed(first,10,3,'striker');G.bag.push(own);
   let same=0,N=3000;for(let i=0;i<N;i++){const x=g.makeItem(10,3);if(x.uid===first.id)same++}
   check('a set drop prefers a missing piece',same/N<.22,(100*same/N).toFixed(1)+'% owned piece');G.bag=[];
+  /* Stage B: bases. */
+  let bad=0,early=0,soc=0,sup=0,crk=0,N2=6000;
+  for(let i=0;i<N2;i++){const il=1+(i%90),w=g.makeItem(il,0,'weapon');const b=g.baseOf(w);
+    if(b&&b.q>il)early++;
+    if(b&&!w.fam&&!w.sup&&!w.crk&&b.lo&&(w.dmin!==b.lo||w.dmax!==b.hi))bad++;
+    if((w.soc||0)>g.socMax(w))soc++;if(w.sup)sup++;if(w.crk)crk++}
+  check('a base never drops below its level',early===0,early);
+  check('a weapon hits for its base numbers',bad===0,bad);
+  check('sockets stay under the base cap',soc===0,soc);
+  check('about 10% of whites are superior',sup/N2>.07&&sup/N2<.13,(100*sup/N2).toFixed(1)+'%');
+  check('about 8% of whites are cracked',crk/N2>.05&&crk/N2<.11,(100*crk/N2).toFixed(1)+'%');
+  let el=0;for(let i=0;i<2000;i++){if((g.makeItem(40,1,'armor').gr|0)===2)el++}check('no elite base before item level 45',el===0,el);
+  let el70=0;for(let i=0;i<2000;i++){if((g.makeItem(70,1,'armor').gr|0)===2)el70++}check('elite bases are common at item level 70',el70/2000>.4,(100*el70/2000).toFixed(0)+'%');
+  let wh=null;for(let i=0;i<400&&!wh;i++){const x=g.makeItem(70,0,'armor');if(x.gr===2&&!x.crk)wh=x}
+  if(wh){wh.id=true;const h=g.cmpCol(wh,'This');check('a white elite reads Elite Armor, not Normal',/Elite Armor/.test(h)&&!/Normal Armor/.test(h),h.slice(0,300))}
+  let e=null;for(let i=0;i<400&&!e;i++){const x=g.makeItem(70,2,'weapon');if(x.gr===2)e=x}
+  check('an elite weapon rolls at item level 70',!!e);
+  if(e){e.id=true;check('the card names an elite base',/Elite/.test(g.cmpCol(e,'This')),g.cmpCol(e,'This').slice(0,300))}
   return {fail,ok}});
 for(const o of r.ok)console.log('ok',o);for(const f of r.fail)console.log('FAIL',f);
 if(errs.length)console.log('FAIL page errors:',errs.join(' | '));

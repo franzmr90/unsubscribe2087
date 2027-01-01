@@ -148,9 +148,13 @@ function tickFx(dt){for(let i=W.fx.length-1;i>=0;i--){const f=W.fx[i];if(!f||f.s
 function wake(e){if(e.aggro)return;e.aggro=true;partyWake(e);if(e.k==='gob'){sfx('coin');toast('A Dividend Drone. Catch it before it gets away.')}else if(isBoss(e.k)){if(!bossIntro(e)){sfx('roar');music('boss');juice('l',{hs:0})}}else if(e.su){if(!ltIntro(e)){sfx('roar');toast(e.name+' has seen you')}}else if(e.champ)sfx('growl')}
 
 /* ================= items ================= */
-function baseStats(it,b,tr){const il=it.il,s=it.slot;
-  if(s==='weapon'){it.dmin=Math.round((3+1.6*il)*b.d);it.dmax=Math.round((6+2.6*il)*b.d);it.spd=b.s}
-  if(ARMF[s])it.arm=Math.round(ARMF[s][0]+ARMF[s][1]*il);
+/* A base with fixed numbers (data/itemtypes.tsv) gives them as they stand: damage fixed, armor rolled in its
+   range. scale=true is the old rule, numbers from item level, which uniques and set pieces keep so an early
+   name still holds up in its band. */
+function baseStats(it,b,tr,scale){const il=it.il,s=it.slot;
+  if(b&&b.g!=null)it.gr=b.g;if(b&&b.q!=null&&!scale)it.ql=b.q;if(b&&b.soc!=null)it.socM=b.soc;it.tr=tr;
+  if(s==='weapon'){if(!scale&&b.lo){it.dmin=b.lo;it.dmax=b.hi}else{it.dmin=Math.round((3+1.6*il)*(b.d||1));it.dmax=Math.round((6+2.6*il)*(b.d||1))}it.spd=b.s||0}
+  if(ARMF[s])it.arm=!scale&&b.a?ri(b.a[0],b.a[1]):Math.round(ARMF[s][0]+ARMF[s][1]*il);
   if(s==='belt'){it.cap=6+tr*2;it.csl=tr+1}}
 /* Diablo-style tier roll. Only the best three tiers the item level opens can roll (Diablo's
    affix maxlevel: the weakest names stop spawning late). Among those, the best is the rarest:
@@ -169,7 +173,7 @@ function uniqEligible(u,ml,slot){if(!u||u.bossOnly)return false;if(slot&&u.slot!
 function modRoll(m){if(m[0]===m[1])return m[0];return ri(m[0],m[1])}
 function mkFixed(u,il,q,set){il=Math.max(il,u.il);let b=null,tr=0;BASE[u.slot].forEach((tl,ti)=>tl.forEach(x=>{if(x.n===u.base){b=x;tr=ti}}));
   if(!b){const tiers=BASE[u.slot]||[];tr=Math.max(0,tiers.length-1);b=(tiers[tr]&&tiers[tr][0])||{d:1,s:0}}
-  const it={slot:u.slot,il,q,base:u.base,aff:[],id:false,name:u.n,uid:u.id,fl:u.fl||''};baseStats(it,b,tr);
+  const it={slot:u.slot,il,q,base:u.base,aff:[],id:false,name:u.n,uid:u.id,fl:u.fl||''};baseStats(it,b,tr,true);
   const sc=1+(il-u.il)*.04,scale=['dmg','hp','shock','thorns','armor','en','armorP'];
   for(const k in u.mods){const m=u.mods[k];let v=modRoll(m);if(v>0&&scale.includes(k))v=Math.round(v*sc);it.aff.push({k,v})}
   if(u.sp){it.sp=u.id;it.spT=u.sp}if(set)it.set=set;
@@ -180,6 +184,20 @@ function moorsBlade(){
   let it=null;
   for(let i=0;i<12;i++){it=makeItem(4,1,'weapon');if(it.dmin>=9&&it.dmax>=16)return it}
   it.dmin=Math.max(it.dmin,10);it.dmax=Math.max(it.dmax,18);return it}
+/* Diablo's treasure-class shape: any base that has opened by this item level can drop, and the ones
+   opened in the last eighteen levels drop five times as often as older ones. An old base late is sell or scrap
+   fodder; a fresh elite is a find. */
+const BASE_RECENT=18,BASE_OLDW=.2;
+function pickBase(slot,il){const c=[];(BASE[slot]||[]).forEach((tl,tr)=>tl.forEach(b=>{const q=b.q||1;if(q<=il)c.push([[b,tr],q>=il-BASE_RECENT?1:BASE_OLDW])}));
+  if(!c.length){const tl=(BASE[slot]||[])[0]||[{n:slot,d:1,s:0}];return [tl[0],0]}return wpick(c)}
+function baseOf(it){if(!it||!it.base)return null;for(const tl of BASE[it.slot]||[])for(const b of tl)if(b.n===it.base)return b;return null}
+const GRADEN=['Normal','Exceptional','Elite'];
+/* The most sockets an item can hold: its base's cap, one on a unique, the old 3 (helm 2) for a base with no cap. */
+function socMax(it){if(!it)return 0;if(it.q===4)return 1;if(it.socM!=null)return it.socM;const b=baseOf(it);if(b&&b.soc!=null)return b.soc;return it.slot==='helm'?2:3}
+/* A white is sometimes superior (+5-15% damage or armor) and sometimes cracked (-25%, no sockets, scrap). */
+function whiteQuality(it){const r=Math.random(),nm=it.name||it.base;
+  if(r<.1){const p=ri(5,15);it.sup=p;if(it.dmin){it.dmin=Math.round(it.dmin*(1+p/100));it.dmax=Math.round(it.dmax*(1+p/100))}if(it.arm)it.arm=Math.round(it.arm*(1+p/100));it.name='Superior '+nm}
+  else if(r<.18){it.crk=1;if(it.dmin){it.dmin=Math.max(1,Math.round(it.dmin*.75));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*.75))}if(it.arm)it.arm=Math.max(1,Math.round(it.arm*.75));it.name='Cracked '+nm}}
 function setOwned(){const o=new Set(),see=it=>{if(it&&it.set&&it.uid)o.add(it.uid)};if(typeof G!=='undefined'&&G){if(G.eq)for(const k in G.eq)see(G.eq[k]);for(const it of G.bag||[])see(it);for(const it of G.stash||[])see(it)}if(typeof ACC!=='undefined'&&ACC&&ACC.stash)for(const it of ACC.stash)see(it);return o}
 function makeItemCore(il,q,slot){
   il=Math.max(1,Math.round(il));
@@ -188,7 +206,7 @@ function makeItemCore(il,q,slot){
     /* A set drop prefers a piece you do not own yet: three times the weight. A finished early set should be normal. */
     if(c.length){const own=setOwned(),p=wpick(c.map(x=>[x,own.has(x[0].id)?1:3]));return mkFixed(p[0],il,3,p[1])}q=2}
   slot=slot||wpick(Object.entries(SLOTW));
-  const tr=tierOf(il),bl=BASE[slot][tr],b=pick(bl),it={slot,il,q,base:b.n,aff:[],id:q<2};baseStats(it,b,tr);
+  const [b,tr]=pickBase(slot,il),it={slot,il,q,base:b.n,aff:[],id:q<2};baseStats(it,b,tr);
   const ok=AFX.filter(a=>a.sl.includes(slot)&&a.tiers[0][1]<=il);
   if(q===1){const pre=ok.filter(a=>a.pre&&!a.w),suf=ok.filter(a=>!a.pre),r=Math.random();let p=null,s=null;
     if((r<.5||r>=.75)&&pre.length)p=rollAffix(pick(pre),il);if((r>=.5||!p)&&suf.length)s=rollAffix(pick(suf),il);
@@ -198,7 +216,8 @@ function makeItemCore(il,q,slot){
     it.name=pick(RN1)+' '+pick(RN2[slot])}
   else it.name=b.n;
   if(slot==='weapon'&&q>=1&&q<4&&Math.random()<.3)it.dt=pick(['surge','rust','heat','noise']);
-  if(['weapon','helm','armor'].includes(slot)){const mx=slot==='helm'?2:3;if(q===0&&Math.random()<.4){it.soc=ri(1,mx);it.words=[]}else if(q===1&&Math.random()<.15){it.soc=1;it.words=[]}}
+  if(q===0)whiteQuality(it);
+  if(['weapon','helm','armor'].includes(slot)&&!it.crk){const mx=socMax(it);if(q===0&&Math.random()<.4){it.soc=ri(1,mx);it.words=[]}else if(q===1&&Math.random()<.15){it.soc=1;it.words=[]}}
   it.val=(8+il*5)*[1,2,4][q];it.req=Math.max(1,Math.floor(il*.75),affReq(it));stampDura(it);return it}
 /* Nonce's stock: 3% unique, 6% set, the rest rare, at 80 / 40 / 15 sats. His uniques come from the next
    band up, so a unique on his table is a look at tomorrow's gear, not a catalogue of today's. */

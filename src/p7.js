@@ -155,4 +155,4 @@ function craft(it,k){if(it&&it.test){toast('Test gear stays out of the economy')
   if(k==='reroll'){if(it.charm){toast('A charm is not rerolled. Scrap it, or wear a better one.');return false}const c=rerollCost(it);if(P_<c)return false;const r=rerollMod(it);if(!r)return false;it.req=Math.max(it.req||1,affReq(it));G.parts=P_-c;sfx('learn');toast(AFK[r[0].k].t.replace('{v}',r[0].v)+' → '+AFK[r[1].k].t.replace('{v}',r[1].v));calc();return false}
   if(k==='addsoc'){if(P_<12)return false;G.parts=P_-12;it.soc=(it.soc||0)+1;it.words=it.words||[];sfx('learn');toast('A socket is cut into '+it.name);return false}}
 const rerollCost=it=>5+Math.floor(it.il/4);
-const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&(it.soc||0)<(it.slot==='helm'?2:3);
+const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&!it.crk&&(it.soc||0)<socMax(it);

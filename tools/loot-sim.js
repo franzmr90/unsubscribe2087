@@ -96,6 +96,14 @@ const R=await p.evaluate(({KILLS})=>{
     const mg=[];for(let i=0;i<4000;i++)mg.push(g.makeItem(ml,1));
     out.rare.push({ml,rare:lineStats(rs,newAcc()),magic:lineStats(mg,newAcc())});
     out.bands[ml]=g.UNI.filter(u=>g.uniqEligible(u,ml)).length;
+    /* Base power: a drop's weapon damage against the old item-level formula with the same speed factor.
+       1.00 is what every drop used to be. "Best of 20" is roughly what a player wears after a few districts. */
+    if(typeof g.baseOf==='function'){const ratio=it=>{const b=g.baseOf(it);if(!b||it.fam)return null;const d=b.d||1;return ((it.dmin+it.dmax)/2)/((4.5+2.1*it.il)*d)};
+      const arm=it=>{const f={helm:[2,1],armor:[3,1.5],gloves:[1,.6],boots:[1,.6],belt:[1,.5]}[it.slot];return f&&it.arm?it.arm/(f[0]+f[1]*it.il):null};
+      const rs=[],as=[],gr=[0,0,0];let best=0,bestA=0;
+      for(let t=0;t<300;t++){let m=0,ma=0;for(let i=0;i<20;i++){const w=g.makeItem(ml,1,'weapon'),r=ratio(w);if(r!=null){rs.push(r);m=Math.max(m,r)}gr[w.gr|0]++;const a=g.makeItem(ml,1,'armor'),x=arm(a);if(x!=null){as.push(x);ma=Math.max(ma,x)}}best+=m;bestA+=ma}
+      rs.sort((a,b)=>a-b);as.sort((a,b)=>a-b);const n=gr[0]+gr[1]+gr[2];
+      out.base=out.base||[];out.base.push({ml,mean:rs.reduce((a,b)=>a+b,0)/rs.length,p90:rs[Math.floor(rs.length*.9)],best:best/300,amean:as.reduce((a,b)=>a+b,0)/as.length,abest:bestA/300,gr:gr.map(x=>x/n)})}
   }
   /* Vendors. satStock and boxRoll exist from Stage A on; before that, read the posted odds. */
   if(typeof g.satStock==='function'){const q=[0,0,0,0,0];let n=0;G.lvl=30;for(let i=0;i<2000;i++)for(const s of g.satStock()){if(!s.it||s.it.charm||s.cls)continue;q[s.it.q]++;n++}out.vend.nonce={q,n}}
@@ -118,6 +126,8 @@ for(const c of R.src){const a=c.acc;md+=`| ${c.tc} | ${c.ml} | ${f(c.items/c.kil
 md+='\n"Top-tier lines" is the share of affix lines, among affixes with two or more tiers open at that item level, that landed on the best tier the level allows. "Roll position" is where in its tier\'s range a value landed, 0% low to 100% high.\n\n"Line strength" is a line\'s value as a share of the best value any tier open at that item level could give. "Rare total strength" sums that over a rare\'s lines: roughly how many perfect lines a rare is worth.\n\n';
 md+='## Rares and magic items, 4,000 of each per item level\n\n| ML | Rare lines (3/4/5/6) | Rares over 3 prefixes or 3 suffixes | Rare top-tier lines | Magic top-tier lines | Line strength | Rare total strength |\n|---|---|---:|---:|---:|---:|---:|\n';
 for(const r of R.rare){const c=r.rare.cnt,t=r.rare.rares||1;md+=`| ${r.ml} | ${[3,4,5,6].map(n=>f(100*(c[n]||0)/t,0)+'%').join(' / ')} | ${f(100*r.rare.over/t,1)}% | ${f(100*r.rare.top/r.rare.lines,0)}% | ${f(100*r.magic.top/r.magic.lines,0)}% | ${f(100*r.rare.str/r.rare.strN,0)}% | ${f(r.rare.str/t,2)} |\n`}
+if(R.base){md+='\n## Base power\n\nMagic weapons and body armor, 6,000 of each per level. Damage and armor as a share of the old item-level formula (1.00 is what every drop used to be). Best of 20 is what a player wears after a few districts.\n\n| ML | Weapon mean | Weapon p90 | Weapon best of 20 | Armor mean | Armor best of 20 | Normal / exceptional / elite |\n|---|---:|---:|---:|---:|---:|---|\n';
+  for(const x of R.base)md+=`| ${x.ml} | ${f(x.mean,2)} | ${f(x.p90,2)} | ${f(x.best,2)} | ${f(x.amean,2)} | ${f(x.abest,2)} | ${x.gr.map(v=>f(100*v,0)+'%').join(' / ')} |\n`}
 md+='\n## Vendors\n\n';
 const vq=v=>v?['white','magic','rare','set','unique'].map((n,i)=>n+' '+f(100*v.q[i]/v.n,1)+'%').join(', '):'not measurable on this build (no satStock / boxRoll hook)';
 md+='- Nonce, level 30, random stock: '+vq(R.vend.nonce)+'\n- Wren, weapon box, level 30: '+vq(R.vend.wren)+'\n';

@@ -225,6 +225,15 @@ function items() {
     const dm = numOr(file, r, 'dmg'), sp = numOr(file, r, 'speed');
     if (dm !== undefined) b.d = dm;
     if (sp !== undefined) b.s = sp;
+    /* The Diablo-style part of a base: its drop level, grade, fixed damage or armor range, socket cap, weight class. */
+    b.q = need(file, r, 'qlvl');
+    const g = numOr(file, r, 'grade'); if (g !== undefined) b.g = g;
+    const lo = numOr(file, r, 'dmin'), hi = numOr(file, r, 'dmax');
+    if (lo !== undefined || hi !== undefined) { if (!(lo > 0 && hi >= lo)) throw new Error(`${file} row ${r._row}: dmin/dmax must be 0 < dmin <= dmax`); b.lo = lo; b.hi = hi; }
+    const a0 = numOr(file, r, 'amin'), a1 = numOr(file, r, 'amax');
+    if (a0 !== undefined || a1 !== undefined) { if (!(a0 > 0 && a1 >= a0)) throw new Error(`${file} row ${r._row}: amin/amax must be 0 < amin <= amax`); b.a = [a0, a1]; }
+    const so = numOr(file, r, 'soc'); if (so !== undefined) b.soc = so;
+    if (r.wt) { if (r.wt !== 'heavy' && r.wt !== 'light') throw new Error(`${file} row ${r._row}: wt is "${r.wt}", not heavy or light`); b.wt = r.wt; }
     (tiers[t] || (tiers[t] = [])).push(b);
   }
   /* A unique's base is the name it shows, and class weapons (p10 FAM) have bases of their own, so it is not checked. */

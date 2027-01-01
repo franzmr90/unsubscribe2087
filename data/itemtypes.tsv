@@ -1,45 +1,112 @@
-slot	tier	name	dmg	speed
-weapon	0	Bent Rebar	1	0
-weapon	0	Stop Sign	1.35	-20
-weapon	0	Box Cutter	0.75	25
-weapon	1	Signal Baton	1	0
-weapon	1	Girder Maul	1.35	-20
-weapon	1	Mono Blade	0.75	25
-weapon	2	Arc Sceptre	1	0
-weapon	2	Wrecking Hammer	1.35	-20
-weapon	2	Phase Razor	0.75	25
-weapon	3	Null Sceptre	1	0
-weapon	3	Titan Maul	1.35	-20
-weapon	3	Void Razor	0.75	25
-helm	0	Hard Hat		
-helm	1	Riot Helm		
-helm	2	Praetor Visor		
-helm	3	Halo Circuit		
-armor	0	Hi-Vis Vest		
-armor	0	Padded Hoodie		
-armor	1	Flak Coat		
-armor	1	Courier Mail		
-armor	2	Exo Plate		
-armor	2	Aegis Shell		
-armor	3	Seraph Plate		
-armor	3	Cloud Mantle		
-gloves	0	Work Gloves		
-gloves	1	Rivet Gauntlets		
-gloves	2	Servo Fists		
-gloves	3	Graviton Fists		
-boots	0	Worn Sneakers		
-boots	1	Steel-Toes		
-boots	2	Mag Greaves		
-boots	3	Skywalkers		
-belt	0	Zip-Tie Sash		
-belt	1	Tool Belt		
-belt	2	Power Girdle		
-belt	3	Orbit Girdle		
-ring	0	Copper Band		
-ring	1	Signet Chip		
-ring	2	Null Ring		
-ring	3	Halo Band		
-amulet	0	Lanyard		
-amulet	1	Dog Tag		
-amulet	2	Sigil Core		
-amulet	3	Cloud Core		
+# A base is what an item is before its affixes: fixed damage or an armor range, the item level it first drops at (qlvl),
+# its grade (0 normal, 1 exceptional, 2 elite), the most sockets it can hold, and wt (heavy or light) for requirements.
+# tier is the old four-step band the art and class-weapon names still read. dmg and speed shape a unique built on the base.
+slot	tier	name	dmg	speed	qlvl	grade	dmin	dmax	amin	amax	soc	wt
+weapon	0	Bent Rebar	1	0	1	0	7	12			2	
+weapon	0	Stop Sign	1.35	-20	1	0	9	16			2	
+weapon	0	Box Cutter	0.75	25	1	0	5	9			2	
+weapon	0	Pipe Wrench	1	0	6	0	17	29			2	
+weapon	0	Sledge	1.35	-20	6	0	23	40			2	
+weapon	0	Utility Knife	0.75	25	6	0	13	22			2	
+weapon	1	Signal Baton	1	0	12	0	30	50			2	
+weapon	1	Girder Maul	1.35	-20	12	0	41	68			2	
+weapon	1	Mono Blade	0.75	25	12	0	23	38			2	
+weapon	2	Arc Sceptre	1	0	20	1	39	65			3	
+weapon	2	Wrecking Hammer	1.35	-20	20	1	53	87			3	
+weapon	2	Phase Razor	0.75	25	20	1	29	49			3	
+weapon	3	Shock Prod	1	0	28	1	53	87			3	
+weapon	3	Pile Driver	1.35	-20	28	1	72	118			3	
+weapon	3	Laser Scalpel	0.75	25	28	1	40	65			3	
+weapon	3	Null Sceptre	1	0	36	1	67	110			3	
+weapon	3	Titan Maul	1.35	-20	36	1	90	148			3	
+weapon	3	Void Razor	0.75	25	36	1	50	82			3	
+weapon	3	Lattice Rod	1	0	45	2	82	135			4	
+weapon	3	Foundry Maul	1.35	-20	45	2	111	182			4	
+weapon	3	Carbon Stiletto	0.75	25	45	2	62	101			4	
+weapon	3	Quorum Staff	1	0	54	2	98	160			4	
+weapon	3	Demolition Order	1.35	-20	54	2	132	216			4	
+weapon	3	Zero-Width Edge	0.75	25	54	2	73	120			4	
+weapon	3	Consensus Rod	1	0	63	2	113	186			4	
+weapon	3	Eminent Domain	1.35	-20	63	2	153	250			4	
+weapon	3	Latency Blade	0.75	25	63	2	85	139			4	
+weapon	3	Genesis Sceptre	1	0	72	2	129	211			4	
+weapon	3	Hard Fork	1.35	-20	72	2	174	285			4	
+weapon	3	Nanosecond	0.75	25	72	2	97	158			4	
+weapon	3	Root Authority	1	0	86	2	153	250			4	
+weapon	3	Fifty-One Percent	1.35	-20	86	2	207	338			4	
+weapon	3	Final Block	0.75	25	86	2	115	188			4	
+helm	0	Hard Hat			1	0			4	5	1	
+helm	0	Bike Helmet			6	0			10	12	1	
+helm	1	Riot Helm			12	0			17	21	1	
+helm	2	Praetor Visor			20	1			22	27	2	
+helm	3	Smart Visor			28	1			30	37	2	
+helm	3	Halo Circuit			36	1			38	46	2	
+helm	3	Crown Array			45	2			46	57	3	
+helm	3	Oracle Visor			54	2			55	67	3	
+helm	3	Panopticon Helm			63	2			64	78	3	
+helm	3	Sovereign Halo			72	2			73	89	3	
+helm	3	Last Crown			86	2			86	105	3	
+armor	0	Hi-Vis Vest			1	0			5	6	2	
+armor	0	Padded Hoodie			4	0			10	12	2	
+armor	0	Kevlar Vest			6	0			15	18	2	heavy
+armor	1	Rain Shell			8	0			16	19	2	
+armor	1	Courier Mail			12	0			22	27	2	
+armor	1	Flak Coat			12	0			26	32	2	heavy
+armor	2	Riot Plate			16	0			33	41	2	heavy
+armor	2	Aegis Shell			20	1			28	35	3	
+armor	3	Exo Plate			22	1			37	45	3	heavy
+armor	3	Mesh Jacket			28	1			38	47	3	
+armor	3	Breach Plate			30	1			49	60	3	heavy
+armor	3	Cloud Mantle			36	1			48	59	3	
+armor	3	Seraph Plate			38	1			61	74	3	heavy
+armor	3	Signal Cloak			45	2			59	72	4	
+armor	3	Bastion Frame			47	2			74	90	4	heavy
+armor	3	Ghost Weave			54	2			70	86	4	
+armor	3	Citadel Plate			56	2			87	107	4	heavy
+armor	3	Faraday Coat			63	2			82	100	4	
+armor	3	Bulwark Shell			65	2			101	123	4	heavy
+armor	3	Sovereign Mantle			72	2			93	113	4	
+armor	3	Monolith Plate			74	2			114	140	4	heavy
+armor	3	Keyless Mantle			84	2			108	131	4	
+armor	3	Vault Door			86	2			132	161	4	heavy
+gloves	0	Work Gloves			1	0			2	3		
+gloves	0	Nitrile Gloves			6	0			6	7		
+gloves	1	Rivet Gauntlets			12	0			10	12		
+gloves	2	Servo Fists			20	1			13	16		
+gloves	3	Haptic Gloves			28	1			18	22		
+gloves	3	Graviton Fists			36	1			22	27		
+gloves	3	Pressure Gauntlets			45	2			28	34		
+gloves	3	Torque Fists			54	2			33	40		
+gloves	3	Singularity Grips			63	2			38	47		
+gloves	3	Prime Movers			72	2			43	53		
+gloves	3	Invisible Hands			86	2			52	63		
+boots	0	Worn Sneakers			1	0			2	3		light
+boots	0	Rain Boots			6	0			6	7		
+boots	1	Steel-Toes			12	0			10	12		heavy
+boots	2	Mag Greaves			20	1			13	16		heavy
+boots	3	Trail Runners			28	1			18	22		light
+boots	3	Skywalkers			36	1			22	27		light
+boots	3	Grav Treads			45	2			28	34		heavy
+boots	3	Drift Soles			54	2			33	40		light
+boots	3	Anchor Boots			63	2			38	47		heavy
+boots	3	Orbit Striders			72	2			43	53		light
+boots	3	Escape Velocity			86	2			52	63		light
+belt	0	Zip-Tie Sash			1	0			2	2		
+belt	0	Webbing Strap			6	0			5	6		
+belt	1	Tool Belt			12	0			9	10		
+belt	2	Power Girdle			20	1			11	14		
+belt	3	Utility Harness			28	1			15	18		
+belt	3	Orbit Girdle			36	1			19	23		
+belt	3	Rigger's Belt			45	2			23	28		
+belt	3	Exo Harness			54	2			28	34		
+belt	3	Ledger Belt			63	2			32	39		
+belt	3	Vault Girdle			72	2			36	44		
+belt	3	Cold Chain			86	2			43	53		
+ring	0	Copper Band			1	0						
+ring	1	Signet Chip			7	0						
+ring	2	Null Ring			15	0						
+ring	3	Halo Band			22	1						
+amulet	0	Lanyard			1	0						
+amulet	1	Dog Tag			7	0						
+amulet	2	Sigil Core			15	0						
+amulet	3	Cloud Core			22	1						

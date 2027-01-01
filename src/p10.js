@@ -514,12 +514,12 @@ const FAM={sign:{cls:'scrapper',n:'Sign',bases:['Road Sign','Girder','Wrecking B
  pager:{cls:'founder',n:'Instrument',bases:['Pager','Term Sheet','Golden Stapler','Cap Table'],dm:.85,sp:0,perk:'+2 energy per second, 8% faster skill recovery',st:{regen:2,cdr:.08}},
  graft:{cls:'homesteader',n:'Graft',bases:['Pruner','Irrigation Spike','Fence Post','Combine Blade'],dm:1,sp:0,perk:'plots last longer, and the flock leash is a step more forgiving',st:{}},
  notebook:{cls:'witness',n:'Notebook',bases:['Stub Pencil','Court Pad','Bound Minutes','The Seventh Part'],dm:1,sp:0,perk:'the Record fills a little faster, and Testimony stacks one higher',st:{}}};
-function famify(it){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls),k=Math.random()<.5&&mine?mine:pick(Object.keys(FAM)),F=FAM[k],nb=F.bases[tierOf(it.il)];
+function famify(it){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls),k=Math.random()<.5&&mine?mine:pick(Object.keys(FAM)),F=FAM[k],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];
   if(it.name&&it.base&&it.name.includes(it.base))it.name=it.name.replace(it.base,nb);else if(it.q===0)it.name=nb;it.base=nb;it.fam=k;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp;return it}
 /* Nonce always has one weapon the class can use, three item levels ahead of the character. */
 function classWeapon(il){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls);if(!mine)return null;const it=makeItem(Math.max(1,il|0),Math.random()<.35?2:1,'weapon');
   if(it.fam&&it.fam!==mine&&FAM[it.fam]){const old=FAM[it.fam];it.dmin=Math.max(1,Math.round(it.dmin/old.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax/old.dm));it.spd=(it.spd||0)-old.sp;it.fam=null}
-  if(it.fam!==mine){const F=FAM[mine],nb=F.bases[tierOf(it.il)];it.name=nb;it.base=nb;it.fam=mine;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp}
+  if(it.fam!==mine){const F=FAM[mine],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];it.name=nb;it.base=nb;it.fam=mine;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp}
   it.id=true;stampReq(it);return it}
 function famBonus(s){const w=G.eq.weapon;if(!w||!w.fam)return;if(typeof gearQuiet==='function'&&gearQuiet(w))return;const F=FAM[w.fam];if(F.cls!==G.cls)return;s.skills+=1;for(const k in F.st)s[k]=(s[k]||0)+F.st[k]}
 ITEM_HOOKS.push(function(it,il){if(it.slot==='weapon'&&it.q<4&&il>2&&G&&Math.random()<.4)famify(it);return it});
@@ -552,7 +552,8 @@ function weaponRole(it){
 function stampReq(it){
   if(!it||it.charm)return it;
   if(it.loan||it.free||it.slot==='ring'||it.slot==='amulet'){it.reqMgt=0;it.reqRef=0;it.reqBnd=0;return it}
-  const il=+it.il||0,q=it.q||0;let m=0,r=0,b=0;
+  /* A base with a drop level sets the requirement from that level, as Diablo's bases do; the rest keep item level. */
+  const il=it.ql!=null?it.ql*1.08+1:(+it.il||0),q=it.q||0,bw=typeof baseOf==='function'&&baseOf(it),wt=bw&&bw.wt;let m=0,r=0,b=0;
   if(it.slot==='weapon'){const role=weaponRole(it);
     if(role==='heavy')m=8+il*1.6;
     else if(role==='neutral'||role==='graft')m=4+il*.9;
@@ -560,10 +561,10 @@ function stampReq(it){
     else if(role==='shiv')r=4+il*.7;
     else if(role==='deck'||role==='pager')b=4+il*.9;
     else if(role==='notebook')m=(4+il*.9)/2}
-  else if(it.slot==='armor'){m=HEAVY_BODY[it.base]?6+il*1.15:il*.45}
+  else if(it.slot==='armor'){m=(HEAVY_BODY[it.base]||wt==='heavy')?6+il*1.15:il*.45}
   else if(it.slot==='helm')m=(6+il*1.15)*.6;
   else if(it.slot==='gloves'||it.slot==='belt')m=(4+il*.9)*.4;
-  else if(it.slot==='boots'){if(LIGHT_BOOT[it.base])r=il*.35;else m=(8+il*1.6)*.4}
+  else if(it.slot==='boots'){if(LIGHT_BOOT[it.base]||wt==='light')r=il*.35;else m=(8+il*1.6)*.4}
   it.reqMgt=reqBump(m,q);it.reqRef=reqBump(r,q);it.reqBnd=reqBump(b,q);return it}
 ITEM_HOOKS.push(function(it){return stampReq(it)});
 const STATN=['mgt','ref','vit','bnd'];
