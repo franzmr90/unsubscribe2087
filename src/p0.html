@@ -557,6 +557,32 @@ html[data-ui="touch"] .ssub .menuTabs button{min-height:44px}
   html[data-hand="left"] #sheetIn>.shead.nav{grid-column:1;flex-direction:column;margin:0 6px 0 -8px;border-left:0;border-right:1px solid var(--edge)}
   html[data-hand="left"] #sheetIn>.ssub,html[data-hand="left"] #sheetIn>.sseg{margin:0 -8px 0 0}
 }
+/* the slide-up item card (touch): anchored to the bottom, actions stuck to its foot, Close at the thumb end */
+#pop.sheetUp{padding:0;align-items:flex-end;background:rgba(5,4,9,.62)}
+#pop.sheetUp #popX{display:none}
+#pop.sheetUp #popIn{max-width:100%;width:100%;margin:0;max-height:min(88dvh,calc(100dvh - 44px - env(safe-area-inset-top,0px)));overflow-y:auto;overscroll-behavior:contain;background:#0d0a12;border-top:1px solid var(--gold);box-shadow:0 -12px 40px #000;padding:14px 10px 0;position:relative;animation:upIn .18s ease-out}
+#pop.sheetUp #popIn:before{content:"";position:sticky;top:-14px;display:block;width:44px;height:4px;margin:-8px auto 8px;border-radius:2px;background:var(--edge);z-index:3}
+@keyframes upIn{from{transform:translateY(40%);opacity:.3}to{transform:none;opacity:1}}
+@media (prefers-reduced-motion:reduce){#pop.sheetUp #popIn{animation:none}}
+#pop.sheetUp #popIn .card{box-shadow:none}
+#pop.sheetUp .upActs{position:sticky;bottom:0;z-index:4;margin:8px -10px 0;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:#0d0a12;border-top:1px solid var(--edge);display:flex;flex-direction:column;gap:6px}
+#pop.sheetUp .upActs .row{display:flex;gap:6px;margin:0}
+#pop.sheetUp .upActs .cmpActs button{flex:1 1 0;min-height:48px;margin:0}
+#pop.sheetUp .upFoot button{flex:1 1 0;min-height:44px;margin:0}
+#pop.sheetUp .upFoot .upX{flex:0 0 96px;border-color:var(--gold);color:var(--gold)}
+html[data-hand="left"] #pop.sheetUp .upFoot{flex-direction:row-reverse}
+#pop.sheetUp .moreActs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#pop.sheetUp .moreActs[hidden]{display:none}
+#pop.sheetUp .moreActs button{min-height:44px;margin:0}
+#pop.sheetUp:not(.full) .cmpBox>.cmpCol+.cmpCol{display:none}
+#pop.sheetUp:not(.full) .cmpDelta .dln:nth-child(n+4){display:none}
+#pop.sheetUp .cmpDelta{max-height:none}
+#pop.sheetUp .cmpFullB{width:100%;margin-top:6px;min-height:44px}
+@media (orientation:landscape) and (max-height:560px){
+  #pop.sheetUp{justify-content:flex-end}
+  html[data-hand="left"] #pop.sheetUp{justify-content:flex-start}
+  #pop.sheetUp #popIn{width:min(600px,74vw);max-height:calc(100dvh - 8px);border-left:1px solid var(--gold);border-right:1px solid var(--gold)}
+}
 .menuPane.off{max-height:0!important;overflow:hidden!important;margin:0!important;padding:0!important;border:0!important;pointer-events:none}
 .menuFoot{margin-top:auto;position:sticky;bottom:0;z-index:2;background:rgba(11,9,16,.96);padding:6px 0}
 html[data-ui="touch"] .menuFoot button{min-height:44px}

@@ -30,7 +30,9 @@ Menu opens Build while points wait. Stage 1, the shell, is on `claude/project-th
 `PLACES` / `navHoist` / `openMenu` beside `MENUV` in `src/p4.js`. A segment is a tab plus, for the hero sheet, the
 pane it shows (Gear > Stats is `char:standing`, Journal > World is `char:people`); a tab's own `menuBar` is
 moved into `.ssub` above the segments. Town screens (`only` holds no main tab) get a title and Done.
-`node tools/menu-shell.js` holds it. Stages 2-4 (item card sheet, the merges, the ? help) are not started.
+`node tools/menu-shell.js` holds it; stage 1 is merged and live. Stage 2, the slide-up item card (touch only:
+`upActsHTML` splits an `itemCard`'s buttons into the first two plus Fabricate and More; `#pop.sheetUp` in `src/p0.html`;
+swipes on `#pop`), is held by `node tools/item-sheet.js`. Stages 3-4 (the merges, the ? help) are not started.
 `item-compare`, `lockbox-tabs` and `input-layout` fail identically on `main` before this branch.
 
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
