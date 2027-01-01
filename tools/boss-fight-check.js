@@ -17,7 +17,8 @@ const ok=(n,c,d)=>{out.push((c?'  ok   ':'  FAIL ')+n+(d?'   '+d:''));if(!c)bad+
 /* run one fight at a fixed life fraction for `secs`, walking the player in a
    straight line so a predictor has something to predict */
 const FIGHT=(a)=>{const g=window.__g,W=g.W,P=g.P;W.bi=1;W.ents.length=0;W.fx.length=0;W.projs.length=0;
-  const e=g.spawn(a.k,P.x+4,P.y,{});e.aggro=true;e.p1=e.p2=e.asked=1;if(a.doubt)e.doubt=1;
+  /* dungeon arrivals sit in a corner room, so the spot four tiles east can be wall */
+  let e=g.spawn(a.k,P.x+4,P.y,{});for(const[dx,dy]of[[-4,0],[0,4],[0,-4],[3,3],[-3,3],[3,-3],[-3,-3]]){if(e)break;e=g.spawn(a.k,P.x+dx,P.y+dy,{})}for(let r=2;r<9&&!e;r++){const f=g.floorNear(P.x+r,P.y,8);if(f)e=g.spawn(a.k,f.x,f.y,{})}e.aggro=true;e.p1=e.p2=e.asked=1;if(a.doubt)e.doubt=1;
   let i=0;const o={lanes:0,pads:0,ring:0,board:0,slowDrain:0,white:0,kinds:{},aims:[],stopped:0,used:0};const seen=new Set();
   for(;i<a.secs*60;i++){e.hp=e.max*a.f;e.stun=0;if(g.mode!=='play')break;
     P.x+=Math.cos(i/90)*.02;g.update(1/60);

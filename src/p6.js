@@ -230,7 +230,7 @@ function storyStep(){const sg=storyGate();if(sg)return sg;
   if(G.q.q5===3&&!G.q.q6)return{n:'Act I complete',d:'Speak to Gramps in '+ZONES[HT()].n+' to begin Act II'};
   if(G.q.q5===3&&!G.act2)return{n:'Act I complete',d:'Take the Transit Gate to The Landing to begin Act II'};
   if(G.q.q10===3&&!G.q.q11)return{n:'Act II complete',d:'Speak to Gramps in '+ZONES[HT()].n+' to begin Act III'};
-  if(G.q.q10===3&&!G.act3)return{n:'Act II complete',d:'Take the Transit Gate to The Antechamber to begin Act III'};
+  if(G.q.q10===3&&!G.act3)return{n:'Act II complete',d:'Take the Transit Gate to Constitution Avenue to begin Act III'};
   for(const k in QUESTS){const st=G.q[k]||0;if(st===3)continue;const q=QUESTS[k],z=ZONES[q.zi],who=z.su&&z.su.q===k?z.su.n:ET[z.bossK||'boss'].n;
     if(st===2)return{n:q.n,d:'Return to '+(q.back||'Gramps')+' in '+ZONES[HT()].n};
     if(k==='q1'&&!st)return{n:q.n,d:'Speak to Gramps in Stillwater Commons'};

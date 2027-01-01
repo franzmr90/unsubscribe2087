@@ -45,6 +45,8 @@ BINTRO.boss.again.push('“You again. I raised the offer. It is worth less than 
 
 /* ---------- hooks from the game ---------- */
 function storyKill(e){if(!e)return;
+  if(e.su&&e.q==='q13')toast('The Chair: “Let the minutes show that we agreed with you throughout.”');
+  if(e.k==='boss3'&&!e.said2){e.said2=1;toast('MANDATE: “He leadeth me beside the still waters. That is all of it I was given. I never read the next line.”')}
   if(e.k==='boss'&&!e.said2){e.said2=1;toast('Pryce: “The same briefcase... buys less every year. I never once had to notice.”')}
   if(e.su&&e.q&&HALLORAN_BY[e.q]!==undefined){const id=MEMO_HALLORAN[HALLORAN_BY[e.q]];if(!G.memos.includes(id)){W.objs.push({k:'memo',x:e.x+.4,y:e.y+.3,id});if(!MEMO_HALLORAN.some(m=>G.memos.includes(m)))setTimeout(()=>toast('A page in a dead man’s handwriting. He was right about something.'),700)}}
   /* instant soup: only the Courthouse and the holding block below it carry it */
@@ -54,9 +56,12 @@ function storyEnter(zi){if(!G||!W)return;if(!G.memos.includes(MEMO_LENDER))G.mem
   if(HELD_AT.includes(zi))heldDoorPlace();
   if(ARRIVE[zi]){G.arr=G.arr||{};if(!G.arr[zi]){G.arr[zi]=1;setTimeout(()=>toast(ARRIVE[zi]),900)}}
   if(zi===8)skyEnter();
+  if(zi===13)minutesEnter();
+  if(zi===14&&!G.memos.includes(MEMO_BOARD))G.memos.push(MEMO_BOARD);
+  if(zi===16)archPlace();
   if(W.z.town&&G.soupQ===3&&!G.soupGramps&&zi===0){G.soupGramps=1;setTimeout(()=>toast('Gramps: “You paid off a boy’s soup debt and learned the interest rate. Most people learn it the other way round.”'),1200)}}
 function storyTown(zi){if(zi!==0)return;const g=W.npcs.find(n=>n.id==='gate');const x=g?g.x+1.6:13.5,y=g?g.y+.6:20.5;W.objs.push({k:'tin',x,y})}
-function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];return null}
+function storyAct(o){if(o.k==='tin')return['Look at the tin box',()=>tinTalk()];if(o.k==='arch')return['Read the inscription',()=>dlg('An inscription','SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE. Underneath, smaller: “Someone named a program that follows people after this verse. Then, presumably, they went to lunch.”',[['Walk on']])];return null}
 
 /* ---------- tweak 17: the collection box (Act I half) ---------- */
 function tinTalk(){const give=n=>{if(!(n>0))return;if(!spendSats(n,'Not enough sats'))return;G.tin=(G.tin||0)+n;sfx('coin');dlg('A tin box','“Nothing happens. That is exactly what it said would happen.”',[['Walk on']])};
@@ -64,7 +69,7 @@ function tinTalk(){const give=n=>{if(!(n>0))return;if(!spendSats(n,'Not enough s
 const GRAMPS_TIN='“You put sats in the tin? Nobody knows who empties it. My mother said it was the only honest box in the district, because it never told you what you were buying.”';
 
 /* ---------- tweak 3: the held door, one per act: the Hollow Galleria, the Updraft ---------- */
-const HELD_AT=[2,7];
+const HELD_AT=[2,7,13];
 /* A shutter on the way through. It lifts a beat before you reach it. Nothing announces it. */
 function heldDoorPlace(){if(W.objs.some(o=>o.k==='hdoor'))return;const fw=W.portals.find(p=>p.kind==='link'&&p.fwd);if(!fw||!W.start)return;
   const N=W.N,seen=new Int32Array(N*N).fill(-1),q=[(W.start.y|0)*N+(W.start.x|0)];seen[q[0]]=0;
@@ -94,11 +99,13 @@ function eduTalk(id){const L=EDU[id],q=G.soupQ|0,soup=G.soup|0;
   if(id==='dray'){if(q>=2)return dlg(L.n,'“I read the statement twice. I understood it. Nobody has ever done that to me before.”',[['Leave']]);return dlg(L.n,pick(L.say),[['Leave']])}}
 
 function storyTalk(id){if(EDU[id]){eduTalk(id);return true}if(id==='gardener'){gardenerTalk();return true}if(id==='gramps'&&G.tin&&!G.tinSaid){G.tinSaid=1;dlg('Gramps',GRAMPS_TIN,[['Fair enough']]);return true}return false}
-function storyTick(dt){if(W&&W.objs)heldDoorTick();if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
+function storyTick(dt){if(W&&W.objs)heldDoorTick();if(W&&W.zi===14)boardTick(dt||0);if(P&&P.tom>0){P.tom-=dt||0;heal(S.maxHp*.02*(dt||0))}}
 
 /* ---------- tweak 8: the greenhouses (Act II) ---------- */
 /* Arrival lines for areas whose sheet intro says something else. */
-const ARRIVE={8:'The Sky Gardens. Heated from below by the racks. Tomatoes grew here in January once.'};
+const ARRIVE={8:'The Sky Gardens. Heated from below by the racks. Tomatoes grew here in January once.',
+ 18:'Constitution Avenue. People have walked here in the wrong shoes to be right in a room. It did not help.',
+ 54:'SURELY GOODNESS AND MERCY SHALL FOLLOW ME ALL THE DAYS OF MY LIFE.'};
 const MEMO_PERMIT=memoAdd('Permit Condition 14','Waste heat from the facility shall be piped to the municipal greenhouses at no charge, in perpetuity. Approved within the hour. Signed for the county by a hydrologist who said afterward that a fight would have frightened her less.');
 LTAUNT.q7+=' Everything here is growing the wrong way. I have been asked to help.';
 const GARDENER={n:'The Gardener',col:'#7fae6a',say:'“The shears stopped. First tomatoes in January in sixty years. Do not tell the Board. They will want them rated.”'};
@@ -107,3 +114,20 @@ function skyEnter(){const a=W.start;if(!a)return;
   if(!G.memos.includes(MEMO_PERMIT)&&!W.objs.some(o=>o.k==='memo'&&o.id===MEMO_PERMIT)){const f=floorNear(a.x+3,a.y-2,6)||a;W.objs.push({k:'memo',x:f.x,y:f.y,id:MEMO_PERMIT})}
   if((G.q.q7|0)>=2&&!W.npcs.some(n=>n.id==='gardener')){const f=floorNear(a.x-2,a.y+1.5,5)||a;W.npcs.push({id:'gardener',x:f.x,y:f.y,name:GARDENER.n,col:GARDENER.col,act:'Talk to the Gardener'})}}
 function gardenerTalk(){const c=tomPrice();dlg(GARDENER.n,GARDENER.say,[['Eat a January Tomato ('+c+' cr)',()=>{if((G.credits|0)<c){toast('Not enough credits');sfx('err');return}G.credits-=c;P.tom=10;sfx('coin');float(P.x,P.y,'January Tomato','#e0704a',0);toast('Grown on heat somebody else wanted to throw away.')}],['Leave']])}
+
+/* ---------- tweak 9: the Board of Nine (Act III) ---------- */
+const MEMO_MINUTES=memoAdd('Minutes, June 2025','Present: nine. The guest from the university spoke for forty minutes on what happens once the paper is bigger than the metal. Every member agreed with every word. Motion to adopt the other plan. Carried, 9–0. The guest was thanked. Lunch was served.');
+const MEMO_BOARD=memoAdd('Where the Board Came From','The Board of Nine began as nine people in one room who agreed with everything they were told and signed the other thing, because none of them would ever pay for it themselves. The room has had new faces since. It has never had new habits.');
+function minutesEnter(){if(G.memos.includes(MEMO_MINUTES)||W.objs.some(o=>o.k==='memo'&&o.id===MEMO_MINUTES))return;const a=W.start;if(!a)return;const f=floorNear(a.x+2.5,a.y+1.5,6)||a;W.objs.push({k:'memo',x:f.x,y:f.y,id:MEMO_MINUTES})}
+const BOARD_BARK=['A very fair point.','I could not agree more.','Noted, with thanks.','We hear you.','Aye.'];
+const CHAIR_SAYS=[s=>'The Chair: “Motion: that '+s+' is the right answer. Carried, nine to nothing.”',s=>'The Chair: “The Board is grateful for your '+s+'. We have decided to do the other thing.”',()=>'The Chair: “Your point is well taken. It has been taken.”'];
+let boardT=3,chairSeen='';
+/* Directors agree out loud. The Chair reads your last skill back to you, and does the other
+   thing: it takes back a little of what you just did to it. */
+function boardTick(dt){boardT-=dt;if(boardT>0)return;boardT=4+Math.random()*3;
+  const ds=W.ents.filter(e=>e.k==='director'&&e.hp>0&&!e.su&&Math.hypot(e.x-P.x,e.y-P.y)<9);if(ds.length){const d=ds[(Math.random()*ds.length)|0];float(d.x,d.y-.6,BOARD_BARK[(Math.random()*BOARD_BARK.length)|0],'#d8d0b8',0)}
+  const c=W.ents.find(e=>e.su&&e.q==='q13'&&e.hp>0);if(!c||!P.lastSk||Math.hypot(c.x-P.x,c.y-P.y)>10)return;const key=P.lastSk+'|'+((G.time|0)>>3);if(key===chairSeen)return;chairSeen=key;
+  c.said=(c.said|0)+1;toast(CHAIR_SAYS[(c.said-1)%3](P.lastSk));c.hp=Math.min(c.max,c.hp+c.max*.04);float(c.x,c.y-.8,'The other thing','#c8b070',0)}
+
+/* ---------- tweak 10: Still Water's psalm ---------- */
+function archPlace(){if(W.objs.some(o=>o.k==='arch'))return;const d=W.portals.find(p=>p.kind==='link'&&p.to===54);if(!d)return;const f=floorNear(d.x+1,d.y,4)||d;W.objs.push({k:'arch',x:f.x,y:f.y})}

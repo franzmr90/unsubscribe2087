@@ -28,7 +28,7 @@ const ROWS = [
   {zi: 12, k: 'proxy', name: 'Vestibule proxy'},
   {zi: 14, k: 'director', name: 'Nine Chairs director'},
   {zi: 16, k: 'censor', name: 'Still Water censor'},
-  {zi: 16, k: 'boss3', boss: 1, name: 'MANDATE'},
+  {zi: 54, k: 'boss3', boss: 1, name: 'MANDATE'},
   {zi: 22, k: 'wisher', name: 'Mile wisher'},
   {zi: 22, k: 'companion', name: 'Mile companion'},
   {zi: 24, k: 'ctkr', name: 'Tomari caretaker'},

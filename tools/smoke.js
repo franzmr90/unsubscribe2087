@@ -33,6 +33,8 @@ for(let z=0;z<NZ;z++){
 // which reads as a broken tab.
 await sk(8);
 for(const t of ['char','items','skills','web','quests','story','codex','opts']){
+  /* the last zone may be a lair whose card locks its button for a few seconds; clear it first */
+  for(let i=0;i<40&&await p.evaluate(()=>!document.getElementById('dlg').hidden||!document.getElementById('scene').hidden);i++)await sk(1);
   await p.evaluate(t=>__g.openSheet(t,{}),t);await p.waitForTimeout(220);
   const len=await p.evaluate(()=>document.getElementById('sheetIn').innerHTML.length);
   if(len<200)errs.push('tab '+t+' rendered '+len+' chars');

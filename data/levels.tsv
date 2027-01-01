@@ -11,13 +11,13 @@ id	name	act	town	style	amb	lvl	mix	su_kind	su_name	su_mods	su_quest	boss	boss_ki
 9	The Data Lake			lake	0.74	21	seer:3 aegis:3 splitter:3 hr:2 tick:3	mech	Lethe, Archivist of the Lake	leech boom	q8										Flooded halls of memory, violet to the horizon. Every letter the world deleted is down there somewhere, and something is drowning them one at a time.	dungeon	58	up:46 door:10		
 10	The Boardwalk			walk	0.4	23	lancer:3 aegis:2 seer:3 mech:2 ad:2	lancer	Concierge Sterling	fast strong	q9					1					White stone, warm light, no prices on anything. If you have to ask, the machines have already been called.	field	120	s:9 n:11 door:47	1	
 11	The Mezzanine			mezz	0.5	25	seer:3 aegis:3 lancer:3 mech:2														Marble, carpet, and nobody at the desks. The higher you go, the more the quiet costs.	dungeon	58	door:10 up:48	1	
-12	The Vestibule			vest	0.6	30	proxy:3 censor:3 lancer:2 aegis:2 seer:2	seer	The Receptionist	fast shield	q11										A waiting room the size of a cathedral. Every chair faces a door, and the door has no handle on this side.					
-13	The Hall of Minutes			minutes	0.66	33	director:2 censor:3 splitter:2 proxy:3 hr:2	hr	The Recording Secretary	leech arc	q12										Every decision ever made about you is shelved here, bound in green. None of them were made by anyone.					
-14	The Nine Chairs			chairs	0.6	36	director:4 proxy:3 censor:2 aegis:2	director	The Chair	strong shield	q13										The boardroom. Nine chairs around a table, and eight of them are occupied by things that were people when they sat down.					
-15	Rack Nine			rack	0.42	39	proxy:3 censor:3 seer:2 aegis:2 tick:3 mech:2	mech	Defrag Prime	arc boom	q14										White floors, red light, and a hum you feel in your teeth. This is what MANDATE is made of. It knows exactly where you are standing.					
-16	Still Water			still	0.496	42	proxy:3 censor:3 director:2					1	boss3	proxy	q15	1					A dark room with a floor like a lake at night. In the middle of it, a plain black slab that has never lost anything.					
+12	The Vestibule			vest	0.6	29	proxy:3 censor:3 lancer:2 aegis:2 seer:2	seer	The Receptionist	fast shield	q11										A waiting room the size of a cathedral. Every chair faces a door, and the door has no handle on this side.	field	110	s:18 n:13 door:50	1	
+13	The Hall of Minutes			minutes	0.66	31	director:2 censor:3 splitter:2 proxy:3 hr:2	hr	The Recording Secretary	leech arc	q12										Every decision ever made about you is shelved here, bound in green. None of them were made by anyone.	dungeon	58	door:12 down:51	1	
+14	The Nine Chairs			chairs	0.6	34	director:4 proxy:3 censor:2 aegis:2	director	The Chair	strong shield	q13										The boardroom. Nine chairs around a table, and eight of them are occupied by things that were people when they sat down.	dungeon	54	door:51 down:15	1	
+15	Rack Nine			rack	0.42	36	proxy:3 censor:3 seer:2 aegis:2 tick:3 mech:2	mech	Defrag Prime	arc boom	q14										White floors, red light, and a hum you feel in your teeth. This is what MANDATE is made of. It knows exactly where you are standing.	field	120	s:14 door:52 down:53	1	
+16	The Way to Still Water			still	0.496	40	proxy:3 censor:3 director:2									1					The floor is black glass and the ceiling is lost. Above the far arch, someone carved a line of scripture and did not finish thinking about it.	dungeon	56	up:53 down:54		
 17	The Landing	2	1	landing	0.3																					
-18	The Antechamber	3	1	wait	0.5																					
+18	Constitution Avenue	3	1	wait	0.5																					
 19	Sealed Proceedings			trib	0.6	1	bot:3	hr	The Respondent	strong shield								1								
 20	The Bull Run			moor	0.3	1	bull:1	bull	The Golden Bull	strong fast						1			1		A green field under a sky that only goes up. Hundreds of them, golden, snorting, and every one of them certain. The Office of Price Stability has always said this place does not exist.					
 21	Cutler Avenue	4	1	cutler	0.25																					
@@ -49,3 +49,8 @@ id	name	act	town	style	amb	lvl	mix	su_kind	su_name	su_mods	su_quest	boss	boss_ki
 47	The Service Corridors			walk	0.66	24	lancer:3 aegis:2 seer:2 mech:2 ad:3														Behind the white stone, the corridors are grey and narrow. Everything the Boardwalk needs comes through here, and nobody looks at it.	side	46	up:10		10
 48	The Upper Mezzanine			mezz	0.56	26	seer:3 aegis:3 lancer:3 mech:2														Offices with the doors open and the chairs pushed in. Someone tidied for a visitor.	dungeon	52	down:11 up:49		11
 49	The Cloud			mezz	0.5	27	seer:3 aegis:3 lancer:3 mech:2					1	boss2	aegis	q10						One desk, one chair turned to face the door, and a woman who has never needed to raise her voice. She has been expecting you.	lair	34	down:48		11
+50	The Waiting Rooms			vest	0.66	30	proxy:3 censor:3 lancer:2 seer:2														Room after room of chairs facing doors. Each ticket says you are next.	side	48	up:12		12
+51	The Hall of Minutes, Archive			minutes	0.62	33	director:2 censor:3 splitter:2 proxy:3 hr:2														The bound years go down further than the building. The oldest are about people who never knew they were discussed.	dungeon	52	up:13 door:14		13
+52	The Cold Aisle			rack	0.7	38	proxy:3 censor:3 tick:3 mech:2														Cold air poured from the floor to keep the thinking fast. Your breath shows. Its does not.	side	46	up:15		15
+53	Rack Nine, Sublevel			rack	0.6	39	proxy:3 censor:3 seer:2 aegis:2 mech:2														Under the racks, the cables run in rivers. Every one of them carries something about someone.	dungeon	54	up:15 down:16		15
+54	Still Water			still	0.5	42	proxy:3 censor:3 director:2					1	boss3	proxy	q15						A dark room with a floor like a lake at night. In the middle of it, a plain black slab that has never lost anything.	lair	34	up:16		16

@@ -145,7 +145,7 @@ async function ready(page) {
   const bosses = [
     { zi: 43, lvl: 12, name: 'Pryce', q: 'q5' },
     { zi: 49, lvl: 27, name: 'Vale', q: 'q10' },
-    { zi: 16, lvl: 42, name: 'MANDATE', q: 'q15' },
+    { zi: 54, lvl: 42, name: 'MANDATE', q: 'q15' },
     { zi: 26, lvl: 57, name: 'Curator', q: 'q20' },
     { zi: 32, lvl: 72, name: 'PROVIDENCE', q: 'q25' }
   ];
