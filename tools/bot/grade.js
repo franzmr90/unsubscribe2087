@@ -8,18 +8,23 @@ function grade(L) {
   const why = [];
   if (!L || !L.samples) return {pass: false, why: ['no log: ' + (L && L.end)]};
   const last = L.samples[L.samples.length - 1] || {};
-  const lazy = L.samples.filter(s => s.sp + s.ap + s.wp > 1).length;
-  if (lazy) why.push(lazy + ' of ' + L.samples.length + ' samples had points waiting');
+  const waits = s => s && s.sp + s.ap + s.wp > 1, lazy = L.samples.filter((s, i) => waits(s) && waits(L.samples[i - 1])).length;   /* two samples in a row: one alone is a level gained in the last tick */
+  if (lazy) why.push(lazy + ' of ' + L.samples.length + ' samples had points still waiting a minute later');
   const casts = Object.values(L.casts || {}), total = casts.reduce((a, b) => a + b, 0);
   const distinct = casts.filter(n => n >= 3).length;
   const top = total ? Math.max(...casts) / total : 1;
-  if ((last.lvl || 1) >= 6 && distinct < 3) why.push('only ' + distinct + ' skills cast three or more times');
-  if (top > 0.8 && total > 50) why.push('one skill is ' + Math.round(top * 100) + '% of casts');
+  /* the checks ask only for what the build could do: skills in the rotation it had learned
+     (rows open at levels 1, 4, 9, 26 and 51), and escapes are cast when in danger, not on a schedule */
+  const roles = L.roles || [], learned = new Set(Object.keys(L.learnedAt || {}));
+  const fightSk = roles.length ? [...new Set(roles.filter(r => r.role !== 'escape' && learned.has(r.n)).map(r => r.n))] : null;
+  const need = fightSk ? Math.min(3, fightSk.length) : 3;
+  if ((last.lvl || 1) >= 6 && distinct < need) why.push('only ' + distinct + ' skills cast three or more times (' + need + ' learned)');
+  if (top > 0.8 && total > 50 && (!fightSk || fightSk.length >= 3)) why.push('one skill is ' + Math.round(top * 100) + '% of casts');
   /* every skill the rotation lists and the hero had learned for ten game minutes should have gone off at least once */
-  const idle = Object.entries(L.learnedAt || {}).filter(([n, t]) => (L.rotation || []).includes(n) && (L.simTime || 0) - t > 600 && !(L.casts || {})[n]).map(([n]) => n);
+  const idle = Object.entries(L.learnedAt || {}).filter(([n, t]) => (L.rotation || []).includes(n) && !roles.some(r => r.n === n && r.role === 'escape') && (L.simTime || 0) - t > 600 && !(L.casts || {})[n]).map(([n]) => n);
   if (idle.length) why.push('never cast ' + idle.join(', ') + ' though it was learned and in the rotation');
   const basicShare = L.basic / Math.max(1, L.basic + total);
-  if (basicShare > 0.6) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
+  if (basicShare > 0.6 && L.held !== null) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
   const lv = (last.lvl || 1);
   if (lv >= 8 && (L.gear || []).length < Math.floor(lv / 4)) why.push('wore only ' + (L.gear || []).length + ' upgrades by level ' + lv);
   if ((L.swapBacks || 0) > 2) why.push('put gear back on ' + L.swapBacks + ' times after taking it off: the gear score disagrees with itself');
@@ -27,7 +32,7 @@ function grade(L) {
   if (stuck > 4) why.push('stuck ' + stuck + ' times');
   if (!/^done/.test(L.end || '')) why.push('did not finish: ' + L.end);
   if ((L.errors || []).length) why.push((L.errors || []).length + ' page errors');
-  return {pass: !why.length, why, distinct, top: +top.toFixed(2), basicShare: +basicShare.toFixed(2)};
+  return {pass: !why.length, why, swings: L.held === null, distinct, top: +top.toFixed(2), basicShare: +basicShare.toFixed(2)};
 }
 
 function report(runs, opt) {

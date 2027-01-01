@@ -28,6 +28,7 @@ function brain(cfg) {
   const bossK = k => /^boss\d?$/.test(k);
   const hyp = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
   const main = B.main === undefined ? B.sl[0] : B.main;
+  const held = cfg.rot && 'hold' in cfg.rot ? cfg.rot.hold : main;   /* the button held down in a fight; null = the basic swing (a form, or the witness's marked swings) */
 
   const log = {
     build: cfg.build, name: B.n, seed: cfg.seed, adaptive: !!cfg.adaptive,
@@ -71,6 +72,8 @@ function brain(cfg) {
   function spendAttrs() {
     const G = g.G; if (!(G.ap > 0)) return 0;
     let spent = 0;
+    /* first what the hero already wears: a piece short of Might, Reflex or Bandwidth works at a penalty, and a person fixes that with the first points */
+    for (const it of Object.values(G.eq || {})) { if (!it || !it.slot) continue; for (const sh of g.reqShortfall(it)) { const n = Math.min(G.ap, sh.short); if (n > 0) { G.at[sh.key] += n; G.ap -= n; spent += n; log.reqSpend += n; } } }
     const want = wantedBlocked();
     if (want) for (const s of want.short) { const k = s.key, n = Math.min(G.ap, s.short); if (n > 0) { G.at[k] += n; G.ap -= n; spent += n; log.reqSpend += n; } }
     const ks = ['mgt', 'ref', 'vit', 'bnd'];
@@ -100,7 +103,8 @@ function brain(cfg) {
     while (g.webPts() > 0 && guard-- > 0) {
       const ra = Object.keys(G.web).filter(k => k.startsWith(a + '_')).length, rb = Object.keys(G.web).filter(k => k.startsWith(b + '_')).length;
       const arm = (rb < 7 && rb < ra) ? b : a;                  // the plan's first arm to ten, the second to seven, taken in turn
-      const id = g.webNext(arm) || g.webNext(arm === a ? b : a); if (!id) break;
+      const spare = B.web3 != null ? [B.web3] : [(a + 1) % 8, (a + 7) % 8, (b + 1) % 8, (b + 7) % 8].filter(x => x !== a && x !== b);   /* both planned arms full: walk out a neighbour, as a player would, rather than sit on points */
+      const id = g.webNext(arm) || g.webNext(arm === a ? b : a) || spare.map(x => g.webNext(x)).find(Boolean); if (!id) break;
       G.web[id] = 1; n++; log.web.push({lvl: G.lvl, id});
     }
     return n;
@@ -246,6 +250,7 @@ function brain(cfg) {
   const ORDER = ['escape', 'buff', 'big', 'aoe', 'prime', 'main'];
   const roles = ROT.roles.slice().sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role));
   log.rotation = [...new Set(roles.map(r => SK[r.i].n))];
+  log.roles = roles.map(r => ({i: r.i, n: SK[r.i].n, role: r.role})); log.held = held == null ? null : SK[held].n;
   function castable(i) { const G = g.G, P = g.P; if (!G.sk[i] || !SK[i].a) return false; if ((P.cd[i] || 0) > 0.02) return false; if (G.en < (SK[i].cost || 0)) return false; return true; }
   function holds(w, i, e, d) {
     const G = g.G, S = g.S, P = g.P;
@@ -256,9 +261,29 @@ function brain(cfg) {
     if (w.pack) { const v = (g.SKV[cls] || [])[i] || {}; const r = v.r || 3; if (count(e ? e.x : P.x, e ? e.y : P.y, Math.min(r, 4)) < w.pack) return false; }
     if (w.fresh && e && (bot.hitAt[i] && bot.hitAt[i].e === e && G.time - bot.hitAt[i].t < 4)) return false;
     if (w.far && !(d > w.far)) return false;
+    /* states a person watches on the screen: their own summons, auras, forms, buffs, the witness's Record and Testimony, corpses underfoot */
+    const live = k => (g.W.allies || []).filter(a => a.hp > 0 && !a.remote && (k === '*' || a.kind === k)).length;
+    const capOf = n => typeof n === 'string' ? Function('L', 'min', 'floor', 'return ' + n)(G.sk[i] || 1, Math.min, Math.floor) : n;   /* caps that grow with rank, written as the sheet writes them */
+    if (w.allies && live(w.allies[0]) >= capOf(w.allies[1])) return false;
+    if (w.p && !((P[w.p[0]] || 0) >= w.p[1])) return false;                  // a counter on the hero, e.g. Rehearsal charges (P.reh)          // fewer than N of this summon alive
+    if (w.have && live(w.have[0]) < w.have[1]) return false;                  // at least N alive, to spend them
+    if (w.aura && P.aura && P.aura.i === i) return false;                     // an aura is switched on once, not re-cast
+    if (w.off && (P[w.off] || 0) > 0) return false;                           // a timed buff still running
+    if (w.on && !((P[w.on] || 0) > 0)) return false;                          // only while that buff runs
+    if (w.form !== undefined && (G.form || null) !== w.form) return false;   // homesteader chassis: null, 'hound', 'hull', or a worn machine
+    if (w.record && (+((P.tag ? P : G).page) || 0) < w.record) return false;  // the witness's Record, 0-100
+    if (w.tes != null && !(e && (e.tes || 0) >= w.tes)) return false;         // Testimony on the target
+    if (w.noTes && e && (e.tes || 0) > 0) return false;
+    if (w.lone && e && count(e.x, e.y, 3) > w.lone) return false;             // no more than N foes round the target (a hop into a crowd is a death)
+    if (w.corpse && !(P.corpses || []).some(c => c.t > 0 && Math.hypot(c.x - P.x, c.y - P.y) < w.corpse)) return false;
     return true;
   }
-  function reachOf(i) { const v = (g.SKV[cls] || [])[i] || {}; if (v.k === 'bolt' || v.k === 'trail') return (v.r || 5) + 0.2; if (v.k === 'ring' || v.k === 'patch') return Math.max(v.r || 2, 2.2); if (v.k === 'arc') return (v.reach || 2.4); return 99; }
+  function reachOf(i) {   /* the game's own aim table first: a placed skill reaches its throw plus most of its radius */
+    const sp = g.aimSpec && g.aimSpec(i);
+    if (sp && sp.kind === 'blob') return (sp.reach || 0) + (sp.r || 1) * 0.6;
+    if (sp && (sp.kind === 'dir' || sp.kind === 'line')) return sp.reach;
+    return reachOf0(i); }
+  function reachOf0(i) { const v = (g.SKV[cls] || [])[i] || {}; if (v.k === 'bolt' || v.k === 'trail') return (v.r || 5) + 0.2; if (v.k === 'ring' || v.k === 'patch') return Math.max(v.r || 2, 2.2); if (v.k === 'arc') return (v.reach || 2.4); return 99; }
   function castAt(i, e) {
     const G = g.G, P = g.P;
     if (e) P.spot = {x: e.x, y: e.y};
@@ -313,14 +338,14 @@ function brain(cfg) {
         if (G.sk[r.i] && SK[r.i].a && (P.cd[r.i] || 0) <= 0.02 && G.en < (SK[r.i].cost || 0) && (r.role === 'buff' || d <= reachOf(r.i) + (e.r || 0.4)) && holds(r.when, r.i, e, d)) log.starved[SK[r.i].n] = (log.starved[SK[r.i].n] || 0) + 1;
         continue;
       }
-      if (r.role !== 'buff' && r.role !== 'escape' && d > reachOf(r.i) + (e.r || 0.4)) continue;
+      if (r.role !== 'buff' && r.role !== 'escape' && d > (r.reach || reachOf(r.i)) + (e.r || 0.4)) continue;
       if (ROT.reserve && r.role !== 'escape' && G.en - (SK[r.i].cost || 0) < ROT.reserve && r.role !== 'main') continue;
       if (!holds(r.when, r.i, e, d)) continue;
       if (castAt(r.i, r.role === 'escape' ? {x: P.x * 2 - e.x, y: P.y * 2 - e.y} : e)) return;
     }
     const reach = ROT.reach + (e.r || 0.4);
     if (d > reach) { toward(e.x, e.y); return; }
-    if (g.G.sk[main] && g.G.en >= (SK[main].cost || 0) && d <= reachOf(main) + (e.r || 0.4)) return;   /* a person holds the main skill on the mouse button: it fires when it is back, with no basic swing in between */
+    if (held != null && g.G.sk[held] && g.G.en >= (SK[held].cost || 0) && d <= reachOf(held) + (e.r || 0.4)) return;   /* a person holds the main skill on the mouse button: it fires when it is back, with no basic swing in between */
     log.basic++;
     g.mouseClick('left', e.x, e.y, {hover: {kind: 'foe', o: e, x: e.x, y: e.y, r: (e.r || 0.4) + 1.05}});
   }
@@ -370,6 +395,13 @@ function brain(cfg) {
     if (g.actBriefHold(target) || g.actBriefHold(TOWN[act])) return {kind: 'talk', who: 'gramps', blob};
     if (bot.wantFarm) { bot.wantFarm = false; const fz = target > FIRST[act] ? target - 1 : target; log.farms.push({lvl: G.lvl, zi: fz, why: bot.farmWhy}); return {kind: 'farm', zi: fz <= G.unlocked ? fz : target}; }
     if (G.portal && G.portal.zi === target) return {kind: 'back'};
+    if (g.actRoute && g.actRoute(act).length) {   /* connected world: the furthest lit waypoint on the way, else walk out of town */
+      const r = g.actRoute(act), ti = r.indexOf(target);
+      let best = null; for (let k = 0; k <= (ti < 0 ? r.length - 1 : ti); k++) if (g.wpLit(r[k]) && r[k] !== FIRST[act]) best = r[k];
+      if (best != null && W.zi !== best) return {kind: 'travel', zi: best};
+      if (W.zi === TOWN[act]) return {kind: 'exit'};
+      return {kind: 'travel', zi: TOWN[act]};
+    }
     if (target <= G.unlocked) return {kind: 'travel', zi: target};
     if (W.zi === TOWN[act] && target === FIRST[act]) return {kind: 'exit'};
     if (target - 1 >= FIRST[act] && target - 1 <= G.unlocked) return {kind: 'walk-next', zi: target - 1};
@@ -482,13 +514,22 @@ function brain(cfg) {
     if (lootNear()) return 'loot';
     if (su && hyp(su, P) < 30) { fight(su); return 'su'; }
     const goal = g.goalPt();
-    if (goal && goal !== W.goal) {
+    if (goal && goal !== W.goal && goal.kind !== 'link') {   /* in the connected world goalPt falls back to the next link portal: that is walked below, after clearing */
       if (hyp(goal, P) < 1.9 && goal.k) { useNear(o => o === goal, 'obj', 2.1); if (!goal.used) toward(goal.x, goal.y); return; }
       toward(goal.x, goal.y); return 'goal';
     }
     if (hunt()) return 'hunt';
     const s = g.storyStep(), back = /return to|speak to|talk to/i.test(s.d || '');
     const next = W.portals.find(p => p.kind === 'next');
+    /* connected world (PR 146): areas join by link portals; follow the game's own next hop toward the act's goal.
+       An edge fires only while the hero is walking, so keep clicking past it; a stair is used like a portal. */
+    const hop = !back && g.nextHop ? W.portals.find(p => p.kind === 'link' && g.nextHop() && p.to === g.nextHop().to) : null;
+    if (hop) {
+      const d = hyp(hop, P);
+      if (hop.edge) { if (d < 2.5) { const dx = hop.x - P.x, dy = hop.y - P.y, L = Math.hypot(dx, dy) || 1; const N = W.N || Math.sqrt(W.map.length), tx = hop.x + dx / L, ty = hop.y + dy / L, past = W.map[Math.floor(ty) * N + Math.floor(tx)] === 1; g.mouseClick('left', past ? tx : hop.x, past ? ty : hop.y, {hover: null}); bot.moveT = 0.2; }   /* the edge fires only on a step that ends within a pace of it; a click into rock never starts one */ else toward(hop.x, hop.y); }
+      else if (d < 1.4) g.usePortal(hop); else toward(hop.x, hop.y);
+      return 'hop';
+    }
     if (back || !next) {
       if (goal && hyp(goal, P) > 2 && !back && W.zi !== bot.seenGoal) { toward(goal.x, goal.y); if (hyp(goal, P) < 2.5) bot.seenGoal = W.zi; return; }
       bot.home = back ? 'story' : 'zone done'; return;

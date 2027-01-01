@@ -26,7 +26,7 @@ const SEEDS = (process.env.BOT_SEEDS || '12648430').split(',').map(Number);
 const STOP_ACT = +(process.env.BOT_STOP_ACT == null ? 1 : process.env.BOT_STOP_ACT);
 const WALL = +(process.env.BOT_WALL_MIN || 40) * 60000;
 const CLIPS = process.env.BOT_CLIPS === '1';
-const html = fs.readFileSync(path.join(root, 'dist/unsubscribe.html'), 'utf8');
+const html = fs.readFileSync(process.env.BOT_HTML || path.join(root, 'dist/unsubscribe.html'), 'utf8');   /* BOT_HTML: test against another build, e.g. an unmerged branch */
 const wait = ms => new Promise(r => setTimeout(r, ms));
 fs.mkdirSync(path.join(OUT, 'clips'), {recursive: true});
 
