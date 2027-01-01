@@ -169,14 +169,29 @@ function brain(cfg) {
   /* ---------------- moving ---------------- */
   function nearest(maxD, pred) {
     const P = g.P; let b = null, bd = maxD;
-    for (const e of g.W.ents) { if (!(e.hp > 0) || e.mp || e.ally) continue; if (pred && !pred(e)) continue; const d = hyp(e, P); if (d < bd) { bd = d; b = e; } }
+    for (const e of g.W.ents) { if (!(e.hp > 0) || e.mp || e.ally || (e._botSkip || 0) > g.G.time) continue; if (pred && !pred(e)) continue; const d = hyp(e, P); if (d < bd) { bd = d; b = e; } }
     return b ? {e: b, d: bd} : null;
   }
   function count(x, y, r) { let n = 0; for (const e of g.W.ents) if (e.hp > 0 && !e.mp && !e.ally && Math.hypot(e.x - x, e.y - y) <= r + (e.r || 0.4)) n++; return n; }
+  /* the game's pathFind gives up after 3200 tiles, which is not enough for a winding district; the pilot keeps its own map route for long walks */
+  function route(tx, ty) {
+    const W = g.W, P = g.P, N = W.N, M = W.map, tile = (x, y) => x >= 0 && y >= 0 && x < N && y < N && M[y * N + x] === 1;
+    let gx = tx | 0, gy = ty | 0;
+    if (!tile(gx, gy)) { let bd = 99; for (let y = gy - 4; y <= gy + 4; y++) for (let x = gx - 4; x <= gx + 4; x++) if (tile(x, y)) { const d = Math.hypot(x - tx, y - ty); if (d < bd) { bd = d; gx = x; gy = y; } } }
+    const key = W.zi + ':' + gx + ',' + gy;
+    const sx = P.x | 0, sy = P.y | 0;
+    if (bot.rt && bot.rt.key === key) { const i = bot.rt.path.findIndex(p => Math.abs(p.x - sx) + Math.abs(p.y - sy) <= 1); if (i >= 0) { bot.rt.path = bot.rt.path.slice(i); return bot.rt.path; } }
+    const prev = new Int32Array(N * N).fill(-1), q = [sy * N + sx]; prev[q[0]] = q[0];
+    for (let h = 0; h < q.length; h++) { const k = q[h], x = k % N, y = (k / N) | 0; if (x === gx && y === gy) break; for (const [dx, dy] of [[1, 0], [-1, 0], [0, 1], [0, -1]]) { const nx = x + dx, ny = y + dy; if (!tile(nx, ny)) continue; const nk = ny * N + nx; if (prev[nk] >= 0) continue; prev[nk] = k; q.push(nk); } }
+    const goal = gy * N + gx; if (prev[goal] < 0) { bot.rt = null; return null; }
+    const path = []; for (let k = goal; k !== prev[k]; k = prev[k]) path.push({x: k % N + 0.5, y: ((k / N) | 0) + 0.5}); path.reverse();
+    bot.rt = {key, path}; return path;
+  }
   function toward(x, y) {
     if (bot.moveT > 0) { bot.moveT -= DT; return; }
     const P = g.P; if (Math.hypot(x - P.x, y - P.y) < 0.6) return;
     bot.moveT = 0.4;
+    if (Math.hypot(x - P.x, y - P.y) > 7) { const r = route(x, y); if (r && r.length > 2) { const hop = r[Math.min(6, r.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; } }
     const path = g.pathFind(x, y);
     if (path && path.length) { const hop = path[Math.min(10, path.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; }
     const ang = Math.atan2(y - P.y, x - P.x);
@@ -256,9 +271,21 @@ function brain(cfg) {
     }
     return false;
   }
+  /* a person gives up on a foe they cannot reach or hurt: after 7s with no damage done and no ground gained, skip it for a while and walk somewhere else */
+  function watchdog(e, d) {
+    const G = g.G, w = bot.fw;
+    if (!w || w.e !== e) { bot.fw = {e, t0: G.time, hp: e.hp, d}; return false; }
+    if (e.hp < w.hp * 0.985 || d < w.d - 1) { bot.fw = {e, t0: G.time, hp: e.hp, d}; return false; }
+    if (G.time - w.t0 < 7) return false;
+    if (!bossK(e.k)) e._botSkip = G.time + 25;   /* a boss in an untouchable phase is not given up on: step away, hit the adds, come back */
+    bot.fw = null; bot.tgt = null; bot.skips = (bot.skips || 0) + 1;
+    const a = rnd() * 6.283; bot.wander = {x: g.P.x + Math.cos(a) * 6, y: g.P.y + Math.sin(a) * 6, until: G.time + 3};
+    return true;
+  }
   function fight(e) {
     const G = g.G, S = g.S, P = g.P, d = hyp(e, P);
     bot.fought = G.time;
+    if (watchdog(e, d)) return;
     if (dodgeWarn()) return;
     const hp = G.hp / S.maxHp;
     if (hp < ROT.stim && G.stims > 0 && G.hp < S.maxHp * 0.9 && (P.stimT || 0) <= 0) { g.stim(); log.stims++; P.stimT = 1.2; }
@@ -364,7 +391,9 @@ function brain(cfg) {
     bot.moveT = Math.min(bot.moveT, 0.1); toward(d.x, d.y);
     return true;
   }
-  function fieldTick() {
+  function act(k) { bot.acts[k] = (bot.acts[k] || 0) + 1; return k; }
+  function fieldTick() { bot.acts = bot.acts || {}; const k = fieldTick_(); if (k) act(k); }
+  function fieldTick_() {
     const G = g.G, W = g.W, P = g.P;
     if (bot.order !== 'back') for (const tp of W.portals) if (tp.cast) tp.wasOut = false;   /* an open town portal is not walked into by accident */
     if (W.z.pre) {
@@ -400,20 +429,27 @@ function brain(cfg) {
       return;
     }
     bossBook();
+    if (bot.wander && G.time < bot.wander.until) { bot.moveT = 0; toward(bot.wander.x, bot.wander.y); return 'wander'; }
     const why = needTown();
     if (why && !nearest(5)) { bot.home = why; return; }
-    const boss = W.z.boss ? bossEnt() : null;
-    if (boss) { const t = nearest(3, e => !bossK(e.k)); fight(t && t.d + 0.4 < hyp(boss, P) ? t.e : boss); return; }
-    const su = W.ents.find(e => e.hp > 0 && e.su && e.q && (G.q[e.q] || 0) < 2);
+    const boss = W.z.boss ? bossEnt() : null;   /* bossEnt uses nearest(), so a boss the pilot cannot hurt is skipped for a while too */
+    if (boss) { const t = nearest(3, e => !bossK(e.k)); fight(t && t.d + 0.4 < hyp(boss, P) ? t.e : boss); return 'boss'; }
+    const su = W.ents.find(e => e.hp > 0 && e.su && e.q && (G.q[e.q] || 0) < 2 && !((e._botSkip || 0) > G.time));
+    /* a quest lieutenant standing inside a wall cannot be reached by anyone; a player saves, exits and comes back to a fresh district, so the pilot does the same and writes it down */
+    if (su) {
+      const N = W.N, t = W.map[(su.y | 0) * N + (su.x | 0)];
+      if (t !== 1) { bot.walled = (bot.walled || 0) + DT; if (bot.walled > 30) { bot.walled = 0; log.notes.push('lieutenant ' + (su.name || su.k) + ' stuck inside a wall in ' + W.z.n + ' at ' + su.x.toFixed(1) + ',' + su.y.toFixed(1) + ' (' + Math.round(su.hp / su.max * 100) + '% life): re-entered a fresh district'); const zs = g.ZS(); delete zs[W.zi]; g.enter(W.zi, {fresh: true}); return 'reroll'; } }
+      else bot.walled = 0;
+    }
     const threat = nearest(ROT.kite ? 7.5 : 6.5);
-    if (threat) { const tgt = bot.tgt && bot.tgt.hp > 0 && hyp(bot.tgt, P) < 9 ? bot.tgt : threat.e; bot.tgt = tgt; fight(tgt); return; }
+    if (threat) { const tgt = bot.tgt && bot.tgt.hp > 0 && hyp(bot.tgt, P) < 9 ? bot.tgt : threat.e; bot.tgt = tgt; fight(tgt); return 'fight'; }
     bot.tgt = null;
-    if (lootNear()) return;
-    if (su && hyp(su, P) < 30) { fight(su); return; }
+    if (lootNear()) return 'loot';
+    if (su && hyp(su, P) < 30) { fight(su); return 'su'; }
     const goal = g.goalPt();
     if (goal && goal !== W.goal) {
       if (hyp(goal, P) < 1.9 && goal.k) { useNear(o => o === goal, 'obj', 2.1); if (!goal.used) toward(goal.x, goal.y); return; }
-      toward(goal.x, goal.y); return;
+      toward(goal.x, goal.y); return 'goal';
     }
     const s = g.storyStep(), back = /return to|speak to|talk to/i.test(s.d || '');
     const next = W.portals.find(p => p.kind === 'next');
@@ -422,6 +458,7 @@ function brain(cfg) {
       bot.home = back ? 'story' : 'zone done'; return;
     }
     if (hyp(next, P) < 1.4) g.usePortal(next); else toward(next.x, next.y);
+    return 'next';
   }
   bot.step = function (n) {
     let steps = 0;
@@ -429,7 +466,7 @@ function brain(cfg) {
       if (g.mode !== 'play') break;
       const G = g.G, W = g.W; if (!W || !g.P) break;
       if (bot.lastZi !== W.zi) {
-        bot.lastZi = W.zi; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
+        bot.lastZi = W.zi; bot.acts = {}; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
         if (bot.order === 'next' && W.zi !== bot.orderZi) bot.order = null;
         if (bot.order === 'exit' || bot.order === 'back') bot.order = null;
         if (W.z.town) bot.order = bot.order === 'farm' ? null : bot.order;
@@ -451,8 +488,8 @@ function brain(cfg) {
       if (g.mode !== 'play') break;
       g.update(DT); steps++;
       if (bot.clip) bot.clip.frames++;
-      if (!W.z.town && stuck()) { log.notes.push('stuck in ' + W.z.n); bot.stuckT = 0; bot.home = 'stuck'; }
-      if (!W.z.town && !W.z.pre && G.time - bot.zoneT0 > (cfg.zoneCap || 900)) { log.notes.push('left ' + W.z.n + ' after ' + (cfg.zoneCap || 900) + 's'); bot.zoneT0 = G.time; bot.home = 'zone timeout'; }
+      if (!W.z.town && stuck()) { log.notes.push('stuck in ' + W.z.n + ' doing ' + JSON.stringify(bot.acts) + ' at ' + g.P.x.toFixed(1) + ',' + g.P.y.toFixed(1) + ' goal ' + JSON.stringify(g.goalPt() && [+g.goalPt().x.toFixed(1), +g.goalPt().y.toFixed(1), g.goalPt().k]) + ' order ' + bot.order); bot.acts = {}; bot.stuckT = 0; bot.home = 'stuck'; }
+      if (!W.z.town && !W.z.pre && G.time - bot.zoneT0 > (cfg.zoneCap || 600)) { log.notes.push('left ' + W.z.n + ' after ' + (cfg.zoneCap || 600) + 's doing ' + JSON.stringify(bot.acts) + ' goal ' + JSON.stringify(g.goalPt() && {x: +g.goalPt().x.toFixed(1), y: +g.goalPt().y.toFixed(1), k: g.goalPt().k}) + ' at ' + g.P.x.toFixed(1) + ',' + g.P.y.toFixed(1)); bot.zoneT0 = G.time; bot.home = 'zone timeout'; }
     }
     const G = g.G, W = g.W;
     return {mode: g.mode, steps, zi: W && W.zi, zone: W && W.z && W.z.n, town: !!(W && W.z && W.z.town), pre: !!(W && W.z && W.z.pre),
@@ -471,7 +508,7 @@ function brain(cfg) {
   bot.sample = function () {
     const G = g.G, S = g.S;
     const s = {t: +G.time.toFixed(0), lvl: G.lvl, zi: g.W.zi, hp: Math.round(S.maxHp), en: Math.round(S.maxEn), armor: Math.round(S.armor), dmin: S.dmin, dmax: S.dmax,
-      sk: G.sk.slice(), at: Object.assign({}, G.at), web: Object.keys(G.web || {}).length, sp: G.sp, ap: G.ap, wp: g.webPts(),
+      sk: G.sk.slice(), at: Object.assign({}, G.at), web: Object.keys(G.web || {}).length, sp: G.sp, ap: G.ap, wp: g.webPts(), skips: bot.skips || 0,
       eq: Object.fromEntries(Object.entries(G.eq).map(([k, it]) => [k, it ? {n: it.name, q: it.q, il: it.il} : null])), credits: Math.round(G.credits), sats: G.sats | 0, stims: G.stims, merc: G.merc ? (G.merc.dead ? 'dead' : G.merc.k) : null};
     log.samples.push(s); return s;
   };

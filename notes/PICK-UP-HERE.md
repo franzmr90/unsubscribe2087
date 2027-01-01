@@ -24,6 +24,13 @@ phrases, the new ones naming a base kind and sometimes an elite base (`phraseFit
 `node tools/sets-words-check.js` hold C and D. `node tools/loot-sim.js` is the yardstick
 (before/after in `notes/loot-sim-*.md`), `node tools/rolls-check.js` holds it. The knob is `TIERW` in `src/p2.js`.
 
+**Balance bots (2027-01-01):** plan at https://claude.ai/artifact/9MdsKzWV24SEZxDRrmda9D (Micah approved: all 24 builds,
+full run-throughs, one decent-player setting, adaptive off plus one pass on, solo with hirelings, Normal first).
+`node tools/bot/run.js` plays a fresh level-1 character on one build (`BOT_BUILDS=class.key`, `BOT_SEEDS`,
+`BOT_STOP_ACT`, `BOT_CLIPS=1`); `tools/bot/rotations.js` holds the hand-written rotations (only Wrecking Crew and
+Chain Reaction so far), `tools/bot/grade.js` the play-quality card. Act I pilot report: `notes/bot/REPORT.md`.
+Runs are not bit-for-bit repeatable (dialog buttons unlock on real time), so read three seeds, not one.
+
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
 two endings and the prequel fights once at the cage. What was built and what is left:
 `notes/BOSSES-back-half.md`, section "As built". Branch `claude/project-thread-32qdsr`, not merged.

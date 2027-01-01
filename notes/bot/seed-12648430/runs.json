@@ -1,0 +1,3891 @@
+{
+ "runs": [
+  {
+   "build": "scrapper.crew",
+   "name": "Wrecking Crew",
+   "seed": 12648430,
+   "adaptive": false,
+   "casts": {
+    "Stop Sign": 294,
+    "Turnstile": 74,
+    "Earthbreaker": 12,
+    "Overtime": 7
+   },
+   "basic": 39,
+   "points": [
+    {
+     "lvl": 2,
+     "i": 2,
+     "n": "Iron Hide",
+     "rank": 1
+    },
+    {
+     "lvl": 3,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 2
+    },
+    {
+     "lvl": 4,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 1
+    },
+    {
+     "lvl": 4,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 2
+    },
+    {
+     "lvl": 5,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 3
+    },
+    {
+     "lvl": 6,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 3
+    },
+    {
+     "lvl": 7,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 4
+    },
+    {
+     "lvl": 8,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 4
+    },
+    {
+     "lvl": 9,
+     "i": 5,
+     "n": "War Horn",
+     "rank": 1
+    },
+    {
+     "lvl": 10,
+     "i": 8,
+     "n": "Solidarity",
+     "rank": 1
+    },
+    {
+     "lvl": 10,
+     "i": 1,
+     "n": "Hurl",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 4,
+     "n": "Picket Rush",
+     "rank": 1
+    },
+    {
+     "lvl": 12,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 5
+    },
+    {
+     "lvl": 13,
+     "i": 7,
+     "n": "Earthbreaker",
+     "rank": 1
+    },
+    {
+     "lvl": 14,
+     "i": 6,
+     "n": "Overtime",
+     "rank": 1
+    },
+    {
+     "lvl": 16,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 6
+    },
+    {
+     "lvl": 18,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 7
+    },
+    {
+     "lvl": 19,
+     "i": 8,
+     "n": "Solidarity",
+     "rank": 2
+    }
+   ],
+   "attrs": [
+    {
+     "lvl": 2,
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 2,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 3,
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 4,
+     "at": {
+      "mgt": 8,
+      "ref": 2,
+      "vit": 5,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 5,
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 7,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 6,
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 9,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 7,
+     "at": {
+      "mgt": 15,
+      "ref": 5,
+      "vit": 10,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 8,
+     "at": {
+      "mgt": 18,
+      "ref": 5,
+      "vit": 12,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 9,
+     "at": {
+      "mgt": 20,
+      "ref": 6,
+      "vit": 14,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 10,
+     "at": {
+      "mgt": 22,
+      "ref": 7,
+      "vit": 16,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 11,
+     "at": {
+      "mgt": 25,
+      "ref": 8,
+      "vit": 17,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 12,
+     "at": {
+      "mgt": 28,
+      "ref": 8,
+      "vit": 19,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 13,
+     "at": {
+      "mgt": 30,
+      "ref": 9,
+      "vit": 21,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 32,
+      "ref": 10,
+      "vit": 23,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 35,
+      "ref": 11,
+      "vit": 24,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 15,
+     "at": {
+      "mgt": 38,
+      "ref": 11,
+      "vit": 26,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 16,
+     "at": {
+      "mgt": 40,
+      "ref": 12,
+      "vit": 28,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 18,
+     "at": {
+      "mgt": 45,
+      "ref": 14,
+      "vit": 31,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 19,
+     "at": {
+      "mgt": 48,
+      "ref": 14,
+      "vit": 33,
+      "bnd": 0
+     }
+    }
+   ],
+   "web": [
+    {
+     "lvl": 2,
+     "id": "0_1"
+    },
+    {
+     "lvl": 3,
+     "id": "1_1"
+    },
+    {
+     "lvl": 4,
+     "id": "0_2"
+    },
+    {
+     "lvl": 5,
+     "id": "1_2"
+    },
+    {
+     "lvl": 6,
+     "id": "0_3"
+    },
+    {
+     "lvl": 7,
+     "id": "1_3"
+    },
+    {
+     "lvl": 8,
+     "id": "0_4"
+    },
+    {
+     "lvl": 9,
+     "id": "1_4"
+    },
+    {
+     "lvl": 10,
+     "id": "0_5"
+    },
+    {
+     "lvl": 11,
+     "id": "1_5"
+    },
+    {
+     "lvl": 12,
+     "id": "0_6"
+    },
+    {
+     "lvl": 13,
+     "id": "1_6"
+    },
+    {
+     "lvl": 14,
+     "id": "0_7"
+    },
+    {
+     "lvl": 15,
+     "id": "1_7"
+    },
+    {
+     "lvl": 16,
+     "id": "0_8"
+    },
+    {
+     "lvl": 18,
+     "id": "0_9"
+    },
+    {
+     "lvl": 18,
+     "id": "0_10"
+    },
+    {
+     "lvl": 19,
+     "id": "1_8"
+    }
+   ],
+   "gear": [
+    {
+     "lvl": 2,
+     "where": "town",
+     "slot": "boots",
+     "name": "Static Stride",
+     "q": 2,
+     "il": 2,
+     "gain": 0.114,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "town",
+     "slot": "armor",
+     "name": "Blight Mantle",
+     "q": 2,
+     "il": 3,
+     "gain": 0.102,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "town",
+     "slot": "gloves",
+     "name": "Work Gloves of the Tick",
+     "q": 1,
+     "il": 3,
+     "gain": 0.07,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "vendor",
+     "slot": "belt",
+     "name": "Humming Zip-Tie Sash",
+     "q": 1,
+     "il": 4,
+     "gain": 0.068,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "vendor",
+     "slot": "ring",
+     "name": "Static Copper Band",
+     "q": 1,
+     "il": 4,
+     "gain": 0.241,
+     "old": null
+    },
+    {
+     "lvl": 4,
+     "where": "vendor",
+     "slot": "amulet",
+     "name": "Static Lanyard of Warding",
+     "q": 1,
+     "il": 4,
+     "gain": 0.239,
+     "old": null
+    },
+    {
+     "lvl": 6,
+     "where": "town",
+     "slot": "boots",
+     "name": "Deadline",
+     "q": 4,
+     "il": 5,
+     "gain": 0.152,
+     "old": null
+    },
+    {
+     "lvl": 6,
+     "where": "town",
+     "slot": "ring",
+     "name": "Rune Loop",
+     "q": 2,
+     "il": 4,
+     "gain": 0.11,
+     "old": "Static Copper Band"
+    },
+    {
+     "lvl": 9,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Tuned Road Sign of the Tick",
+     "q": 1,
+     "il": 9,
+     "gain": 1.357,
+     "old": "Stop Sign (loaner)"
+    },
+    {
+     "lvl": 9,
+     "where": "vendor",
+     "slot": "amulet",
+     "name": "Orientation Lanyard",
+     "q": 3,
+     "il": 10,
+     "gain": 0.089,
+     "old": "Static Lanyard of Warding"
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "belt",
+     "name": "Ember Coil",
+     "q": 2,
+     "il": 6,
+     "gain": 0.063,
+     "old": "Humming Zip-Tie Sash"
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "helm",
+     "name": "Orientation Badge",
+     "q": 3,
+     "il": 8,
+     "gain": 0.051,
+     "old": "Lucky Bike Helmet"
+    },
+    {
+     "lvl": 10,
+     "where": "vendor",
+     "slot": "amulet",
+     "name": "Brutal Dog Tag of the Quill",
+     "q": 1,
+     "il": 12,
+     "gain": 0.13,
+     "old": "Orientation Lanyard"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "armor",
+     "name": "The Founder’s Hoodie",
+     "q": 4,
+     "il": 11,
+     "gain": 0.197,
+     "old": "Blight Mantle"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Girder of Execution",
+     "q": 1,
+     "il": 14,
+     "gain": 0.737,
+     "old": "Tuned Road Sign of the Tick"
+    },
+    {
+     "lvl": 19,
+     "where": "town",
+     "slot": "belt",
+     "name": "Right to Repair",
+     "q": 4,
+     "il": 12,
+     "gain": 0.045,
+     "old": "Ember Coil"
+    },
+    {
+     "lvl": 19,
+     "where": "vendor",
+     "slot": "helm",
+     "name": "Viper Visage",
+     "q": 2,
+     "il": 20,
+     "gain": 0.276,
+     "old": "Orientation Badge"
+    }
+   ],
+   "town": [
+    {
+     "lvl": 1,
+     "zi": 33,
+     "c0": 120,
+     "s0": 0,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "hire": true,
+     "c1": 32,
+     "s1": 0
+    },
+    {
+     "lvl": 2,
+     "zi": 0,
+     "c0": 31,
+     "s0": 2,
+     "id": 0,
+     "sold": 1,
+     "repair": 0,
+     "stims": 3,
+     "bought": "Ash Clutch",
+     "revive": false,
+     "c1": 31,
+     "s1": 0
+    },
+    {
+     "lvl": 2,
+     "zi": 0,
+     "c0": 40,
+     "s0": 1,
+     "id": "paid",
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "bought": "Zip-Tie Sash of the Rat",
+     "revive": false,
+     "c1": 40,
+     "s1": 0
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 161,
+     "s0": 11,
+     "id": "paid",
+     "sold": 1,
+     "repair": 0,
+     "stims": 4,
+     "bought": "Humming Zip-Tie Sash",
+     "revive": true,
+     "c1": 109,
+     "s1": 5
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 109,
+     "s0": 5,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 2,
+     "bought": "Static Copper Band",
+     "c1": 109,
+     "s1": 1
+    },
+    {
+     "lvl": 4,
+     "zi": 0,
+     "c0": 134,
+     "s0": 11,
+     "id": "paid",
+     "sold": 3,
+     "repair": 3,
+     "stims": 1,
+     "bought": "Static Lanyard of Warding",
+     "revive": true,
+     "c1": 78,
+     "s1": 6
+    },
+    {
+     "lvl": 6,
+     "zi": 0,
+     "c0": 381,
+     "s0": 17,
+     "id": "paid",
+     "sold": 3,
+     "repair": 3,
+     "stims": 4,
+     "revive": true,
+     "c1": 317,
+     "s1": 11
+    },
+    {
+     "lvl": 9,
+     "zi": 0,
+     "c0": 804,
+     "s0": 33,
+     "id": 0,
+     "sold": 1,
+     "repair": 4,
+     "stims": 5,
+     "bought": "Tuned Road Sign of the Tick",
+     "revive": true,
+     "c1": 728,
+     "s1": 23
+    },
+    {
+     "lvl": 10,
+     "zi": 0,
+     "c0": 750,
+     "s0": 32,
+     "id": 2,
+     "sold": 5,
+     "repair": 1,
+     "stims": 0,
+     "bought": "Brutal Dog Tag of the Quill",
+     "c1": 750,
+     "s1": 33
+    },
+    {
+     "lvl": 14,
+     "zi": 0,
+     "c0": 1484,
+     "s0": 64,
+     "id": 4,
+     "sold": 12,
+     "repair": 4,
+     "stims": 0,
+     "bought": "Girder of Execution",
+     "revive": true,
+     "c1": 1388,
+     "s1": 69
+    },
+    {
+     "lvl": 19,
+     "zi": 0,
+     "c0": 3180,
+     "s0": 106,
+     "id": 3,
+     "sold": 8,
+     "repair": 4,
+     "stims": 0,
+     "bought": "Viper Visage",
+     "revive": true,
+     "c1": 3064,
+     "s1": 103
+    }
+   ],
+   "deaths": [
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 2,
+     "t": 27.5,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 2,
+     "t": 55.5,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 3,
+     "t": 117.4,
+     "boss": false
+    }
+   ],
+   "zones": [
+    {
+     "zi": 33,
+     "n": "Ubiquitous Enterprises, 2015",
+     "lvl": 1,
+     "t": 0,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 1,
+     "t": 0,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 2,
+     "t": 27.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 2,
+     "t": 28.2,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 2,
+     "t": 55.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 2,
+     "t": 56.2,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 117.4,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 117.4,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 207.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 207.9,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 4,
+     "t": 241.3,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 4,
+     "t": 241.3,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 4,
+     "t": 267.3,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 6,
+     "t": 335,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 6,
+     "t": 335,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 6,
+     "t": 351.5,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 9,
+     "t": 441.2,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 9,
+     "t": 441.2,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 10,
+     "t": 497.3,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 10,
+     "t": 497.3,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 10,
+     "t": 520.9,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 14,
+     "t": 599.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 14,
+     "t": 599.5,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 14,
+     "t": 613.1,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 19,
+     "t": 708.5,
+     "town": true,
+     "ml": 0
+    }
+   ],
+   "bosses": [
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 16,
+     "ml": 12,
+     "t0": 664.6999999999432,
+     "hp0": 1,
+     "deaths0": 3,
+     "stims0": 10,
+     "win": true,
+     "sec": 22.4
+    }
+   ],
+   "stims": 22,
+   "dodges": 9,
+   "dodgeMiss": 4,
+   "farms": [
+    {
+     "lvl": 3,
+     "zi": 1,
+     "why": "3 deaths in The Parcel Moors"
+    }
+   ],
+   "notes": [],
+   "unspentPeak": 14,
+   "reqSpend": 0,
+   "pickups": 0,
+   "vendorBuys": 9,
+   "samples": [
+    {
+     "t": 0,
+     "lvl": 1,
+     "zi": 33,
+     "hp": 130,
+     "en": 52,
+     "armor": 0,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 0,
+      "ref": 0,
+      "vit": 0,
+      "bnd": 0
+     },
+     "web": 0,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Bent Rebar",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 120,
+     "sats": 0,
+     "stims": 3,
+     "merc": null
+    },
+    {
+     "t": 62,
+     "lvl": 2,
+     "zi": 1,
+     "hp": 170,
+     "en": 54,
+     "armor": 5,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 2,
+      "bnd": 0
+     },
+     "web": 1,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": {
+       "n": "Static Stride",
+       "q": 2,
+       "il": 2
+      },
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 43,
+     "sats": 0,
+     "stims": 0,
+     "merc": "dead"
+    },
+    {
+     "t": 123,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 205,
+     "en": 73,
+     "armor": 15,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 1,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": null,
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 109,
+     "sats": 5,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 183,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 205,
+     "en": 73,
+     "armor": 15,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 3,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": null,
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 109,
+     "sats": 5,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 244,
+     "lvl": 4,
+     "zi": 1,
+     "hp": 231,
+     "en": 75,
+     "armor": 22,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 8,
+      "ref": 2,
+      "vit": 5,
+      "bnd": 0
+     },
+     "web": 3,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": null,
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Static Lanyard of Warding",
+       "q": 1,
+       "il": 4
+      }
+     },
+     "credits": 78,
+     "sats": 6,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 306,
+     "lvl": 5,
+     "zi": 2,
+     "hp": 269,
+     "en": 77,
+     "armor": 23,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      3,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 7,
+      "bnd": 0
+     },
+     "web": 4,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": null,
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Static Lanyard of Warding",
+       "q": 1,
+       "il": 4
+      }
+     },
+     "credits": 143,
+     "sats": 6,
+     "stims": 3,
+     "merc": "dead"
+    },
+    {
+     "t": 367,
+     "lvl": 7,
+     "zi": 3,
+     "hp": 330,
+     "en": 90,
+     "armor": 36,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      4,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 15,
+      "ref": 5,
+      "vit": 10,
+      "bnd": 0
+     },
+     "web": 6,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Static Lanyard of Warding",
+       "q": 1,
+       "il": 4
+      }
+     },
+     "credits": 376,
+     "sats": 15,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 427,
+     "lvl": 8,
+     "zi": 3,
+     "hp": 356,
+     "en": 92,
+     "armor": 36,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 18,
+      "ref": 5,
+      "vit": 12,
+      "bnd": 0
+     },
+     "web": 7,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Static Lanyard of Warding",
+       "q": 1,
+       "il": 4
+      }
+     },
+     "credits": 753,
+     "sats": 32,
+     "stims": 1,
+     "merc": "dead"
+    },
+    {
+     "t": 489,
+     "lvl": 10,
+     "zi": 3,
+     "hp": 452,
+     "en": 96,
+     "armor": 59,
+     "dmin": 21,
+     "dmax": 36,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 22,
+      "ref": 7,
+      "vit": 16,
+      "bnd": 0
+     },
+     "web": 9,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Tuned Road Sign of the Tick",
+       "q": 1,
+       "il": 9
+      },
+      "helm": {
+       "n": "Lucky Bike Helmet",
+       "q": 1,
+       "il": 7
+      },
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Humming Zip-Tie Sash",
+       "q": 1,
+       "il": 4
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Orientation Lanyard",
+       "q": 3,
+       "il": 10
+      }
+     },
+     "credits": 750,
+     "sats": 32,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 551,
+     "lvl": 12,
+     "zi": 4,
+     "hp": 568,
+     "en": 127,
+     "armor": 62,
+     "dmin": 21,
+     "dmax": 36,
+     "sk": [
+      5,
+      1,
+      1,
+      4,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 28,
+      "ref": 8,
+      "vit": 19,
+      "bnd": 0
+     },
+     "web": 11,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Tuned Road Sign of the Tick",
+       "q": 1,
+       "il": 9
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "Blight Mantle",
+       "q": 2,
+       "il": 3
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Ember Coil",
+       "q": 2,
+       "il": 6
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Brutal Dog Tag of the Quill",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 1175,
+     "sats": 46,
+     "stims": 8,
+     "merc": "dead"
+    },
+    {
+     "t": 611,
+     "lvl": 14,
+     "zi": 4,
+     "hp": 635,
+     "en": 157,
+     "armor": 90,
+     "dmin": 29,
+     "dmax": 48,
+     "sk": [
+      5,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 35,
+      "ref": 11,
+      "vit": 24,
+      "bnd": 0
+     },
+     "web": 13,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Girder of Execution",
+       "q": 1,
+       "il": 14
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "The Founder’s Hoodie",
+       "q": 4,
+       "il": 11
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Ember Coil",
+       "q": 2,
+       "il": 6
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Brutal Dog Tag of the Quill",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 1388,
+     "sats": 69,
+     "stims": 10,
+     "merc": "guard"
+    },
+    {
+     "t": 700,
+     "lvl": 18,
+     "zi": 5,
+     "hp": 681,
+     "en": 165,
+     "armor": 94,
+     "dmin": 29,
+     "dmax": 48,
+     "sk": [
+      7,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 45,
+      "ref": 14,
+      "vit": 31,
+      "bnd": 0
+     },
+     "web": 17,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Girder of Execution",
+       "q": 1,
+       "il": 14
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "The Founder’s Hoodie",
+       "q": 4,
+       "il": 11
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Ember Coil",
+       "q": 2,
+       "il": 6
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Brutal Dog Tag of the Quill",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 3117,
+     "sats": 106,
+     "stims": 6,
+     "merc": "dead"
+    },
+    {
+     "t": 709,
+     "lvl": 19,
+     "zi": 0,
+     "hp": 778,
+     "en": 168,
+     "armor": 135,
+     "dmin": 29,
+     "dmax": 48,
+     "sk": [
+      7,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 48,
+      "ref": 14,
+      "vit": 33,
+      "bnd": 0
+     },
+     "web": 18,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Girder of Execution",
+       "q": 1,
+       "il": 14
+      },
+      "helm": {
+       "n": "Viper Visage",
+       "q": 2,
+       "il": 20
+      },
+      "armor": {
+       "n": "The Founder’s Hoodie",
+       "q": 4,
+       "il": 11
+      },
+      "gloves": {
+       "n": "Work Gloves of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "boots": {
+       "n": "Deadline",
+       "q": 4,
+       "il": 5
+      },
+      "belt": {
+       "n": "Right to Repair",
+       "q": 4,
+       "il": 12
+      },
+      "ring": {
+       "n": "Rune Loop",
+       "q": 2,
+       "il": 4
+      },
+      "amulet": {
+       "n": "Brutal Dog Tag of the Quill",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 3064,
+     "sats": 103,
+     "stims": 10,
+     "merc": "guard"
+    }
+   ],
+   "end": "done: act 1 done",
+   "lvl": 19,
+   "deathsTotal": 3,
+   "kills": 277,
+   "simTime": 709,
+   "q": {
+    "q1": 3,
+    "q2": 3,
+    "q3": 3,
+    "q4": 3,
+    "q5": 3,
+    "q6": 1,
+    "q7": 0,
+    "q8": 0,
+    "q9": 0,
+    "q10": 0,
+    "q11": 0,
+    "q12": 0,
+    "q13": 0,
+    "q14": 0,
+    "q15": 0,
+    "q16": 0,
+    "q17": 0,
+    "q18": 0,
+    "q19": 0,
+    "q20": 0,
+    "q21": 0,
+    "q22": 0,
+    "q23": 0,
+    "q24": 0,
+    "q25": 0
+   },
+   "credits": 3064,
+   "sats": 103,
+   "wallMs": 117476,
+   "errors": [],
+   "clips": [
+    "clips/scrapper-crew-12648430-pack-act1.mp4",
+    "clips/scrapper-crew-12648430-boss-z5.mp4"
+   ],
+   "grade": {
+    "pass": true,
+    "why": [],
+    "distinct": 4,
+    "top": 0.76,
+    "basicShare": 0.09
+   }
+  },
+  {
+   "build": "hacker.chain",
+   "name": "Chain Reaction",
+   "seed": 12648430,
+   "adaptive": false,
+   "casts": {
+    "Arc Chain": 161,
+    "Spark Lance": 399,
+    "Null Nova": 5,
+    "Black Storm": 5
+   },
+   "basic": 252,
+   "points": [
+    {
+     "lvl": 2,
+     "i": 1,
+     "n": "Spark Lance",
+     "rank": 1
+    },
+    {
+     "lvl": 3,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 2
+    },
+    {
+     "lvl": 4,
+     "i": 3,
+     "n": "Null Nova",
+     "rank": 1
+    },
+    {
+     "lvl": 4,
+     "i": 2,
+     "n": "Cipher Ward",
+     "rank": 1
+    },
+    {
+     "lvl": 5,
+     "i": 5,
+     "n": "Overclock",
+     "rank": 1
+    },
+    {
+     "lvl": 6,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 3
+    },
+    {
+     "lvl": 7,
+     "i": 1,
+     "n": "Spark Lance",
+     "rank": 2
+    },
+    {
+     "lvl": 8,
+     "i": 5,
+     "n": "Overclock",
+     "rank": 2
+    },
+    {
+     "lvl": 9,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 4
+    },
+    {
+     "lvl": 10,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 6,
+     "n": "Black Storm",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 2
+    },
+    {
+     "lvl": 12,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 5
+    },
+    {
+     "lvl": 13,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 3
+    },
+    {
+     "lvl": 14,
+     "i": 3,
+     "n": "Null Nova",
+     "rank": 2
+    },
+    {
+     "lvl": 16,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 6
+    },
+    {
+     "lvl": 17,
+     "i": 1,
+     "n": "Spark Lance",
+     "rank": 3
+    }
+   ],
+   "attrs": [
+    {
+     "lvl": 2,
+     "at": {
+      "mgt": 1,
+      "ref": 0,
+      "vit": 2,
+      "bnd": 2
+     }
+    },
+    {
+     "lvl": 3,
+     "at": {
+      "mgt": 1,
+      "ref": 1,
+      "vit": 3,
+      "bnd": 5
+     }
+    },
+    {
+     "lvl": 4,
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 5,
+      "bnd": 7
+     }
+    },
+    {
+     "lvl": 5,
+     "at": {
+      "mgt": 3,
+      "ref": 1,
+      "vit": 6,
+      "bnd": 10
+     }
+    },
+    {
+     "lvl": 6,
+     "at": {
+      "mgt": 4,
+      "ref": 1,
+      "vit": 8,
+      "bnd": 12
+     }
+    },
+    {
+     "lvl": 7,
+     "at": {
+      "mgt": 5,
+      "ref": 1,
+      "vit": 9,
+      "bnd": 15
+     }
+    },
+    {
+     "lvl": 8,
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 11,
+      "bnd": 17
+     }
+    },
+    {
+     "lvl": 9,
+     "at": {
+      "mgt": 6,
+      "ref": 2,
+      "vit": 12,
+      "bnd": 20
+     }
+    },
+    {
+     "lvl": 10,
+     "at": {
+      "mgt": 7,
+      "ref": 2,
+      "vit": 14,
+      "bnd": 22
+     }
+    },
+    {
+     "lvl": 11,
+     "at": {
+      "mgt": 7,
+      "ref": 3,
+      "vit": 15,
+      "bnd": 25
+     }
+    },
+    {
+     "lvl": 12,
+     "at": {
+      "mgt": 8,
+      "ref": 3,
+      "vit": 17,
+      "bnd": 27
+     }
+    },
+    {
+     "lvl": 13,
+     "at": {
+      "mgt": 9,
+      "ref": 3,
+      "vit": 18,
+      "bnd": 30
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 20,
+      "bnd": 32
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 10,
+      "ref": 4,
+      "vit": 21,
+      "bnd": 35
+     }
+    },
+    {
+     "lvl": 15,
+     "at": {
+      "mgt": 11,
+      "ref": 4,
+      "vit": 23,
+      "bnd": 37
+     }
+    },
+    {
+     "lvl": 16,
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 24,
+      "bnd": 40
+     }
+    },
+    {
+     "lvl": 17,
+     "at": {
+      "mgt": 13,
+      "ref": 4,
+      "vit": 26,
+      "bnd": 42
+     }
+    },
+    {
+     "lvl": 18,
+     "at": {
+      "mgt": 13,
+      "ref": 5,
+      "vit": 27,
+      "bnd": 45
+     }
+    }
+   ],
+   "web": [
+    {
+     "lvl": 2,
+     "id": "0_1"
+    },
+    {
+     "lvl": 3,
+     "id": "3_1"
+    },
+    {
+     "lvl": 4,
+     "id": "0_2"
+    },
+    {
+     "lvl": 5,
+     "id": "3_2"
+    },
+    {
+     "lvl": 6,
+     "id": "0_3"
+    },
+    {
+     "lvl": 7,
+     "id": "3_3"
+    },
+    {
+     "lvl": 8,
+     "id": "0_4"
+    },
+    {
+     "lvl": 9,
+     "id": "3_4"
+    },
+    {
+     "lvl": 10,
+     "id": "0_5"
+    },
+    {
+     "lvl": 11,
+     "id": "3_5"
+    },
+    {
+     "lvl": 12,
+     "id": "0_6"
+    },
+    {
+     "lvl": 13,
+     "id": "3_6"
+    },
+    {
+     "lvl": 14,
+     "id": "0_7"
+    },
+    {
+     "lvl": 15,
+     "id": "3_7"
+    },
+    {
+     "lvl": 16,
+     "id": "0_8"
+    },
+    {
+     "lvl": 17,
+     "id": "0_9"
+    },
+    {
+     "lvl": 18,
+     "id": "0_10"
+    }
+   ],
+   "gear": [
+    {
+     "lvl": 3,
+     "where": "vendor",
+     "slot": "armor",
+     "name": "Barbed Hi-Vis Vest of the Rat",
+     "q": 1,
+     "il": 4,
+     "gain": 0.142,
+     "old": null
+    },
+    {
+     "lvl": 4,
+     "where": "vendor",
+     "slot": "boots",
+     "name": "Storm Track",
+     "q": 2,
+     "il": 5,
+     "gain": 0.07,
+     "old": null
+    },
+    {
+     "lvl": 4,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Cracked Tablet of the Rat",
+     "q": 1,
+     "il": 3,
+     "gain": 0.957,
+     "old": "Bent Rebar"
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "gloves",
+     "name": "Gloom Hand",
+     "q": 2,
+     "il": 3,
+     "gain": 0.108,
+     "old": "Sturdy Work Gloves"
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "amulet",
+     "name": "Rubber Duck",
+     "q": 4,
+     "il": 6,
+     "gain": 0.061,
+     "old": "Lanyard of the Rat"
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "armor",
+     "name": "Static Carapace",
+     "q": 2,
+     "il": 1,
+     "gain": 0.024,
+     "old": "Barbed Hi-Vis Vest of the Rat"
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "ring",
+     "name": "Gloom Loop",
+     "q": 2,
+     "il": 9,
+     "gain": 0.525,
+     "old": "Tuned Copper Band of the Tick"
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.26,
+     "old": "Cracked Tablet of the Rat"
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "gloves",
+     "name": "Hardened Nitrile Gloves of the Tick",
+     "q": 1,
+     "il": 7,
+     "gain": 0.033,
+     "old": "Gloom Hand"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.513,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "helm",
+     "name": "Rune Visage",
+     "q": 2,
+     "il": 11,
+     "gain": 0.21,
+     "old": null
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "boots",
+     "name": "Gloom Spur",
+     "q": 2,
+     "il": 9,
+     "gain": 0.087,
+     "old": "Storm Track"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.064,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.508,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.064,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.508,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.064,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.508,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "gloves",
+     "name": "Vicious Rivet Gauntlets",
+     "q": 1,
+     "il": 15,
+     "gain": 0.129,
+     "old": "Hardened Nitrile Gloves of the Tick"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.063,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.516,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.063,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.516,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.063,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.516,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.06,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.529,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.06,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.529,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.06,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.529,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.06,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.529,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "belt",
+     "name": "Charged Webbing Strap",
+     "q": 1,
+     "il": 18,
+     "gain": 0.07,
+     "old": "Barbed Zip-Tie Sash"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.058,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.531,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.058,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.531,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.058,
+     "old": "Striker’s Placard"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Striker’s Placard",
+     "q": 3,
+     "il": 11,
+     "gain": 0.531,
+     "old": "Vicious Cracked Tablet"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Vicious Cracked Tablet",
+     "q": 1,
+     "il": 6,
+     "gain": 0.058,
+     "old": "Striker’s Placard"
+    }
+   ],
+   "town": [
+    {
+     "lvl": 1,
+     "zi": 33,
+     "c0": 120,
+     "s0": 0,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "hire": true,
+     "c1": 32,
+     "s1": 0
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 189,
+     "s0": 3,
+     "id": 0,
+     "sold": 3,
+     "repair": 0,
+     "stims": 4,
+     "bought": "Barbed Hi-Vis Vest of the Rat",
+     "revive": true,
+     "c1": 137,
+     "s1": 0
+    },
+    {
+     "lvl": 4,
+     "zi": 0,
+     "c0": 178,
+     "s0": 14,
+     "id": 0,
+     "sold": 0,
+     "repair": 1,
+     "stims": 4,
+     "bought": "Storm Track",
+     "c1": 178,
+     "s1": 6
+    },
+    {
+     "lvl": 4,
+     "zi": 0,
+     "c0": 178,
+     "s0": 16,
+     "id": "paid",
+     "sold": 1,
+     "repair": 0,
+     "stims": 0,
+     "c1": 178,
+     "s1": 16
+    },
+    {
+     "lvl": 7,
+     "zi": 0,
+     "c0": 473,
+     "s0": 45,
+     "id": "paid",
+     "sold": 9,
+     "repair": 0,
+     "stims": 1,
+     "c1": 473,
+     "s1": 51
+    },
+    {
+     "lvl": 11,
+     "zi": 0,
+     "c0": 1060,
+     "s0": 82,
+     "id": 1,
+     "sold": 9,
+     "repair": 3,
+     "stims": 0,
+     "c1": 1060,
+     "s1": 88
+    },
+    {
+     "lvl": 14,
+     "zi": 0,
+     "c0": 1448,
+     "s0": 110,
+     "id": 3,
+     "sold": 4,
+     "repair": 3,
+     "stims": 0,
+     "bought": "Vicious Rivet Gauntlets",
+     "c1": 1448,
+     "s1": 107
+    },
+    {
+     "lvl": 18,
+     "zi": 0,
+     "c0": 3696,
+     "s0": 141,
+     "id": 0,
+     "sold": 5,
+     "repair": 5,
+     "stims": 0,
+     "bought": "Charged Webbing Strap",
+     "revive": true,
+     "c1": 3584,
+     "s1": 137
+    }
+   ],
+   "deaths": [
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 3,
+     "t": 72.6,
+     "boss": false
+    }
+   ],
+   "zones": [
+    {
+     "zi": 33,
+     "n": "Ubiquitous Enterprises, 2015",
+     "lvl": 1,
+     "t": 0,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 1,
+     "t": 0,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 72.6,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 73.3,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 4,
+     "t": 182.6,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 4,
+     "t": 182.8,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 4,
+     "t": 188.4,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 4,
+     "t": 188.4,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 4,
+     "t": 213.7,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 7,
+     "t": 271.7,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 7,
+     "t": 271.7,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 7,
+     "t": 296.9,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 11,
+     "t": 385.4,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 11,
+     "t": 385.4,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 11,
+     "t": 411,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 14,
+     "t": 455.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 14,
+     "t": 455.5,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 14,
+     "t": 469,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 18,
+     "t": 601.2,
+     "town": true,
+     "ml": 0
+    }
+   ],
+   "bosses": [
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 16,
+     "ml": 12,
+     "t0": 588.7500000000123,
+     "hp0": 1,
+     "deaths0": 1,
+     "stims0": 6,
+     "win": true,
+     "sec": 8.4
+    }
+   ],
+   "stims": 9,
+   "dodges": 12,
+   "dodgeMiss": 3,
+   "farms": [],
+   "notes": [],
+   "unspentPeak": 8,
+   "reqSpend": 0,
+   "pickups": 0,
+   "vendorBuys": 4,
+   "samples": [
+    {
+     "t": 0,
+     "lvl": 1,
+     "zi": 33,
+     "hp": 85,
+     "en": 52,
+     "armor": 0,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 0,
+      "ref": 0,
+      "vit": 0,
+      "bnd": 0
+     },
+     "web": 0,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Bent Rebar",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 120,
+     "sats": 0,
+     "stims": 3,
+     "merc": null
+    },
+    {
+     "t": 60,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 102,
+     "en": 71,
+     "armor": 1,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 1,
+      "ref": 1,
+      "vit": 3,
+      "bnd": 5
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Bent Rebar",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": {
+       "n": "Lanyard of the Rat",
+       "q": 1,
+       "il": 3
+      }
+     },
+     "credits": 193,
+     "sats": 3,
+     "stims": 0,
+     "merc": "dead"
+    },
+    {
+     "t": 122,
+     "lvl": 4,
+     "zi": 1,
+     "hp": 128,
+     "en": 79,
+     "armor": 7,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 5,
+      "bnd": 7
+     },
+     "web": 3,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 1,
+     "eq": {
+      "weapon": {
+       "n": "Bent Rebar",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": {
+       "n": "Barbed Hi-Vis Vest of the Rat",
+       "q": 1,
+       "il": 4
+      },
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": {
+       "n": "Lanyard of the Rat",
+       "q": 1,
+       "il": 3
+      }
+     },
+     "credits": 158,
+     "sats": 13,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 183,
+     "lvl": 4,
+     "zi": 1,
+     "hp": 128,
+     "en": 79,
+     "armor": 7,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 5,
+      "bnd": 7
+     },
+     "web": 3,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Bent Rebar",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": {
+       "n": "Barbed Hi-Vis Vest of the Rat",
+       "q": 1,
+       "il": 4
+      },
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": {
+       "n": "Lanyard of the Rat",
+       "q": 1,
+       "il": 3
+      }
+     },
+     "credits": 178,
+     "sats": 14,
+     "stims": 0,
+     "merc": "guard"
+    },
+    {
+     "t": 244,
+     "lvl": 6,
+     "zi": 2,
+     "hp": 177,
+     "en": 118,
+     "armor": 16,
+     "dmin": 4,
+     "dmax": 7,
+     "sk": [
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 4,
+      "ref": 1,
+      "vit": 8,
+      "bnd": 12
+     },
+     "web": 5,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Cracked Tablet of the Rat",
+       "q": 1,
+       "il": 3
+      },
+      "helm": null,
+      "armor": {
+       "n": "Barbed Hi-Vis Vest of the Rat",
+       "q": 1,
+       "il": 4
+      },
+      "gloves": {
+       "n": "Sturdy Work Gloves",
+       "q": 1,
+       "il": 5
+      },
+      "boots": {
+       "n": "Storm Track",
+       "q": 2,
+       "il": 5
+      },
+      "belt": null,
+      "ring": {
+       "n": "Tuned Copper Band of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "amulet": {
+       "n": "Lanyard of the Rat",
+       "q": 1,
+       "il": 3
+      }
+     },
+     "credits": 334,
+     "sats": 25,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 306,
+     "lvl": 8,
+     "zi": 3,
+     "hp": 196,
+     "en": 167,
+     "armor": 22,
+     "dmin": 4,
+     "dmax": 7,
+     "sk": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 11,
+      "bnd": 17
+     },
+     "web": 7,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Cracked Tablet of the Rat",
+       "q": 1,
+       "il": 3
+      },
+      "helm": null,
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Gloom Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Storm Track",
+       "q": 2,
+       "il": 5
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 5
+      },
+      "ring": {
+       "n": "Tuned Copper Band of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 495,
+     "sats": 52,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 367,
+     "lvl": 10,
+     "zi": 3,
+     "hp": 228,
+     "en": 186,
+     "armor": 22,
+     "dmin": 4,
+     "dmax": 7,
+     "sk": [
+      4,
+      2,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 7,
+      "ref": 2,
+      "vit": 14,
+      "bnd": 22
+     },
+     "web": 9,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Cracked Tablet of the Rat",
+       "q": 1,
+       "il": 3
+      },
+      "helm": null,
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Gloom Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Storm Track",
+       "q": 2,
+       "il": 5
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 5
+      },
+      "ring": {
+       "n": "Tuned Copper Band of the Tick",
+       "q": 1,
+       "il": 3
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 1003,
+     "sats": 71,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 429,
+     "lvl": 12,
+     "zi": 4,
+     "hp": 273,
+     "en": 205,
+     "armor": 35,
+     "dmin": 6,
+     "dmax": 10,
+     "sk": [
+      5,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 8,
+      "ref": 3,
+      "vit": 17,
+      "bnd": 27
+     },
+     "web": 11,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Vicious Cracked Tablet",
+       "q": 1,
+       "il": 6
+      },
+      "helm": null,
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Hardened Nitrile Gloves of the Tick",
+       "q": 1,
+       "il": 7
+      },
+      "boots": {
+       "n": "Storm Track",
+       "q": 2,
+       "il": 5
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 5
+      },
+      "ring": {
+       "n": "Gloom Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 1131,
+     "sats": 94,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 490,
+     "lvl": 15,
+     "zi": 5,
+     "hp": 359,
+     "en": 221,
+     "armor": 71,
+     "dmin": 28,
+     "dmax": 47,
+     "sk": [
+      5,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 11,
+      "ref": 4,
+      "vit": 23,
+      "bnd": 37
+     },
+     "web": 14,
+     "sp": 1,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Striker’s Placard",
+       "q": 3,
+       "il": 11
+      },
+      "helm": {
+       "n": "Rune Visage",
+       "q": 2,
+       "il": 11
+      },
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Vicious Rivet Gauntlets",
+       "q": 1,
+       "il": 15
+      },
+      "boots": {
+       "n": "Gloom Spur",
+       "q": 2,
+       "il": 9
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 5
+      },
+      "ring": {
+       "n": "Gloom Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 1623,
+     "sats": 109,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 550,
+     "lvl": 16,
+     "zi": 5,
+     "hp": 373,
+     "en": 232,
+     "armor": 71,
+     "dmin": 28,
+     "dmax": 47,
+     "sk": [
+      6,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 24,
+      "bnd": 40
+     },
+     "web": 15,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Striker’s Placard",
+       "q": 3,
+       "il": 11
+      },
+      "helm": {
+       "n": "Rune Visage",
+       "q": 2,
+       "il": 11
+      },
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Vicious Rivet Gauntlets",
+       "q": 1,
+       "il": 15
+      },
+      "boots": {
+       "n": "Gloom Spur",
+       "q": 2,
+       "il": 9
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 5
+      },
+      "ring": {
+       "n": "Gloom Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 1876,
+     "sats": 110,
+     "stims": 5,
+     "merc": "dead"
+    },
+    {
+     "t": 601,
+     "lvl": 18,
+     "zi": 0,
+     "hp": 333,
+     "en": 285,
+     "armor": 80,
+     "dmin": 6,
+     "dmax": 10,
+     "sk": [
+      6,
+      3,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 13,
+      "ref": 5,
+      "vit": 27,
+      "bnd": 45
+     },
+     "web": 17,
+     "sp": 1,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Vicious Cracked Tablet",
+       "q": 1,
+       "il": 6
+      },
+      "helm": {
+       "n": "Rune Visage",
+       "q": 2,
+       "il": 11
+      },
+      "armor": {
+       "n": "Static Carapace",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Vicious Rivet Gauntlets",
+       "q": 1,
+       "il": 15
+      },
+      "boots": {
+       "n": "Gloom Spur",
+       "q": 2,
+       "il": 9
+      },
+      "belt": {
+       "n": "Charged Webbing Strap",
+       "q": 1,
+       "il": 18
+      },
+      "ring": {
+       "n": "Gloom Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Rubber Duck",
+       "q": 4,
+       "il": 6
+      }
+     },
+     "credits": 3584,
+     "sats": 137,
+     "stims": 6,
+     "merc": "guard"
+    }
+   ],
+   "end": "done: act 1 done",
+   "lvl": 18,
+   "deathsTotal": 1,
+   "kills": 289,
+   "simTime": 601,
+   "q": {
+    "q1": 3,
+    "q2": 3,
+    "q3": 3,
+    "q4": 3,
+    "q5": 3,
+    "q6": 1,
+    "q7": 0,
+    "q8": 0,
+    "q9": 0,
+    "q10": 0,
+    "q11": 0,
+    "q12": 0,
+    "q13": 0,
+    "q14": 0,
+    "q15": 0,
+    "q16": 0,
+    "q17": 0,
+    "q18": 0,
+    "q19": 0,
+    "q20": 0,
+    "q21": 0,
+    "q22": 0,
+    "q23": 0,
+    "q24": 0,
+    "q25": 0
+   },
+   "credits": 3584,
+   "sats": 137,
+   "wallMs": 66901,
+   "errors": [],
+   "clips": [
+    "clips/hacker-chain-12648430-pack-act1.mp4",
+    "clips/hacker-chain-12648430-boss-z5.mp4"
+   ],
+   "grade": {
+    "pass": true,
+    "why": [],
+    "distinct": 4,
+    "top": 0.7,
+    "basicShare": 0.31
+   }
+  }
+ ]
+}

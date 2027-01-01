@@ -1,0 +1,4260 @@
+{
+ "runs": [
+  {
+   "build": "scrapper.crew",
+   "name": "Wrecking Crew",
+   "seed": 4242,
+   "adaptive": false,
+   "casts": {
+    "Stop Sign": 338,
+    "Turnstile": 93,
+    "Earthbreaker": 8,
+    "Overtime": 9
+   },
+   "basic": 187,
+   "points": [
+    {
+     "lvl": 2,
+     "i": 2,
+     "n": "Iron Hide",
+     "rank": 1
+    },
+    {
+     "lvl": 3,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 2
+    },
+    {
+     "lvl": 4,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 1
+    },
+    {
+     "lvl": 5,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 2
+    },
+    {
+     "lvl": 5,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 3
+    },
+    {
+     "lvl": 6,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 3
+    },
+    {
+     "lvl": 7,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 4
+    },
+    {
+     "lvl": 8,
+     "i": 3,
+     "n": "Turnstile",
+     "rank": 4
+    },
+    {
+     "lvl": 9,
+     "i": 5,
+     "n": "War Horn",
+     "rank": 1
+    },
+    {
+     "lvl": 10,
+     "i": 8,
+     "n": "Solidarity",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 1,
+     "n": "Hurl",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 4,
+     "n": "Picket Rush",
+     "rank": 1
+    },
+    {
+     "lvl": 12,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 5
+    },
+    {
+     "lvl": 13,
+     "i": 7,
+     "n": "Earthbreaker",
+     "rank": 1
+    },
+    {
+     "lvl": 14,
+     "i": 6,
+     "n": "Overtime",
+     "rank": 1
+    },
+    {
+     "lvl": 17,
+     "i": 0,
+     "n": "Stop Sign",
+     "rank": 6
+    },
+    {
+     "lvl": 17,
+     "i": 8,
+     "n": "Solidarity",
+     "rank": 2
+    }
+   ],
+   "attrs": [
+    {
+     "lvl": 2,
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 2,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 3,
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 4,
+     "at": {
+      "mgt": 8,
+      "ref": 2,
+      "vit": 5,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 5,
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 7,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 6,
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 9,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 7,
+     "at": {
+      "mgt": 15,
+      "ref": 5,
+      "vit": 10,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 8,
+     "at": {
+      "mgt": 18,
+      "ref": 5,
+      "vit": 12,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 9,
+     "at": {
+      "mgt": 20,
+      "ref": 6,
+      "vit": 14,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 10,
+     "at": {
+      "mgt": 22,
+      "ref": 7,
+      "vit": 16,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 11,
+     "at": {
+      "mgt": 25,
+      "ref": 8,
+      "vit": 17,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 12,
+     "at": {
+      "mgt": 28,
+      "ref": 8,
+      "vit": 19,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 13,
+     "at": {
+      "mgt": 30,
+      "ref": 9,
+      "vit": 21,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 13,
+     "at": {
+      "mgt": 32,
+      "ref": 10,
+      "vit": 23,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 35,
+      "ref": 11,
+      "vit": 24,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 15,
+     "at": {
+      "mgt": 38,
+      "ref": 11,
+      "vit": 26,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 17,
+     "at": {
+      "mgt": 42,
+      "ref": 13,
+      "vit": 30,
+      "bnd": 0
+     }
+    },
+    {
+     "lvl": 18,
+     "at": {
+      "mgt": 45,
+      "ref": 14,
+      "vit": 31,
+      "bnd": 0
+     }
+    }
+   ],
+   "web": [
+    {
+     "lvl": 2,
+     "id": "0_1"
+    },
+    {
+     "lvl": 3,
+     "id": "1_1"
+    },
+    {
+     "lvl": 4,
+     "id": "0_2"
+    },
+    {
+     "lvl": 5,
+     "id": "1_2"
+    },
+    {
+     "lvl": 6,
+     "id": "0_3"
+    },
+    {
+     "lvl": 7,
+     "id": "1_3"
+    },
+    {
+     "lvl": 8,
+     "id": "0_4"
+    },
+    {
+     "lvl": 9,
+     "id": "1_4"
+    },
+    {
+     "lvl": 10,
+     "id": "0_5"
+    },
+    {
+     "lvl": 11,
+     "id": "1_5"
+    },
+    {
+     "lvl": 12,
+     "id": "0_6"
+    },
+    {
+     "lvl": 13,
+     "id": "1_6"
+    },
+    {
+     "lvl": 14,
+     "id": "0_7"
+    },
+    {
+     "lvl": 15,
+     "id": "1_7"
+    },
+    {
+     "lvl": 17,
+     "id": "0_8"
+    },
+    {
+     "lvl": 17,
+     "id": "0_9"
+    },
+    {
+     "lvl": 18,
+     "id": "0_10"
+    }
+   ],
+   "gear": [
+    {
+     "lvl": 3,
+     "where": "town",
+     "slot": "boots",
+     "name": "Ember Spur",
+     "q": 2,
+     "il": 1,
+     "gain": 0.057,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "town",
+     "slot": "belt",
+     "name": "Hollow Coil",
+     "q": 2,
+     "il": 1,
+     "gain": 0.057,
+     "old": null
+    },
+    {
+     "lvl": 3,
+     "where": "vendor",
+     "slot": "gloves",
+     "name": "Havoc Hand",
+     "q": 2,
+     "il": 3,
+     "gain": 0.189,
+     "old": null
+    },
+    {
+     "lvl": 5,
+     "where": "town",
+     "slot": "belt",
+     "name": "Null Buckle",
+     "q": 2,
+     "il": 2,
+     "gain": 0.089,
+     "old": "Hollow Coil"
+    },
+    {
+     "lvl": 5,
+     "where": "vendor",
+     "slot": "helm",
+     "name": "Sturdy Hard Hat",
+     "q": 1,
+     "il": 5,
+     "gain": 0.07,
+     "old": null
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Rune Thirst",
+     "q": 2,
+     "il": 5,
+     "gain": 0.195,
+     "old": "Stop Sign (loaner)"
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "armor",
+     "name": "Blight Hide",
+     "q": 2,
+     "il": 3,
+     "gain": 0.121,
+     "old": null
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "helm",
+     "name": "Orientation Badge",
+     "q": 3,
+     "il": 8,
+     "gain": 0.072,
+     "old": "Sturdy Hard Hat"
+    },
+    {
+     "lvl": 7,
+     "where": "vendor",
+     "slot": "armor",
+     "name": "Charged Rain Shell",
+     "q": 1,
+     "il": 9,
+     "gain": 0.093,
+     "old": "Blight Hide"
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "armor",
+     "name": "Storm Ward",
+     "q": 2,
+     "il": 8,
+     "gain": 0.4,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "ring",
+     "name": "Ash Band",
+     "q": 2,
+     "il": 9,
+     "gain": 0.277,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "belt",
+     "name": "Barbed Zip-Tie Sash",
+     "q": 1,
+     "il": 8,
+     "gain": 0.038,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Sledge of the Quill",
+     "q": 1,
+     "il": 11,
+     "gain": 2.031,
+     "old": "Road Sign (loaner)"
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "armor",
+     "name": "Charged Rain Shell",
+     "q": 1,
+     "il": 9,
+     "gain": 0.23,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "belt",
+     "name": "Null Buckle",
+     "q": 2,
+     "il": 2,
+     "gain": 0.155,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "town",
+     "slot": "ring",
+     "name": "Static Copper Band",
+     "q": 1,
+     "il": 1,
+     "gain": 0.117,
+     "old": null
+    },
+    {
+     "lvl": 9,
+     "where": "vendor",
+     "slot": "gloves",
+     "name": "Vicious Nitrile Gloves",
+     "q": 1,
+     "il": 10,
+     "gain": 0.19,
+     "old": null
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "amulet",
+     "name": "Grim Eye",
+     "q": 2,
+     "il": 6,
+     "gain": 0.403,
+     "old": null
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "ring",
+     "name": "Storm Band",
+     "q": 2,
+     "il": 7,
+     "gain": 0.09,
+     "old": "Static Copper Band"
+    },
+    {
+     "lvl": 11,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Jagged Road Sign of Aim",
+     "q": 1,
+     "il": 7,
+     "gain": 0.07,
+     "old": "Road Sign (loaner)"
+    },
+    {
+     "lvl": 11,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Jagged Pipe Wrench of the Leech",
+     "q": 1,
+     "il": 13,
+     "gain": 0.897,
+     "old": "Jagged Road Sign of Aim"
+    },
+    {
+     "lvl": 13,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Null Thirst",
+     "q": 2,
+     "il": 9,
+     "gain": 0.387,
+     "old": "Jagged Pipe Wrench of the Leech"
+    },
+    {
+     "lvl": 13,
+     "where": "town",
+     "slot": "boots",
+     "name": "Cinder Spur",
+     "q": 2,
+     "il": 9,
+     "gain": 0.124,
+     "old": "Lucky Worn Sneakers of Proofing"
+    },
+    {
+     "lvl": 13,
+     "where": "vendor",
+     "slot": "belt",
+     "name": "Havoc Coil",
+     "q": 2,
+     "il": 13,
+     "gain": 0.129,
+     "old": "Null Buckle"
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Letter Opener of Precision",
+     "q": 1,
+     "il": 9,
+     "gain": 1.252,
+     "old": "Stop Sign (loaner)"
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "belt",
+     "name": "Null Buckle",
+     "q": 2,
+     "il": 2,
+     "gain": 0.125,
+     "old": null
+    },
+    {
+     "lvl": 15,
+     "where": "vendor",
+     "slot": "armor",
+     "name": "Charged Riot Plate of the Quill",
+     "q": 1,
+     "il": 17,
+     "gain": 0.535,
+     "old": null
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Null Thirst",
+     "q": 2,
+     "il": 9,
+     "gain": 2.143,
+     "old": "Stop Sign (loaner)"
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "belt",
+     "name": "Havoc Coil",
+     "q": 2,
+     "il": 13,
+     "gain": 0.219,
+     "old": null
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "armor",
+     "name": "Charged Rain Shell",
+     "q": 1,
+     "il": 9,
+     "gain": 0.265,
+     "old": null
+    },
+    {
+     "lvl": 15,
+     "where": "town",
+     "slot": "ring",
+     "name": "Brutal Signet Chip",
+     "q": 1,
+     "il": 14,
+     "gain": 0.172,
+     "old": null
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Thunderous Girder of the Patch",
+     "q": 1,
+     "il": 13,
+     "gain": 0.655,
+     "old": "Null Thirst"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "armor",
+     "name": "Vex Carapace",
+     "q": 2,
+     "il": 12,
+     "gain": 0.283,
+     "old": "Charged Rain Shell"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "helm",
+     "name": "Humming Riot Helm",
+     "q": 1,
+     "il": 12,
+     "gain": 0.042,
+     "old": "Hardened Hard Hat"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "boots",
+     "name": "Sturdy Steel-Toes of the Patch",
+     "q": 1,
+     "il": 18,
+     "gain": 0.147,
+     "old": null
+    }
+   ],
+   "town": [
+    {
+     "lvl": 1,
+     "zi": 33,
+     "c0": 120,
+     "s0": 0,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "hire": true,
+     "c1": 32,
+     "s1": 0
+    },
+    {
+     "lvl": 1,
+     "zi": 0,
+     "c0": 35,
+     "s0": 2,
+     "id": 0,
+     "sold": 1,
+     "repair": 0,
+     "stims": 3,
+     "revive": false,
+     "c1": 35,
+     "s1": 0
+    },
+    {
+     "lvl": 2,
+     "zi": 0,
+     "c0": 42,
+     "s0": 0,
+     "id": "paid",
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "bought": "Hollow Band",
+     "revive": false,
+     "c1": 42,
+     "s1": 0
+    },
+    {
+     "lvl": 2,
+     "zi": 0,
+     "c0": 41,
+     "s0": 0,
+     "id": "paid",
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "revive": false,
+     "c1": 41,
+     "s1": 0
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 60,
+     "s0": 13,
+     "id": "paid",
+     "sold": 0,
+     "repair": 0,
+     "stims": 1,
+     "bought": "Havoc Hand",
+     "revive": true,
+     "c1": 8,
+     "s1": 8
+    },
+    {
+     "lvl": 5,
+     "zi": 0,
+     "c0": 202,
+     "s0": 27,
+     "id": "paid",
+     "sold": 4,
+     "repair": 2,
+     "stims": 0,
+     "bought": "Sturdy Hard Hat",
+     "revive": true,
+     "c1": 142,
+     "s1": 25
+    },
+    {
+     "lvl": 7,
+     "zi": 0,
+     "c0": 454,
+     "s0": 47,
+     "id": "paid",
+     "sold": 5,
+     "repair": 3,
+     "stims": 7,
+     "bought": "Charged Rain Shell",
+     "revive": true,
+     "c1": 386,
+     "s1": 37
+    },
+    {
+     "lvl": 9,
+     "zi": 0,
+     "c0": 1001,
+     "s0": 47,
+     "id": "paid",
+     "sold": 1,
+     "repair": 0,
+     "stims": 2,
+     "bought": "Sledge of the Quill",
+     "revive": true,
+     "c1": 925,
+     "s1": 42
+    },
+    {
+     "lvl": 9,
+     "zi": 0,
+     "c0": 951,
+     "s0": 42,
+     "id": 0,
+     "sold": 2,
+     "repair": 4,
+     "stims": 1,
+     "bought": "Vicious Nitrile Gloves",
+     "revive": true,
+     "c1": 875,
+     "s1": 36
+    },
+    {
+     "lvl": 11,
+     "zi": 0,
+     "c0": 1084,
+     "s0": 55,
+     "id": 2,
+     "sold": 2,
+     "repair": 3,
+     "stims": 7,
+     "bought": "Jagged Pipe Wrench of the Leech",
+     "c1": 1084,
+     "s1": 44
+    },
+    {
+     "lvl": 13,
+     "zi": 0,
+     "c0": 1772,
+     "s0": 68,
+     "id": 4,
+     "sold": 9,
+     "repair": 4,
+     "stims": 2,
+     "bought": "Havoc Coil",
+     "revive": true,
+     "c1": 1680,
+     "s1": 65
+    },
+    {
+     "lvl": 15,
+     "zi": 0,
+     "c0": 1745,
+     "s0": 71,
+     "id": 0,
+     "sold": 1,
+     "repair": 0,
+     "stims": 0,
+     "bought": "Charged Riot Plate of the Quill",
+     "revive": true,
+     "c1": 1645,
+     "s1": 68
+    },
+    {
+     "lvl": 15,
+     "zi": 0,
+     "c0": 1798,
+     "s0": 68,
+     "id": 0,
+     "sold": 1,
+     "repair": 2,
+     "stims": 1,
+     "revive": true,
+     "c1": 1698,
+     "s1": 66
+    },
+    {
+     "lvl": 18,
+     "zi": 0,
+     "c0": 3128,
+     "s0": 104,
+     "id": 4,
+     "sold": 9,
+     "repair": 1,
+     "stims": 2,
+     "bought": "Sturdy Steel-Toes of the Patch",
+     "c1": 3128,
+     "s1": 106
+    }
+   ],
+   "deaths": [
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 1,
+     "t": 25.4,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 2,
+     "t": 69.6,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 2,
+     "t": 91.1,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 3,
+     "t": 149.8,
+     "boss": false
+    },
+    {
+     "zi": 3,
+     "zone": "The Humming Fields",
+     "lvl": 9,
+     "t": 529.5,
+     "boss": false
+    },
+    {
+     "zi": 3,
+     "zone": "The Humming Fields",
+     "lvl": 9,
+     "t": 577.9,
+     "boss": false
+    },
+    {
+     "zi": 5,
+     "zone": "The Glass Cathedral",
+     "lvl": 15,
+     "t": 822.8,
+     "boss": true
+    },
+    {
+     "zi": 5,
+     "zone": "The Glass Cathedral",
+     "lvl": 15,
+     "t": 861.7,
+     "boss": true
+    }
+   ],
+   "zones": [
+    {
+     "zi": 33,
+     "n": "Ubiquitous Enterprises, 2015",
+     "lvl": 1,
+     "t": 0,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 1,
+     "t": 0,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 1,
+     "t": 25.4,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 1,
+     "t": 25.6,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 2,
+     "t": 69.6,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 2,
+     "t": 70.3,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 2,
+     "t": 91.1,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 2,
+     "t": 91.1,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 149.8,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 150.2,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 5,
+     "t": 282,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 5,
+     "t": 282,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 5,
+     "t": 308,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 7,
+     "t": 377.9,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 7,
+     "t": 377.9,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 7,
+     "t": 392.9,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 9,
+     "t": 529.5,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 9,
+     "t": 529.7,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 9,
+     "t": 577.9,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 9,
+     "t": 578.1,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 11,
+     "t": 628.8,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 11,
+     "t": 628.8,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 11,
+     "t": 652.9,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 13,
+     "t": 734.3,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 13,
+     "t": 734.3,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 14,
+     "t": 749.1,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 15,
+     "t": 822.8,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 15,
+     "t": 823.4,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 15,
+     "t": 861.7,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 15,
+     "t": 861.9,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 18,
+     "t": 933.9,
+     "town": true,
+     "ml": 0
+    }
+   ],
+   "bosses": [
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 15,
+     "ml": 12,
+     "t0": 812.7499999998086,
+     "hp0": 1,
+     "deaths0": 6,
+     "stims0": 6,
+     "win": false,
+     "left": null,
+     "sec": 10
+    },
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 15,
+     "ml": 12,
+     "t0": 851.4999999997733,
+     "hp0": 0.3928304182416269,
+     "deaths0": 7,
+     "stims0": 4,
+     "win": false,
+     "left": null,
+     "sec": 10.2
+    },
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 15,
+     "ml": 12,
+     "t0": 894.9999999997337,
+     "hp0": 0.23846256405241367,
+     "deaths0": 8,
+     "stims0": 4,
+     "win": true,
+     "sec": 6.7
+    }
+   ],
+   "stims": 34,
+   "dodges": 31,
+   "dodgeMiss": 10,
+   "farms": [
+    {
+     "lvl": 2,
+     "zi": 1,
+     "why": "3 deaths in The Parcel Moors"
+    }
+   ],
+   "notes": [
+    "lieutenant Gatewarden HOA-9 stuck inside a wall in The Parcel Moors at 4.2,33.4 (92% life): re-entered a fresh district"
+   ],
+   "unspentPeak": 15,
+   "reqSpend": 0,
+   "pickups": 0,
+   "vendorBuys": 10,
+   "samples": [
+    {
+     "t": 0,
+     "lvl": 1,
+     "zi": 33,
+     "hp": 130,
+     "en": 52,
+     "armor": 0,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 0,
+      "ref": 0,
+      "vit": 0,
+      "bnd": 0
+     },
+     "web": 0,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 120,
+     "sats": 0,
+     "stims": 3,
+     "merc": null
+    },
+    {
+     "t": 61,
+     "lvl": 2,
+     "zi": 1,
+     "hp": 171,
+     "en": 54,
+     "armor": 4,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 2,
+      "bnd": 0
+     },
+     "web": 1,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": {
+       "n": "Static Work Gloves of the Rat",
+       "q": 1,
+       "il": 1
+      },
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 43,
+     "sats": 0,
+     "stims": 3,
+     "merc": "dead"
+    },
+    {
+     "t": 124,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 196,
+     "en": 56,
+     "armor": 2,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 2,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 52,
+     "sats": 6,
+     "stims": 2,
+     "merc": "dead"
+    },
+    {
+     "t": 186,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 202,
+     "en": 66,
+     "armor": 14,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 3,
+      "bnd": 0
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Hollow Coil",
+       "q": 2,
+       "il": 1
+      },
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 90,
+     "sats": 8,
+     "stims": 2,
+     "merc": "guard"
+    },
+    {
+     "t": 246,
+     "lvl": 4,
+     "zi": 1,
+     "hp": 228,
+     "en": 68,
+     "armor": 14,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 8,
+      "ref": 2,
+      "vit": 5,
+      "bnd": 0
+     },
+     "web": 3,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Hollow Coil",
+       "q": 2,
+       "il": 1
+      },
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 164,
+     "sats": 11,
+     "stims": 2,
+     "merc": "dead"
+    },
+    {
+     "t": 306,
+     "lvl": 5,
+     "zi": 1,
+     "hp": 266,
+     "en": 72,
+     "armor": 24,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      3,
+      0,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 7,
+      "bnd": 0
+     },
+     "web": 4,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": {
+       "n": "Sturdy Hard Hat",
+       "q": 1,
+       "il": 5
+      },
+      "armor": null,
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 1
+      },
+      "amulet": {
+       "n": "Static Lanyard",
+       "q": 1,
+       "il": 1
+      }
+     },
+     "credits": 142,
+     "sats": 25,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 367,
+     "lvl": 7,
+     "zi": 2,
+     "hp": 327,
+     "en": 76,
+     "armor": 26,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      4,
+      0,
+      1,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 15,
+      "ref": 5,
+      "vit": 10,
+      "bnd": 0
+     },
+     "web": 6,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 2
+      },
+      "helm": {
+       "n": "Sturdy Hard Hat",
+       "q": 1,
+       "il": 5
+      },
+      "armor": null,
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 1
+      },
+      "amulet": {
+       "n": "Static Lanyard",
+       "q": 1,
+       "il": 1
+      }
+     },
+     "credits": 429,
+     "sats": 38,
+     "stims": 4,
+     "merc": "dead"
+    },
+    {
+     "t": 429,
+     "lvl": 8,
+     "zi": 3,
+     "hp": 353,
+     "en": 119,
+     "armor": 63,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 18,
+      "ref": 5,
+      "vit": 12,
+      "bnd": 0
+     },
+     "web": 7,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 6,
+     "eq": {
+      "weapon": {
+       "n": "Rune Thirst",
+       "q": 2,
+       "il": 5
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 1
+      },
+      "amulet": {
+       "n": "Static Lanyard",
+       "q": 1,
+       "il": 1
+      }
+     },
+     "credits": 489,
+     "sats": 44,
+     "stims": 8,
+     "merc": "dead"
+    },
+    {
+     "t": 491,
+     "lvl": 9,
+     "zi": 3,
+     "hp": 391,
+     "en": 121,
+     "armor": 64,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 20,
+      "ref": 6,
+      "vit": 14,
+      "bnd": 0
+     },
+     "web": 8,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 7,
+     "eq": {
+      "weapon": {
+       "n": "Rune Thirst",
+       "q": 2,
+       "il": 5
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 1
+      },
+      "amulet": {
+       "n": "Static Lanyard",
+       "q": 1,
+       "il": 1
+      }
+     },
+     "credits": 1049,
+     "sats": 45,
+     "stims": 5,
+     "merc": "dead"
+    },
+    {
+     "t": 554,
+     "lvl": 9,
+     "zi": 3,
+     "hp": 400,
+     "en": 86,
+     "armor": 67,
+     "dmin": 23,
+     "dmax": 40,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 20,
+      "ref": 6,
+      "vit": 14,
+      "bnd": 0
+     },
+     "web": 8,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 8,
+     "eq": {
+      "weapon": {
+       "n": "Sledge of the Quill",
+       "q": 1,
+       "il": 11
+      },
+      "helm": {
+       "n": "Orientation Badge",
+       "q": 3,
+       "il": 8
+      },
+      "armor": {
+       "n": "Storm Ward",
+       "q": 2,
+       "il": 8
+      },
+      "gloves": {
+       "n": "Havoc Hand",
+       "q": 2,
+       "il": 3
+      },
+      "boots": {
+       "n": "Ember Spur",
+       "q": 2,
+       "il": 1
+      },
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 8
+      },
+      "ring": {
+       "n": "Ash Band",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Static Lanyard",
+       "q": 1,
+       "il": 1
+      }
+     },
+     "credits": 1003,
+     "sats": 42,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 614,
+     "lvl": 10,
+     "zi": 3,
+     "hp": 427,
+     "en": 105,
+     "armor": 49,
+     "dmin": 9,
+     "dmax": 15,
+     "sk": [
+      4,
+      0,
+      1,
+      4,
+      0,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 22,
+      "ref": 7,
+      "vit": 16,
+      "bnd": 0
+     },
+     "web": 9,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Road Sign (loaner)",
+       "q": 0,
+       "il": 3
+      },
+      "helm": null,
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Vicious Nitrile Gloves",
+       "q": 1,
+       "il": 10
+      },
+      "boots": null,
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Static Copper Band",
+       "q": 1,
+       "il": 1
+      },
+      "amulet": null
+     },
+     "credits": 895,
+     "sats": 45,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 674,
+     "lvl": 11,
+     "zi": 4,
+     "hp": 511,
+     "en": 122,
+     "armor": 72,
+     "dmin": 17,
+     "dmax": 29,
+     "sk": [
+      4,
+      1,
+      1,
+      4,
+      1,
+      1,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 25,
+      "ref": 8,
+      "vit": 17,
+      "bnd": 0
+     },
+     "web": 10,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Jagged Pipe Wrench of the Leech",
+       "q": 1,
+       "il": 13
+      },
+      "helm": {
+       "n": "Fortuitous Bike Helmet",
+       "q": 1,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Vicious Nitrile Gloves",
+       "q": 1,
+       "il": 10
+      },
+      "boots": {
+       "n": "Lucky Worn Sneakers of Proofing",
+       "q": 1,
+       "il": 8
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Storm Band",
+       "q": 2,
+       "il": 7
+      },
+      "amulet": {
+       "n": "Grim Eye",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 1234,
+     "sats": 44,
+     "stims": 10,
+     "merc": "guard"
+    },
+    {
+     "t": 734,
+     "lvl": 13,
+     "zi": 4,
+     "hp": 580,
+     "en": 126,
+     "armor": 73,
+     "dmin": 17,
+     "dmax": 29,
+     "sk": [
+      5,
+      1,
+      1,
+      4,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 30,
+      "ref": 9,
+      "vit": 21,
+      "bnd": 0
+     },
+     "web": 12,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Jagged Pipe Wrench of the Leech",
+       "q": 1,
+       "il": 13
+      },
+      "helm": {
+       "n": "Fortuitous Bike Helmet",
+       "q": 1,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Vicious Nitrile Gloves",
+       "q": 1,
+       "il": 10
+      },
+      "boots": {
+       "n": "Lucky Worn Sneakers of Proofing",
+       "q": 1,
+       "il": 8
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Storm Band",
+       "q": 2,
+       "il": 7
+      },
+      "amulet": {
+       "n": "Grim Eye",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 1772,
+     "sats": 68,
+     "stims": 7,
+     "merc": "dead"
+    },
+    {
+     "t": 797,
+     "lvl": 14,
+     "zi": 5,
+     "hp": 651,
+     "en": 152,
+     "armor": 137,
+     "dmin": 29,
+     "dmax": 50,
+     "sk": [
+      5,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 35,
+      "ref": 11,
+      "vit": 24,
+      "bnd": 0
+     },
+     "web": 13,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Null Thirst",
+       "q": 2,
+       "il": 9
+      },
+      "helm": {
+       "n": "Fortuitous Bike Helmet",
+       "q": 1,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": {
+       "n": "Vicious Nitrile Gloves",
+       "q": 1,
+       "il": 10
+      },
+      "boots": {
+       "n": "Cinder Spur",
+       "q": 2,
+       "il": 9
+      },
+      "belt": {
+       "n": "Havoc Coil",
+       "q": 2,
+       "il": 13
+      },
+      "ring": {
+       "n": "Storm Band",
+       "q": 2,
+       "il": 7
+      },
+      "amulet": {
+       "n": "Grim Eye",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 1933,
+     "sats": 70,
+     "stims": 6,
+     "merc": "dead"
+    },
+    {
+     "t": 859,
+     "lvl": 15,
+     "zi": 5,
+     "hp": 670,
+     "en": 124,
+     "armor": 133,
+     "dmin": 12,
+     "dmax": 21,
+     "sk": [
+      5,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 38,
+      "ref": 11,
+      "vit": 26,
+      "bnd": 0
+     },
+     "web": 14,
+     "sp": 1,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Letter Opener of Precision",
+       "q": 1,
+       "il": 9
+      },
+      "helm": {
+       "n": "Fortuitous Bike Helmet",
+       "q": 1,
+       "il": 8
+      },
+      "armor": {
+       "n": "Charged Riot Plate of the Quill",
+       "q": 1,
+       "il": 17
+      },
+      "gloves": {
+       "n": "Vicious Nitrile Gloves",
+       "q": 1,
+       "il": 10
+      },
+      "boots": {
+       "n": "Cinder Spur",
+       "q": 2,
+       "il": 9
+      },
+      "belt": {
+       "n": "Null Buckle",
+       "q": 2,
+       "il": 2
+      },
+      "ring": {
+       "n": "Storm Band",
+       "q": 2,
+       "il": 7
+      },
+      "amulet": {
+       "n": "Grim Eye",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 1991,
+     "sats": 68,
+     "stims": 4,
+     "merc": "dead"
+    },
+    {
+     "t": 922,
+     "lvl": 17,
+     "zi": 5,
+     "hp": 735,
+     "en": 158,
+     "armor": 63,
+     "dmin": 29,
+     "dmax": 50,
+     "sk": [
+      6,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 42,
+      "ref": 13,
+      "vit": 30,
+      "bnd": 0
+     },
+     "web": 16,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Null Thirst",
+       "q": 2,
+       "il": 9
+      },
+      "helm": null,
+      "armor": {
+       "n": "Charged Rain Shell",
+       "q": 1,
+       "il": 9
+      },
+      "gloves": null,
+      "boots": null,
+      "belt": {
+       "n": "Havoc Coil",
+       "q": 2,
+       "il": 13
+      },
+      "ring": {
+       "n": "Brutal Signet Chip",
+       "q": 1,
+       "il": 14
+      },
+      "amulet": {
+       "n": "Jagged Dog Tag",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 1965,
+     "sats": 79,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 934,
+     "lvl": 18,
+     "zi": 0,
+     "hp": 693,
+     "en": 169,
+     "armor": 216,
+     "dmin": 38,
+     "dmax": 63,
+     "sk": [
+      6,
+      1,
+      1,
+      4,
+      1,
+      1,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 45,
+      "ref": 14,
+      "vit": 31,
+      "bnd": 0
+     },
+     "web": 17,
+     "sp": 1,
+     "ap": 0,
+     "wp": 0,
+     "skips": 9,
+     "eq": {
+      "weapon": {
+       "n": "Thunderous Girder of the Patch",
+       "q": 1,
+       "il": 13
+      },
+      "helm": {
+       "n": "Humming Riot Helm",
+       "q": 1,
+       "il": 12
+      },
+      "armor": {
+       "n": "Vex Carapace",
+       "q": 2,
+       "il": 12
+      },
+      "gloves": {
+       "n": "Hardened Nitrile Gloves",
+       "q": 1,
+       "il": 13
+      },
+      "boots": {
+       "n": "Sturdy Steel-Toes of the Patch",
+       "q": 1,
+       "il": 18
+      },
+      "belt": {
+       "n": "Havoc Coil",
+       "q": 2,
+       "il": 13
+      },
+      "ring": {
+       "n": "Brutal Signet Chip",
+       "q": 1,
+       "il": 14
+      },
+      "amulet": {
+       "n": "Jagged Dog Tag",
+       "q": 1,
+       "il": 12
+      }
+     },
+     "credits": 3128,
+     "sats": 106,
+     "stims": 6,
+     "merc": "guard"
+    }
+   ],
+   "end": "done: act 1 done",
+   "lvl": 18,
+   "deathsTotal": 8,
+   "kills": 303,
+   "simTime": 934,
+   "q": {
+    "q1": 3,
+    "q2": 3,
+    "q3": 3,
+    "q4": 3,
+    "q5": 3,
+    "q6": 1,
+    "q7": 0,
+    "q8": 0,
+    "q9": 0,
+    "q10": 0,
+    "q11": 0,
+    "q12": 0,
+    "q13": 0,
+    "q14": 0,
+    "q15": 0,
+    "q16": 0,
+    "q17": 0,
+    "q18": 0,
+    "q19": 0,
+    "q20": 0,
+    "q21": 0,
+    "q22": 0,
+    "q23": 0,
+    "q24": 0,
+    "q25": 0
+   },
+   "credits": 3128,
+   "sats": 106,
+   "wallMs": 75298,
+   "errors": [],
+   "clips": [
+    "clips/scrapper-crew-4242-pack-act1.mp4",
+    "clips/scrapper-crew-4242-boss-z5.mp4"
+   ],
+   "grade": {
+    "pass": true,
+    "why": [],
+    "distinct": 4,
+    "top": 0.75,
+    "basicShare": 0.29
+   }
+  },
+  {
+   "build": "hacker.chain",
+   "name": "Chain Reaction",
+   "seed": 4242,
+   "adaptive": false,
+   "casts": {
+    "Arc Chain": 152,
+    "Spark Lance": 307,
+    "Null Nova": 6,
+    "Black Storm": 7
+   },
+   "basic": 261,
+   "points": [
+    {
+     "lvl": 2,
+     "i": 1,
+     "n": "Spark Lance",
+     "rank": 1
+    },
+    {
+     "lvl": 3,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 2
+    },
+    {
+     "lvl": 4,
+     "i": 3,
+     "n": "Null Nova",
+     "rank": 1
+    },
+    {
+     "lvl": 4,
+     "i": 2,
+     "n": "Cipher Ward",
+     "rank": 1
+    },
+    {
+     "lvl": 5,
+     "i": 5,
+     "n": "Overclock",
+     "rank": 1
+    },
+    {
+     "lvl": 6,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 3
+    },
+    {
+     "lvl": 7,
+     "i": 1,
+     "n": "Spark Lance",
+     "rank": 2
+    },
+    {
+     "lvl": 8,
+     "i": 5,
+     "n": "Overclock",
+     "rank": 2
+    },
+    {
+     "lvl": 9,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 4
+    },
+    {
+     "lvl": 10,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 1
+    },
+    {
+     "lvl": 10,
+     "i": 6,
+     "n": "Black Storm",
+     "rank": 1
+    },
+    {
+     "lvl": 11,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 2
+    },
+    {
+     "lvl": 12,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 5
+    },
+    {
+     "lvl": 13,
+     "i": 8,
+     "n": "Zero Day",
+     "rank": 3
+    },
+    {
+     "lvl": 14,
+     "i": 3,
+     "n": "Null Nova",
+     "rank": 2
+    },
+    {
+     "lvl": 16,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 6
+    },
+    {
+     "lvl": 18,
+     "i": 0,
+     "n": "Arc Chain",
+     "rank": 7
+    }
+   ],
+   "attrs": [
+    {
+     "lvl": 2,
+     "at": {
+      "mgt": 1,
+      "ref": 0,
+      "vit": 2,
+      "bnd": 2
+     }
+    },
+    {
+     "lvl": 3,
+     "at": {
+      "mgt": 1,
+      "ref": 1,
+      "vit": 3,
+      "bnd": 5
+     }
+    },
+    {
+     "lvl": 4,
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 5,
+      "bnd": 7
+     }
+    },
+    {
+     "lvl": 5,
+     "at": {
+      "mgt": 3,
+      "ref": 1,
+      "vit": 6,
+      "bnd": 10
+     }
+    },
+    {
+     "lvl": 6,
+     "at": {
+      "mgt": 4,
+      "ref": 1,
+      "vit": 8,
+      "bnd": 12
+     }
+    },
+    {
+     "lvl": 7,
+     "at": {
+      "mgt": 5,
+      "ref": 1,
+      "vit": 9,
+      "bnd": 15
+     }
+    },
+    {
+     "lvl": 8,
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 11,
+      "bnd": 17
+     }
+    },
+    {
+     "lvl": 9,
+     "at": {
+      "mgt": 6,
+      "ref": 2,
+      "vit": 12,
+      "bnd": 20
+     }
+    },
+    {
+     "lvl": 10,
+     "at": {
+      "mgt": 7,
+      "ref": 2,
+      "vit": 14,
+      "bnd": 22
+     }
+    },
+    {
+     "lvl": 11,
+     "at": {
+      "mgt": 7,
+      "ref": 3,
+      "vit": 15,
+      "bnd": 25
+     }
+    },
+    {
+     "lvl": 12,
+     "at": {
+      "mgt": 8,
+      "ref": 3,
+      "vit": 17,
+      "bnd": 27
+     }
+    },
+    {
+     "lvl": 13,
+     "at": {
+      "mgt": 9,
+      "ref": 3,
+      "vit": 18,
+      "bnd": 30
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 10,
+      "ref": 3,
+      "vit": 20,
+      "bnd": 32
+     }
+    },
+    {
+     "lvl": 14,
+     "at": {
+      "mgt": 10,
+      "ref": 4,
+      "vit": 21,
+      "bnd": 35
+     }
+    },
+    {
+     "lvl": 15,
+     "at": {
+      "mgt": 11,
+      "ref": 4,
+      "vit": 23,
+      "bnd": 37
+     }
+    },
+    {
+     "lvl": 16,
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 24,
+      "bnd": 40
+     }
+    },
+    {
+     "lvl": 18,
+     "at": {
+      "mgt": 13,
+      "ref": 5,
+      "vit": 27,
+      "bnd": 45
+     }
+    }
+   ],
+   "web": [
+    {
+     "lvl": 2,
+     "id": "0_1"
+    },
+    {
+     "lvl": 3,
+     "id": "3_1"
+    },
+    {
+     "lvl": 4,
+     "id": "0_2"
+    },
+    {
+     "lvl": 5,
+     "id": "3_2"
+    },
+    {
+     "lvl": 6,
+     "id": "0_3"
+    },
+    {
+     "lvl": 7,
+     "id": "3_3"
+    },
+    {
+     "lvl": 8,
+     "id": "0_4"
+    },
+    {
+     "lvl": 9,
+     "id": "3_4"
+    },
+    {
+     "lvl": 10,
+     "id": "0_5"
+    },
+    {
+     "lvl": 11,
+     "id": "3_5"
+    },
+    {
+     "lvl": 12,
+     "id": "0_6"
+    },
+    {
+     "lvl": 13,
+     "id": "3_6"
+    },
+    {
+     "lvl": 14,
+     "id": "0_7"
+    },
+    {
+     "lvl": 15,
+     "id": "3_7"
+    },
+    {
+     "lvl": 16,
+     "id": "0_8"
+    },
+    {
+     "lvl": 18,
+     "id": "0_9"
+    },
+    {
+     "lvl": 18,
+     "id": "0_10"
+    }
+   ],
+   "gear": [
+    {
+     "lvl": 4,
+     "where": "town",
+     "slot": "armor",
+     "name": "Rust Shroud",
+     "q": 2,
+     "il": 1,
+     "gain": 0.155,
+     "old": null
+    },
+    {
+     "lvl": 4,
+     "where": "town",
+     "slot": "gloves",
+     "name": "Rune Hold",
+     "q": 2,
+     "il": 1,
+     "gain": 0.147,
+     "old": "Jagged Work Gloves"
+    },
+    {
+     "lvl": 4,
+     "where": "vendor",
+     "slot": "ring",
+     "name": "Jagged Copper Band",
+     "q": 1,
+     "il": 4,
+     "gain": 0.1,
+     "old": null
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "helm",
+     "name": "Humming Hard Hat",
+     "q": 1,
+     "il": 5,
+     "gain": 0.07,
+     "old": null
+    },
+    {
+     "lvl": 7,
+     "where": "town",
+     "slot": "ring",
+     "name": "Wraith Knot",
+     "q": 2,
+     "il": 5,
+     "gain": 0.06,
+     "old": "Jagged Copper Band"
+    },
+    {
+     "lvl": 7,
+     "where": "vendor",
+     "slot": "belt",
+     "name": "Charged Webbing Strap of Pacing",
+     "q": 1,
+     "il": 9,
+     "gain": 0.156,
+     "old": "Barbed Zip-Tie Sash"
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "ring",
+     "name": "Null Loop",
+     "q": 2,
+     "il": 9,
+     "gain": 0.181,
+     "old": "Wraith Knot"
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "amulet",
+     "name": "Carrion Token",
+     "q": 2,
+     "il": 6,
+     "gain": 0.089,
+     "old": null
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "boots",
+     "name": "Wraith Tread",
+     "q": 2,
+     "il": 6,
+     "gain": 0.078,
+     "old": null
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Static Bent Rebar",
+     "q": 1,
+     "il": 8,
+     "gain": 0.042,
+     "old": "Road Sign (loaner)"
+    },
+    {
+     "lvl": 10,
+     "where": "town",
+     "slot": "armor",
+     "name": "Charged Padded Hoodie of Mending",
+     "q": 1,
+     "il": 6,
+     "gain": 0.025,
+     "old": "Rust Shroud"
+    },
+    {
+     "lvl": 10,
+     "where": "vendor",
+     "slot": "helm",
+     "name": "Gloom Brow",
+     "q": 2,
+     "il": 11,
+     "gain": 0.063,
+     "old": "Humming Hard Hat"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "weapon",
+     "name": "Jagged Cracked Tablet of the Rat",
+     "q": 1,
+     "il": 8,
+     "gain": 0.869,
+     "old": "Static Bent Rebar"
+    },
+    {
+     "lvl": 14,
+     "where": "town",
+     "slot": "helm",
+     "name": "Ash Cowl",
+     "q": 2,
+     "il": 10,
+     "gain": 0.386,
+     "old": "Gloom Brow"
+    },
+    {
+     "lvl": 14,
+     "where": "vendor",
+     "slot": "weapon",
+     "name": "Soldered Deck of the Lamprey",
+     "q": 1,
+     "il": 16,
+     "gain": 0.292,
+     "old": "Jagged Cracked Tablet of the Rat"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "armor",
+     "name": "Ironclad Courier Mail of the Patch",
+     "q": 1,
+     "il": 12,
+     "gain": 0.25,
+     "old": "Charged Padded Hoodie of Mending"
+    },
+    {
+     "lvl": 18,
+     "where": "town",
+     "slot": "amulet",
+     "name": "Vicious Lanyard",
+     "q": 1,
+     "il": 13,
+     "gain": 0.148,
+     "old": "Carrion Token"
+    },
+    {
+     "lvl": 18,
+     "where": "vendor",
+     "slot": "boots",
+     "name": "Wraith Track",
+     "q": 2,
+     "il": 19,
+     "gain": 0.258,
+     "old": "Wraith Tread"
+    }
+   ],
+   "town": [
+    {
+     "lvl": 1,
+     "zi": 33,
+     "c0": 120,
+     "s0": 0,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 0,
+     "hire": true,
+     "c1": 32,
+     "s1": 0
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 56,
+     "s0": 6,
+     "id": 0,
+     "sold": 1,
+     "repair": 0,
+     "stims": 4,
+     "revive": true,
+     "c1": 4,
+     "s1": 3
+    },
+    {
+     "lvl": 3,
+     "zi": 0,
+     "c0": 6,
+     "s0": 3,
+     "id": 0,
+     "sold": 0,
+     "repair": 0,
+     "stims": 3,
+     "revive": false,
+     "c1": 6,
+     "s1": 0
+    },
+    {
+     "lvl": 4,
+     "zi": 0,
+     "c0": 54,
+     "s0": 23,
+     "id": "paid",
+     "sold": 2,
+     "repair": 1,
+     "stims": 2,
+     "bought": "Jagged Copper Band",
+     "revive": false,
+     "c1": 54,
+     "s1": 18
+    },
+    {
+     "lvl": 7,
+     "zi": 0,
+     "c0": 371,
+     "s0": 38,
+     "id": "paid",
+     "sold": 7,
+     "repair": 2,
+     "stims": 0,
+     "bought": "Charged Webbing Strap of Pacing",
+     "revive": true,
+     "c1": 303,
+     "s1": 38
+    },
+    {
+     "lvl": 10,
+     "zi": 0,
+     "c0": 676,
+     "s0": 62,
+     "id": 2,
+     "sold": 9,
+     "repair": 2,
+     "stims": 0,
+     "bought": "Gloom Brow",
+     "c1": 676,
+     "s1": 64
+    },
+    {
+     "lvl": 14,
+     "zi": 0,
+     "c0": 2159,
+     "s0": 94,
+     "id": 2,
+     "sold": 9,
+     "repair": 4,
+     "stims": 0,
+     "bought": "Soldered Deck of the Lamprey",
+     "revive": true,
+     "c1": 2063,
+     "s1": 95
+    },
+    {
+     "lvl": 18,
+     "zi": 0,
+     "c0": 4092,
+     "s0": 129,
+     "id": 1,
+     "sold": 6,
+     "repair": 3,
+     "stims": 0,
+     "bought": "Wraith Track",
+     "revive": true,
+     "c1": 3980,
+     "s1": 125
+    }
+   ],
+   "deaths": [
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 3,
+     "t": 112.3,
+     "boss": false
+    },
+    {
+     "zi": 1,
+     "zone": "The Parcel Moors",
+     "lvl": 3,
+     "t": 158.7,
+     "boss": false
+    }
+   ],
+   "zones": [
+    {
+     "zi": 33,
+     "n": "Ubiquitous Enterprises, 2015",
+     "lvl": 1,
+     "t": 0,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 1,
+     "t": 0,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 112.3,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 112.5,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 3,
+     "t": 158.7,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 3,
+     "t": 158.9,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 4,
+     "t": 191.9,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 1,
+     "n": "The Parcel Moors",
+     "lvl": 4,
+     "t": 191.9,
+     "town": false,
+     "ml": 1
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 4,
+     "t": 201.9,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 7,
+     "t": 249.9,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 2,
+     "n": "Hollow Galleria",
+     "lvl": 7,
+     "t": 249.9,
+     "town": false,
+     "ml": 3
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 7,
+     "t": 278.3,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 10,
+     "t": 340.2,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 3,
+     "n": "The Humming Fields",
+     "lvl": 10,
+     "t": 340.2,
+     "town": false,
+     "ml": 6
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 11,
+     "t": 358.8,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 14,
+     "t": 424,
+     "town": true,
+     "ml": 0
+    },
+    {
+     "zi": 4,
+     "n": "Tribunal Row",
+     "lvl": 14,
+     "t": 424,
+     "town": false,
+     "ml": 9
+    },
+    {
+     "zi": 5,
+     "n": "The Glass Cathedral",
+     "lvl": 14,
+     "t": 444.5,
+     "town": false,
+     "ml": 12
+    },
+    {
+     "zi": 0,
+     "n": "Stillwater Commons",
+     "lvl": 18,
+     "t": 590.5,
+     "town": true,
+     "ml": 0
+    }
+   ],
+   "bosses": [
+    {
+     "zi": 5,
+     "name": "Pryce, Regional Vice-President",
+     "lvl": 16,
+     "ml": 12,
+     "t0": 575.3000000000245,
+     "hp0": 1,
+     "deaths0": 2,
+     "stims0": 6,
+     "win": true,
+     "sec": 10
+    }
+   ],
+   "stims": 8,
+   "dodges": 12,
+   "dodgeMiss": 0,
+   "farms": [],
+   "notes": [],
+   "unspentPeak": 14,
+   "reqSpend": 0,
+   "pickups": 0,
+   "vendorBuys": 5,
+   "samples": [
+    {
+     "t": 0,
+     "lvl": 1,
+     "zi": 33,
+     "hp": 85,
+     "en": 52,
+     "armor": 0,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 0,
+      "ref": 0,
+      "vit": 0,
+      "bnd": 0
+     },
+     "web": 0,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 0,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 120,
+     "sats": 0,
+     "stims": 3,
+     "merc": null
+    },
+    {
+     "t": 60,
+     "lvl": 2,
+     "zi": 1,
+     "hp": 84,
+     "en": 60,
+     "armor": 0,
+     "dmin": 2,
+     "dmax": 4,
+     "sk": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 1,
+      "ref": 0,
+      "vit": 2,
+      "bnd": 2
+     },
+     "web": 1,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 2,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign",
+       "q": 0,
+       "il": 1
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 42,
+     "sats": 3,
+     "stims": 3,
+     "merc": "dead"
+    },
+    {
+     "t": 121,
+     "lvl": 3,
+     "zi": 1,
+     "hp": 97,
+     "en": 71,
+     "armor": 1,
+     "dmin": 9,
+     "dmax": 16,
+     "sk": [
+      2,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 1,
+      "ref": 1,
+      "vit": 3,
+      "bnd": 5
+     },
+     "web": 2,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 4,
+     "eq": {
+      "weapon": {
+       "n": "Stop Sign (loaner)",
+       "q": 0,
+       "il": 3
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": null,
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 4,
+     "sats": 3,
+     "stims": 4,
+     "merc": "guard"
+    },
+    {
+     "t": 183,
+     "lvl": 4,
+     "zi": 1,
+     "hp": 113,
+     "en": 79,
+     "armor": 4,
+     "dmin": 9,
+     "dmax": 15,
+     "sk": [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 2,
+      "ref": 1,
+      "vit": 5,
+      "bnd": 7
+     },
+     "web": 3,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Road Sign (loaner)",
+       "q": 0,
+       "il": 3
+      },
+      "helm": null,
+      "armor": null,
+      "gloves": {
+       "n": "Jagged Work Gloves",
+       "q": 1,
+       "il": 3
+      },
+      "boots": null,
+      "belt": null,
+      "ring": null,
+      "amulet": null
+     },
+     "credits": 39,
+     "sats": 8,
+     "stims": 4,
+     "merc": "dead"
+    },
+    {
+     "t": 244,
+     "lvl": 6,
+     "zi": 2,
+     "hp": 160,
+     "en": 105,
+     "armor": 14,
+     "dmin": 9,
+     "dmax": 15,
+     "sk": [
+      3,
+      1,
+      1,
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 4,
+      "ref": 1,
+      "vit": 8,
+      "bnd": 12
+     },
+     "web": 5,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Road Sign (loaner)",
+       "q": 0,
+       "il": 3
+      },
+      "helm": null,
+      "armor": {
+       "n": "Rust Shroud",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": null,
+      "belt": {
+       "n": "Barbed Zip-Tie Sash",
+       "q": 1,
+       "il": 2
+      },
+      "ring": {
+       "n": "Jagged Copper Band",
+       "q": 1,
+       "il": 4
+      },
+      "amulet": null
+     },
+     "credits": 305,
+     "sats": 28,
+     "stims": 6,
+     "merc": "dead"
+    },
+    {
+     "t": 307,
+     "lvl": 8,
+     "zi": 3,
+     "hp": 192,
+     "en": 155,
+     "armor": 23,
+     "dmin": 9,
+     "dmax": 15,
+     "sk": [
+      3,
+      2,
+      1,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 5,
+      "ref": 2,
+      "vit": 11,
+      "bnd": 17
+     },
+     "web": 7,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Road Sign (loaner)",
+       "q": 0,
+       "il": 3
+      },
+      "helm": {
+       "n": "Humming Hard Hat",
+       "q": 1,
+       "il": 5
+      },
+      "armor": {
+       "n": "Rust Shroud",
+       "q": 2,
+       "il": 1
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": null,
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Wraith Knot",
+       "q": 2,
+       "il": 5
+      },
+      "amulet": null
+     },
+     "credits": 444,
+     "sats": 39,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 368,
+     "lvl": 12,
+     "zi": 4,
+     "hp": 273,
+     "en": 206,
+     "armor": 47,
+     "dmin": 7,
+     "dmax": 12,
+     "sk": [
+      5,
+      2,
+      1,
+      1,
+      0,
+      2,
+      1,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 8,
+      "ref": 3,
+      "vit": 17,
+      "bnd": 27
+     },
+     "web": 11,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Static Bent Rebar",
+       "q": 1,
+       "il": 8
+      },
+      "helm": {
+       "n": "Gloom Brow",
+       "q": 2,
+       "il": 11
+      },
+      "armor": {
+       "n": "Charged Padded Hoodie of Mending",
+       "q": 1,
+       "il": 6
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": {
+       "n": "Wraith Tread",
+       "q": 2,
+       "il": 6
+      },
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Null Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Carrion Token",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 768,
+     "sats": 79,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 430,
+     "lvl": 14,
+     "zi": 4,
+     "hp": 301,
+     "en": 254,
+     "armor": 41,
+     "dmin": 33,
+     "dmax": 54,
+     "sk": [
+      5,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 10,
+      "ref": 4,
+      "vit": 21,
+      "bnd": 35
+     },
+     "web": 13,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Soldered Deck of the Lamprey",
+       "q": 1,
+       "il": 16
+      },
+      "helm": {
+       "n": "Ash Cowl",
+       "q": 2,
+       "il": 10
+      },
+      "armor": {
+       "n": "Charged Padded Hoodie of Mending",
+       "q": 1,
+       "il": 6
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": {
+       "n": "Wraith Tread",
+       "q": 2,
+       "il": 6
+      },
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Null Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Carrion Token",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 2063,
+     "sats": 95,
+     "stims": 6,
+     "merc": "guard"
+    },
+    {
+     "t": 492,
+     "lvl": 15,
+     "zi": 5,
+     "hp": 319,
+     "en": 262,
+     "armor": 41,
+     "dmin": 33,
+     "dmax": 54,
+     "sk": [
+      5,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 11,
+      "ref": 4,
+      "vit": 23,
+      "bnd": 37
+     },
+     "web": 14,
+     "sp": 1,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Soldered Deck of the Lamprey",
+       "q": 1,
+       "il": 16
+      },
+      "helm": {
+       "n": "Ash Cowl",
+       "q": 2,
+       "il": 10
+      },
+      "armor": {
+       "n": "Charged Padded Hoodie of Mending",
+       "q": 1,
+       "il": 6
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": {
+       "n": "Wraith Tread",
+       "q": 2,
+       "il": 6
+      },
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Null Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Carrion Token",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 2278,
+     "sats": 104,
+     "stims": 6,
+     "merc": "dead"
+    },
+    {
+     "t": 552,
+     "lvl": 16,
+     "zi": 5,
+     "hp": 333,
+     "en": 273,
+     "armor": 41,
+     "dmin": 33,
+     "dmax": 54,
+     "sk": [
+      6,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 12,
+      "ref": 4,
+      "vit": 24,
+      "bnd": 40
+     },
+     "web": 15,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Soldered Deck of the Lamprey",
+       "q": 1,
+       "il": 16
+      },
+      "helm": {
+       "n": "Ash Cowl",
+       "q": 2,
+       "il": 10
+      },
+      "armor": {
+       "n": "Charged Padded Hoodie of Mending",
+       "q": 1,
+       "il": 6
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": {
+       "n": "Wraith Tread",
+       "q": 2,
+       "il": 6
+      },
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Null Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Carrion Token",
+       "q": 2,
+       "il": 6
+      }
+     },
+     "credits": 2435,
+     "sats": 107,
+     "stims": 6,
+     "merc": "dead"
+    },
+    {
+     "t": 591,
+     "lvl": 18,
+     "zi": 0,
+     "hp": 308,
+     "en": 265,
+     "armor": 138,
+     "dmin": 33,
+     "dmax": 54,
+     "sk": [
+      7,
+      2,
+      1,
+      2,
+      0,
+      2,
+      1,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "at": {
+      "mgt": 13,
+      "ref": 5,
+      "vit": 27,
+      "bnd": 45
+     },
+     "web": 17,
+     "sp": 0,
+     "ap": 0,
+     "wp": 0,
+     "skips": 5,
+     "eq": {
+      "weapon": {
+       "n": "Soldered Deck of the Lamprey",
+       "q": 1,
+       "il": 16
+      },
+      "helm": {
+       "n": "Ash Cowl",
+       "q": 2,
+       "il": 10
+      },
+      "armor": {
+       "n": "Ironclad Courier Mail of the Patch",
+       "q": 1,
+       "il": 12
+      },
+      "gloves": {
+       "n": "Rune Hold",
+       "q": 2,
+       "il": 1
+      },
+      "boots": {
+       "n": "Wraith Track",
+       "q": 2,
+       "il": 19
+      },
+      "belt": {
+       "n": "Charged Webbing Strap of Pacing",
+       "q": 1,
+       "il": 9
+      },
+      "ring": {
+       "n": "Null Loop",
+       "q": 2,
+       "il": 9
+      },
+      "amulet": {
+       "n": "Vicious Lanyard",
+       "q": 1,
+       "il": 13
+      }
+     },
+     "credits": 3980,
+     "sats": 125,
+     "stims": 6,
+     "merc": "guard"
+    }
+   ],
+   "end": "done: act 1 done",
+   "lvl": 18,
+   "deathsTotal": 2,
+   "kills": 289,
+   "simTime": 591,
+   "q": {
+    "q1": 3,
+    "q2": 3,
+    "q3": 3,
+    "q4": 3,
+    "q5": 3,
+    "q6": 1,
+    "q7": 0,
+    "q8": 0,
+    "q9": 0,
+    "q10": 0,
+    "q11": 0,
+    "q12": 0,
+    "q13": 0,
+    "q14": 0,
+    "q15": 0,
+    "q16": 0,
+    "q17": 0,
+    "q18": 0,
+    "q19": 0,
+    "q20": 0,
+    "q21": 0,
+    "q22": 0,
+    "q23": 0,
+    "q24": 0,
+    "q25": 0
+   },
+   "credits": 3980,
+   "sats": 125,
+   "wallMs": 77858,
+   "errors": [],
+   "clips": [
+    "clips/hacker-chain-4242-pack-act1.mp4",
+    "clips/hacker-chain-4242-boss-z5.mp4"
+   ],
+   "grade": {
+    "pass": true,
+    "why": [],
+    "distinct": 4,
+    "top": 0.65,
+    "basicShare": 0.36
+   }
+  }
+ ]
+}
