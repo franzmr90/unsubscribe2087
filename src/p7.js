@@ -161,10 +161,10 @@ const canSoc=it=>['weapon','helm','armor'].includes(it.slot)&&!it.pw&&!it.crk&&(
    Every recipe works on the item you have open. Parts come from scrapping; words are seed words.
    FAB_TARGETED turns the one modern convenience, choosing which line to reroll, on or off. */
 const FAB_TARGETED=true;
-const FAMC={blood:{n:'Blood',w:'hollow',noun:'Bloodletter',lines:il=>[['leech',ri(3,5)+Math.floor(il/25)],['hp',ri(10,20)+il]]},
-  caster:{n:'Caster',w:'candle',noun:'Conduit',lines:il=>[['cdr',ri(5,10)],['en',ri(10,20)+Math.floor(il/2)]]},
-  hit:{n:'Hit power',w:'kernel',noun:'Breaker',lines:il=>[['stun',ri(5,10)],['crit',ri(3,6)]]},
-  safety:{n:'Safety',w:'anchor',noun:'Bulwark',lines:il=>[['r_all',ri(5,10)+Math.floor(il/20)],['armorP',ri(20,40)+il]]}};
+const FAMC={blood:{n:'Blood',w:'hollow',noun:'Bloodletter',d:'life leech and life',lines:il=>[['leech',ri(3,5)+Math.floor(il/25)],['hp',ri(10,20)+il]]},
+  caster:{n:'Caster',w:'candle',noun:'Conduit',d:'faster cast and energy',lines:il=>[['cdr',ri(5,10)],['en',ri(10,20)+Math.floor(il/2)]]},
+  hit:{n:'Hit power',w:'kernel',noun:'Breaker',d:'stun and deadly strike',lines:il=>[['stun',ri(5,10)],['crit',ri(3,6)]]},
+  safety:{n:'Safety',w:'anchor',noun:'Bulwark',d:'all resistances and armor',lines:il=>[['r_all',ri(5,10)+Math.floor(il/20)],['armorP',ri(20,40)+il]]}};
 const fabParts=n=>(G.parts||0)>=n;
 const fabPay=n=>{G.parts=(G.parts||0)-n};
 const fabCost={cube:()=>2,reforge:it=>6+Math.floor(it.il/3),grade:it=>(it.gr|0)===0?20:40,craft:()=>10,retune:it=>rerollCost(it)*(1+(it.rr||0))};
@@ -175,12 +175,12 @@ function nextBase(it){const b=baseOf(it);if(!b||b.g==null||b.g>=2)return null;le
 function fabList(it){
   const out=[];if(!it||!it.id||it.charm||it.stim||it.free||it.test)return out;
   const add=(id,label,cost,why,arg)=>out.push({id,label,cost,why:why||'',arg:arg==null?'':arg});
-  if(it.q===1&&!it.cr){const m=fabMates(it);add('cube','Combine with two other magic '+(SNAME[it.slot]||it.slot).toLowerCase()+'s into a new one',fabCost.cube(),m.length<2?'Needs two more identified magic pieces of this slot in the pack':(!fabParts(fabCost.cube())?'Not enough parts':''))}
+  if(it.q===1&&!it.cr){const m=fabMates(it);add('cube','Combine with two other magic pieces of this slot into a new one',fabCost.cube(),m.length<2?'Needs two more identified magic pieces of this slot in the pack':(!fabParts(fabCost.cube())?'Not enough parts':''))}
   if(it.q===2&&!it.cr&&!it.uid){add('reforge','Reforge every line, keeping the base and item level',fabCost.reforge(it),fabParts(fabCost.reforge(it))?'':'Not enough parts')}
   if(it.gr!=null&&it.gr<2&&['weapon','helm','armor','gloves','boots','belt'].includes(it.slot)){const nb=it.uid?null:nextBase(it),w=fabWord();
     const label=it.uid?'Raise to '+GRADEN[(it.gr|0)+1]+' (+15 item level)':nb?'Upgrade to '+GRADEN[nb[0].g]+': '+nb[0].n:'';
-    if(label)add('grade',label+' · keeps every line · a seed word',fabCost.grade(it),!w?'Needs a seed word':!fabParts(fabCost.grade(it))?'Not enough parts':'')}
-  if(it.q===1&&!it.cr)for(const k in FAMC){const F=FAMC[k];add('craft','Craft '+F.n+' · the word “'+F.w+'” · '+F.lines(it.il).map(l=>AFK[l[0]]?AFK[l[0]].t.replace('{v}','…'):l[0]).join(', ')+' plus 1-3 random lines',fabCost.craft(),!(G.words&&G.words[F.w])?'Needs the word “'+F.w+'”':!fabParts(fabCost.craft())?'Not enough parts':'',k)}
+    if(label)add('grade',label+', keeping every line · a seed word',fabCost.grade(it),!w?'Needs a seed word':!fabParts(fabCost.grade(it))?'Not enough parts':'')}
+  if(it.q===1&&!it.cr)for(const k in FAMC){const F=FAMC[k];add('craft','Craft '+F.n+': '+F.d+', plus 1-3 random lines · “'+F.w+'”',fabCost.craft(),!(G.words&&G.words[F.w])?'Needs the word “'+F.w+'”':!fabParts(fabCost.craft())?'Not enough parts':'',k)}
   if(FAB_TARGETED&&it.q>=1&&it.q<=2)it.aff.forEach((a,i)=>{if(a.w||a.ti==null&&!(AFK[a.k]&&AFK[a.k].tiers))return;add('retune','Reroll only: '+affText(a),fabCost.retune(it),fabParts(fabCost.retune(it))?'':'Not enough parts',i)});
   if((it.words||[]).length&&!it.pw)add('unsock','Pull the words out. They are destroyed; the sockets are free again',0,'');
   return out}
