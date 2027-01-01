@@ -1,13 +1,46 @@
 /* ================= seed words: sockets, single-word bonuses, and phrases ================= */
 const WORDS={anchor:['armorP',20],border:['hp',25],candle:['en',15],desert:['dmg',12],echo:['aspd',8],forge:['shock',6],garden:['regenH',2],hollow:['leech',2],island:['mf',12],kernel:['crit',3],ladder:['mspd',6],mirror:['thorns',10]};
-const WK=Object.keys(WORDS);
+/* The ladder. The first twelve are the wallet's words and drop everywhere. Past them, rarer words turn up deeper in
+   (tier 1 from monster level 25, tier 2 from 45), and each means something different in a weapon, armor or a helm.
+   Three of a word make the next one up at the Fabricator, in this order. */
+Object.assign(WORDS,{
+ pulse:{weapon:['aspd',12],armor:['regen',2],helm:['cdr',8]},
+ shadow:{weapon:['crit',5],armor:['pdr',4],helm:['mf',18]},
+ thunder:{weapon:['shock',14],armor:['r_surge',15],helm:['r_surge',15]},
+ vault:{weapon:['gold',25],armor:['hp',50],helm:['armorP',35]},
+ quantum:{weapon:['dmg',30],armor:['armorP',50],helm:['cdr',12]},
+ orbit:{weapon:['leech',4],armor:['r_all',10],helm:['r_all',10]},
+ zero:{weapon:['crit',8],armor:['pdr',6],helm:['hp',45]},
+ winter:{weapon:['enleech',3],armor:['en',40],helm:['regen',3]}});
+const WK=Object.keys(WORDS),SEED12=WK.slice(0,12);
+const WTIER={pulse:1,shadow:1,thunder:1,vault:1,quantum:2,orbit:2,zero:2,winter:2},WTW=[1,.12,.03],WTML=[0,25,45];
+function wordMod(w,slot){const m=WORDS[w];if(!m)return null;return Array.isArray(m)?m:(m[slot]||m.armor)}
+function wordText(w,slot){const m=wordMod(w,slot);return m&&AFK[m[0]]?AFK[m[0]].t.replace('{v}',m[1]):''}
+function wordAll(w){const m=WORDS[w];if(Array.isArray(m))return wordText(w,'armor');return['weapon','armor','helm'].map(sl=>SNAME[sl]+': '+wordText(w,sl)).join(' · ')}
+/* A dropped word: the wallet's twelve are common; a boss or a champion is three times likelier to drop a rarer one. */
+function rollWord(ml,boost){ml=ml||1;return wpick(WK.map(w=>{const t=WTIER[w]|0;return[w,ml>=WTML[t]?WTW[t]*(t&&boost?3:1):0]}))}
+function seedTwelve(){return SEED12.every(w=>G.st&&G.st.wf&&G.st.wf[w])}
 const PHRASES=[
  {id:'genesis',n:'Genesis',slot:'weapon',w:['kernel','forge','desert'],mods:{dmg:90,crit:10,shock:15},fl:'The first block. Everything after refers back to it.'},
  {id:'halving',n:'The Halving',slot:'weapon',w:['echo','hollow','echo'],mods:{aspd:30,leech:6,dmg:40},fl:'Half as much, twice as dear.'},
  {id:'cold',n:'Cold Storage',slot:'armor',w:['anchor','border','mirror'],mods:{hp:120,armorP:100,thorns:30},fl:'Kept offline, where nothing can reach it.'},
  {id:'timelock',n:'Timelock',slot:'armor',w:['garden','candle','border'],mods:{hp:80,regenH:8,en:50,regen:3},fl:'Not yet. Not yet. Now.'},
  {id:'fullnode',n:'Full Node',slot:'helm',w:['island','kernel'],mods:{mf:40,crit:8,skills:1},fl:'Trust nobody. Verify everything.'},
- {id:'longest',n:'Longest Chain',slot:'helm',w:['ladder','anchor'],mods:{armorP:80,mspd:12,hp:50},fl:'The one with the most work behind it wins.'}];
+ {id:'longest',n:'Longest Chain',slot:'helm',w:['ladder','anchor'],mods:{armorP:80,mspd:12,hp:50},fl:'The one with the most work behind it wins.'},
+ /* From here a phrase also names its base: kind is a weapon's heft (heavy, rod, light) or armor's weight (heavy, light),
+    and elite asks for an elite base. The socket count is the number of words. */
+ {id:'quiet',n:'Quiet Hours',slot:'armor',kind:'light',w:['ladder','candle'],mods:{mspd:15,cdr:15,regen:1},fl:'Nobody schedules anything after six. Nobody checks.'},
+ {id:'kindling',n:'Kindling',slot:'weapon',kind:'rod',w:['forge','candle'],mods:{sk_hacker:2,t_heat:30,enKill:2},fl:'Small things, lit in order.'},
+ {id:'standing',n:'Standing Order',slot:'helm',w:['island','border'],mods:{mf:20,r_all:10,hp:30},fl:'Pay it every week, whatever the price says.'},
+ {id:'hardcap',n:'Hard Cap',slot:'weapon',kind:'heavy',w:['desert','thunder','anchor'],mods:{dmg:80,stun:10,shock:20},fl:'There will only ever be so many. That is the point.'},
+ {id:'seawall',n:'Seawall',slot:'armor',kind:'heavy',w:['anchor','shadow','border'],mods:{pdr:10,armorP:80,hp:60},fl:'Built for the tide everyone said would not come.'},
+ {id:'feebump',n:'Fee Bump',slot:'weapon',kind:'light',w:['echo','pulse','kernel'],mods:{aspd:25,crit:12,dmg:50},fl:'Pay a little more and you go first.'},
+ {id:'multisig',n:'Multisig',slot:'helm',elite:1,w:['vault','orbit','island'],mods:{r_all:20,mf:30,hp:60,skills:1},fl:'Two of three. Nobody holds it alone.'},
+ {id:'epoch',n:'The Epoch',slot:'armor',elite:1,w:['quantum','garden','orbit','border'],mods:{hp:150,r_all:20,regenH:10,armorP:80},fl:'Every two thousand and sixteen blocks, the world checks its own work.'},
+ {id:'finality',n:'Finality',slot:'weapon',kind:'heavy',elite:1,w:['zero','desert','quantum','forge'],mods:{dmg:110,crit:12,shock:30,leech:5},fl:'Six deep. Nobody is taking it back now.'}];
+function baseKind(it){const b=typeof baseOf==='function'?baseOf(it):null;if(it.slot==='weapon'){const d=b?b.d:1;return d>1.2?'heavy':d<.9?'light':'rod'}return b&&b.wt==='heavy'?'heavy':'light'}
+function phraseFits(p,it){return p.slot===it.slot&&p.w.length===it.soc&&p.w.join()===(it.words||[]).join()&&(!p.kind||baseKind(it)===p.kind)&&(!p.elite||it.gr===2)}
+function phraseBase(p){return SNAME[p.slot]+(p.kind?' ('+p.kind+')':'')+(p.elite?', elite':'')+' with '+p.w.length+' sockets'}
 function ensureG(){bookFix();G.words=G.words||{};G.st=G.st||{};const s=G.st;s.wf=s.wf||{};for(const k of['streak','gobs','shifts','phr','sold'])s[k]=s[k]||0;G.rep=G.rep||{btc:0,anon:0};G.ach=G.ach||{};G.adopt=G.adopt||0;G.nodes=G.nodes||{};G.rep.norm=G.rep.norm||0;G.cv=G.cv||{};G.lean=G.lean||0;G.web=G.web||{};G.fork=G.fork||{};if(!G.rb1){G.rb1=1;if(G.st.sold>0&&!G.boss3Kills){const n=G.st.sold;G.st.sold=0;G.adopt=Math.min(100,G.adopt+15*n);G.credits-=Math.min(G.credits*.98,6000*G.cpi*G.lvl*n);delete ZS[16];G.rbNote=1}}acctPara();charmMigrate();accMigrate();if(typeof migrateResists==='function')migrateResists();if(typeof migrateDurability==='function')migrateDurability();G.camps=G.camps||{};G.won=G.won||{};mktInit();if(!G.adInit){G.adInit=1;G.adopt=Math.min(100,G.adopt+20)}ensureMouse();boonRefund();if(!(G.maxTier>0)&&((G.bossKills||0)>0||(G.bk&&(G.bk.boss4||G.bk.boss5))))G.maxTier=1;migrateDiff();if(G.act3)flushBank()}
 /* Hard opens after Act V on Normal. Brutal opens after Act V on Hard. An old save keeps the difficulty it was already on, and a PROVIDENCE kill keeps Hard. */
 function diffUnlocked(i){return i<=0||(G.diffGate||0)>=i}
@@ -68,8 +101,8 @@ function markCleared(d){if(!G)return;d=d|0;G.cleared=G.cleared||{};G.cleared[d]=
 function hasCleared(d){return !!(G&&G.cleared&&G.cleared[d|0])}
 function flushBank(){if(!G||!G.act3||!(G.bankXp>0))return;const b=G.bankXp;G.bankXp=0;if(G.lvl>=lvlCap()){paraXp(b);return}if(!P||!W){G.xp=(G.xp||0)+b;while(G.xp>=xpNext(G.lvl)&&G.lvl<lvlCap()){G.xp-=xpNext(G.lvl);G.lvl++;G.sp++;G.ap+=5}return}gainXp(b,'bank')}
 function gotWord(w){G.words[w]=(G.words[w]||0)+1;G.st.wf[w]=1}
-function socketWord(it,w){if(!it.soc||(it.words||[]).length>=it.soc||!G.words[w])return;G.words[w]--;it.words=it.words||[];it.words.push(w);const m=WORDS[w];it.aff.push({k:m[0],v:m[1],w});sfx('equip');
-  if(it.words.length===it.soc){const r=PHRASES.find(p=>p.slot===it.slot&&p.w.join()===it.words.join());
+function socketWord(it,w){if(!it.soc||(it.words||[]).length>=it.soc||!G.words[w])return;G.words[w]--;it.words=it.words||[];it.words.push(w);const m=wordMod(w,it.slot);it.aff.push({k:m[0],v:m[1],w});sfx('equip');
+  if(it.words.length===it.soc){const r=PHRASES.find(p=>phraseFits(p,it));
     if(r){it.name=r.n;it.pw=r.id;it.q=4;it.fl=r.fl;for(const k in r.mods)it.aff.push({k,v:r.mods[k]});it.val*=6;G.st.phr++;sfx('unique');toast('The words agree. This is now '+r.n+'.');addAdopt(2,'a phrase restored')}}
   calc()}
 
@@ -105,7 +138,7 @@ const ACH=[['first','First Blood','Destroy a machine',()=>G.kills>=1],['k100','S
  ['merc','Not Alone','Hire a companion',()=>!!G.merc],['shift','Somebody Else','Shape shift at the VR rig',()=>G.st.shifts>0],
  ['w10','Warm-up','Clear wave 10 in the Simulator',()=>(G.simBest||0)>=10],['w25','No Last Wave','Clear wave 25 in the Simulator',()=>(G.simBest||0)>=25],['rush','Middle Management','Finish the boss rush',()=>!!G.rushDone],
  ['gob','Payout','Catch a Dividend Drone',()=>G.st.gobs>0],['st20','On a Roll','Reach a 20-kill streak',()=>G.st.streak>=20],
- ['memo','Librarian','Collect every memo',()=>G.memos.length>=MEMOS.length],['seed','Twelve Words','Find all twelve seed words',()=>Object.keys(G.st.wf).length>=12],['phr','Not Your Keys','Complete a seed phrase',()=>G.st.phr>0],
+ ['memo','Librarian','Collect every memo',()=>G.memos.length>=MEMOS.length],['seed','Twelve Words','Find all twelve seed words',()=>seedTwelve()],['phr','Not Your Keys','Complete a seed phrase',()=>G.st.phr>0],
  ['hodl','Stacker','Hold 100 sats at once',()=>G.sats>=100],['shill','Portfolio Manager','Liquidate five shitcoiners',()=>(G.st.shills||0)>=5],['unseen','Nobody Saw','Give something away three times',()=>(G.unseen||0)>=3],
  ['a1','Exit Interview','Finish Act I',()=>G.q.q5===3],['a2','The Voice','Finish Act II',()=>G.q.q10===3],['a3','Still Water','Finish Act III',()=>G.q.q15===3],
  ['dip','Buy the Dip','Buy sats while they trade under what they are worth',()=>(G.st.dip||0)>0],

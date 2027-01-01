@@ -291,11 +291,34 @@ function items() {
   const SETS = {};
   let set = null;
   for (const r of readTsv(path.join(root, file))) {
-    if (r.set) set = SETS[r.set] = { n: r.set_name, b2: r.bonus2, b3: r.bonus3, items: [] };
+    if (r.set) {
+      /* Partial bonuses: bonusN is what the card says, modsN what it does (k=v, or sp=name for a
+         behaviour checked by name). full_cls keeps the last tier for one class; tc pins the band. */
+      set = SETS[r.set] = { n: r.set_name, b2: r.bonus2, b3: r.bonus3, b: [], items: [] };
+      if (r.tc) set.tc = r.tc;
+      let last = 0;
+      for (let n = 2; n <= 6; n++) if (r['bonus' + n] || r['mods' + n]) last = n;
+      for (let n = 2; n <= last; n++) {
+        if (!r['bonus' + n] && !r['mods' + n]) continue;
+        const m = {};
+        for (const t of (r['mods' + n] || '').split(/\s+/).filter(Boolean)) {
+          const hit = /^([A-Za-z_]+)=([A-Za-z_]+|-?[\d.]+)$/.exec(t);
+          if (!hit) throw new Error(`${file} row ${r._row}: set bonus "${t}" should look like dmg=20 or sp=vigil`);
+          m[hit[1]] = hit[1] === 'sp' ? hit[2] : Number(hit[2]);
+        }
+        const tier = { n, t: r['bonus' + n] || '', m };
+        if (n === last && r.full_cls) tier.cls = r.full_cls;
+        set.b.push(tier);
+      }
+    }
     else if (!set) throw new Error(`${file} row ${r._row}: an item before any set`);
     const it = { id: r.id, n: r.name, slot: slot(file, r, r.slot), il: need(file, r, 'ilvl'), base: base(file, r) };
     const bi = numOr(file, r, 'bi');
     if (bi !== undefined) it.bi = bi;
+    const wt = numOr(file, r, 'wt');
+    if (wt !== undefined) it.wt = wt;
+    if (set.tc) it.tc = set.tc;
+    if (r.flavor) it.fl = r.flavor;
     it.mods = mods(file, r);
     set.items.push(it);
   }

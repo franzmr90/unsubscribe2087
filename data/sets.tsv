@@ -1,4 +1,26 @@
-set	set_name	bonus2	bonus3	id	name	slot	ilvl	base	bi	mods
-striker	The Striker’s Vigil	+20% Enhanced Damage (2 pieces)	+1 to All Skills, and kills restore 3% life (3 pieces)	st1	Striker’s Placard	weapon	2	Stop Sign	1	dmg=20/30 hp=10/18
-				st2	Striker’s Hard Hat	helm	2	Hard Hat		armorP=25/40 crit=3/5
-				st3	Striker’s Boots	boots	2	Worn Sneakers		mspd=10/15 hp=10/18
+# One block per set. The first row of a block names the set; bonusN is what the card says at N pieces worn, modsN what it does
+# (k=v, or sp=name for a behaviour checked by name). full_cls keeps the last bonus for one class. tc pins every piece to a
+# drop band (early, mid, high, late). wt weighs a piece against the rest of its slot (blank = 1): the Old Guard Maul is the chase.
+set	set_name	tc	full_cls	bonus2	bonus3	bonus4	bonus5	mods2	mods3	mods4	mods5	id	name	slot	ilvl	base	bi	wt	mods	flavor
+striker	The Striker’s Vigil	early		+20% Enhanced Damage (2 pieces)	+1 to All Skills, and kills restore 3% life (3 pieces)			dmg=20	skills=1 sp=vigil			st1	Striker’s Placard	weapon	2	Stop Sign	1		dmg=20/30 hp=10/18	
+												st2	Striker’s Hard Hat	helm	2	Hard Hat			armorP=25/40 crit=3/5	
+												st3	Striker’s Boots	boots	2	Worn Sneakers			mspd=10/15 hp=10/18	
+orientation	The Orientation	early		+1 Energy per Second (2 pieces)	+1 to Technomancer Skills and +8% to all resistances (3 pieces)			regen=1	sk_hacker=1 r_all=8			or1	Orientation Badge	helm	8	Bike Helmet			en=15/25 r_surge=10/16	
+												or2	Orientation Lanyard	amulet	10	Lanyard			skills=1/1 regen=1/1	
+												or3	Orientation Vest	armor	12	Rain Shell			cdr=8/12 hp=20/30	Day one. The vest is the wrong size. The badge works.
+countersign	The Countersign	mid		+6% Chance of Deadly Strike and +8% Increased Attack Speed (2 pieces)				crit=6 aspd=8				cs1	Countersign Ring	ring	20	Null Ring			crit=3/5 hp=15/25	
+												cs2	Countersign Seal	amulet	20	Sigil Core			mf=10/15 hp=15/25	Two signatures. After that, nobody asks.
+schema	The Schema Wrappings	high	hacker	Replenish Life +4 (2 pieces)	40% Better Chance of Finding Magic Items (3 pieces)		+1 to All Skills and +15% to all resistances (5 pieces, Technomancer only)	regenH=4	mf=40		skills=1 r_all=15	sw1	Schema Mask	helm	44	Crown Array			leech=4/6 enleech=4/6 mf=20/30	
+												sw2	Schema Coat	armor	46	Signal Cloak		2	r_all=15/25 armorP=60/100 mf=20/30	Three pieces and the room starts paying you to be in it.
+												sw3	Schema Cloth	belt	45	Rigger's Belt			enPct=10/15 regen=1/2 pdr=4/4	
+												sw4	Schema Adjudication	amulet	48	Cloud Core			sk_hacker=1/1 skills=1/1 hp=30/50	
+												sw5	Schema Eye	weapon	52	Lattice Rod		.5	sk_hacker=2/2 cdr=15/20 mf=15/25	
+lastmile	The Last Mile	late	courier	+10% Faster Run (2 pieces)	+15% Increased Attack Speed and +30% Enhanced Damage (3 pieces)	+1 to Runner Skills, +6% Chance of Deadly Strike, damage reduced by 6% (4 pieces, Runner only)		mspd=10	aspd=15 dmg=30	sk_courier=1 crit=6 pdr=6		lm1	Last Mile Cap	helm	62	Panopticon Helm			mspd=10/15 hp=40/60 crit=3/5	
+												lm2	Last Mile Grips	gloves	63	Singularity Grips			aspd=10/15 dmg=30/50	
+												lm3	Last Mile Treads	boots	64	Anchor Boots			mspd=15/25 r_all=10/15	The last mile was always the expensive one.
+												lm4	Last Mile Harness	belt	66	Ledger Belt			hp=50/80 regenH=4/6 gold=20/30	
+oldguard	The Old Guard	late	scrapper	+3% Chance of Deadly Strike (2 pieces)	+40 to Life (3 pieces)		+2 to All Skills, 4% Life Stolen per Hit, damage reduced by 10% (5 pieces, Scrapper only)	crit=3	hp=40		skills=2 leech=4 pdr=10	og1	Old Guard Visor	helm	64	Panopticon Helm			armorP=60/90 hp=40/60 regenH=3/5	
+												og2	Old Guard Coat	armor	66	Bulwark Shell			armorP=100/150 hp=60/100 pdr=8/8	
+												og3	Old Guard Belt	belt	64	Ledger Belt			leech=3/5 mgt=10/15	
+												og4	Old Guard Gloves	gloves	66	Singularity Grips			aspd=10/15 stun=8/10	
+												og5	Old Guard Maul	weapon	78	Eminent Domain	1	.25	dmg=140/200 stun=15/15 leech=6/8 sk_scrapper=1/1	Months. He never found it. Someone else had, and the work was real.

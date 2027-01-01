@@ -202,9 +202,10 @@ function setOwned(){const o=new Set(),see=it=>{if(it&&it.set&&it.uid)o.add(it.ui
 function makeItemCore(il,q,slot){
   il=Math.max(1,Math.round(il));
   if(q===4){const c=UNI.filter(u=>uniqEligible(u,il,slot));if(c.length)return mkFixed(pick(c),il,4);q=2}
-  if(q===3){const c=[];for(const sk in SETS)for(const u of SETS[sk].items)if(!slot||u.slot===slot)c.push([u,sk]);
-    /* A set drop prefers a piece you do not own yet: three times the weight. A finished early set should be normal. */
-    if(c.length){const own=setOwned(),p=wpick(c.map(x=>[x,own.has(x[0].id)?1:3]));return mkFixed(p[0],il,3,p[1])}q=2}
+  if(q===3){const c=[];for(const sk in SETS)for(const u of SETS[sk].items)if(uniqEligible(u,il,slot))c.push([u,sk]);
+    /* A set drop comes from the pieces of the monster's band (a set's tc, else its piece's level), and prefers a piece you
+       do not own yet: three times the weight. A piece's wt makes a chase piece (the Old Guard Maul) rare inside its set. */
+    if(c.length){const own=setOwned(),p=wpick(c.map(x=>[x,(x[0].wt||1)*(own.has(x[0].id)?1:3)]));return mkFixed(p[0],il,3,p[1])}q=2}
   slot=slot||wpick(Object.entries(SLOTW));
   const [b,tr]=pickBase(slot,il),it={slot,il,q,base:b.n,aff:[],id:q<2};baseStats(it,b,tr);
   const ok=AFX.filter(a=>a.sl.includes(slot)&&a.tiers[0][1]<=il);
@@ -249,12 +250,15 @@ const syn=i=>i>=3?1+.06*G.sk[i-3]:1;const mast=i=>G.sk[i]>=10?2:0;
 /* A price tag prints whole credits, so the purse pays that floor. The market still samples the raw stim price. */
 function payTag(n){return Math.floor(n)}
 const stimPrice=()=>25*G.cpi*(1+G.lvl*.2)*(G.disc?.85:1);
+/* Partial set bonuses from the sheet: each tier at N pieces worn adds its mods; a tier with cls works only on that class. */
+function setTiers(k,n){const st=SETS[k];return st&&st.b?st.b.filter(t=>n>=t.n&&(!t.cls||t.cls===G.cls)):[]}
+function setBonus(s){for(const k in s.set)for(const t of setTiers(k,s.set[k]))for(const m in t.m){if(m==='sp'){s.sp[t.m.sp]=1;continue}let v=t.m[m];if(m==='cdr'&&v>1)v=v/100;s[m]=(s[m]||0)+v}}
 function calc(){
   const c=CLS[G.cls],s={dmin:2,dmax:4,wspd:0,barm:0,sp:{},set:{},cap:4,cdr:0,dodge:0,pierce:0,critM:2,enc:0,grant:{}};
   for(const k of STATK)s[k]=0;
   const live=typeof gearLive==='function'?gearLive(null).live:null;for(const slot of SLOTS){const it=G.eq[slot];if(!it)continue;if(itemBroken(it)){if(slot==='belt')s.beltBroken=1;continue}if(live&&!live[slot])continue;if(it.dmin){s.dmin=it.dmin;s.dmax=it.dmax;s.wspd=it.spd||0}if(it.arm)s.barm+=it.arm;if(it.slot==='belt'){const b=beltBudget(it);s.cap=b.stims;s.csl=b.slots}else if(it.cap)s.cap=it.cap;
     for(const a of it.aff){let v=a.v;if(a.k==='cdr'&&v>1)v=v/100;s[a.k]=(s[a.k]||0)+v}if(it.sp&&uOk(it))s.sp[it.sp]=1;if(it.uid&&UNIK[it.uid]&&UNIK[it.uid].grant&&uOk(it))s.grant[UNIK[it.uid].grant[0]]=UNIK[it.uid].grant[1];if(it.set)s.set[it.set]=(s.set[it.set]||0)+1}
-  if(G.cls==='hacker')s.skills+=(s.sk_hacker||0);if(G.cls==='courier')s.skills+=(s.sk_courier||0);gearPerLevel(s);famBonus(s);if(s.set.striker>=2)s.dmg+=20;if(s.set.striker>=3){s.skills+=1;s.sp.vigil=1}charmApply(s);s.skills=Math.min(4,s.skills||0)
+  gearPerLevel(s);famBonus(s);setBonus(s);s.skills+=(s['sk_'+G.cls]||0);charmApply(s);s.skills=Math.min(4,s.skills||0)
   fixPas();const L=i=>{const b=G.sk[i]&&pon(i)?G.sk[i]+charmBonus(s,i)+mast(i):0,g=s.grant[i]||0;return g?Math.max(b,g+(G.sk[i]||0)):b};let hpM=1,armM=1;
   if(G.cls==='scrapper'){armM+=SKN.scrapper[2].armor(L(2))/100;hpM+=SKN.scrapper[2].life(L(2))/100;if(L(10)&&!boonOn(10)){const w=G.eq.weapon,ty=(w&&w.dt)||'impact';s['t_'+ty]=(s['t_'+ty]||0)+SKN.scrapper[10].bonus(L(10))}}
   if(G.cls==='hacker'){s.enc=Math.min(FORMULAS.brace.cipher.cap,FORMULAS.brace.cipher.per*L(2));s.regen+=SKN.hacker[5].energy(L(5));s.cdr+=SKN.hacker[5].faster(L(5))/100;s.crit+=SKN.hacker[8].deadly(L(8));s.critM=SKN.hacker[8].dmg(L(8));if(L(11)&&!boonOn(11)&&G.schema)s['t_'+G.schema]=(s['t_'+G.schema]||0)+SKN.hacker[11].bonus(L(11))}
@@ -661,7 +665,7 @@ function kill(e,opt){
   if(!opt.noLoot&&!e.minion&&!W.z.sim){if(boss){dropFrom(e.k,e.x,e.y,W.ml,2,e.k==='boss3'?!G.boss3Kills:b2?!G.boss2Kills:G.bossKills===0);addDrop({cr:(3+W.ml*2)*40*Math.pow(G.cpi,.9)},e.x,e.y)}
     else if(e.su)dropFrom('su',e.x,e.y,W.ml,2);else if(e.champ)dropFrom('champ',e.x,e.y,W.ml,1);else dropFrom(e.k,e.x,e.y,W.ml)}
   if(!opt.noLoot&&!e.minion&&!W.z.sim){const sc=boss?1:e.su?1:e.champ?.35:S.sp.handshake?.13:.03;if(Math.random()<sc)addDrop({sat:boss?(b2?42:21):e.su?ri(8,12):e.champ?ri(3,6):ri(1,2)},e.x,e.y)}
-  if(!opt.noLoot&&!e.minion&&!W.z.sim){p7Kill(e);recKill(e);partyKill(e);if(Math.random()<(boss||e.su?1:e.champ?.2:.02))addDrop({word:pick(WK)},e.x,e.y);if(EV&&EV.k==='block'&&Math.random()<.25)addDrop({sat:1},e.x,e.y);if(e.audit){dropFrom('chest',e.x,e.y,W.ml);toast('The auditor’s lockbox spills open');evEnd()}}
+  if(!opt.noLoot&&!e.minion&&!W.z.sim){p7Kill(e);recKill(e);partyKill(e);if(Math.random()<(boss||e.su?1:e.champ?.2:.02))addDrop({word:rollWord(W.ml,boss||e.su||e.champ)},e.x,e.y);if(EV&&EV.k==='block'&&Math.random()<.25)addDrop({sat:1},e.x,e.y);if(e.audit){dropFrom('chest',e.x,e.y,W.ml);toast('The auditor’s lockbox spills open');evEnd()}}
   P.hazMf=0;
   G.st.streak=Math.max(G.st.streak,P.streak);if(e.k==='gob')G.st.gobs++;
   if(e.k==='splitter'&&!e.minion&&!(typeof mpMobWatch==='function'&&mpMobWatch()))for(let i=0;i<2;i++){const c=spawn('tick',e.x+rnd(-.5,.5),e.y+rnd(-.5,.5),{minion:1});if(c)c.aggro=true}
@@ -1359,7 +1363,7 @@ function stimToBelt(i){const it=G.bag&&G.bag[i];if(!it||!it.stim)return false;if
 
 /* ================= interaction ================= */
 function useObj(o){
-  if(o.k==='chest'){o.used=1;sfx('chest');if(Math.random()<.3)addDrop({sat:ri(2,5)},o.x,o.y);if(Math.random()<.2)addDrop({word:pick(WK)},o.x,o.y);parts(o.x,o.y,14,['#c9a868','#ffe36b'],2.5);dropFrom('chest',o.x,o.y,W.ml)}
+  if(o.k==='chest'){o.used=1;sfx('chest');if(Math.random()<.3)addDrop({sat:ri(2,5)},o.x,o.y);if(Math.random()<.2)addDrop({word:rollWord(W.ml)},o.x,o.y);parts(o.x,o.y,14,['#c9a868','#ffe36b'],2.5);dropFrom('chest',o.x,o.y,W.ml)}
   else if(o.k==='shrine'){o.used=1;sfx('shrine');if(o.sk==='eyes'){eggLaser();return}const s=SHR[o.sk];toast(s[0]+': '+s[1]);parts(o.x,o.y,24,['#59e0e6','#fff'],2,1.6);
     if(o.sk==='fill'){G.hp=S.maxHp;G.en=S.maxEn}else if(o.sk==='gold'){for(let i=0;i<7;i++)addDrop({cr:(3+W.ml*2)*rnd(1,2.5)*Math.pow(G.cpi,.9)},o.x,o.y)}else P.shr={k:o.sk,t:s[2],n:s[0]}}
   else if(o.k==='memo'){W.objs.splice(W.objs.indexOf(o),1);if(!G.memos.includes(o.id))G.memos.push(o.id);sfx('page');const m=MEMOS[o.id];dlg(m[0],m[1],[['Keep it']]);gainXp(20*monLvl(W.ml)[2]*xpRest())}

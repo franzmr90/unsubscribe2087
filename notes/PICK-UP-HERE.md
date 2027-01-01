@@ -15,8 +15,13 @@ prefer a missing piece) is merged (PR 142). Stage B, real bases (99 bases in `da
 exceptional / elite, fixed damage or an armor range, a drop level, a socket cap; superior and cracked whites), is
 merged (PR 143). Uniques and set pieces keep item-level scaling on purpose. Stage C, the Fabricator (`fabList` /
 `fabRun` at the end of `src/p7.js`: combine three magic, reforge a rare, upgrade a grade, four crafted families,
-targeted reroll behind `FAB_TARGETED`, pull words; `wordUp` for three words into the next), is on
-`claude/project-thread-rlxv4c`; `node tools/fab-check.js` holds it. `node tools/loot-sim.js` is the yardstick
+targeted reroll behind `FAB_TARGETED`, pull words; `wordUp` for three words into the next), is merged (PR 144)
+and A-C are live. Stage D is on `claude/project-thread-rlxv4c`: six sets in `data/sets.tsv` (partial bonuses are
+sheet columns `bonusN`/`modsN`, `full_cls` locks the last tier to a class, `tc` pins the band, `wt` makes the Old
+Guard Maul the chase; `setBonus` in calc reads them), twenty seed words (the wallet is still the first twelve,
+`seedTwelve`; eight rarer words drop from monster level 25/45 and mean something per slot, `wordMod`), and fifteen
+phrases, the new ones naming a base kind and sometimes an elite base (`phraseFits`). `node tools/fab-check.js` and
+`node tools/sets-words-check.js` hold C and D. `node tools/loot-sim.js` is the yardstick
 (before/after in `notes/loot-sim-*.md`), `node tools/rolls-check.js` holds it. The knob is `TIERW` in `src/p2.js`.
 
 **Bosses (2026-11-03):** every boss and superunique now has a fight of its own, PROVIDENCE has
