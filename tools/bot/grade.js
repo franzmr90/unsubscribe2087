@@ -1,0 +1,73 @@
+/* The play-quality card. A run that fails it is shown but not counted, because
+   a bot that stops spending points, leans on one button or never upgrades
+   looks exactly like a balanced (or a broken) game. Thresholds are first
+   guesses for a decent player; change them here, not in the report. */
+const Q = ['Normal', 'Magic', 'Rare', 'Set', 'Unique'];
+
+function grade(L) {
+  const why = [];
+  if (!L || !L.samples) return {pass: false, why: ['no log: ' + (L && L.end)]};
+  const last = L.samples[L.samples.length - 1] || {};
+  const lazy = L.samples.filter(s => s.sp + s.ap + s.wp > 1).length;
+  if (lazy) why.push(lazy + ' of ' + L.samples.length + ' samples had points waiting');
+  const casts = Object.values(L.casts || {}), total = casts.reduce((a, b) => a + b, 0);
+  const distinct = casts.filter(n => n >= 3).length;
+  const top = total ? Math.max(...casts) / total : 1;
+  if ((last.lvl || 1) >= 6 && distinct < 3) why.push('only ' + distinct + ' skills cast three or more times');
+  if (top > 0.85 && total > 50) why.push('one skill is ' + Math.round(top * 100) + '% of casts');
+  const basicShare = L.basic / Math.max(1, L.basic + total);
+  if (basicShare > 0.6) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
+  const lv = (last.lvl || 1);
+  if (lv >= 8 && (L.gear || []).length < Math.floor(lv / 4)) why.push('wore only ' + (L.gear || []).length + ' upgrades by level ' + lv);
+  const stuck = (L.notes || []).filter(n => /^stuck/.test(n)).length;
+  if (stuck > 4) why.push('stuck ' + stuck + ' times');
+  if (!/^done/.test(L.end || '')) why.push('did not finish: ' + L.end);
+  if ((L.errors || []).length) why.push((L.errors || []).length + ' page errors');
+  return {pass: !why.length, why, distinct, top: +top.toFixed(2), basicShare: +basicShare.toFixed(2)};
+}
+
+function report(runs, opt) {
+  const h = [];
+  h.push('# Balance bots: ' + (opt.stopAct ? 'Act ' + ['', 'I', 'II', 'III', 'IV', 'V'][opt.stopAct] + ' pilot' : 'full campaign'));
+  h.push('');
+  h.push('`node tools/bot/run.js`. Fresh level-1 characters, one written build each, every point spent as it is earned, a rotation per build, gear scored for the build, town trips without menus. Adaptive difficulty ' + (runs[0] && runs[0].adaptive ? 'on' : 'off') + '. Plan: https://claude.ai/artifact/9MdsKzWV24SEZxDRrmda9D');
+  h.push('');
+  h.push('**Read the play check first.** A run that fails it says more about the bot than about the game.');
+  h.push('');
+  h.push('| Build | Seed | Play check | End | Level | Game minutes | Deaths | Boss pulls (won) | Upgrades worn | Town trips | Farms |');
+  h.push('|---|---:|---|---|---:|---:|---:|---|---:|---:|---:|');
+  for (const L of runs) {
+    const G = L.grade || {};
+    const pulls = (L.bosses || []);
+    h.push('| ' + [L.name ? L.name + ' (' + L.build + ')' : L.build, L.seed, G.pass ? 'pass' : 'FAIL: ' + (G.why || []).join('; '), L.end, L.lvl, Math.round((L.simTime || 0) / 60), L.deathsTotal,
+      pulls.length + ' (' + pulls.filter(p => p.win).length + ')', (L.gear || []).length, (L.town || []).length, (L.farms || []).length].join(' | ') + ' |');
+  }
+  for (const L of runs) {
+    h.push('');
+    h.push('## ' + (L.name || L.build) + ', seed ' + L.seed);
+    h.push('');
+    if (!L.samples) { h.push(L.end); continue; }
+    const casts = Object.entries(L.casts || {}).sort((a, b) => b[1] - a[1]);
+    const total = casts.reduce((a, c) => a + c[1], 0);
+    h.push('- **Skills cast:** ' + (casts.map(([n, c]) => n + ' ' + Math.round(c / Math.max(1, total) * 100) + '%').join(', ') || 'none') + '. Basic attacks: ' + L.basic + '.');
+    const byZone = {};
+    for (const d of L.deaths || []) byZone[d.zone] = (byZone[d.zone] || 0) + 1;
+    h.push('- **Deaths by zone:** ' + (Object.entries(byZone).map(([z, n]) => z + ' ' + n).join(', ') || 'none') + '.');
+    for (const b of L.bosses || []) h.push('- **Boss:** ' + b.name + ' at level ' + b.lvl + ' (monster level ' + b.ml + '): ' + (b.win ? 'won in ' + b.sec + 's' : 'died with it at ' + Math.round((b.left || 0) * 100) + '%') + '.');
+    const zl = (L.zones || []).filter(z => !z.town).map(z => z.n + ' ' + z.lvl + '/' + z.ml);
+    h.push('- **Arrived (hero level / monster level):** ' + ([...new Set(zl)].join(', ') || 'none') + '.');
+    const last = L.samples[L.samples.length - 1];
+    h.push('- **End state:** level ' + last.lvl + ', life ' + last.hp + ', energy ' + last.en + ', armor ' + last.armor + ', weapon ' + last.dmin + '-' + last.dmax + ', web nodes ' + last.web + ', attributes ' + JSON.stringify(last.at) + ', credits ' + last.credits + ', sats ' + last.sats + ', hire ' + (last.merc || 'none') + '.');
+    h.push('- **Worn:** ' + Object.entries(last.eq).filter(([, v]) => v).map(([k, v]) => k + ' ' + v.n + ' (' + Q[v.q] + ' ' + v.il + ')').join(', ') + '.');
+    h.push('- **Skill ranks:** ' + last.sk.map((r, i) => r ? i + ':' + r : '').filter(Boolean).join(' ') + '. Stat points spent to meet requirements: ' + (L.reqSpend || 0) + '.');
+    if ((L.gear || []).length) h.push('- **Upgrades:** ' + L.gear.map(g => 'L' + g.lvl + ' ' + g.slot + ' ' + g.name + ' (' + Q[g.q] + ', +' + Math.round(g.gain * 100) + '%)').join('; ') + '.');
+    if ((L.farms || []).length) h.push('- **Farmed:** ' + L.farms.map(f => 'L' + f.lvl + ' zone ' + f.zi + ' after ' + f.why).join('; ') + '.');
+    h.push('- **Dodged telegraphs:** ' + L.dodges + ', walked into ' + L.dodgeMiss + '. Stims drunk: ' + L.stims + '. Vendor buys: ' + L.vendorBuys + '.');
+    if ((L.notes || []).length) h.push('- **Notes:** ' + [...new Set(L.notes)].slice(0, 12).join('; ') + '.');
+    if ((L.clips || []).length) h.push('- **Clips:** ' + L.clips.join(', '));
+    if ((L.errors || []).length) h.push('- **Page errors:** ' + L.errors.join(' | '));
+    h.push('- Wall time ' + Math.round((L.wallMs || 0) / 60000) + ' min for ' + Math.round((L.simTime || 0) / 60) + ' game minutes.');
+  }
+  return h.join('\n') + '\n';
+}
+module.exports = {grade, report};

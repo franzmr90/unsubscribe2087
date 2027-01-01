@@ -10304,6 +10304,10 @@ function arcDraw(o,X,Y){shadow(X,Y,10);if(o.id==='cart'||o.id==='six'||o.id==='d
 if(typeof ACH!=='undefined'){ACH.push(['sixmin',ARC.featSix,ARC.featSixD,()=>!!(G.st&&G.st.sixFeat)]);ACH.push(['overw',ARC.featOver,ARC.featOverD,()=>!!(G.st&&G.st.overFeat)])}
 if($('sheet')&&!$('sheet')._egg){$('sheet')._egg=1;$('sheet').addEventListener('pointerover',e=>{const b=e.target.closest&&e.target.closest('.eggLink');if(!b||(G.st&&G.st.wrenSaid))return;G.st.wrenSaid=1;toast(EGG.wrenWarn)})}
 if(typeof devOn==='function'&&devOn()&&window.__g)Object.assign(window.__g,{EGG,eggPaper,eggBoard,eggFlyer,eggHelloFrame,eggOpenLink,eggBuyPie,eggUse,eggLaser,eggTip,eggOnDeath,eggHelloItem,eggPieItem,eggSourItem,pieFl,achTick,talkTo,showDeath,setDY(v){DY=v},vendBid,openVend,stampReq,itemLines,equipFromBag,BINTRO,ACH,SQ,MEMOS,SCE,scLine,scVisitClear,spendSats,vendBuyStim,ARC,ARCM,arcEnter,arcUse,arcOver,arcBarge,arcClick,arcHurt,arcBlind,arcBoardHTML,arcHud,arcHudKey,objHud,giveStim,summon,bagMeta,bagCan,mercTarget,calc,arcTalk,arcPace,arcDead,arcSkipMerc,arcMercMay,spawnMerc,vendBuy,kill,hurt,mpShareQuest});
+/* test hooks for tools/bot: town services a test pilot uses without tapping through menus (the menus are being rebuilt) */
+if(window.__g)Object.assign(window.__g,{idAll,forkSet,PCAP,ROWREQ,hireCost,reviveCost,vendIdentify,docOf,
+  botHire(k){if(G.tag||!MERCS[k])return false;const c=payTag(hireCost());if(G.credits<c)return false;G.credits-=c;const old=G.merc;G.merc={k,name:pick(MNAMES),hp:0,dead:false,weapon:old?old.weapon:null,armor:old?old.armor:null,helm:old?old.helm||null:null};spawnMerc();return true},
+  botRevive(){if(G.tag||!G.merc||!G.merc.dead)return false;const c=payTag(reviveCost());if(G.credits<c)return false;G.credits-=c;G.merc.dead=false;G.merc.hp=0;spawnMerc();return true}});
 /* ================= parties, hostility, and the rig =================
    Loaded last, so everything else is already in scope. Inert unless the page is being
    served by the account server: on an Artifact or a file:// copy `mpOn()` is false and

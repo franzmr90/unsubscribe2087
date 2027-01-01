@@ -1,0 +1,480 @@
+/* The in-page pilot for tools/bot/run.js. brain(cfg) is serialised and run
+   inside the game page; it installs window.__bot and returns nothing.
+
+   What it does that the older harnesses did not, all at once:
+     - starts a fresh level-1 character and plays the prequel, then the story
+     - spends every skill point, attribute point and web node on the level it
+       is earned, following one of the 24 written builds (BUILDS in src/p10.js)
+     - fights with a per-build rotation (tools/bot/rotations.js) at a human
+       pace: one decision every REACT seconds, telegraphs seen late and
+       sometimes not dodged at all
+     - scores gear for its build, meets stat requirements on purpose, and goes
+       to town to sell, identify, repair, restock and hire
+     - never taps a menu: town services go through test hooks (end of p12)
+
+   Everything it does is counted in __bot.log so the run can be graded for
+   play quality before anything in it is believed. */
+function brain(cfg) {
+  const g = __g;
+  function mulberry32(a) { return function () { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  window.requestAnimationFrame = function () { return 0; };
+  Math.random = mulberry32(cfg.seed >>> 0);
+  const rnd = mulberry32((cfg.seed ^ 0x9e3779b9) >>> 0);   // the pilot's own dice, so its choices do not shift the game's rolls
+  Object.assign(g.OPT, {noWalk: 1, auto: false, autoEq: false, dyn: !!cfg.adaptive, autoStim: false, autoLoot: true, lootGear: true, lootStim: true, lootCharm: true, lootQ: 1});
+  const [cls, bk] = cfg.build.split('.');
+  const B = g.BUILDS[cls].find(b => b.k === bk);
+  const SK = g.CLS[cls].sk;
+  const DT = 1 / 20, REACT = cfg.react || 0.2, DODGE = cfg.dodge == null ? 0.8 : cfg.dodge;
+  const bossK = k => /^boss\d?$/.test(k);
+  const hyp = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
+  const main = B.main === undefined ? B.sl[0] : B.main;
+
+  const log = {
+    build: cfg.build, name: B.n, seed: cfg.seed, adaptive: !!cfg.adaptive,
+    casts: {}, basic: 0, points: [], attrs: [], web: [], gear: [], town: [], deaths: [], zones: [], bosses: [],
+    stims: 0, dodges: 0, dodgeMiss: 0, farms: [], notes: [], unspentPeak: 0, reqSpend: 0, pickups: 0, vendorBuys: 0,
+    samples: []
+  };
+  const bot = window.__bot = {cfg, log, order: null, orderZi: null, townDone: false, lastZi: null, think: 0, tgt: null,
+    hitAt: {}, moveT: 0, stuckT: 0, sx: 0, sy: 0, zoneT0: 0, corpseBail: null, giveUp: false, reason: '', clip: null,
+    warnSeen: {}, lootT: 0};
+
+  g.newGame(cls);
+
+  /* ---------------- the build, one point at a time ---------------- */
+  function rowOk(i) { const row = Math.floor(i / 3), G = g.G; return G.lvl >= g.ROWREQ[row] && (row < 3 || G.act2) && (row < 4 || G.act3); }
+  /* the point that moves skill i forward: itself, or the prerequisite it is missing */
+  function stepTo(i) { const G = g.G; if (G.sk[i] >= 10 || !rowOk(i)) return -1; if (i >= 3 && !G.sk[i - 3]) return stepTo(i - 3); return i; }
+  function nextSkill() {
+    const G = g.G;
+    for (const i of B.sl) if (!G.sk[i]) { const s = stepTo(i); if (s >= 0) return s; }          // the buttons first, so the build works
+    const floor = Math.min(10, 1 + Math.floor(G.lvl / 3));                                      // the main attack keeps pace with the level
+    if (G.sk[main] < floor) { const s = stepTo(main); if (s >= 0) return s; }
+    for (const [i] of B.pr) if (!G.sk[i]) { const s = stepTo(i); if (s >= 0) return s; }        // one point in everything the plan uses
+    let best = -1, br = 9;                                                                     // then raise whichever is furthest below its target
+    B.pr.forEach(([i, t], n) => { if (G.sk[i] >= t) return; const r = G.sk[i] / t + n * 0.01; if (r < br && stepTo(i) === i) { br = r; best = i; } });
+    if (best >= 0) return best;
+    for (const [i] of B.pr) if (G.sk[i] < 10 && stepTo(i) === i) return i;                      // then deepen the core
+    return -1;
+  }
+  function spendSkills() {
+    const G = g.G; let n = 0;
+    while (G.sp > 0) {
+      const i = nextSkill(); if (i < 0) break;
+      const c = G.sk[i] >= 5 ? 2 : 1; if (G.sp < c) break;
+      G.sp -= c; G.sk[i]++; n++;
+      log.points.push({lvl: G.lvl, i, n: SK[i].n, rank: G.sk[i]});
+    }
+    return n;
+  }
+  /* attributes: meet the requirements of a wanted piece first, then the build's split */
+  function spendAttrs() {
+    const G = g.G; if (!(G.ap > 0)) return 0;
+    let spent = 0;
+    const want = wantedBlocked();
+    if (want) for (const s of want.short) { const k = s.key, n = Math.min(G.ap, s.short); if (n > 0) { G.at[k] += n; G.ap -= n; spent += n; log.reqSpend += n; } }
+    const ks = ['mgt', 'ref', 'vit', 'bnd'];
+    while (G.ap > 0) {
+      const tot = ks.reduce((a, k) => a + G.at[k], 0) + 1;
+      let bi = 0, bd = -1e9;
+      ks.forEach((k, j) => { const d = B.at[j] / 100 * tot - G.at[k]; if (d > bd) { bd = d; bi = j; } });
+      G.at[ks[bi]]++; G.ap--; spent++;
+    }
+    if (spent) log.attrs.push({lvl: G.lvl, at: Object.assign({}, G.at)});
+    return spent;
+  }
+  /* the best piece in the bag the hero could wear now but for Might, Reflex or Bandwidth, if the gap is within reach */
+  function wantedBlocked() {
+    const G = g.G; let best = null, bd = 0.08;
+    for (const it of G.bag) {
+      if (!it || !it.id || it.charm || it.stim || !it.slot || G.lvl < (it.req || 0)) continue;
+      const short = g.reqShortfall(it); if (!short.length) continue;
+      const gap = short.reduce((a, s) => a + s.short, 0); if (gap > G.ap + 5) continue;
+      const d = score(it); if (d > bd) { bd = d; best = {it, short}; }
+    }
+    return best;
+  }
+  function growWeb() {
+    const G = g.G; let n = 0, guard = 40;
+    const [a, b] = B.web;
+    while (g.webPts() > 0 && guard-- > 0) {
+      const ra = Object.keys(G.web).filter(k => k.startsWith(a + '_')).length, rb = Object.keys(G.web).filter(k => k.startsWith(b + '_')).length;
+      const arm = (rb < 7 && rb < ra) ? b : a;                  // the plan's first arm to ten, the second to seven, taken in turn
+      const id = g.webNext(arm) || g.webNext(arm === a ? b : a); if (!id) break;
+      G.web[id] = 1; n++; log.web.push({lvl: G.lvl, id});
+    }
+    return n;
+  }
+  function setup() {
+    const G = g.G;
+    const act = B.sl.filter(i => G.sk[i] && SK[i].a);
+    for (let i = 0; i < 15 && act.length < 3; i++) if (G.sk[i] && SK[i].a && !act.includes(i)) act.push(i);
+    G.slots = [0, 1, 2].map(i => act[i] === undefined ? -1 : act[i]);
+    G.pas = B.pa.filter(i => G.sk[i] && !SK[i].a).slice(0, g.PCAP());
+    G.fork = G.fork || {};
+    for (let i = 0; i < 15; i++) if (G.sk[i] >= 3 && SK[i].a && !G.fork[i]) { const set = g.forkSet(cls, i); G.fork[i] = B.fk.find(k => set.includes(k)) || set[0]; }
+    if (B.doc) G.doc = B.doc;
+    if (B.schema) G.schema = B.schema;
+    try { g.ensureMouse(); const L = g.LEFTSK[cls] || []; const l = G.slots.find(i => i >= 0 && L.includes(i)); if (l != null && g.leftOk(l)) g.assignMouse('L', l); } catch (e) {}
+  }
+  function levelUp() {
+    const G = g.G;
+    const had = G.sp + G.ap + g.webPts();
+    if (had > log.unspentPeak) log.unspentPeak = had;
+    if (!had) return;
+    spendSkills(); spendAttrs(); growWeb(); setup(); g.calc();
+  }
+
+  /* ---------------- gear, scored for this build ---------------- */
+  const caster = B.at[3] >= 40 || cfg.caster;
+  function score(it) {
+    const A = g.S, S2 = g.statsWith(it.slot, it);
+    const pa = {dps: 1, ehp: 1}, pb = {dps: 1, ehp: 1};
+    const f = s => (1 + (s.dmg || 0) / 100);
+    pa.dps = ((A.dmin + A.dmax) / 2 * f(A) + (A.shock || 0)) * (1 + Math.max(-50, A.aspd) / 100) * (1 + Math.min(100, A.crit) / 100 * ((A.critM || 2) - 1));
+    pb.dps = ((S2.dmin + S2.dmax) / 2 * f(S2) + (S2.shock || 0)) * (1 + Math.max(-50, S2.aspd) / 100) * (1 + Math.min(100, S2.crit) / 100 * ((S2.critM || 2) - 1));
+    pa.ehp = A.maxHp * (1 + A.armor / 100) / (1 - Math.min(0.6, (A.dodge || 0) / 100));
+    pb.ehp = S2.maxHp * (1 + S2.armor / 100) / (1 - Math.min(0.6, (S2.dodge || 0) / 100));
+    const res = s => g.RTK.reduce((a, k) => a + Math.min(75, (s.res && s.res[k]) || 0), 0);
+    const w = caster ? {dps: 0.35, ehp: 0.9, en: 0.5, sk: 0.35, cdr: 0.02, spell: 0.8} : {dps: 1, ehp: 0.8, en: 0.15, sk: 0.15, cdr: 0.01, spell: 0.2};
+    const d = w.dps * (pb.dps / pa.dps - 1) + w.ehp * (pb.ehp / pa.ehp - 1) + w.en * (S2.maxEn - A.maxEn) / A.maxEn
+      + w.sk * ((S2.skills || 0) - (A.skills || 0)) + w.cdr * ((S2.cdr || 0) - (A.cdr || 0)) * 100
+      + w.spell * (((S2.dmg || 0) - (A.dmg || 0)) / 100) * (caster ? 1 : 0)
+      + 0.004 * (res(S2) - res(A)) + 0.02 * ((S2.leech || 0) - (A.leech || 0)) + 0.004 * ((S2.mspd || 0) - (A.mspd || 0))
+      + 0.02 * ((S2.regen || 0) - (A.regen || 0)) + 0.01 * ((S2.cap || 0) - (A.cap || 0));
+    return d;
+  }
+  function gearUp(where) {
+    const G = g.G; let n = 0;
+    for (let pass = 0; pass < 8; pass++) {
+      let bi = -1, bd = 0.02;
+      G.bag.forEach((it, i) => { if (!it || !it.id || it.charm || it.stim || !it.slot || !g.canWear(it)) return; const d = score(it); if (d > bd) { bd = d; bi = i; } });
+      if (bi < 0) break;
+      const it = G.bag[bi], old = G.eq[it.slot];
+      if (!g.equipFromBag(bi)) break;
+      n++; log.gear.push({lvl: G.lvl, where, slot: it.slot, name: it.name, q: it.q, il: it.il, gain: +bd.toFixed(3), old: old ? old.name : null});
+    }
+    for (let k = 0; k < 10; k++) { const i = G.bag.findIndex(it => it && it.charm && it.id); if (i < 0 || !g.charmSocket(i)) break; }
+    for (let k = 0; k < 10; k++) { const i = G.bag.findIndex(it => it && it.stim); if (i < 0 || !g.stimToBelt(i)) break; }
+    if (n) g.calc();
+    return n;
+  }
+  /* what a person would sell: worse than what is worn for every slot, not a set piece, not a charm */
+  function junk(it) {
+    if (!it || it.charm || it.stim || it.lock || !it.slot || it.q >= 3) return false;
+    if (!it.id) return false;
+    return score(it) <= 0.0;
+  }
+
+  /* ---------------- moving ---------------- */
+  function nearest(maxD, pred) {
+    const P = g.P; let b = null, bd = maxD;
+    for (const e of g.W.ents) { if (!(e.hp > 0) || e.mp || e.ally) continue; if (pred && !pred(e)) continue; const d = hyp(e, P); if (d < bd) { bd = d; b = e; } }
+    return b ? {e: b, d: bd} : null;
+  }
+  function count(x, y, r) { let n = 0; for (const e of g.W.ents) if (e.hp > 0 && !e.mp && !e.ally && Math.hypot(e.x - x, e.y - y) <= r + (e.r || 0.4)) n++; return n; }
+  function toward(x, y) {
+    if (bot.moveT > 0) { bot.moveT -= DT; return; }
+    const P = g.P; if (Math.hypot(x - P.x, y - P.y) < 0.6) return;
+    bot.moveT = 0.4;
+    const path = g.pathFind(x, y);
+    if (path && path.length) { const hop = path[Math.min(10, path.length - 1)]; g.mouseClick('left', hop.x, hop.y, {hover: null}); return; }
+    const ang = Math.atan2(y - P.y, x - P.x);
+    for (let k = 0; k < 10; k++) { const th = ang + (k === 0 ? 0 : (k % 2 ? 1 : -1) * Math.ceil(k / 2) * 0.4); const tx = P.x + Math.cos(th) * 4, ty = P.y + Math.sin(th) * 4; const p = g.pathFind(tx, ty); if (p && p.length) { g.mouseClick('left', tx, ty, {hover: null}); return; } }
+  }
+  function away(from, dist) {
+    const P = g.P, dx = P.x - from.x, dy = P.y - from.y, L = Math.hypot(dx, dy) || 0.001;
+    bot.moveT = 0; toward(P.x + dx / L * (dist || 4), P.y + dy / L * (dist || 4));
+  }
+  function useNear(pred, kind, reach) {
+    const W = g.W, P = g.P; let best = null, bd = reach || 1.45;
+    const list = kind === 'portal' ? W.portals : W.objs;
+    for (const o of list) { if (kind !== 'portal' && o.used) continue; if (!pred(o)) continue; const d = hyp(o, P); if (d < bd) { bd = d; best = o; } }
+    if (!best) return false;
+    if (kind === 'portal') g.usePortal(best); else { const h = g.pickAt(best.x, best.y); if (h && h.fn) h.fn(); else g.useObj(best); }
+    return true;
+  }
+  function stuck() {
+    const P = g.P;
+    if (g.G.time - (bot.fought || -9) < 1.5) { bot.sx = P.x; bot.sy = P.y; bot.stuckT = 0; return false; }   /* standing still to swing is not being stuck */
+    if (Math.hypot(P.x - bot.sx, P.y - bot.sy) > 0.35) { bot.sx = P.x; bot.sy = P.y; bot.stuckT = 0; return false; }
+    bot.stuckT += DT;
+    if (bot.stuckT > 2.5 && bot.stuckT < 2.6) { const a = g.G.time * 3; bot.moveT = 0; toward(P.x + Math.cos(a) * 3, P.y + Math.sin(a) * 3); }
+    return bot.stuckT > 10;
+  }
+
+  /* ---------------- fighting ---------------- */
+  const ROT = cfg.rot || generic();
+  function generic() {
+    const SKV = g.SKV[cls] || [];
+    const act = [...new Set(B.pr.map(p => p[0]).concat(B.sl))].filter(i => SK[i] && SK[i].a);
+    const roles = [];
+    for (const i of act) {
+      const v = SKV[i] || {}, k = v.k;
+      if (k === 'orbit') roles.push({role: 'buff', i, when: {near: [5, 2]}});
+      else if ((k === 'ring' || k === 'patch') && v.r) roles.push({role: 'aoe', i, when: {pack: 3}});
+      else if (SK[i].cd >= 8) roles.push({role: 'big', i, when: {big: true}});
+    }
+    roles.push({role: 'main', i: main, when: {always: true}});
+    const ranged = (SKV[main] || {}).k === 'bolt' || (SKV[main] || {}).k === 'trail';
+    return {reach: ranged ? 6 : 2.4, kite: ranged, near: 3, far: 6.2, stim: 0.45, back: 0.35, reserve: 0, roles, generic: true};
+  }
+  const ORDER = ['escape', 'buff', 'big', 'aoe', 'prime', 'main'];
+  const roles = ROT.roles.slice().sort((a, b) => ORDER.indexOf(a.role) - ORDER.indexOf(b.role));
+  function castable(i) { const G = g.G, P = g.P; if (!G.sk[i] || !SK[i].a) return false; if ((P.cd[i] || 0) > 0.02) return false; if (G.en < (SK[i].cost || 0)) return false; return true; }
+  function holds(w, i, e, d) {
+    const G = g.G, S = g.S, P = g.P;
+    if (w.always) return true;
+    if (w.hurt && !(G.hp / S.maxHp < w.hurt)) return false;
+    if (w.near && count(P.x, P.y, w.near[0]) < w.near[1]) return false;
+    if (w.big && !(e && (bossK(e.k) || e.su || e.champ))) return false;
+    if (w.pack) { const v = (g.SKV[cls] || [])[i] || {}; const r = v.r || 3; if (count(e ? e.x : P.x, e ? e.y : P.y, Math.min(r, 4)) < w.pack) return false; }
+    if (w.fresh && e && (bot.hitAt[i] && bot.hitAt[i].e === e && G.time - bot.hitAt[i].t < 4)) return false;
+    if (w.far && !(d > w.far)) return false;
+    return true;
+  }
+  function reachOf(i) { const v = (g.SKV[cls] || [])[i] || {}; if (v.k === 'bolt' || v.k === 'trail') return (v.r || 5) + 0.2; if (v.k === 'ring' || v.k === 'patch') return Math.max(v.r || 2, 2.2); if (v.k === 'arc') return (v.reach || 2.4); return 99; }
+  function castAt(i, e) {
+    const G = g.G, P = g.P;
+    if (e) P.spot = {x: e.x, y: e.y};
+    const en0 = G.en;
+    try { g.castIndex(i); } finally { P.spot = null; }
+    if (G.en < en0 || (P.cd[i] || 0) > 0) { log.casts[SK[i].n] = (log.casts[SK[i].n] || 0) + 1; bot.hitAt[i] = {e, t: G.time}; return true; }
+    return false;
+  }
+  function dodgeWarn() {
+    const P = g.P, W = g.W;
+    for (const f of (W.fx || [])) {
+      if (f.k !== 'warn' || !f.boom) continue;
+      if (hyp(f, P) >= (f.r || 1) + 0.55) continue;
+      if (!bot.warnSeen[f.id || (f.x + ',' + f.y)]) {                 // a person sees a telegraph once and decides once
+        const key = f.id || (f.x + ',' + f.y);
+        bot.warnSeen[key] = rnd() < DODGE ? 1 : -1;
+        if (bot.warnSeen[key] < 0) log.dodgeMiss++; else log.dodges++;
+      }
+      if (bot.warnSeen[f.id || (f.x + ',' + f.y)] > 0) { away(f, (f.r || 1) + 1.5); return true; }
+    }
+    return false;
+  }
+  function fight(e) {
+    const G = g.G, S = g.S, P = g.P, d = hyp(e, P);
+    bot.fought = G.time;
+    if (dodgeWarn()) return;
+    const hp = G.hp / S.maxHp;
+    if (hp < ROT.stim && G.stims > 0 && G.hp < S.maxHp * 0.9 && (P.stimT || 0) <= 0) { g.stim(); log.stims++; P.stimT = 1.2; }
+    P.stimT = (P.stimT || 0) - DT;
+    bot.think -= DT;
+    if (ROT.kite && d < ROT.near && count(P.x, P.y, ROT.near) >= 1 && bot.kiteT <= 0) { away(e, 3.5); bot.kiteT = 0.6; }
+    bot.kiteT = (bot.kiteT || 0) - DT;
+    if (!ROT.kite && hp < ROT.back && count(P.x, P.y, 2.5) >= 3 && G.stims < 1) { away(e, 5); return; }
+    if (bot.think > 0) return;
+    bot.think = REACT * (0.75 + rnd() * 0.5);
+    for (const r of roles) {
+      if (!castable(r.i)) continue;
+      if (r.role !== 'buff' && r.role !== 'escape' && d > reachOf(r.i) + (e.r || 0.4)) continue;
+      if (ROT.reserve && r.role !== 'escape' && G.en - (SK[r.i].cost || 0) < ROT.reserve && r.role !== 'main') continue;
+      if (!holds(r.when, r.i, e, d)) continue;
+      if (castAt(r.i, r.role === 'escape' ? {x: P.x * 2 - e.x, y: P.y * 2 - e.y} : e)) return;
+    }
+    const reach = ROT.reach + (e.r || 0.4);
+    if (d > reach) { toward(e.x, e.y); return; }
+    if (g.G.sk[main] && g.G.en >= (SK[main].cost || 0) && d <= reachOf(main) + (e.r || 0.4)) return;   /* a person holds the main skill on the mouse button: it fires when it is back, with no basic swing in between */
+    log.basic++;
+    g.mouseClick('left', e.x, e.y, {hover: {kind: 'foe', o: e, x: e.x, y: e.y, r: (e.r || 0.4) + 1.05}});
+  }
+
+  /* ---------------- town ---------------- */
+  function townServices() {
+    const G = g.G, S = g.S, rec = {lvl: G.lvl, zi: g.W.zi, c0: Math.round(G.credits), s0: G.sats | 0};
+    bot.lastTown = G.time;
+    try {
+      if (G.marrow) rec.id = g.idAll();
+      else { g.openVend('brenda'); rec.id = g.vendIdentify() ? 'paid' : 0; g.closeSheet(); }
+      gearUp('town');
+      g.openVend('brenda');
+      let sold = 0;
+      for (let i = G.bag.length - 1; i >= 0; i--) if (junk(G.bag[i]) && g.vendSell(i, true)) sold++;
+      rec.sold = sold;
+      if (g.repairAll) rec.repair = g.repairAll() || 0;
+      let st = 0; while (G.stims < S.cap && st < 12) { const b = G.stims; g.vendBuyStim(); if (G.stims === b) break; st++; }
+      rec.stims = st;
+      const shop = g.shop || []; let bi = -1, bd = 0.06;
+      shop.forEach((it, i) => { if (!it || !g.canWear(it)) return; const d = score(it); if (d > bd) { bd = d; bi = i; } });
+      if (bi >= 0) { const nm = shop[bi].name; if (g.vendBuy(bi)) { log.vendorBuys++; rec.bought = nm; gearUp('vendor'); } }
+      g.closeSheet();
+      if (!G.merc) rec.hire = g.botHire('guard'); else if (G.merc.dead) rec.revive = g.botRevive();
+    } catch (err) { rec.err = String(err && err.message || err).slice(0, 160); }
+    if (g.mode === 'sheet') g.closeSheet();
+    if (g.mode !== 'play' && g.mode !== 'dlg' && g.mode !== 'scene') g.setMode('play');
+    rec.c1 = Math.round(G.credits); rec.s1 = G.sats | 0;
+    log.town.push(rec);
+  }
+  bot.planTown = function () {
+    const G = g.G, W = g.W, s = g.storyStep(), blob = (s.n || '') + ' ' + (s.d || '');
+    const backId = n => { n = (n || '').toLowerCase(); for (const k of ['brenda', 'null', 'marrow', 'nonce', 'kestrel']) if (n.includes(k)) return k; return 'gramps'; };
+    if (bot.giveUp) return {kind: 'giveup', reason: bot.reason};
+    if (cfg.stopAct && g.actOf(W.zi) > cfg.stopAct && !W.z.town) return {kind: 'done', reason: 'reached act ' + (cfg.stopAct + 1)};
+    if (cfg.stopQuest && (G.q[cfg.stopQuest] || 0) >= 3) return {kind: 'done', reason: cfg.stopQuest + ' turned in'};
+    if (/return to|speak to|talk to/i.test(blob)) {
+      let who = 'gramps';
+      for (const [re, id] of [[/brenda/i, 'brenda'], [/sister null|null/i, 'null'], [/marrow/i, 'marrow'], [/nonce/i, 'nonce'], [/gramps/i, 'gramps']]) if (re.test(blob)) { who = id; break; }
+      return {kind: 'talk', who, blob};
+    }
+    let target = null;
+    for (const k in g.QUESTS) { const st = G.q[k] || 0; if (st === 3) continue; if (st === 2) return {kind: 'talk', who: backId(g.QUESTS[k].back), blob}; target = g.QUESTS[k].zi; break; }
+    if (target == null) return {kind: 'done', reason: 'no quest left'};
+    const act = g.actOf(target), FIRST = {1: 1, 2: 7, 3: 12, 4: 22, 5: 28}, TOWN = {1: 0, 2: 17, 3: 18, 4: 21, 5: 27};
+    if (cfg.stopAct && act > cfg.stopAct) return {kind: 'done', reason: 'act ' + cfg.stopAct + ' done'};
+    if (g.actBriefHold(target) || g.actBriefHold(TOWN[act])) return {kind: 'talk', who: 'gramps', blob};
+    if (bot.wantFarm) { bot.wantFarm = false; const fz = target > FIRST[act] ? target - 1 : target; log.farms.push({lvl: G.lvl, zi: fz, why: bot.farmWhy}); return {kind: 'farm', zi: fz <= G.unlocked ? fz : target}; }
+    if (G.portal && G.portal.zi === target) return {kind: 'back'};
+    if (target <= G.unlocked) return {kind: 'travel', zi: target};
+    if (W.zi === TOWN[act] && target === FIRST[act]) return {kind: 'exit'};
+    if (target - 1 >= FIRST[act] && target - 1 <= G.unlocked) return {kind: 'walk-next', zi: target - 1};
+    if (W.zi !== TOWN[act]) return {kind: 'travel', zi: TOWN[act]};
+    return {kind: 'exit'};
+  };
+  bot.townServices = townServices;
+  bot.travel = function (zi) { if (g.mode === 'sheet') g.closeSheet(); g.setMode('play'); g.enter(zi); g.setMode('play'); return g.W.zi; };
+
+  /* ---------------- the field loop ---------------- */
+  function needTown() {
+    const G = g.G, S = g.S;
+    if (G.stims < 1 && G.hp < S.maxHp * 0.4 && G.sats >= 3 && G.time - (bot.lastTown || -99) > 60) return 'out of stims';
+    const full = G.bag.length >= (g.bagMeta ? (g.bagMeta().cap || 40) : 40) - 2;
+    if (full) return 'bag full';
+    for (const sl in G.eq) { const it = G.eq[sl]; if (it && it.duraMax > 0 && it.dura <= it.duraMax * 0.1) return 'gear breaking'; }
+    return '';
+  }
+  function bossEnt() { const n = nearest(80, e => bossK(e.k)); return n ? n.e : null; }
+  function bossBook() {
+    const W = g.W, G = g.G; if (!W.z.boss) return;
+    const e = bossEnt();
+    if (e && !bot.pull && hyp(e, g.P) < 11) bot.pull = {zi: W.zi, name: e.name || (g.ET[e.k] || {}).n, lvl: G.lvl, ml: W.ml, t0: G.time, hp0: e.hp / e.max, deaths0: G.deaths | 0, stims0: G.stims};
+    if (bot.pull && !e) { const p = bot.pull; bot.pull = null; log.bosses.push(Object.assign(p, {win: true, sec: +(G.time - p.t0).toFixed(1)})); }
+  }
+  function lootNear() {
+    const W = g.W, P = g.P; if (nearest(6)) return false;
+    const ds = (W.drops || []).filter(d => { const it = d.it; if (d.sat || d.gold || d.cr) return hyp(d, P) < 6; if (!it) return false; if (it.stim || it.charm) return true; return it.q >= 1 && hyp(d, P) < 9 && g.bagCan(it); });
+    if (!ds.length) return false;
+    ds.sort((a, b) => hyp(a, P) - hyp(b, P));
+    const d = ds[0];
+    if (bot.lootFor !== d) { bot.lootFor = d; bot.lootT = 0; }
+    bot.lootT += DT; if (bot.lootT > 4) { W.drops.splice(W.drops.indexOf(d), 1); return false; }   // cannot reach it: give up on it, as a person would
+    bot.moveT = Math.min(bot.moveT, 0.1); toward(d.x, d.y);
+    return true;
+  }
+  function fieldTick() {
+    const G = g.G, W = g.W, P = g.P;
+    if (bot.order !== 'back') for (const tp of W.portals) if (tp.cast) tp.wasOut = false;   /* an open town portal is not walked into by accident */
+    if (W.z.pre) {
+      const gap = nearest(30, e => e.k === 'gap');
+      if (gap) { fight(gap.e); return; }
+      const goal = g.goalPt(); if (!goal) return;
+      if (hyp(goal, P) < 1.6) { const n = W.npcs.find(x => hyp(x, goal) < 1.2); if (n && !bot.preTalk) { bot.preTalk = 1; g.talkTo(n.id); return; } }
+      else bot.preTalk = 0;
+      toward(goal.x, goal.y); return;
+    }
+    if (bot.order === 'farm') {
+      const foe = nearest(9); if (foe) fight(foe.e); else if (!lootNear()) toward(P.x + 6 * Math.cos(G.time / 7), P.y + 6 * Math.sin(G.time / 7));
+      if (G.time >= bot.farmUntil) { bot.order = null; bot.home = 'farm done'; }
+      return;
+    }
+    const bodies = (W.objs || []).filter(o => o.k === 'corpse');
+    if (bodies.length && bot.corpseBail !== W.zi) {
+      const body = bodies.sort((a, b) => hyp(a, P) - hyp(b, P))[0];
+      const foe = nearest(3); if (foe) { fight(foe.e); return; }
+      if (hyp(body, P) < 1.7) { g.useObj(body); bot.corpseBail = W.zi; } else toward(body.x, body.y);
+      if (G.time - (bot.corpseT0 || G.time) > 40) bot.corpseBail = W.zi;
+      return;
+    }
+    if (bot.order === 'next') {
+      const p = W.portals.find(p => p.kind === 'next'), foe = nearest(2.2);
+      if (foe) fight(foe.e); else if (p && hyp(p, P) < 1.4) g.usePortal(p); else if (p) toward(p.x, p.y); else bot.order = null;
+      return;
+    }
+    if (bot.order === 'exit' || bot.order === 'back') {
+      const foe = nearest(2.2); if (foe) { fight(foe.e); return; }
+      if (bot.order === 'back') { if (!useNear(p => p.kind === 'back' || (p.kind === 'home' && W.z.town), 'portal', 1.4)) { const p = W.portals.find(p => p.kind === 'back') || {x: 12.5, y: 11.5}; if (hyp(p, P) < 1.4) g.usePortal({kind: 'back'}); else toward(p.x, p.y); } }
+      else if (!useNear(p => p.kind === 'exit', 'portal')) { const p = W.portals.find(p => p.kind === 'exit'); if (p) toward(p.x, p.y); }
+      return;
+    }
+    bossBook();
+    const why = needTown();
+    if (why && !nearest(5)) { bot.home = why; return; }
+    const boss = W.z.boss ? bossEnt() : null;
+    if (boss) { const t = nearest(3, e => !bossK(e.k)); fight(t && t.d + 0.4 < hyp(boss, P) ? t.e : boss); return; }
+    const su = W.ents.find(e => e.hp > 0 && e.su && e.q && (G.q[e.q] || 0) < 2);
+    const threat = nearest(ROT.kite ? 7.5 : 6.5);
+    if (threat) { const tgt = bot.tgt && bot.tgt.hp > 0 && hyp(bot.tgt, P) < 9 ? bot.tgt : threat.e; bot.tgt = tgt; fight(tgt); return; }
+    bot.tgt = null;
+    if (lootNear()) return;
+    if (su && hyp(su, P) < 30) { fight(su); return; }
+    const goal = g.goalPt();
+    if (goal && goal !== W.goal) {
+      if (hyp(goal, P) < 1.9 && goal.k) { useNear(o => o === goal, 'obj', 2.1); if (!goal.used) toward(goal.x, goal.y); return; }
+      toward(goal.x, goal.y); return;
+    }
+    const s = g.storyStep(), back = /return to|speak to|talk to/i.test(s.d || '');
+    const next = W.portals.find(p => p.kind === 'next');
+    if (back || !next) {
+      if (goal && hyp(goal, P) > 2 && !back && W.zi !== bot.seenGoal) { toward(goal.x, goal.y); if (hyp(goal, P) < 2.5) bot.seenGoal = W.zi; return; }
+      bot.home = back ? 'story' : 'zone done'; return;
+    }
+    if (hyp(next, P) < 1.4) g.usePortal(next); else toward(next.x, next.y);
+  }
+  bot.step = function (n) {
+    let steps = 0;
+    for (let i = 0; i < n; i++) {
+      if (g.mode !== 'play') break;
+      const G = g.G, W = g.W; if (!W || !g.P) break;
+      if (bot.lastZi !== W.zi) {
+        bot.lastZi = W.zi; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
+        if (bot.order === 'next' && W.zi !== bot.orderZi) bot.order = null;
+        if (bot.order === 'exit' || bot.order === 'back') bot.order = null;
+        if (W.z.town) bot.order = bot.order === 'farm' ? null : bot.order;
+        if (!W.z.town) bot.fieldZi = W.zi;
+        log.zones.push({zi: W.zi, n: W.z.n, lvl: G.lvl, t: +G.time.toFixed(1), town: !!W.z.town, ml: W.ml});
+      }
+      if ((G.deaths | 0) > (bot.deaths | 0)) {
+        bot.deaths = G.deaths | 0;
+        log.deaths.push({zi: bot.fieldZi, zone: (g.ZONES[bot.fieldZi] || {}).n, lvl: G.lvl, t: +G.time.toFixed(1), boss: !!bot.pull});
+        if (bot.pull) { const p = bot.pull; bot.pull = null; const e = bossEnt(); log.bosses.push(Object.assign(p, {win: false, left: e ? +(e.hp / e.max).toFixed(2) : null, sec: +(G.time - p.t0).toFixed(1)})); }
+        const here = log.deaths.filter(d => d.zi === bot.fieldZi).length;
+        if (here >= 3 && here % 3 === 0) { bot.wantFarm = true; bot.farmWhy = here + ' deaths in ' + (g.ZONES[bot.fieldZi] || {}).n; }
+        if (here >= 12) { bot.giveUp = true; bot.reason = '12 deaths in ' + (g.ZONES[bot.fieldZi] || {}).n; }
+      }
+      levelUp();
+      if (W.z.town && !bot.order) break;
+      if (bot.home) break;
+      fieldTick();
+      if (g.mode !== 'play') break;
+      g.update(DT); steps++;
+      if (bot.clip) bot.clip.frames++;
+      if (!W.z.town && stuck()) { log.notes.push('stuck in ' + W.z.n); bot.stuckT = 0; bot.home = 'stuck'; }
+      if (!W.z.town && !W.z.pre && G.time - bot.zoneT0 > (cfg.zoneCap || 900)) { log.notes.push('left ' + W.z.n + ' after ' + (cfg.zoneCap || 900) + 's'); bot.zoneT0 = G.time; bot.home = 'zone timeout'; }
+    }
+    const G = g.G, W = g.W;
+    return {mode: g.mode, steps, zi: W && W.zi, zone: W && W.z && W.z.n, town: !!(W && W.z && W.z.town), pre: !!(W && W.z && W.z.pre),
+      lvl: G && G.lvl, hp: G && g.S ? Math.round(100 * G.hp / g.S.maxHp) : 0, order: bot.order, home: bot.home, deaths: G && G.deaths | 0, time: G && +G.time.toFixed(1), giveUp: bot.giveUp};
+  };
+  /* go home through a portal, the way a person does */
+  bot.goHome = function () {
+    const W = g.W; const why = bot.home; bot.home = null;
+    if (W.z.town) return 'in town';
+    g.openPortal();
+    const p = W.portals.find(p => p.kind === 'home');
+    if (p) { g.usePortal(p); return 'portal (' + why + ')'; }
+    bot.travel({1: 0, 2: 17, 3: 18, 4: 21, 5: 27}[g.actOf(W.zi)] || 0); return 'walked (' + why + ')';
+  };
+  bot.order_ = function (o, zi) { bot.order = o; bot.orderZi = zi; if (o === 'farm') bot.farmUntil = g.G.time + 90; };
+  bot.sample = function () {
+    const G = g.G, S = g.S;
+    const s = {t: +G.time.toFixed(0), lvl: G.lvl, zi: g.W.zi, hp: Math.round(S.maxHp), en: Math.round(S.maxEn), armor: Math.round(S.armor), dmin: S.dmin, dmax: S.dmax,
+      sk: G.sk.slice(), at: Object.assign({}, G.at), web: Object.keys(G.web || {}).length, sp: G.sp, ap: G.ap, wp: g.webPts(),
+      eq: Object.fromEntries(Object.entries(G.eq).map(([k, it]) => [k, it ? {n: it.name, q: it.q, il: it.il} : null])), credits: Math.round(G.credits), sats: G.sats | 0, stims: G.stims, merc: G.merc ? (G.merc.dead ? 'dead' : G.merc.k) : null};
+    log.samples.push(s); return s;
+  };
+  levelUp();
+}
+module.exports = {brain};
