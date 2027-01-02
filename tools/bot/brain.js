@@ -181,9 +181,11 @@ function brain(cfg) {
   }
 
   /* ---------------- moving ---------------- */
+  /* an elite that has already killed the hero here is left alone until the hero is two levels stronger, as a person would come back later */
+  function shunned(e) { return (e.champ || e.su) && !bossK(e.k) && ((bot.shun || {})[g.W.zi] || 0) > g.G.lvl; }
   function nearest(maxD, pred) {
     const P = g.P; let b = null, bd = maxD;
-    for (const e of g.W.ents) { if (!(e.hp > 0) || e.mp || e.ally || (e._botSkip || 0) > g.G.time) continue; if (pred && !pred(e)) continue; const d = hyp(e, P); if (d < bd) { bd = d; b = e; } }
+    for (const e of g.W.ents) { if (!(e.hp > 0) || e.mp || e.ally || (e._botSkip || 0) > g.G.time) continue; if (shunned(e) && hyp(e, P) > 2.5) continue; if (pred && !pred(e)) continue; const d = hyp(e, P); if (d < bd) { bd = d; b = e; } }
     return b ? {e: b, d: bd} : null;
   }
   function count(x, y, r) { let n = 0; for (const e of g.W.ents) if (e.hp > 0 && !e.mp && !e.ally && Math.hypot(e.x - x, e.y - y) <= r + (e.r || 0.4)) n++; return n; }
@@ -415,7 +417,7 @@ function brain(cfg) {
   /* ---------------- the field loop ---------------- */
   function needTown() {
     const G = g.G, S = g.S;
-    if (G.stims < 1 && G.hp < S.maxHp * 0.4 && G.sats >= 3 && G.time - (bot.lastTown || -99) > 60) return 'out of stims';
+    if (G.stims < 1 && G.hp < S.maxHp * 0.35 && G.time - (bot.lastTown || -99) > 30) return 'out of stims';   /* low and dry: a person portals out, since town heals even with nothing to buy */
     const full = G.bag.length >= (g.bagMeta ? (g.bagMeta().cap || 40) : 40) - 2;
     const again = G.time - (bot.lastTown || -99) > 90;   /* a trip that could not fix it (too poor to repair, nothing worth selling) is not made again at once */
     if (full && again) return 'bag full';
@@ -448,7 +450,7 @@ function brain(cfg) {
     const W = g.W, G = g.G, P = g.P;
     if (W.z.town || W.z.pre || W.z.sim || CLEAR <= 0) return false;
     if (G.time - bot.zoneT0 > (cfg.huntCap || 420)) return false;
-    const live = W.ents.filter(e => e.hp > 0 && !e.mp && !e.ally && !e.minion && !((e._botSkip || 0) > G.time) && W.map[(e.y | 0) * W.N + (e.x | 0)] === 1);
+    const live = W.ents.filter(e => e.hp > 0 && !e.mp && !e.ally && !e.minion && !((e._botSkip || 0) > G.time) && !shunned(e) && W.map[(e.y | 0) * W.N + (e.x | 0)] === 1);
     bot.zoneMax = Math.max(bot.zoneMax || 0, live.length + (bot.zoneKills || 0));
     if (!bot.zoneMax || live.length <= bot.zoneMax * (1 - CLEAR)) return false;
     live.sort((a, b) => hyp(a, P) - hyp(b, P));
@@ -496,7 +498,7 @@ function brain(cfg) {
     bossBook();
     if (bot.wander && G.time < bot.wander.until) { bot.moveT = 0; toward(bot.wander.x, bot.wander.y); return 'wander'; }
     const why = needTown();
-    if (why && !nearest(5)) { bot.home = why; return; }
+    if (why && (why === 'out of stims' || !nearest(5))) { bot.home = why; return; }
     const boss = W.z.boss ? bossEnt() : null;   /* bossEnt uses nearest(), so a boss the pilot cannot hurt is skipped for a while too */
     if (boss) {
       if (G.time < (bot.bossStall || 0)) { const add = nearest(14, e => !bossK(e.k)); if (add) { fight(add.e); return 'adds'; } const a = G.time * 0.8; bot.moveT = 0; toward(boss.x + Math.cos(a) * 4, boss.y + Math.sin(a) * 4); return 'circle'; }
@@ -544,6 +546,7 @@ function brain(cfg) {
     for (let i = 0; i < n; i++) {
       if (g.mode !== 'play') break;
       const G = g.G, W = g.W; if (!W || !g.P) break;
+      if (G.hp > 0 && g.S && G.hp < g.S.maxHp * 0.25 && (i % 10) === 0) bot.danger = {hp: Math.round(G.hp), en: Math.round(G.en), stims: G.stims, around: W.ents.filter(e => e.hp > 0 && !e.ally && !e.mp && Math.hypot(e.x - g.P.x, e.y - g.P.y) < 7).map(e => e.k + (e.su ? '*' : e.champ ? '+' : '')).slice(0, 12)};   /* the last look round before a fall */
       if (bot.lastZi !== W.zi) {
         if (bot.zoneMax && bot.lastZi != null && !(g.ZONES[bot.lastZi] || {}).town) (log.cleared = log.cleared || []).push({zi: bot.lastZi, share: +Math.min(1, (bot.zoneKills || 0) / bot.zoneMax).toFixed(2), kills: bot.zoneKills || 0}); bot.lastZi = W.zi; bot.acts = {}; bot.zoneMax = 0; bot.zoneKills = 0; bot.kills0 = G.kills | 0; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
         if (bot.order === 'next' && W.zi !== bot.orderZi) bot.order = null;
@@ -555,7 +558,7 @@ function brain(cfg) {
       if ((G.kills | 0) > (bot.kills0 | 0)) { bot.zoneKills = (bot.zoneKills || 0) + (G.kills | 0) - (bot.kills0 | 0); bot.kills0 = G.kills | 0; }
       if ((G.deaths | 0) > (bot.deaths | 0)) {
         bot.deaths = G.deaths | 0; bot.deathT = G.time;
-        log.deaths.push({zi: bot.fieldZi, zone: (g.ZONES[bot.fieldZi] || {}).n, lvl: G.lvl, t: +G.time.toFixed(1), boss: !!bot.pull});
+        log.deaths.push({zi: bot.fieldZi, zone: (g.ZONES[bot.fieldZi] || {}).n, lvl: G.lvl, t: +G.time.toFixed(1), boss: !!bot.pull, stims: G.stims, danger: bot.danger || null}); if (bot.danger && bot.danger.around.some(k => /[+*]$/.test(k))) { bot.shun = bot.shun || {}; bot.shun[bot.fieldZi] = G.lvl + 2; } bot.danger = null;   /* what was round the hero when it fell: * a superunique or lieutenant, + a champion */
         if (bot.pull) { const p = bot.pull; bot.pull = null; const e = bossEnt(); log.bosses.push(Object.assign(p, {win: false, left: e ? +(e.hp / e.max).toFixed(2) : (p.last == null ? null : p.last), sec: +(G.time - p.t0).toFixed(1)})); }
         const here = log.deaths.filter(d => d.zi === bot.fieldZi).length;
         if (here >= 3 && here % 3 === 0) { bot.wantFarm = true; bot.farmWhy = here + ' deaths in ' + (g.ZONES[bot.fieldZi] || {}).n; }
