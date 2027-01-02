@@ -32,7 +32,7 @@ function brain(cfg) {
 
   const log = {
     build: cfg.build, name: B.n, seed: cfg.seed, adaptive: !!cfg.adaptive,
-    casts: {}, starved: {}, learnedAt: {}, basic: 0, points: [], attrs: [], web: [], gear: [], town: [], deaths: [], zones: [], bosses: [],
+    casts: {}, starved: {}, skipped: {}, learnedAt: {}, basic: 0, points: [], attrs: [], web: [], gear: [], town: [], deaths: [], zones: [], bosses: [],
     stims: 0, dodges: 0, dodgeMiss: 0, farms: [], notes: [], unspentPeak: 0, reqSpend: 0, pickups: 0, vendorBuys: 0,
     samples: []
   };
@@ -151,7 +151,7 @@ function brain(cfg) {
       + w.sk * ((S2.skills || 0) - (A.skills || 0)) + w.cdr * ((S2.cdr || 0) - (A.cdr || 0)) * 100
       + w.spell * (((S2.dmg || 0) - (A.dmg || 0)) / 100) * (caster ? 1 : 0)
       + 0.004 * (res(S2) - res(A)) + 0.02 * ((S2.leech || 0) - (A.leech || 0)) + 0.004 * ((S2.mspd || 0) - (A.mspd || 0))
-      + 0.02 * ((S2.regen || 0) - (A.regen || 0)) + 0.01 * ((S2.cap || 0) - (A.cap || 0));
+      + (ROT.enHungry ? 0.06 : 0.02) * ((S2.regen || 0) - (A.regen || 0)) + (ROT.enHungry ? 0.04 : 0.01) * ((S2.enleech || 0) - (A.enleech || 0)) + 0.01 * ((S2.cap || 0) - (A.cap || 0));
     return d;
   }
   function gearUp(where) {
@@ -341,7 +341,7 @@ function brain(cfg) {
       }
       if (r.role !== 'buff' && r.role !== 'escape' && d > (r.reach || reachOf(r.i)) + (e.r || 0.4)) continue;
       if (ROT.reserve && r.role !== 'escape' && G.en - (SK[r.i].cost || 0) < ROT.reserve && r.role !== 'main') continue;
-      if (!holds(r.when, r.i, e, d)) continue;
+      if (!holds(r.when, r.i, e, d)) { log.skipped[SK[r.i].n] = (log.skipped[SK[r.i].n] || 0) + 1; continue; }   /* ready, in reach and affordable, but this role's condition said no: the rotation's choice, not the game's */
       if (castAt(r.i, r.role === 'escape' ? {x: P.x * 2 - e.x, y: P.y * 2 - e.y} : e)) return;
     }
     const reach = ROT.reach + (e.r || 0.4);
@@ -370,7 +370,7 @@ function brain(cfg) {
       shop.forEach((it, i) => { if (!it || !g.canWear(it)) return; const d = score(it); if (d > bd) { bd = d; bi = i; } });
       if (bi >= 0) { const nm = shop[bi].name; if (g.vendBuy(bi)) { log.vendorBuys++; rec.bought = nm; gearUp('vendor'); } }
       g.closeSheet();
-      if (!G.merc) rec.hire = g.botHire('guard'); else if (G.merc.dead) rec.revive = g.botRevive();
+      if (!G.merc) rec.hire = g.botHire(ROT.merc || 'guard'); else if (G.merc.dead) rec.revive = g.botRevive();
     } catch (err) { rec.err = String(err && err.message || err).slice(0, 160); }
     if (g.mode === 'sheet') g.closeSheet();
     if (g.mode !== 'play' && g.mode !== 'dlg' && g.mode !== 'scene') g.setMode('play');
