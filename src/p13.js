@@ -464,6 +464,7 @@ function mpRemoteCast(o) {
   MP.lastCast = { k: v.k, col: v.col, n: ((MP.lastCast && MP.lastCast.n) || 0) + 1 };
   const d = o.dir || 0;
   skvPlay(o.cls, o.sk, o.x, o.y, { x: Math.cos(d), y: Math.sin(d) }, 1);
+  if (typeof sigCast === 'function') { const pd = P.dir; P.dir = { x: Math.cos(d), y: Math.sin(d) }; try { sigCast(o.cls, o.sk, o.x, o.y, 1); } finally { P.dir = pd; } }
 }
 function mpRemoteSwing(o) {
   if (!o || !W || !W.fx || OPT.fx === 'thin') return;

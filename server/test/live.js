@@ -287,7 +287,8 @@ async function until(page, fn, arg, ms) {
   const swung = await until(A, () => { const e = __g.W.ents.find(x => x.mid === 77); return e && e.hp < 400000 ? 400000 - e.hp : 0; });
   await A.evaluate(() => { for (let i = 0; i < 6; i++) __mp.send('mhit', { zi: __g.W.zi, tier: __g.G.tier | 0, id: 77, d: 10, sk: 7, area: 1 }); });
   const pulsed = await until(A, base => { const e = __g.W.ents.find(x => x.mid === 77); return e && (400000 - e.hp) > base ? 400000 - e.hp : 0; }, swung);
-  ok('a Proof of Work tick still lands when the swing budget is spent', !!swung && !!pulsed && pulsed > swung, JSON.stringify({ swung, pulsed }));
+  const seenBy = pulsed ? null : await A.evaluate(() => { const e = __g.W.ents.find(x => x.mid === 77); return { host: __mp.mobHost === (__mp.me && __mp.me.uid) ? 'A' : 'B', boss: e ? [+e.x.toFixed(2), +e.y.toFixed(2), Math.round(e.hp)] : null, me: [+__g.P.x.toFixed(2), +__g.P.y.toFixed(2)], zi: __g.W.zi }; });
+  ok('a Proof of Work tick still lands when the swing budget is spent', !!swung && !!pulsed && pulsed > swung, JSON.stringify({ swung, pulsed, seenBy }));
 
   /* ---- a trade, in town, both confirm, one swap ---- */
   await A.evaluate(() => { __g.enter(0); __mp.send('hello', { lvl: __g.G.lvl, cls: __g.G.cls, zi: 0, hp: __g.G.hp, hpm: __g.S.maxHp }); });
