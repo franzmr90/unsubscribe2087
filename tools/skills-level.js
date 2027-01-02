@@ -49,6 +49,8 @@ if(OUT)await p.screenshot({path:path.join(OUT,'skills-level-hero.png')});
 const hints=await p.evaluate(()=>{
   __g.closeSheet();
   __g.openSheet('skills');
+  /* the rules sit behind the ? since menus stage 4 */
+  const hb=document.querySelector('#sheetIn .helpB');if(hb&&!hb.classList.contains('on'))hb.click();
   const skills=document.getElementById('sheetIn').innerText;
   const slot=[...document.querySelectorAll('#sheet p')].find(n=>/fifth in Act V/.test(n.textContent));
   const slotClip=!!(slot&&slot.scrollHeight>slot.clientHeight+2);

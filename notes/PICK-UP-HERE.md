@@ -44,7 +44,10 @@ moved into `.ssub` above the segments. Town screens (`only` holds no main tab) g
 swipes on `#pop`), is held by `node tools/item-sheet.js`. Stage 3 tidies inside the tabs: Options in four panes (`loot hands disp game`), the Codex and the story open
 on a contents list (`LISTED`/`MENULIST` in `navHoist`, `data-mlist` is Back), short sub-tab rows stay one row
 (`.ssub.one`), and Brenda has three bins (`weapons` is Gear, `supplies` holds charms too; old bin names map
-across in `vendHTML`). `node tools/menu-tidy.js` holds it. Stage 4 (the ? help) is not started.
+across in `vendHTML`). `node tools/menu-tidy.js` holds it. Stage 4 puts explanations behind a ? at the thumb end of the bar:
+`HELPSEL` in `src/p4.js` (and the same list in `src/p0.html`) is what counts as an explanation: `p.hint` without a
+colour, any `<p>` at 13px, `.help`, the web's rule and How-it-works. Mark a new how-to paragraph `help` and it
+joins. `node tools/menu-help.js` holds it.
 `sim-nonce` and `price-tag` fail the same way before stage 3.
 `item-compare`, `lockbox-tabs` and `input-layout` fail identically on `main` before this branch.
 

@@ -569,6 +569,13 @@ html[data-hand="left"] .ssub .secTitle{text-align:left}
 .ssub.one .menuTabs{flex-wrap:nowrap}
 .ssub.one .menuTabs button{flex:1 1 auto;min-width:0;padding:6px 4px}
 .vendCharms{margin-top:2px}
+/* stage 4: explanations wait behind the ? */
+#sheet:not(.helpOn) .sheetBody :is(p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp){display:none!important}
+#sheet.helpOn .sheetBody :is(p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp){display:block!important;-webkit-line-clamp:unset!important;overflow:visible!important;border-left:2px solid var(--gold);padding-left:8px}
+.shead .helpB{flex:0 0 46px;min-height:44px;padding:0;border:1px solid var(--gold);background:var(--stone);color:var(--gold);font:700 18px var(--display);border-radius:50%;align-self:center;height:46px}
+.shead .helpB.on{background:linear-gradient(#e0bd6e,#9c7a34);color:#1a1200}
+.shead .helpB[hidden]{display:none}
+@media (orientation:landscape) and (max-height:560px){.shead.nav .helpB{flex:0 0 40px;height:40px;width:40px;min-height:40px;align-self:center}}
 /* the slide-up item card (touch): anchored to the bottom, actions stuck to its foot, Close at the thumb end */
 #pop.sheetUp{padding:0;align-items:flex-end;background:rgba(5,4,9,.62)}
 #pop.sheetUp #popX{display:none}
