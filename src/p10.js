@@ -793,7 +793,9 @@ function spawnTag(){W.tag=null;const t=G.tag;if(!t||W.z.sim)return;if(W.z.town)t
   dir:{x:1,y:0},walkPh:0,moving:false,spin:0,buff:0,haste:0,guard:0,dash:null,stealth:0,mech:0,inv:0,oc:0,ambT:0,ambM:1,crunch:0,volley:null,cd:[],silence:0,fm:null,atk:0,slow:0,page:t.page||0}}
 var TAGQ=false;
 /* the companion borrows the player's own skill code: for the length of one call it stands where the player stands */
-function tagDo(fn){const m=W.tag,p0=P,c0=G.cls,d0=DT;P=m;G.cls=G.tag.cls;DT=null;TAGQ=true;try{fn();
+/* the companion is in the hero's party: the hero's party auras reach it as they reach a party member (mpApplyParty) */
+function tagParty(m,p){const A=FORMULAS.aura,d=dist(m,p),in_=(v,r)=>v>.05&&d<r?v:0;m.rCall=in_(p.orders||0,A.call.r);m.rBook=in_(p.book||0,A.book.r);m.rLedger=in_(p.ledger||0,A.ledger.r);m.rSrc=in_(p.src||0,A.src.r);m.allyNamed=G.cls==='witness'&&sl(13)>0?Math.min(20,sl(13)|0):0}
+function tagDo(fn){const m=W.tag,p0=P,c0=G.cls,d0=DT;tagParty(m,p0);P=m;G.cls=G.tag.cls;DT=null;TAGQ=true;try{fn();
     if(m.dash){const d=m.dash;m.dash=null;const ox=m.x,oy=m.y,far=d.spd*d.t;for(let s=0;s<far;s+=.25)if(!mv(m,m.dir.x*.25,m.dir.y*.25))break;if(d.trail)fxTrail(ox,oy,m.x,m.y,d.trail,.4);else W.fx.push({k:'arc',x:m.x,y:m.y,dx:m.dir.x,dy:m.dir.y,t:0,life:.22,w:1.5});if(d.m)burst(m.x,m.y,2.2,d.m,0,'#ff9a3c');if(d.end)d.end()}
   }catch(e){window.__tagErr=(e&&e.message)+' '+((e&&e.stack)||'').split('\n')[1]}finally{P=p0;G.cls=c0;DT=d0;TAGQ=false}}
 function updTag(dt){const m=W.tag,t=G.tag;if(!m||!t||m.hp<=0)return;const c=CLS[t.cls],formed=t.cls==='homesteader'&&!!m.form,rng=formed?1.5:(c.melee?1.5:5.5),base=Math.max(1,(S.dmin+S.dmax)/2*(1+S.dmg/100));

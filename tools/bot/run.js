@@ -35,7 +35,7 @@ if (TAG) {
   og.cls=cls;og.sk=CLS[cls].sk.map(()=>0);og.sk[0]=1;og.at={mgt:0,ref:0,vit:0,bnd:0};og.web={};og.pas=[];og.fork={};og.form=null;og.page=0;og.tag=null;G=og;buildApply(cls,b,sp,ap)}catch(e){window.__tagErr='build '+e.message;og=null}finally{G=g0;S=s0}if(og&&snap&&og.cls!==cls)og=null;
   if(!og)return null;const st=tagStats(og);if(!st)return null;const was=W&&W.tag&&W.tag.max?W.tag.hp/W.tag.max:1;
   G.tag={slot:-1,cls,sex:'f',lvl:og.lvl,name:'Level '+og.lvl+' '+CLS[cls].n,dmg:st.dmg,max:Math.round(st.max),red:100/(100+st.arm),sk:og.slots.filter(i=>i>=0&&og.sk[i]).map(i=>[i,og.sk[i]]),down:false,eq:og.eq||{}};G.tag.hp=Math.max(1,Math.round(G.tag.max*(W.z&&W.z.town?1:was)));spawnMerc();return G.tag}
-function dmgEnemy(e,d,c){const h=e.hp;__dmgEnemy(e,d,c);const l=Math.max(0,h-Math.max(0,e.hp)),k=TAGQ?'tag':'hero',D=window.__dmg=window.__dmg||{};D[k]=(D[k]||0)+l}
+function dmgEnemy(e,d,c){const h=e.hp;__dmgEnemy(e,d,c);const l=Math.max(0,h-Math.max(0,e.hp)),k=TAGQ?'tag':'hero',D=window.__dmg=window.__dmg||{};D[k]=(D[k]||0)+l;if(h>0){D[k+'In']=(D[k+'In']||0)+Math.min(d,h*4);D[k+'Out']=(D[k+'Out']||0)+l}}
 `;
   /* BOT_TAG_SNAP=<file>: the companion is the character a solo run of that build had at each level (BOT_SNAP=1 writes it), so every party
      gets the same friend, gear included. Without it the companion is rebuilt on the hero's own gear, which ties it to the hero. */

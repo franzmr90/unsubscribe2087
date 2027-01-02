@@ -301,10 +301,11 @@ module.exports = {
   'witness.party': {
     reach: 2.2, kite: false, back: 0.35, stim: 0.5, reserve: 0, hold: null,
     roles: [
-      {role: 'big', i: 9, when: {tes: 4, record: 25, big: true}},   // On the Record
-      {role: 'buff', i: 10, when: {record: 20, near: [6, 1], mercNear: 6}},  // Unnamed Source: a party buff, with the hireling close
-      {role: 'aoe', i: 1, when: {near: [2.2, 2], record: 15}},      // The Sentence
-      {role: 'prime', i: 0, when: {noTes: true}},                   // Look
+      {role: 'buff', i: 10, when: {record: 20, near: [6, 1], mercNear: 6}},  // Unnamed Source first: the party hits 20% harder
+      {role: 'big', i: 9, when: {tes: 4, record: 25, big: true}},   // On the Record on the elite
+      {role: 'big', i: 9, when: {tes: 4, record: 45, near: [4, 2]}}, // and on whatever the party is on in a fight, with Record to spare
+      {role: 'aoe', i: 1, when: {near: [2.2, 2], record: 80}},      // The Sentence only off a page the buffs can't use
+      {role: 'prime', i: 0, when: {noTes: true}},
     ]
   },
   /* Above Eighty: keep the Record high, Redaction and Correction are the saves. */

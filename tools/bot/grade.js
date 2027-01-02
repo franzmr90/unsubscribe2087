@@ -81,7 +81,7 @@ function report(runs, opt) {
     if ((L.notes || []).length) h.push('- **Notes:** ' + [...new Set(L.notes)].slice(0, 12).join('; ') + '.');
     if ((L.clips || []).length) h.push('- **Clips:** ' + L.clips.join(', '));
     if ((L.errors || []).length) h.push('- **Page errors:** ' + L.errors.join(' | '));
-    if (L.tag) { const D = L.dmg || {}, all = (D.hero || 0) + (D.tag || 0), m = Math.max(1, (L.simTime || 0) / 60); h.push('- **Party:** companion ' + L.tag.build + ' (level ' + L.tag.lvl + ', ' + L.tag.dmg + ' damage a swing, ' + L.tag.max + ' life at the end). Damage dealt: hero ' + Math.round(100 * (D.hero || 0) / (all || 1)) + '%, companion ' + Math.round(100 * (D.tag || 0) / (all || 1)) + '%; companion ' + Math.round((D.tag || 0) / m) + ' a game minute.'); }
+    if (L.tag) { const D = L.dmg || {}, all = (D.hero || 0) + (D.tag || 0), m = Math.max(1, (L.simTime || 0) / 60); h.push('- **Party:** companion ' + L.tag.build + ' (level ' + L.tag.lvl + ', ' + L.tag.dmg + ' damage a swing, ' + L.tag.max + ' life at the end). Damage dealt: hero ' + Math.round(100 * (D.hero || 0) / (all || 1)) + '%, companion ' + Math.round(100 * (D.tag || 0) / (all || 1)) + '%; companion ' + Math.round((D.tag || 0) / m) + ' a game minute' + (D.tagIn ? ', landing ' + Math.round(100 * D.tagOut / D.tagIn) + '% of its raw hit' : '') + '.'); }
     if (L.cells) h.push('- **Batteries drunk:** ' + L.cells + '.');
     h.push('- Wall time ' + Math.round((L.wallMs || 0) / 60000) + ' min for ' + Math.round((L.simTime || 0) / 60) + ' game minutes.');
   }
