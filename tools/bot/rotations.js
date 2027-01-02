@@ -313,8 +313,9 @@ module.exports = {
     roles: [
       {role: 'escape', i: 7, when: {hurt: 0.5, record: 30}},        // Redaction
       {role: 'escape', i: 6, when: {hurt: 0.35, record: 40}},       // Correction
-      {role: 'big', i: 4, when: {tes: 5, record: 85, big: true}},   // Pull the Thread only off a full page
-      {role: 'aoe', i: 1, when: {near: [2.2, 2], record: 60}},      // The Sentence
+      {role: 'big', i: 4, when: {tes: 5, record: 60, big: true}},   // Pull the Thread on an elite once the page is well past half
+      {role: 'big', i: 4, when: {tes: 3, record: 80}},              // and on anything with Testimony when the page is near full (the build lives above 80, and it refills)
+      {role: 'big', i: 1, when: {big: true, hurt: 0.6, record: 40}}, // The Sentence delays one machine's next blow: on an elite when hurt
       {role: 'prime', i: 0, when: {noTes: true}},                   // Look
     ]
   },

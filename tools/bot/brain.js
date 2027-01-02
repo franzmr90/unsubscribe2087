@@ -44,7 +44,7 @@ function brain(cfg) {
   (g.G.sk || []).forEach((r, i) => { if (r > 0 && SK[i]) log.learnedAt[SK[i].n] = 0; });   /* the skill a class starts with counts as learned at the start */
 
   /* ---------------- the build, one point at a time ---------------- */
-  function rowOk(i) { const row = Math.floor(i / 3), G = g.G; return G.lvl >= g.ROWREQ[row] && (row < 3 || G.act2) && (row < 4 || G.act3); }
+  function rowOk(i) { const row = Math.floor(i / 3), G = g.G; return G.lvl >= g.ROWREQ[row]; }   /* rows open by level alone now */
   /* the point that moves skill i forward: itself, or the prerequisite it is missing */
   function stepTo(i) { const G = g.G; if (G.sk[i] >= 10 || !rowOk(i)) return -1; if (i >= 3 && !G.sk[i - 3]) return stepTo(i - 3); return i; }
   function nextSkill() {
