@@ -268,7 +268,9 @@ function brain(cfg) {
     const live = k => (g.W.allies || []).filter(a => a.hp > 0 && !a.remote && (k === '*' || a.kind === k)).length;
     const capOf = n => typeof n === 'string' ? Function('L', 'min', 'floor', 'return ' + n)(G.sk[i] || 1, Math.min, Math.floor) : n;   /* caps that grow with rank, written as the sheet writes them */
     if (w.allies && live(w.allies[0]) >= capOf(w.allies[1])) return false;
-    if (w.p && !((P[w.p[0]] || 0) >= w.p[1])) return false;                  // a counter on the hero, e.g. Rehearsal charges (P.reh)          // fewer than N of this summon alive
+    if (w.p && w.p[0] !== 'hullT' && !((P[w.p[0]] || 0) >= w.p[1])) return false;
+    if (w.p && w.p[0] === 'hullT' && !((G.formT || 0) >= w.p[1])) return false;   // seconds in the hull (its armor stacks every 2s)
+    if (w.mercNear && !(g.W.merc && g.W.merc.hp > 0 && Math.hypot(g.W.merc.x - P.x, g.W.merc.y - P.y) < w.mercNear)) return false;                  // a counter on the hero, e.g. Rehearsal charges (P.reh)          // fewer than N of this summon alive
     if (w.have && live(w.have[0]) < w.have[1]) return false;                  // at least N alive, to spend them
     if (w.aura && P.aura && P.aura.i === i) return false;                     // an aura is switched on once, not re-cast
     if (w.off && (P[w.off] || 0) > 0) return false;                           // a timed buff still running

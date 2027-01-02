@@ -84,8 +84,8 @@ module.exports = {
     merc: 'sys', enHungry: true,
     reach: 2.3, kite: false, back: 0.3, stim: 0.45, reserve: 0,
     roles: [
-      {role: 'buff', i: 14, when: {big: true, near: [3, 1]}},       // Last Shift on an elite or boss
-      {role: 'buff', i: 14, when: {near: [3.5, 4]}},                // or when the room is on you
+      {role: 'big', i: 14, when: {big: true}},                      // Last Shift: a wound-up cone slam at the elite
+      {role: 'big', i: 14, when: {pack: 3}},                        // or into a pack
       {role: 'buff', i: 6, when: {near: [3.5, 3]}},                 // Overtime
       {role: 'aoe', i: 5, when: {near: [4, 2]}},                    // War Horn: stun and armor
       {role: 'aoe', i: 3, when: {pack: 2}},                         // Turnstile
@@ -159,7 +159,7 @@ module.exports = {
       {role: 'big', i: 14, when: {big: true, fresh: true}},         // Missed Connection on the elite
       {role: 'big', i: 7, when: {big: true}},                       // Signed For: it takes more
       {role: 'aoe', i: 4, when: {pack: 2}},                         // Tack Strip under the pack
-      {role: 'aoe', i: 11, when: {pack: 3}},                        // Second Drop
+      {role: 'buff', i: 11, when: {near: [6, 2]}},                  // Second Drop first: it repeats the throws that follow
       {role: 'prime', i: 7, when: {fresh: true}},                   // Signed For opens a target
     ]
   },
@@ -234,6 +234,7 @@ module.exports = {
       {role: 'buff', i: 0, when: {allies: ['intern', 2]}},          // a couple of Interns once learned
       {role: 'buff', i: 7, when: {near: [6, 2], allies: ['conv', 1]}},  // Acqui-hire
       {role: 'big', i: 10, when: {big: true, fresh: true}},         // Non-Compete on the elite
+      {role: 'big', i: 9, when: {big: true}},                       // Garden Leave curses it
       {role: 'aoe', i: 14, when: {corpse: 5, near: [5, 2]}},        // Liquidation
       {role: 'aoe', i: 8, when: {have: ['*', 2], near: [3, 2]}},    // Layoffs
       {role: 'aoe', i: 1, when: {pack: 2}},                         // Cease & Desist
@@ -269,6 +270,7 @@ module.exports = {
     reach: 2.2, kite: false, back: 0.3, stim: 0.45, reserve: 0, hold: null,
     roles: [
       {role: 'buff', i: 4, when: {form: null}},                     // Wear the Hull
+      {role: 'aoe', i: 7, when: {form: 'hull', near: [2.2, 2], p: ['hullT', 10]}},  // Shed bursts once the hull has built up, then climb back in
     ]
   },
   /* What Follows: strays and the bull up, a plot to stand in, Slaughter Weight on an elite. */
@@ -300,7 +302,7 @@ module.exports = {
     reach: 2.2, kite: false, back: 0.35, stim: 0.5, reserve: 0, hold: null,
     roles: [
       {role: 'big', i: 9, when: {tes: 4, record: 25, big: true}},   // On the Record
-      {role: 'big', i: 10, when: {big: true, record: 45}},          // Unnamed Source
+      {role: 'buff', i: 10, when: {record: 20, near: [6, 1], mercNear: 6}},  // Unnamed Source: a party buff, with the hireling close
       {role: 'aoe', i: 1, when: {near: [2.2, 2], record: 15}},      // The Sentence
       {role: 'prime', i: 0, when: {noTes: true}},                   // Look
     ]
