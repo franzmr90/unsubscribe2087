@@ -2355,8 +2355,12 @@ function drawStormTop(a){
   ctx.save();
   ctx.beginPath();ctx.ellipse(X,Y,r*45.25,r*22.63,0,0,6.283);
   ctx.strokeStyle='#d5e8f6';ctx.globalAlpha=.92;ctx.lineWidth=2;ctx.stroke();
-  ctx.fillStyle='rgba(186,214,236,.55)';
-  ctx.beginPath();ctx.ellipse(X,Y-22,r*34,r*11,0,0,6.283);ctx.fill();
+  /* the cloud: a dark disc with lit arms winding round it, so the storm reads as weather, not a white blot */
+  const life=a.life!=null?Math.min(1,a.life/.5):1,rot=tNow*2.4+a.x;ctx.globalAlpha=.78*life;ctx.fillStyle='rgba(18,22,40,.85)';
+  ctx.beginPath();ctx.ellipse(X,Y-40,r*32,r*10.5,0,0,6.283);ctx.fill();
+  for(let arm=0;arm<3;arm++){ctx.beginPath();for(let st=0;st<=14;st++){const t=st/14,an=rot+arm*2.094+t*3.6,d=(1-t*.85);const px=X+Math.cos(an)*d*r*30,py=Y-40+Math.sin(an)*d*r*9.5;st?ctx.lineTo(px,py):ctx.moveTo(px,py)}
+    ctx.strokeStyle='rgba(120,200,255,'+(.55*life)+')';ctx.lineWidth=5;ctx.stroke();ctx.strokeStyle='rgba(230,246,255,'+(.7*life)+')';ctx.lineWidth=1.5;ctx.stroke()}
+  ctx.globalAlpha=1;
   ctx.fillStyle='#eef6ff';
   for(let i=0;i<18;i++){
     const an=i*2.399,rr=((i*53)%100)/100*(r*.9);
