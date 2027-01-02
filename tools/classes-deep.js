@@ -86,7 +86,7 @@ const r=await p.evaluate(()=>{
   {
     boot('courier');
     const card1=g.CLS.courier.sk[11].d(1),card10=g.CLS.courier.sk[11].d(10);
-    check('Second Drop card names the 4.5-pace leash and 6s',/4\.5-pace leash for 6s/.test(card1)&&card1===card10,card1);
+    check('Second Drop card names the 6 seconds and the 4.5 paces',/6 seconds/.test(card1)&&/4\.5 paces/.test(card1)&&card1===card10,card1);
     g.P.lastThrow=null;g.G.sk[11]=1;g.G.slots=[11,-1,-1];g.calc();g.G.en=g.S.maxEn;g.P.cd[11]=0;g.setMode('play');g.cast(0);g.setMode('shot');
     check('Second Drop refuses with nothing thrown',!g.W.allies.some(a=>a.k==='drop'));
     g.W.ents.length=0;g.W.projs.length=0;g.P.dir={x:1,y:0};g.P.atk=0;g.setMode('play');g.attack();g.setMode('shot');
@@ -164,12 +164,12 @@ const r=await p.evaluate(()=>{
     boot('witness');g.G.page=100;const t=foe(1.1);t.cd=0;cast(1);
     check('The Sentence delays the machine', t.cd>0.4, 'cd '+t.cd);
     boot('witness');g.G.page=100;g.P.lastLoss=40;g.G.hp=g.S.maxHp-40;cast(6);
-    check('Correction restores the last loss once', Math.abs(g.G.hp-(g.S.maxHp))<1.5 && g.G.corrZi===g.W.zi, 'hp '+g.G.hp+'/'+g.S.maxHp);
+    check('Correction restores the last loss', Math.abs(g.G.hp-(g.S.maxHp))<1.5, 'hp '+g.G.hp+'/'+g.S.maxHp);
   }
   /* buffs the broad log did not print */
   {
     boot('scrapper');cast(13);check('Two-Handed arms three swings', g.P.two&&g.P.two.n===3, JSON.stringify(g.P.two));
-    boot('scrapper');cast(14);check('Last Shift lasts 4.3s at rank 1', Math.abs(g.P.lastShift-4.3)<0.05, String(g.P.lastShift));
+    boot('scrapper');cast(14);check('Last Shift winds up for 0.9s before its blow', Math.abs(g.P.lastShift-0.9)<0.05&&!!g.P.slam, String(g.P.lastShift));
     boot('founder');cast(4);check('Crunch lasts 9s at rank 1', Math.abs(g.P.crunch-9)<0.05, String(g.P.crunch));
     boot('founder');const hp=g.G.hp=g.S.maxHp*0.5;cast(5);
     const mechCard=g.CLS.founder.sk[5].d(1);
@@ -181,8 +181,8 @@ const r=await p.evaluate(()=>{
     /* The cast is (tes)*(4.6+.5*L)*page*(1+(lvl-1)*.42): 42% for each level after
        the first, which is what the card prints. Publish, just below, counts from
        level 1 at 1% and says "for each level you have". Both match their code. */
-    check('Pull the Thread names 42% per level after the first', /42% more for each level after the first/.test(thread), thread);
-    check('Publish names 1% per level', /1% more for each level you have/.test(pub), pub);
+    check('Pull the Thread names 42% per level after the first', /42% with each level after the first/.test(thread), thread);
+    check('Publish names 1% per level', /1% for each level you have/.test(pub), pub);
     const tox=g.CLS.maxi.sk[3].d(1);
     check('Toxic Maximalism card says you run 50% faster', /You run 50% faster/.test(tox), tox);
     boot('maxi');cast(13);const before=g.G.hp;g.P.inv=0;g.G.god=false;g.hurt(80,false,{name:'a test',pvp:1});

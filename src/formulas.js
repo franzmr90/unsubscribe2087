@@ -109,6 +109,8 @@ const FORMULAS = {
     call: { r: 6, life: 0.12, en: 0.08 },
     book: { r: 6 },
     ledger: { r: 6 },
+    /* Witness Unnamed Source: allies inside r deal mul more. The witness does not. */
+    src: { r: 6, mul: 1.2 },
     named: { per: 0.05 }
   },
   /* Lunch Pail. One placed store. life/lifeL are the fraction of max life it holds.

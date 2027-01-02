@@ -203,7 +203,7 @@ async function until(page, fn, arg, ms) {
   const book = await until(B, n => __mp.MP.lastCast && __mp.MP.lastCast.n > n && __mp.MP.lastCast.col === '#9a6cff' ? __mp.MP.lastCast : null, castN);
   ok('an Open Book cast reaches the other client', !!book, JSON.stringify(book));
 
-  /* Unnamed Source lends the swing to the other player when that player is the nearest ally. */
+  /* Unnamed Source: allies within 6 paces of the witness deal 20% more damage; the buff travels as bf.src. */
   await A.evaluate(() => {
     __g.setMode('play');
     __g.G.cls = 'witness'; __g.G.sk[10] = 1; __g.G.page = 100; __g.G.en = 99999;
@@ -212,24 +212,16 @@ async function until(page, fn, arg, ms) {
     __g.W.allies = (__g.W.allies || []).filter(a => a && a.k !== 'minion');
     __g.calc();
   });
-  await B.evaluate(() => { __g.P.x = 5.3; __g.P.y = 5; __g.P.soundSwing = 0; });
+  await B.evaluate(() => { __g.P.x = 5.3; __g.P.y = 5; __g.P.rSrc = 0; });
   const beside = await until(A, () => {
     const o = __mp.MP.others && __mp.MP.others[0];
     if (!o) return 0;
     return Math.hypot(o.x - __g.P.x, o.y - __g.P.y) < 3 ? 1 : 0;
   });
   await A.evaluate(() => { __g.setMode('play'); __g.P.cd[10] = 0; __g.castIndex(10); });
-  const lent = await until(B, () => __g.P.soundSwing ? 1 : 0);
-  const sounded = await B.evaluate(() => {
-    if (!__g.P.soundSwing) return { lent: 0 };
-    __g.W.ents = (__g.W.ents || []).filter(e => !e || e.mp || Math.hypot(e.x - __g.P.x, e.y - __g.P.y) > 4);
-    const e = { k: 'tick', x: __g.P.x + 1, y: __g.P.y, hp: 80, max: 80, r: .4, mods: {}, sz: 1 };
-    __g.W.ents.push(e);
-    __g.P.dir = { x: 1, y: 0 }; __g.P.atk = 0;
-    __g.attack();
-    return { lent: 1, snd: e.snd || 0, lt: e.lt || '', left: __g.P.soundSwing || 0 };
-  });
-  ok('Unnamed Source lends one Sound swing to the other player', !!beside && !!lent && !!sounded && sounded.lt === 'sound' && !sounded.left, JSON.stringify({ beside, sounded }));
+  const own = await A.evaluate(() => __g.P.src || 0);
+  const lent = await until(B, () => __g.P.rSrc > 0 ? 1 : 0);
+  ok('Unnamed Source reaches the other player as a damage buff', !!beside && own > 0 && !!lent, JSON.stringify({ beside, own, lent }));
   await A.evaluate(() => { __g.G.cls = 'scrapper'; __g.G.sk[10] = 0; __g.calc(); });
 
   /* One lunch pail. Both stand in it. The store drops once, not once per client. */

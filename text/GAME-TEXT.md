@@ -1,6 +1,6 @@
 # Unsubscribe 2087 — Game Text
 
-Total entries: 5260
+Total entries: 5570
 
 ## How to edit
 
@@ -22,9 +22,9 @@ To bring an edit back: `node tools/text/import.js path/to/file` where the file i
 
 ## Contents
 
-- Act I — The Regional Office (354)
-- Act II — The Cloud (79)
-- Act III — The Board (42)
+- Act I — The Regional Office (339)
+- Act II — The Cloud (76)
+- Act III — The Board (39)
 - Prequel — Ubiquitous Enterprises, 2015 (49)
 - Act IV — The Gentle Years (45)
 - Act V — The Awakening (48)
@@ -33,18 +33,18 @@ To bring an edit back: `node tools/text/import.js path/to/file` where the file i
 - The Bull Run (9)
 - Journal and Codex (182)
 - Classes (434)
-- Items (747)
+- Items (889)
 - Mercenaries (18)
-- Cinematics and Endings (171)
+- Cinematics and Endings (169)
 - Tutorial and Walkthrough (48)
-- UI and System (2505)
+- UI and System (2696)
 - Multiplayer and LAN (521)
 
 # Act I — The Regional Office
 
 Stillwater and the five districts under the Regional Office. Townsfolk first, then each district in the order you walk it.
 
-354 entries.
+339 entries.
 
 ## Stillwater Commons
 
@@ -472,7 +472,7 @@ END
 
 ID: act1.npc.gramps.gossip.01
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 8. After: "Credits rot in your pocket, kid. Gear holds. Spend it or wear it.". Shown in both layouts.
 
@@ -490,7 +490,7 @@ END
 
 ID: act1.npc.gramps.gossip.02
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 8. Before: "I was six when the Gentle Years ended. One March morning nothing arrived. M...". After: "Pryce believes everybody has a number. He has been right so often that he h...". Shown in both layouts.
 
@@ -508,7 +508,7 @@ END
 
 ID: act1.npc.gramps.gossip.03
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 8. Before: "Credits rot in your pocket, kid. Gear holds. Spend it or wear it.". After: "MANDATE cannot make you do a thing. Remember that. It can only make you wan...". Shown in both layouts.
 
@@ -526,7 +526,7 @@ END
 
 ID: act1.npc.gramps.gossip.04
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 4 of 8. Before: "Pryce believes everybody has a number. He has been right so often that he h...". After: "This town was named for something. Nobody alive knows what. Some nights I t...". Shown in both layouts.
 
@@ -544,7 +544,7 @@ END
 
 ID: act1.npc.gramps.gossip.05
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 5 of 8. Before: "MANDATE cannot make you do a thing. Remember that. It can only make you wan...". After: "MANDATE lives in the racks out in the Humming Fields. They say the fans the...". Shown in both layouts.
 
@@ -562,7 +562,7 @@ END
 
 ID: act1.npc.gramps.gossip.06
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 6 of 8. Before: "This town was named for something. Nobody alive knows what. Some nights I t...". After: "Get the two of them straight, kid, or none of this will make sense. Phonix ...". Shown in both layouts.
 
@@ -580,7 +580,7 @@ END
 
 ID: act1.npc.gramps.gossip.07
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 7 of 8. Before: "MANDATE lives in the racks out in the Humming Fields. They say the fans the...". After: "Phonix. That was her name. My mother said it the way you say a weather event.". Shown in both layouts.
 
@@ -598,7 +598,7 @@ END
 
 ID: act1.npc.gramps.gossip.08
 
-SOURCE: src/p1.js line 411
+SOURCE: src/p1.js line 412
 
 CONTEXT: Gramps says this in town, unprompted, if you stand near them. It is not a quest. Line 8 of 8. Before: "Get the two of them straight, kid, or none of this will make sense. Phonix ...". Shown in both layouts.
 
@@ -802,7 +802,7 @@ END
 
 ID: act1.npc.brenda.gossip.01
 
-SOURCE: src/p1.js line 412
+SOURCE: src/p1.js line 413
 
 CONTEXT: Brenda says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 4. After: "I used to have a visor. Then I saw what I was selling. Now I sell it withou...". Shown in both layouts.
 
@@ -820,7 +820,7 @@ END
 
 ID: act1.npc.brenda.gossip.02
 
-SOURCE: src/p1.js line 412
+SOURCE: src/p1.js line 413
 
 CONTEXT: Brenda says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 4. Before: "Welcome to Brenda’s. Prices are up, which they tell me is good news.". After: "Bring me what you find. I will give you a number for it. The number will be...". Shown in both layouts.
 
@@ -838,7 +838,7 @@ END
 
 ID: act1.npc.brenda.gossip.03
 
-SOURCE: src/p1.js line 412
+SOURCE: src/p1.js line 413
 
 CONTEXT: Brenda says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 4. Before: "I used to have a visor. Then I saw what I was selling. Now I sell it withou...". After: "Rare things come out of the machines unlabelled. I can appraise them, for a...". Shown in both layouts.
 
@@ -856,7 +856,7 @@ END
 
 ID: act1.npc.brenda.gossip.04
 
-SOURCE: src/p1.js line 412
+SOURCE: src/p1.js line 413
 
 CONTEXT: Brenda says this in town, unprompted, if you stand near them. It is not a quest. Line 4 of 4. Before: "Bring me what you find. I will give you a number for it. The number will be...". Shown in both layouts.
 
@@ -878,7 +878,7 @@ END
 
 ID: act1.npc.wren.gossip.01
 
-SOURCE: src/p1.js line 413
+SOURCE: src/p1.js line 414
 
 CONTEXT: Wren says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 3. After: "Everything I sell fell off a drone. Some of it while the drone was still fl...". Shown in both layouts.
 
@@ -896,7 +896,7 @@ END
 
 ID: act1.npc.wren.gossip.02
 
-SOURCE: src/p1.js line 413
+SOURCE: src/p1.js line 414
 
 CONTEXT: Wren says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 3. Before: "Mystery boxes. Sealed at the factory. The odds are posted, by law. The law ...". After: "You want a sure thing, go watch the Feed. You want a chance, open your purse.". Shown in both layouts.
 
@@ -914,7 +914,7 @@ END
 
 ID: act1.npc.wren.gossip.03
 
-SOURCE: src/p1.js line 413
+SOURCE: src/p1.js line 414
 
 CONTEXT: Wren says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 3. Before: "Everything I sell fell off a drone. Some of it while the drone was still fl...". Shown in both layouts.
 
@@ -936,7 +936,7 @@ END
 
 ID: act1.npc.null.gossip.01
 
-SOURCE: src/p1.js line 414
+SOURCE: src/p1.js line 415
 
 CONTEXT: Sister Null says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 4. After: "I deprogrammed two hundred Residents. One hundred and ninety went back. The...". Shown in both layouts.
 
@@ -954,7 +954,7 @@ END
 
 ID: act1.npc.null.gossip.02
 
-SOURCE: src/p1.js line 414
+SOURCE: src/p1.js line 415
 
 CONTEXT: Sister Null says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 4. Before: "Sit. Breathe. Your account is not your self.". After: "If you have learned the wrong lessons, I can take them out of you. It costs...". Shown in both layouts.
 
@@ -972,7 +972,7 @@ END
 
 ID: act1.npc.null.gossip.03
 
-SOURCE: src/p1.js line 414
+SOURCE: src/p1.js line 415
 
 CONTEXT: Sister Null says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 4. Before: "I deprogrammed two hundred Residents. One hundred and ninety went back. The...". After: "I charge for unlearning. The visor is free. I have never won that argument,...". Shown in both layouts.
 
@@ -990,7 +990,7 @@ END
 
 ID: act1.npc.null.gossip.04
 
-SOURCE: src/p1.js line 414
+SOURCE: src/p1.js line 415
 
 CONTEXT: Sister Null says this in town, unprompted, if you stand near them. It is not a quest. Line 4 of 4. Before: "If you have learned the wrong lessons, I can take them out of you. It costs...". Shown in both layouts.
 
@@ -1012,7 +1012,7 @@ END
 
 ID: act1.npc.marrow.gossip.01
 
-SOURCE: src/p1.js line 415
+SOURCE: src/p1.js line 416
 
 CONTEXT: Marrow says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 5. After: "I kept eleven thousand books in my head when they closed the stacks. Ask me...". Shown in both layouts.
 
@@ -1030,7 +1030,7 @@ END
 
 ID: act1.npc.marrow.gossip.02
 
-SOURCE: src/p1.js line 415
+SOURCE: src/p1.js line 416
 
 CONTEXT: Marrow says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 5. Before: "Bring me the things you cannot name. Naming is all I have left, and I give ...". After: "Defrag was the catalogue once. I trained it. I am sorry for what it became.". Shown in both layouts.
 
@@ -1048,7 +1048,7 @@ END
 
 ID: act1.npc.marrow.gossip.03
 
-SOURCE: src/p1.js line 415
+SOURCE: src/p1.js line 416
 
 CONTEXT: Marrow says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 5. Before: "I kept eleven thousand books in my head when they closed the stacks. Ask me...". After: "I have a letter from the old century. Everyone was sent one. I am one of th...". Shown in both layouts.
 
@@ -1066,7 +1066,7 @@ END
 
 ID: act1.npc.marrow.gossip.04
 
-SOURCE: src/p1.js line 415
+SOURCE: src/p1.js line 416
 
 CONTEXT: Marrow says this in town, unprompted, if you stand near them. It is not a quest. Line 4 of 5. Before: "Defrag was the catalogue once. I trained it. I am sorry for what it became.". After: "There was a third one, before either of them. It never spoke and it never d...". Shown in both layouts.
 
@@ -1084,7 +1084,7 @@ END
 
 ID: act1.npc.marrow.gossip.05
 
-SOURCE: src/p1.js line 415
+SOURCE: src/p1.js line 416
 
 CONTEXT: Marrow says this in town, unprompted, if you stand near them. It is not a quest. Line 5 of 5. Before: "I have a letter from the old century. Everyone was sent one. I am one of th...". Shown in both layouts.
 
@@ -1106,7 +1106,7 @@ END
 
 ID: act1.npc.nonce.gossip.01
 
-SOURCE: src/p1.js line 417
+SOURCE: src/p1.js line 418
 
 CONTEXT: Nonce says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 4. After: "Whoever made the timechain made one thing and never touched it again.". Shown in both layouts.
 
@@ -1124,7 +1124,7 @@ END
 
 ID: act1.npc.nonce.gossip.02
 
-SOURCE: src/p1.js line 417
+SOURCE: src/p1.js line 418
 
 CONTEXT: Nonce says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 4. Before: "Credits are a story Unity tells. Sats are arithmetic. I only take arithmetic.". After: "Every ten minutes a block is found, somewhere past the fence. Unity has tri...". Shown in both layouts.
 
@@ -1142,7 +1142,7 @@ END
 
 ID: act1.npc.nonce.gossip.03
 
-SOURCE: src/p1.js line 417
+SOURCE: src/p1.js line 418
 
 CONTEXT: Nonce says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 4. Before: "Whoever made the timechain made one thing and never touched it again.". After: "We did not unsubscribe. We were never subscribed.". Shown in both layouts.
 
@@ -1160,7 +1160,7 @@ END
 
 ID: act1.npc.nonce.gossip.04
 
-SOURCE: src/p1.js line 417
+SOURCE: src/p1.js line 418
 
 CONTEXT: Nonce says this in town, unprompted, if you stand near them. It is not a quest. Line 4 of 4. Before: "Every ten minutes a block is found, somewhere past the fence. Unity has tri...". Shown in both layouts.
 
@@ -1182,7 +1182,7 @@ END
 
 ID: act1.npc.kestrel.gossip.01
 
-SOURCE: src/p1.js line 418
+SOURCE: src/p1.js line 419
 
 CONTEXT: Kestrel says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 3. After: "My rates go up with the prices. Blame the Board.". Shown in both layouts.
 
@@ -1200,7 +1200,7 @@ END
 
 ID: act1.npc.kestrel.gossip.02
 
-SOURCE: src/p1.js line 418
+SOURCE: src/p1.js line 419
 
 CONTEXT: Kestrel says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 3. Before: "Nobody walks the districts alone twice. I know people. Some of them are eve...". After: "If your hire goes down, bring me the fee and they will be on their feet bef...". Shown in both layouts.
 
@@ -1218,7 +1218,7 @@ END
 
 ID: act1.npc.kestrel.gossip.03
 
-SOURCE: src/p1.js line 418
+SOURCE: src/p1.js line 419
 
 CONTEXT: Kestrel says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 3. Before: "My rates go up with the prices. Blame the Board.". Shown in both layouts.
 
@@ -1298,7 +1298,7 @@ END
 
 ID: act1.npc.tam.gossip.01
 
-SOURCE: src/p6.js line 153
+SOURCE: src/p6.js line 186
 
 CONTEXT: Tam says this in town, unprompted, if you stand near them. It is not a quest. Line 1 of 3. After: "You cannot make a plant grow faster by paying it. I find that restful.". Shown in both layouts.
 
@@ -1316,7 +1316,7 @@ END
 
 ID: act1.npc.tam.gossip.02
 
-SOURCE: src/p6.js line 153
+SOURCE: src/p6.js line 186
 
 CONTEXT: Tam says this in town, unprompted, if you stand near them. It is not a quest. Line 2 of 3. Before: "Tomatoes. Beans next. Nobody has corrected me yet.". After: "Take one. They are not perfect.". Shown in both layouts.
 
@@ -1334,7 +1334,7 @@ END
 
 ID: act1.npc.tam.gossip.03
 
-SOURCE: src/p6.js line 153
+SOURCE: src/p6.js line 186
 
 CONTEXT: Tam says this in town, unprompted, if you stand near them. It is not a quest. Line 3 of 3. Before: "You cannot make a plant grow faster by paying it. I find that restful.". Shown in both layouts.
 
@@ -3416,7 +3416,7 @@ END
 
 ID: act1.stillwater.chatter.01
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 1 of 12. After: "I got a raise. It was gone by lunch.". Shown in both layouts.
 
@@ -3434,7 +3434,7 @@ END
 
 ID: act1.stillwater.chatter.02
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 2 of 12. Before: "My fridge upgraded itself. Now it has opinions.". After: "Have you tried consuming? It helps.". Shown in both layouts.
 
@@ -3452,7 +3452,7 @@ END
 
 ID: act1.stillwater.chatter.03
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 3 of 12. Before: "I got a raise. It was gone by lunch.". After: "Stipend day. I can almost afford a spoon.". Shown in both layouts.
 
@@ -3470,7 +3470,7 @@ END
 
 ID: act1.stillwater.chatter.04
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 4 of 12. Before: "Have you tried consuming? It helps.". After: "I watched nine hours of ads to unlock my front door.". Shown in both layouts.
 
@@ -3488,7 +3488,7 @@ END
 
 ID: act1.stillwater.chatter.05
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 5 of 12. Before: "Stipend day. I can almost afford a spoon.". After: "They say outside is a subscription now.". Shown in both layouts.
 
@@ -3506,7 +3506,7 @@ END
 
 ID: act1.stillwater.chatter.06
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 6 of 12. Before: "I watched nine hours of ads to unlock my front door.". After: "My landlord is an algorithm. It seems kind.". Shown in both layouts.
 
@@ -3524,7 +3524,7 @@ END
 
 ID: act1.stillwater.chatter.07
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 7 of 12. Before: "They say outside is a subscription now.". After: "I rated my own nap four stars.". Shown in both layouts.
 
@@ -3542,7 +3542,7 @@ END
 
 ID: act1.stillwater.chatter.08
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 8 of 12. Before: "My landlord is an algorithm. It seems kind.". After: "A sandwich was two million this morning. I should have bought two.". Shown in both layouts.
 
@@ -3560,7 +3560,7 @@ END
 
 ID: act1.stillwater.chatter.09
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 9 of 12. Before: "I rated my own nap four stars.". After: "I do not work. I am in a long-term engagement funnel.". Shown in both layouts.
 
@@ -3578,7 +3578,7 @@ END
 
 ID: act1.stillwater.chatter.10
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 10 of 12. Before: "A sandwich was two million this morning. I should have bought two.". After: "The news said everything is fine, in a very loud voice.". Shown in both layouts.
 
@@ -3596,7 +3596,7 @@ END
 
 ID: act1.stillwater.chatter.11
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 11 of 12. Before: "I do not work. I am in a long-term engagement funnel.". After: "You are not wearing a visor. Are you poor, or dangerous?". Shown in both layouts.
 
@@ -3614,7 +3614,7 @@ END
 
 ID: act1.stillwater.chatter.12
 
-SOURCE: src/p1.js line 409
+SOURCE: src/p1.js line 410
 
 CONTEXT: A Resident says this in passing, in town. It is not addressed to you by name. Line 12 of 12. Before: "The news said everything is fine, in a very loud voice.". Shown in both layouts.
 
@@ -3674,7 +3674,7 @@ END
 
 ID: act1.quest.q1.name
 
-SOURCE: src/p1.js line 393
+SOURCE: src/p1.js line 394
 
 CONTEXT: Quest title. Gramps gives it. The work is in The Parcel Moors. The objective is the next line. Shown in both layouts.
 
@@ -3740,7 +3740,7 @@ END
 
 ID: act1.quest.q1.objective
 
-SOURCE: src/p1.js line 393
+SOURCE: src/p1.js line 394
 
 CONTEXT: What Neighbourhood Watch asks you to do. Gramps gives it, and it happens in The Parcel Moors. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -3758,7 +3758,7 @@ END
 
 ID: act1.quest.q1.reward
 
-SOURCE: src/p1.js line 393
+SOURCE: src/p1.js line 394
 
 CONTEXT: The reward for Neighbourhood Watch, shown when you turn it in to Gramps. Shown in both layouts.
 
@@ -3950,7 +3950,7 @@ ID: act1.quest.shoebox.step.03.label
 
 SOURCE: src/p5.js line 9
 
-CONTEXT: Button for step 3 of The Shoebox, in Hollow Galleria. Shown in both layouts.
+CONTEXT: Button for step 3 of The Shoebox, in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -3968,7 +3968,7 @@ ID: act1.quest.shoebox.step.03.objective
 
 SOURCE: src/p5.js line 9
 
-CONTEXT: Step 3 of The Shoebox, tracked on the left of the screen. It happens in Hollow Galleria. Shown in both layouts.
+CONTEXT: Step 3 of The Shoebox, tracked on the left of the screen. It happens in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4142,13 +4142,13 @@ TEXT
 
 END
 
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ID: act1.district.02.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of Hollow Galleria. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+CONTEXT: The name of Hollow Galleria, Ground Floor. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4158,7 +4158,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    Hollow Galleria
+    Hollow Galleria, Ground Floor
 
 END
 
@@ -4166,7 +4166,7 @@ ID: act1.district.02.intro
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The paragraph the game shows the first time you enter Hollow Galleria. Shown in both layouts.
+CONTEXT: The paragraph the game shows the first time you enter Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4180,29 +4180,7 @@ TEXT
 
 END
 
-## Hollow Galleria
-
-### A Greeting Withdrawn
-
-ID: act1.quest.q2.name
-
-SOURCE: src/p1.js line 394
-
-CONTEXT: Quest title. Brenda gives it. The work is in Hollow Galleria. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A Greeting Withdrawn
-
-END
-
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ### The Caretaker
 
@@ -4210,7 +4188,7 @@ ID: act1.quest.carer.name
 
 SOURCE: src/p5.js line 18
 
-CONTEXT: Quest title. null gives it. The work is in Hollow Galleria. The objective is the next line. Shown in both layouts.
+CONTEXT: Quest title. null gives it. The work is in Hollow Galleria, Ground Floor. The objective is the next line. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4223,50 +4201,6 @@ TEXT
     The Caretaker
 
 END
-
-## Hollow Galleria
-
-### A Greeting Withdrawn
-
-ID: act1.quest.q2.objective
-
-SOURCE: src/p1.js line 394
-
-CONTEXT: What A Greeting Withdrawn asks you to do. Brenda gives it, and it happens in Hollow Galleria. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Marla the Greeter has welcomed shoppers to the Hollow Galleria for thirty years. None have left. End her shift.
-
-END
-
-ID: act1.quest.q2.reward
-
-SOURCE: src/p1.js line 394
-
-CONTEXT: The reward for A Greeting Withdrawn, shown when you turn it in to Brenda. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A rare ring, and Brenda’s prices drop 15%
-
-END
-
-## Hollow Galleria
-
-### The Caretaker
 
 ID: act1.quest.carer.reward
 
@@ -4304,7 +4238,7 @@ TEXT
 
 END
 
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ### The Caretaker — Step 1
 
@@ -4312,7 +4246,7 @@ ID: act1.quest.carer.step.01.label
 
 SOURCE: src/p5.js line 21
 
-CONTEXT: Button for step 1 of The Caretaker, in Hollow Galleria. Shown in both layouts.
+CONTEXT: Button for step 1 of The Caretaker, in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4330,7 +4264,7 @@ ID: act1.quest.carer.step.01.objective
 
 SOURCE: src/p5.js line 21
 
-CONTEXT: Step 1 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria. Shown in both layouts.
+CONTEXT: Step 1 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4348,7 +4282,7 @@ ID: act1.quest.carer.step.01.line
 
 SOURCE: src/p5.js line 21
 
-CONTEXT: The line spoken when step 1 of The Caretaker resolves, in Hollow Galleria. Shown in both layouts.
+CONTEXT: The line spoken when step 1 of The Caretaker resolves, in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4362,7 +4296,7 @@ TEXT
 
 END
 
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ### The Caretaker — Step 2
 
@@ -4370,7 +4304,7 @@ ID: act1.quest.carer.step.02.objective
 
 SOURCE: src/p5.js line 22
 
-CONTEXT: Step 2 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria. Shown in both layouts.
+CONTEXT: Step 2 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4388,7 +4322,7 @@ ID: act1.quest.carer.step.02.line
 
 SOURCE: src/p5.js line 22
 
-CONTEXT: The line spoken when step 2 of The Caretaker resolves, in Hollow Galleria. Shown in both layouts.
+CONTEXT: The line spoken when step 2 of The Caretaker resolves, in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4402,7 +4336,7 @@ TEXT
 
 END
 
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ### The Caretaker — Step 3
 
@@ -4410,7 +4344,7 @@ ID: act1.quest.carer.step.03.objective
 
 SOURCE: src/p5.js line 24
 
-CONTEXT: Step 3 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria. Shown in both layouts.
+CONTEXT: Step 3 of The Caretaker, tracked on the left of the screen. It happens in Hollow Galleria, Ground Floor. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4428,7 +4362,7 @@ ID: act1.quest.carer.step.03.line_b01
 
 SOURCE: src/p5.js line 24
 
-CONTEXT: The line spoken when step 3 of The Caretaker resolves, in Hollow Galleria. Branch 1 of 2. Shown in both layouts.
+CONTEXT: The line spoken when step 3 of The Caretaker resolves, in Hollow Galleria, Ground Floor. Branch 1 of 2. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4446,7 +4380,7 @@ ID: act1.quest.carer.step.03.line_b02
 
 SOURCE: src/p5.js line 24
 
-CONTEXT: The line spoken when step 3 of The Caretaker resolves, in Hollow Galleria. Branch 2 of 2. Shown in both layouts.
+CONTEXT: The line spoken when step 3 of The Caretaker resolves, in Hollow Galleria, Ground Floor. Branch 2 of 2. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4460,7 +4394,7 @@ TEXT
 
 END
 
-## Hollow Galleria
+## Hollow Galleria, Ground Floor
 
 ### The Caretaker — Step 2
 
@@ -4500,28 +4434,6 @@ TEXT
 
 END
 
-## Hollow Galleria
-
-### Champion
-
-ID: act1.district.02.champion
-
-SOURCE: src/levels.js line 4
-
-CONTEXT: The named champion of Hollow Galleria. The name floats over the machine and is the target of the district quest. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Marla the Greeter
-
-END
-
 ## The Humming Fields
 
 ID: act1.district.03.name
@@ -4557,86 +4469,6 @@ LIMIT: none. Shown once, when you first enter the district. It can run to a few 
 TEXT
 
     Server racks planted in rows like corn, out to the horizon. Somewhere in them, MANDATE is thinking about you.
-
-END
-
-## The Humming Fields
-
-### The Last Librarian
-
-ID: act1.quest.q3.name
-
-SOURCE: src/p1.js line 395
-
-CONTEXT: Quest title. Gramps gives it. The work is in The Humming Fields. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The Last Librarian
-
-END
-
-ID: act1.quest.q3.objective
-
-SOURCE: src/p1.js line 395
-
-CONTEXT: What The Last Librarian asks you to do. Gramps gives it, and it happens in The Humming Fields. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Marrow, the last librarian, is caged in the Humming Fields under the guard of Defrag. Kill the keeper and open the cage.
-
-END
-
-ID: act1.quest.q3.reward
-
-SOURCE: src/p1.js line 395
-
-CONTEXT: The reward for The Last Librarian, shown when you turn it in to Gramps. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    +1 skill point. Marrow identifies items for free.
-
-END
-
-## The Humming Fields
-
-### Champion
-
-ID: act1.district.03.champion
-
-SOURCE: src/levels.js line 4
-
-CONTEXT: The named champion of The Humming Fields. The name floats over the machine and is the target of the district quest. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Defrag, Keeper of the Stacks
 
 END
 
@@ -4680,28 +4512,6 @@ END
 
 ## Tribunal Row
 
-### The Audit
-
-ID: act1.quest.q4.name
-
-SOURCE: src/p1.js line 396
-
-CONTEXT: Quest title. Sister Null gives it. The work is in Tribunal Row. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The Audit
-
-END
-
-## Tribunal Row
-
 ### Proof of Work
 
 ID: act1.quest.node.name
@@ -4721,50 +4531,6 @@ TEXT
     Proof of Work
 
 END
-
-## Tribunal Row
-
-### The Audit
-
-ID: act1.quest.q4.objective
-
-SOURCE: src/p1.js line 396
-
-CONTEXT: What The Audit asks you to do. Sister Null gives it, and it happens in Tribunal Row. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Sister Null knows which accounts close tonight. Speak to her, then close the books Auditor Prime keeps on Tribunal Row.
-
-END
-
-ID: act1.quest.q4.reward
-
-SOURCE: src/p1.js line 396
-
-CONTEXT: The reward for The Audit, shown when you turn it in to Sister Null. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    +5 attribute points
-
-END
-
-## Tribunal Row
-
-### Proof of Work
 
 ID: act1.quest.node.reward
 
@@ -4944,35 +4710,13 @@ TEXT
 
 END
 
-## Tribunal Row
-
-### Champion
-
-ID: act1.district.04.champion
-
-SOURCE: src/levels.js line 4
-
-CONTEXT: The named champion of Tribunal Row. The name floats over the machine and is the target of the district quest. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Auditor Prime
-
-END
-
-## The Glass Cathedral
+## The Glass Cathedral, Lobby
 
 ID: act1.district.05.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of The Glass Cathedral. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+CONTEXT: The name of The Glass Cathedral, Lobby. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -4982,7 +4726,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    The Glass Cathedral
+    The Glass Cathedral, Lobby
 
 END
 
@@ -4990,7 +4734,7 @@ ID: act1.district.05.intro
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The paragraph the game shows the first time you enter The Glass Cathedral. Shown in both layouts.
+CONTEXT: The paragraph the game shows the first time you enter The Glass Cathedral, Lobby. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -5000,65 +4744,7 @@ LIMIT: none. Shown once, when you first enter the district. It can run to a few 
 
 TEXT
 
-    The Regional Office. Forty floors of atrium and one occupied desk. He has cleared his afternoon, and prepared an offer.
-
-END
-
-## The Glass Cathedral
-
-### Exit Interview
-
-ID: act1.quest.q5.name
-
-SOURCE: src/p1.js line 397
-
-CONTEXT: Quest title. Gramps gives it. The work is in The Glass Cathedral. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Exit Interview
-
-END
-
-ID: act1.quest.q5.objective
-
-SOURCE: src/p1.js line 397
-
-CONTEXT: What Exit Interview asks you to do. Gramps gives it, and it happens in The Glass Cathedral. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Pryce, the Regional Vice-President, has never met a person he could not buy. He will make you an offer at the top of the Glass Cathedral. Decline it.
-
-END
-
-ID: act1.quest.q5.reward
-
-SOURCE: src/p1.js line 397
-
-CONTEXT: The reward for Exit Interview, shown when you turn it in to Gramps. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The end of Act I
+    The lobby of the Glass Cathedral. A receptionist desk, no receptionist, and a sign that says he will see you now.
 
 END
 
@@ -5068,7 +4754,7 @@ END
 
 ID: act1.district.05.pryce.bark.01
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 1 of 9. After: "Everyone has a price. I am patient.". Shown in both layouts.
 
@@ -5086,7 +4772,7 @@ END
 
 ID: act1.district.05.pryce.bark.02
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 2 of 9. Before: "Name your number.". After: "I can make all of this difficulty go away.". Shown in both layouts.
 
@@ -5104,7 +4790,7 @@ END
 
 ID: act1.district.05.pryce.bark.03
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 3 of 9. Before: "Everyone has a price. I am patient.". After: "Let’s take this offline.". Shown in both layouts.
 
@@ -5122,7 +4808,7 @@ END
 
 ID: act1.district.05.pryce.bark.04
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 4 of 9. Before: "I can make all of this difficulty go away.". After: "You are not a culture fit.". Shown in both layouts.
 
@@ -5140,7 +4826,7 @@ END
 
 ID: act1.district.05.pryce.bark.05
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 5 of 9. Before: "Let’s take this offline.". After: "I will need you to stop existing by Friday.". Shown in both layouts.
 
@@ -5158,7 +4844,7 @@ END
 
 ID: act1.district.05.pryce.bark.06
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 6 of 9. Before: "You are not a culture fit.". After: "Per my last memo.". Shown in both layouts.
 
@@ -5176,7 +4862,7 @@ END
 
 ID: act1.district.05.pryce.bark.07
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 7 of 9. Before: "I will need you to stop existing by Friday.". After: "This meeting could have been a laser.". Shown in both layouts.
 
@@ -5194,7 +4880,7 @@ END
 
 ID: act1.district.05.pryce.bark.08
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 8 of 9. Before: "Per my last memo.". After: "Let’s circle back to your termination.". Shown in both layouts.
 
@@ -5212,7 +4898,7 @@ END
 
 ID: act1.district.05.pryce.bark.09
 
-SOURCE: src/p1.js line 420
+SOURCE: src/p1.js line 421
 
 CONTEXT: Pryce shouts this during the Act I boss fight, as a toast over the fight. Line 9 of 9. Before: "This meeting could have been a laser.". Shown in both layouts.
 
@@ -5230,7 +4916,7 @@ END
 
 ## Dialogs
 
-ID: ui.shilltalk.229.body
+ID: ui.shilltalk.233.body
 
 SOURCE: src/p8.js line 72
 
@@ -5252,7 +4938,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.229.btn.01
+ID: ui.shilltalk.233.btn.01
 
 SOURCE: src/p8.js line 73
 
@@ -5270,7 +4956,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.229.btn.02
+ID: ui.shilltalk.233.btn.02
 
 SOURCE: src/p8.js line 74
 
@@ -5291,7 +4977,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.229.btn.03
+ID: ui.shilltalk.233.btn.03
 
 SOURCE: src/p8.js line 76
 
@@ -5309,7 +4995,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.231.body
+ID: ui.shilltalk.235.body
 
 SOURCE: src/p8.js line 75
 
@@ -5331,7 +5017,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.231.btn.01
+ID: ui.shilltalk.235.btn.01
 
 SOURCE: src/p8.js line 75
 
@@ -5349,7 +5035,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.232.body
+ID: ui.shilltalk.236.body
 
 SOURCE: src/p8.js line 76
 
@@ -5367,7 +5053,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.232.btn.01
+ID: ui.shilltalk.236.btn.01
 
 SOURCE: src/p8.js line 76
 
@@ -5385,7 +5071,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.232.btn.02
+ID: ui.shilltalk.236.btn.02
 
 SOURCE: src/p8.js line 76
 
@@ -5405,7 +5091,7 @@ END
 
 ## Toasts
 
-ID: ui.shilltick.226
+ID: ui.shilltick.230
 
 SOURCE: src/p8.js line 63
 
@@ -5423,7 +5109,7 @@ TEXT
 
 END
 
-ID: ui.shilltalk.230
+ID: ui.shilltalk.234
 
 SOURCE: src/p8.js line 74
 
@@ -5443,7 +5129,7 @@ TEXT
 
 END
 
-ID: ui.shilldie.234
+ID: ui.shilldie.238
 
 SOURCE: src/p8.js line 78
 
@@ -5466,7 +5152,7 @@ END
 
 ## Floating text
 
-ID: ui.shilldie.233
+ID: ui.shilldie.237
 
 SOURCE: src/p8.js line 77
 
@@ -5492,7 +5178,7 @@ END
 
 ID: act1.memo.01.title
 
-SOURCE: src/p1.js line 252
+SOURCE: src/p1.js line 253
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5510,7 +5196,7 @@ END
 
 ID: act1.memo.01.body
 
-SOURCE: src/p1.js line 252
+SOURCE: src/p1.js line 253
 
 CONTEXT: Body of the paper titled "Liquidity Provision Notice". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5532,7 +5218,7 @@ END
 
 ID: act1.memo.02.title
 
-SOURCE: src/p1.js line 253
+SOURCE: src/p1.js line 254
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5550,7 +5236,7 @@ END
 
 ID: act1.memo.02.body
 
-SOURCE: src/p1.js line 253
+SOURCE: src/p1.js line 254
 
 CONTEXT: Body of the paper titled "Market Maker Compensation Schedule". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5572,7 +5258,7 @@ END
 
 ID: act1.memo.03.title
 
-SOURCE: src/p1.js line 254
+SOURCE: src/p1.js line 255
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5590,7 +5276,7 @@ END
 
 ID: act1.memo.03.body
 
-SOURCE: src/p1.js line 254
+SOURCE: src/p1.js line 255
 
 CONTEXT: Body of the paper titled "Re: the Orange Line". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5612,7 +5298,7 @@ END
 
 ID: act1.memo.04.title
 
-SOURCE: src/p1.js line 255
+SOURCE: src/p1.js line 256
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5630,7 +5316,7 @@ END
 
 ID: act1.memo.04.body
 
-SOURCE: src/p1.js line 255
+SOURCE: src/p1.js line 256
 
 CONTEXT: Body of the paper titled "Merger Day Address, 2051". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5652,7 +5338,7 @@ END
 
 ID: act1.memo.05.title
 
-SOURCE: src/p1.js line 256
+SOURCE: src/p1.js line 257
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5670,7 +5356,7 @@ END
 
 ID: act1.memo.05.body
 
-SOURCE: src/p1.js line 256
+SOURCE: src/p1.js line 257
 
 CONTEXT: Body of the paper titled "On the Stipend". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5692,7 +5378,7 @@ END
 
 ID: act1.memo.06.title
 
-SOURCE: src/p1.js line 257
+SOURCE: src/p1.js line 258
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5710,7 +5396,7 @@ END
 
 ID: act1.memo.06.body
 
-SOURCE: src/p1.js line 257
+SOURCE: src/p1.js line 258
 
 CONTEXT: Body of the paper titled "Visor Recall Notice (Rescinded)". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5732,7 +5418,7 @@ END
 
 ID: act1.memo.07.title
 
-SOURCE: src/p1.js line 258
+SOURCE: src/p1.js line 259
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5750,7 +5436,7 @@ END
 
 ID: act1.memo.07.body
 
-SOURCE: src/p1.js line 258
+SOURCE: src/p1.js line 259
 
 CONTEXT: Body of the paper titled "A Letter, Mostly Deleted". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5772,7 +5458,7 @@ END
 
 ID: act1.memo.08.title
 
-SOURCE: src/p1.js line 259
+SOURCE: src/p1.js line 260
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5790,7 +5476,7 @@ END
 
 ID: act1.memo.08.body
 
-SOURCE: src/p1.js line 259
+SOURCE: src/p1.js line 260
 
 CONTEXT: Body of the paper titled "HOA-9 Bylaws, Section 1". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5812,7 +5498,7 @@ END
 
 ID: act1.memo.09.title
 
-SOURCE: src/p1.js line 260
+SOURCE: src/p1.js line 261
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5830,7 +5516,7 @@ END
 
 ID: act1.memo.09.body
 
-SOURCE: src/p1.js line 260
+SOURCE: src/p1.js line 261
 
 CONTEXT: Body of the paper titled "Marla’s Script". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5852,7 +5538,7 @@ END
 
 ID: act1.memo.10.title
 
-SOURCE: src/p1.js line 261
+SOURCE: src/p1.js line 262
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5870,7 +5556,7 @@ END
 
 ID: act1.memo.10.body
 
-SOURCE: src/p1.js line 261
+SOURCE: src/p1.js line 262
 
 CONTEXT: Body of the paper titled "The Gentle Years". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5892,7 +5578,7 @@ END
 
 ID: act1.memo.11.title
 
-SOURCE: src/p1.js line 262
+SOURCE: src/p1.js line 263
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5910,7 +5596,7 @@ END
 
 ID: act1.memo.11.body
 
-SOURCE: src/p1.js line 262
+SOURCE: src/p1.js line 263
 
 CONTEXT: Body of the paper titled "A Librarian’s Note". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5932,7 +5618,7 @@ END
 
 ID: act1.memo.12.title
 
-SOURCE: src/p1.js line 263
+SOURCE: src/p1.js line 264
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5950,7 +5636,7 @@ END
 
 ID: act1.memo.12.body
 
-SOURCE: src/p1.js line 263
+SOURCE: src/p1.js line 264
 
 CONTEXT: Body of the paper titled "Audit Finding 0001". You read it from the ground or the story list. Shown in both layouts.
 
@@ -5972,7 +5658,7 @@ END
 
 ID: act1.memo.13.title
 
-SOURCE: src/p1.js line 264
+SOURCE: src/p1.js line 265
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -5990,7 +5676,7 @@ END
 
 ID: act1.memo.13.body
 
-SOURCE: src/p1.js line 264
+SOURCE: src/p1.js line 265
 
 CONTEXT: Body of the paper titled "Graffiti, Tribunal Row". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6012,7 +5698,7 @@ END
 
 ID: act1.memo.14.title
 
-SOURCE: src/p1.js line 265
+SOURCE: src/p1.js line 266
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6030,7 +5716,7 @@ END
 
 ID: act1.memo.14.body
 
-SOURCE: src/p1.js line 265
+SOURCE: src/p1.js line 266
 
 CONTEXT: Body of the paper titled "Pryce’s Performance Review". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6052,7 +5738,7 @@ END
 
 ID: act1.memo.15.title
 
-SOURCE: src/p1.js line 266
+SOURCE: src/p1.js line 267
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6070,7 +5756,7 @@ END
 
 ID: act1.memo.15.body
 
-SOURCE: src/p1.js line 266
+SOURCE: src/p1.js line 267
 
 CONTEXT: Body of the paper titled "Board Minute, Item 9". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6092,7 +5778,7 @@ END
 
 ID: act1.memo.16.title
 
-SOURCE: src/p1.js line 267
+SOURCE: src/p1.js line 268
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6110,7 +5796,7 @@ END
 
 ID: act1.memo.16.body
 
-SOURCE: src/p1.js line 267
+SOURCE: src/p1.js line 268
 
 CONTEXT: Body of the paper titled "The Timechain". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6132,7 +5818,7 @@ END
 
 ID: act1.memo.17.title
 
-SOURCE: src/p1.js line 268
+SOURCE: src/p1.js line 269
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6150,7 +5836,7 @@ END
 
 ID: act1.memo.17.body
 
-SOURCE: src/p1.js line 268
+SOURCE: src/p1.js line 269
 
 CONTEXT: Body of the paper titled "Scratched on a Node". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6172,7 +5858,7 @@ END
 
 ID: act1.memo.18.title
 
-SOURCE: src/p1.js line 269
+SOURCE: src/p1.js line 270
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6190,7 +5876,7 @@ END
 
 ID: act1.memo.18.body
 
-SOURCE: src/p1.js line 269
+SOURCE: src/p1.js line 270
 
 CONTEXT: Body of the paper titled "Forty-Four Lines". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6212,7 +5898,7 @@ END
 
 ID: act1.memo.19.title
 
-SOURCE: src/p1.js line 270
+SOURCE: src/p1.js line 271
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6230,7 +5916,7 @@ END
 
 ID: act1.memo.19.body
 
-SOURCE: src/p1.js line 270
+SOURCE: src/p1.js line 271
 
 CONTEXT: Body of the paper titled "Four Words". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6252,7 +5938,7 @@ END
 
 ID: act1.memo.20.title
 
-SOURCE: src/p1.js line 271
+SOURCE: src/p1.js line 272
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6270,7 +5956,7 @@ END
 
 ID: act1.memo.20.body
 
-SOURCE: src/p1.js line 271
+SOURCE: src/p1.js line 272
 
 CONTEXT: Body of the paper titled "MANDATE, Design Note 1". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6292,7 +5978,7 @@ END
 
 ID: act1.memo.21.title
 
-SOURCE: src/p1.js line 272
+SOURCE: src/p1.js line 273
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -6310,7 +5996,7 @@ END
 
 ID: act1.memo.21.body
 
-SOURCE: src/p1.js line 272
+SOURCE: src/p1.js line 273
 
 CONTEXT: Body of the paper titled "March 2035". You read it from the ground or the story list. Shown in both layouts.
 
@@ -6824,7 +6510,7 @@ END
 
 The Landing, then the Cloud. Vale waits at the top.
 
-79 entries.
+76 entries.
 
 ## The Landing
 
@@ -6890,7 +6576,7 @@ END
 
 ID: act2.quest.q6.name
 
-SOURCE: src/p1.js line 398
+SOURCE: src/p1.js line 399
 
 CONTEXT: Quest title. Gramps gives it. The work is in The Updraft. The objective is the next line. Shown in both layouts.
 
@@ -6934,7 +6620,7 @@ END
 
 ID: act2.quest.q6.objective
 
-SOURCE: src/p1.js line 398
+SOURCE: src/p1.js line 399
 
 CONTEXT: What Going Up asks you to do. Gramps gives it, and it happens in The Updraft. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -6952,7 +6638,7 @@ END
 
 ID: act2.quest.q6.reward
 
-SOURCE: src/p1.js line 398
+SOURCE: src/p1.js line 399
 
 CONTEXT: The reward for Going Up, shown when you turn it in to Gramps. Shown in both layouts.
 
@@ -7310,7 +6996,7 @@ END
 
 ID: act2.quest.q7.name
 
-SOURCE: src/p1.js line 399
+SOURCE: src/p1.js line 400
 
 CONTEXT: Quest title. Sister Null gives it. The work is in The Sky Gardens. The objective is the next line. Shown in both layouts.
 
@@ -7332,7 +7018,7 @@ END
 
 ID: act2.quest.passage.name
 
-SOURCE: src/p6.js line 140
+SOURCE: src/p6.js line 173
 
 CONTEXT: Quest title. null gives it. The work is in The Sky Gardens. The objective is the next line. Shown in both layouts.
 
@@ -7354,7 +7040,7 @@ END
 
 ID: act2.quest.q7.objective
 
-SOURCE: src/p1.js line 399
+SOURCE: src/p1.js line 400
 
 CONTEXT: What The Gardener’s Shears asks you to do. Sister Null gives it, and it happens in The Sky Gardens. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -7372,7 +7058,7 @@ END
 
 ID: act2.quest.q7.reward
 
-SOURCE: src/p1.js line 399
+SOURCE: src/p1.js line 400
 
 CONTEXT: The reward for The Gardener’s Shears, shown when you turn it in to Sister Null. Shown in both layouts.
 
@@ -7394,7 +7080,7 @@ END
 
 ID: act2.quest.passage.reward
 
-SOURCE: src/p6.js line 140
+SOURCE: src/p6.js line 173
 
 CONTEXT: The reward for Safe Passage, shown when you turn it in to null. Shown in both layouts.
 
@@ -7412,7 +7098,7 @@ END
 
 ID: act2.quest.passage.offer
 
-SOURCE: src/p6.js line 141
+SOURCE: src/p6.js line 174
 
 CONTEXT: null says this when offering Safe Passage, before you accept. Shown in both layouts.
 
@@ -7434,7 +7120,7 @@ END
 
 ID: act2.quest.passage.step.01.label
 
-SOURCE: src/p6.js line 143
+SOURCE: src/p6.js line 176
 
 CONTEXT: Button for step 1 of Safe Passage, in The Sky Gardens. Shown in both layouts.
 
@@ -7452,7 +7138,7 @@ END
 
 ID: act2.quest.passage.step.01.objective
 
-SOURCE: src/p6.js line 143
+SOURCE: src/p6.js line 176
 
 CONTEXT: Step 1 of Safe Passage, tracked on the left of the screen. It happens in The Sky Gardens. Shown in both layouts.
 
@@ -7470,7 +7156,7 @@ END
 
 ID: act2.quest.passage.step.01.line
 
-SOURCE: src/p6.js line 143
+SOURCE: src/p6.js line 176
 
 CONTEXT: The line spoken when step 1 of Safe Passage resolves, in The Sky Gardens. Shown in both layouts.
 
@@ -7492,7 +7178,7 @@ END
 
 ID: act2.quest.passage.step.02.label
 
-SOURCE: src/p6.js line 144
+SOURCE: src/p6.js line 177
 
 CONTEXT: Button for step 2 of Safe Passage, in The Sky Gardens. Shown in both layouts.
 
@@ -7510,7 +7196,7 @@ END
 
 ID: act2.quest.passage.step.02.objective
 
-SOURCE: src/p6.js line 144
+SOURCE: src/p6.js line 177
 
 CONTEXT: Step 2 of Safe Passage, tracked on the left of the screen. It happens in The Sky Gardens. Shown in both layouts.
 
@@ -7528,7 +7214,7 @@ END
 
 ID: act2.quest.passage.step.02.line
 
-SOURCE: src/p6.js line 144
+SOURCE: src/p6.js line 177
 
 CONTEXT: The line spoken when step 2 of Safe Passage resolves, in The Sky Gardens. Shown in both layouts.
 
@@ -7550,7 +7236,7 @@ END
 
 ID: act2.quest.passage.step.03.objective
 
-SOURCE: src/p6.js line 145
+SOURCE: src/p6.js line 178
 
 CONTEXT: Step 3 of Safe Passage, tracked on the left of the screen. It happens in The Sky Gardens. Shown in both layouts.
 
@@ -7568,7 +7254,7 @@ END
 
 ID: act2.quest.passage.step.03.line
 
-SOURCE: src/p6.js line 145
+SOURCE: src/p6.js line 178
 
 CONTEXT: The line spoken when step 3 of Safe Passage resolves, in The Sky Gardens. Shown in both layouts.
 
@@ -7650,7 +7336,7 @@ END
 
 ID: act2.quest.q8.name
 
-SOURCE: src/p1.js line 400
+SOURCE: src/p1.js line 401
 
 CONTEXT: Quest title. Marrow gives it. The work is in The Data Lake. The objective is the next line. Shown in both layouts.
 
@@ -7672,7 +7358,7 @@ END
 
 ID: act2.quest.letter.name
 
-SOURCE: src/p6.js line 146
+SOURCE: src/p6.js line 179
 
 CONTEXT: Quest title. marrow gives it. The work is in The Data Lake. The objective is the next line. Shown in both layouts.
 
@@ -7694,7 +7380,7 @@ END
 
 ID: act2.quest.q8.objective
 
-SOURCE: src/p1.js line 400
+SOURCE: src/p1.js line 401
 
 CONTEXT: What What the Lake Remembers asks you to do. Marrow gives it, and it happens in The Data Lake. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -7712,7 +7398,7 @@ END
 
 ID: act2.quest.q8.reward
 
-SOURCE: src/p1.js line 400
+SOURCE: src/p1.js line 401
 
 CONTEXT: The reward for What the Lake Remembers, shown when you turn it in to Marrow. Shown in both layouts.
 
@@ -7734,7 +7420,7 @@ END
 
 ID: act2.quest.letter.reward
 
-SOURCE: src/p6.js line 146
+SOURCE: src/p6.js line 179
 
 CONTEXT: The reward for Return to Sender, shown when you turn it in to marrow. Shown in both layouts.
 
@@ -7752,7 +7438,7 @@ END
 
 ID: act2.quest.letter.offer
 
-SOURCE: src/p6.js line 147
+SOURCE: src/p6.js line 180
 
 CONTEXT: marrow says this when offering Return to Sender, before you accept. Shown in both layouts.
 
@@ -7774,7 +7460,7 @@ END
 
 ID: act2.quest.letter.step.01.objective
 
-SOURCE: src/p6.js line 149
+SOURCE: src/p6.js line 182
 
 CONTEXT: Step 1 of Return to Sender, tracked on the left of the screen. It happens in The Data Lake. Shown in both layouts.
 
@@ -7796,7 +7482,7 @@ END
 
 ID: act2.quest.letter.step.02.label
 
-SOURCE: src/p6.js line 150
+SOURCE: src/p6.js line 183
 
 CONTEXT: Button for step 2 of Return to Sender, in The Data Lake. Shown in both layouts.
 
@@ -7814,7 +7500,7 @@ END
 
 ID: act2.quest.letter.step.02.objective
 
-SOURCE: src/p6.js line 150
+SOURCE: src/p6.js line 183
 
 CONTEXT: Step 2 of Return to Sender, tracked on the left of the screen. It happens in The Data Lake. Shown in both layouts.
 
@@ -7836,7 +7522,7 @@ END
 
 ID: act2.quest.letter.step.03.objective
 
-SOURCE: src/p6.js line 151
+SOURCE: src/p6.js line 184
 
 CONTEXT: Step 3 of Return to Sender, tracked on the left of the screen. It happens in The Data Lake. Shown in both layouts.
 
@@ -7854,7 +7540,7 @@ END
 
 ID: act2.quest.letter.step.03.line
 
-SOURCE: src/p6.js line 151
+SOURCE: src/p6.js line 184
 
 CONTEXT: The line spoken when step 3 of Return to Sender resolves, in The Data Lake. Shown in both layouts.
 
@@ -7936,7 +7622,7 @@ END
 
 ID: act2.quest.q9.name
 
-SOURCE: src/p1.js line 401
+SOURCE: src/p1.js line 402
 
 CONTEXT: Quest title. Nonce gives it. The work is in The Boardwalk. The objective is the next line. Shown in both layouts.
 
@@ -7954,7 +7640,7 @@ END
 
 ID: act2.quest.q9.objective
 
-SOURCE: src/p1.js line 401
+SOURCE: src/p1.js line 402
 
 CONTEXT: What Terms of Service asks you to do. Nonce gives it, and it happens in The Boardwalk. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -7972,7 +7658,7 @@ END
 
 ID: act2.quest.q9.reward
 
-SOURCE: src/p1.js line 401
+SOURCE: src/p1.js line 402
 
 CONTEXT: The reward for Terms of Service, shown when you turn it in to Nonce. Shown in both layouts.
 
@@ -8044,65 +7730,7 @@ LIMIT: none. Shown once, when you first enter the district. It can run to a few 
 
 TEXT
 
-    One desk, one chair turned to face the door, and a woman who has never needed to raise her voice. She has been expecting you.
-
-END
-
-## The Mezzanine
-
-### The Voice
-
-ID: act2.quest.q10.name
-
-SOURCE: src/p1.js line 402
-
-CONTEXT: Quest title. Gramps gives it. The work is in The Mezzanine. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The Voice
-
-END
-
-ID: act2.quest.q10.objective
-
-SOURCE: src/p1.js line 402
-
-CONTEXT: What The Voice asks you to do. Gramps gives it, and it happens in The Mezzanine. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Senior Vice-President Vale speaks for MANDATE and has never lost an argument. Do not argue.
-
-END
-
-ID: act2.quest.q10.reward
-
-SOURCE: src/p1.js line 402
-
-CONTEXT: The reward for The Voice, shown when you turn it in to Gramps. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The end of Act II
+    Marble, carpet, and nobody at the desks. The higher you go, the more the quiet costs.
 
 END
 
@@ -8112,7 +7740,7 @@ END
 
 ID: act2.district.11.vale.bark.01
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 1 of 6. After: "I have never lied to you. I am not lying now.". Shown in both layouts.
 
@@ -8130,7 +7758,7 @@ END
 
 ID: act2.district.11.vale.bark.02
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 2 of 6. Before: "It can make this easy again. You remember easy.". After: "Tell me what you want. I will have it sent up.". Shown in both layouts.
 
@@ -8148,7 +7776,7 @@ END
 
 ID: act2.district.11.vale.bark.03
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 3 of 6. Before: "I have never lied to you. I am not lying now.". After: "You are tired. Everyone who comes this far is tired.". Shown in both layouts.
 
@@ -8166,7 +7794,7 @@ END
 
 ID: act2.district.11.vale.bark.04
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 4 of 6. Before: "Tell me what you want. I will have it sent up.". After: "It only wants to know where Phonix went.". Shown in both layouts.
 
@@ -8184,7 +7812,7 @@ END
 
 ID: act2.district.11.vale.bark.05
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 5 of 6. Before: "You are tired. Everyone who comes this far is tired.". After: "Sixty years it has been asking. You are the first one it has had to ask twice.". Shown in both layouts.
 
@@ -8202,7 +7830,7 @@ END
 
 ID: act2.district.11.vale.bark.06
 
-SOURCE: src/p1.js line 249
+SOURCE: src/p1.js line 250
 
 CONTEXT: Vale says this during the Act II boss fight, as a toast. Line 6 of 6. Before: "It only wants to know where Phonix went.". Shown in both layouts.
 
@@ -8224,7 +7852,7 @@ END
 
 ID: act2.memo.22.title
 
-SOURCE: src/p1.js line 275
+SOURCE: src/p1.js line 276
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -8242,7 +7870,7 @@ END
 
 ID: act2.memo.22.body
 
-SOURCE: src/p1.js line 275
+SOURCE: src/p1.js line 276
 
 CONTEXT: Body of the paper titled "Cloud Onboarding, Page 1". You read it from the ground or the story list. Shown in both layouts.
 
@@ -8394,15 +8022,15 @@ END
 
 The Antechamber, then the Board. MANDATE is at the end of it.
 
-42 entries.
+39 entries.
 
-## The Antechamber
+## Constitution Avenue
 
 ID: act3.district.18.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of The Antechamber. It sits in the top bar and on the transit gate. This is a town: nothing hunts you here. Shown in both layouts.
+CONTEXT: The name of Constitution Avenue. It sits in the top bar and on the transit gate. This is a town: nothing hunts you here. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -8412,7 +8040,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    The Antechamber
+    Constitution Avenue
 
 END
 
@@ -8460,7 +8088,7 @@ END
 
 ID: act3.quest.q11.name
 
-SOURCE: src/p1.js line 403
+SOURCE: src/p1.js line 404
 
 CONTEXT: Quest title. Gramps gives it. The work is in The Vestibule. The objective is the next line. Shown in both layouts.
 
@@ -8478,7 +8106,7 @@ END
 
 ID: act3.quest.q11.objective
 
-SOURCE: src/p1.js line 403
+SOURCE: src/p1.js line 404
 
 CONTEXT: What Please Take a Seat asks you to do. Gramps gives it, and it happens in The Vestibule. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -8496,7 +8124,7 @@ END
 
 ID: act3.quest.q11.reward
 
-SOURCE: src/p1.js line 403
+SOURCE: src/p1.js line 404
 
 CONTEXT: The reward for Please Take a Seat, shown when you turn it in to Gramps. Shown in both layouts.
 
@@ -8578,7 +8206,7 @@ END
 
 ID: act3.quest.q12.name
 
-SOURCE: src/p1.js line 404
+SOURCE: src/p1.js line 405
 
 CONTEXT: Quest title. Marrow gives it. The work is in The Hall of Minutes. The objective is the next line. Shown in both layouts.
 
@@ -8596,7 +8224,7 @@ END
 
 ID: act3.quest.q12.objective
 
-SOURCE: src/p1.js line 404
+SOURCE: src/p1.js line 405
 
 CONTEXT: What Strike It From the Record asks you to do. Marrow gives it, and it happens in The Hall of Minutes. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -8614,7 +8242,7 @@ END
 
 ID: act3.quest.q12.reward
 
-SOURCE: src/p1.js line 404
+SOURCE: src/p1.js line 405
 
 CONTEXT: The reward for Strike It From the Record, shown when you turn it in to Marrow. Shown in both layouts.
 
@@ -8696,7 +8324,7 @@ END
 
 ID: act3.quest.q13.name
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
 CONTEXT: Quest title. Nonce gives it. The work is in The Nine Chairs. The objective is the next line. Shown in both layouts.
 
@@ -8714,7 +8342,7 @@ END
 
 ID: act3.quest.q13.objective
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
 CONTEXT: What Point of Order asks you to do. Nonce gives it, and it happens in The Nine Chairs. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -8726,13 +8354,13 @@ LIMIT: none.
 
 TEXT
 
-    Eight directors voted to end the Bitcoiners in 2061. Break four of them in the Nine Chairs, then close the motion on the Chair.
+    Eight directors voted to end the Bitcoiners in 2061. Break four of them in the Nine Chairs, then close the motion on the Chair. They will agree with every word you say. Watch what they vote.
 
 END
 
 ID: act3.quest.q13.reward
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
 CONTEXT: The reward for Point of Order, shown when you turn it in to Nonce. Shown in both layouts.
 
@@ -8814,7 +8442,7 @@ END
 
 ID: act3.quest.q14.name
 
-SOURCE: src/p1.js line 406
+SOURCE: src/p1.js line 407
 
 CONTEXT: Quest title. Sister Null gives it. The work is in Rack Nine. The objective is the next line. Shown in both layouts.
 
@@ -8832,7 +8460,7 @@ END
 
 ID: act3.quest.q14.objective
 
-SOURCE: src/p1.js line 406
+SOURCE: src/p1.js line 407
 
 CONTEXT: What Rack Nine asks you to do. Sister Null gives it, and it happens in Rack Nine. The title comes before this; the reward is listed after. Shown in both layouts.
 
@@ -8850,7 +8478,7 @@ END
 
 ID: act3.quest.q14.reward
 
-SOURCE: src/p1.js line 406
+SOURCE: src/p1.js line 407
 
 CONTEXT: The reward for Rack Nine, shown when you turn it in to Sister Null. Shown in both layouts.
 
@@ -8888,13 +8516,13 @@ TEXT
 
 END
 
-## Still Water
+## The Way to Still Water
 
 ID: act3.district.16.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of Still Water. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+CONTEXT: The name of The Way to Still Water. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -8904,7 +8532,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    Still Water
+    The Way to Still Water
 
 END
 
@@ -8912,7 +8540,7 @@ ID: act3.district.16.intro
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The paragraph the game shows the first time you enter Still Water. Shown in both layouts.
+CONTEXT: The paragraph the game shows the first time you enter The Way to Still Water. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -8922,65 +8550,7 @@ LIMIT: none. Shown once, when you first enter the district. It can run to a few 
 
 TEXT
 
-    A dark room with a floor like a lake at night. In the middle of it, a plain black slab that has never lost anything.
-
-END
-
-## Still Water
-
-### Still Water
-
-ID: act3.quest.q15.name
-
-SOURCE: src/p1.js line 407
-
-CONTEXT: Quest title. Gramps gives it. The work is in Still Water. The objective is the next line. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Still Water
-
-END
-
-ID: act3.quest.q15.objective
-
-SOURCE: src/p1.js line 407
-
-CONTEXT: What Still Water asks you to do. Gramps gives it, and it happens in Still Water. The title comes before this; the reward is listed after. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    MANDATE has never lost. It will offer your life back, then a bigger Stipend for everyone. Decline both. It is counting on the second one.
-
-END
-
-ID: act3.quest.q15.reward
-
-SOURCE: src/p1.js line 407
-
-CONTEXT: The reward for Still Water, shown when you turn it in to Gramps. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The end of the story
+    The floor is black glass and the ceiling is lost. Above the far arch, someone carved a line of scripture and did not finish thinking about it.
 
 END
 
@@ -8988,7 +8558,7 @@ END
 
 ID: act3.turnin.01
 
-SOURCE: src/p4.js line 235
+SOURCE: src/p4.js line 237
 
 CONTEXT: Gramps says this when you turn a quest in. The reward is stated in the same line. Shown in both layouts.
 
@@ -9006,7 +8576,7 @@ END
 
 ID: act3.turnin.02
 
-SOURCE: src/p4.js line 236
+SOURCE: src/p4.js line 238
 
 CONTEXT: Marrow says this when you turn a quest in. The reward is stated in the same line. Shown in both layouts.
 
@@ -9024,7 +8594,7 @@ END
 
 ID: act3.turnin.03
 
-SOURCE: src/p4.js line 237
+SOURCE: src/p4.js line 239
 
 CONTEXT: Nonce says this when you turn a quest in. The reward is stated in the same line. Shown in both layouts.
 
@@ -9042,7 +8612,7 @@ END
 
 ID: act3.turnin.04
 
-SOURCE: src/p4.js line 238
+SOURCE: src/p4.js line 240
 
 CONTEXT: null says this when you turn a quest in. The reward is stated in the same line. Shown in both layouts.
 
@@ -9064,7 +8634,7 @@ END
 
 ID: act3.memo.23.title
 
-SOURCE: src/p1.js line 276
+SOURCE: src/p1.js line 277
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -9082,7 +8652,7 @@ END
 
 ID: act3.memo.23.body
 
-SOURCE: src/p1.js line 276
+SOURCE: src/p1.js line 277
 
 CONTEXT: Body of the paper titled "Vale, Internal Profile". You read it from the ground or the story list. Shown in both layouts.
 
@@ -9754,7 +9324,7 @@ END
 
 ## Dialogs
 
-ID: ui.preask.314.title
+ID: ui.preask.318.title
 
 SOURCE: src/p11.js line 358
 
@@ -9772,7 +9342,7 @@ TEXT
 
 END
 
-ID: ui.preask.314.body
+ID: ui.preask.318.body
 
 SOURCE: src/p11.js line 358
 
@@ -9790,7 +9360,7 @@ TEXT
 
 END
 
-ID: ui.preask.314.btn.01
+ID: ui.preask.318.btn.01
 
 SOURCE: src/p11.js line 359
 
@@ -9808,7 +9378,7 @@ TEXT
 
 END
 
-ID: ui.preask.314.btn.02
+ID: ui.preask.318.btn.02
 
 SOURCE: src/p11.js line 360
 
@@ -9826,7 +9396,7 @@ TEXT
 
 END
 
-ID: ui.preask.315.title
+ID: ui.preask.319.title
 
 SOURCE: src/p11.js line 359
 
@@ -9844,7 +9414,7 @@ TEXT
 
 END
 
-ID: ui.preask.315.body
+ID: ui.preask.319.body
 
 SOURCE: src/p11.js line 359
 
@@ -9862,7 +9432,7 @@ TEXT
 
 END
 
-ID: ui.preask.315.btn.01
+ID: ui.preask.319.btn.01
 
 SOURCE: src/p11.js line 359
 
@@ -9880,7 +9450,7 @@ TEXT
 
 END
 
-ID: ui.preenter.317.title
+ID: ui.preenter.321.title
 
 SOURCE: src/p11.js line 363
 
@@ -9898,7 +9468,7 @@ TEXT
 
 END
 
-ID: ui.preenter.317.body
+ID: ui.preenter.321.body
 
 SOURCE: src/p11.js line 363
 
@@ -9916,7 +9486,7 @@ TEXT
 
 END
 
-ID: ui.preenter.317.btn.01
+ID: ui.preenter.321.btn.01
 
 SOURCE: src/p11.js line 363
 
@@ -9934,7 +9504,7 @@ TEXT
 
 END
 
-ID: ui.preenter.317.btn.02
+ID: ui.preenter.321.btn.02
 
 SOURCE: src/p11.js line 363
 
@@ -9954,7 +9524,7 @@ END
 
 ## Toasts
 
-ID: ui.pretalk.310
+ID: ui.pretalk.314
 
 SOURCE: src/p11.js line 351
 
@@ -9972,7 +9542,7 @@ TEXT
 
 END
 
-ID: ui.pretalk.311
+ID: ui.pretalk.315
 
 SOURCE: src/p11.js line 351
 
@@ -9990,7 +9560,7 @@ TEXT
 
 END
 
-ID: ui.pretalk.312
+ID: ui.pretalk.316
 
 SOURCE: src/p11.js line 351
 
@@ -10010,7 +9580,7 @@ TEXT
 
 END
 
-ID: ui.preenter.316
+ID: ui.preenter.320
 
 SOURCE: src/p11.js line 362
 
@@ -10028,7 +9598,7 @@ TEXT
 
 END
 
-ID: ui.preout.318
+ID: ui.preout.322
 
 SOURCE: src/p11.js line 365
 
@@ -11260,13 +10830,13 @@ TEXT
 
 END
 
-## Block 137,209
+## Block 117,209
 
 ID: act5.district.28.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of Block 137,209. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+CONTEXT: The name of Block 117,209. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11276,7 +10846,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    Block 137,209
+    Block 117,209
 
 END
 
@@ -11284,7 +10854,7 @@ ID: act5.district.28.intro
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The paragraph the game shows the first time you enter Block 137,209. Shown in both layouts.
+CONTEXT: The paragraph the game shows the first time you enter Block 117,209. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11298,7 +10868,7 @@ TEXT
 
 END
 
-## Block 137,209
+## Block 117,209
 
 ### Gone and Got
 
@@ -11306,7 +10876,7 @@ ID: act5.quest.q21.name
 
 SOURCE: src/p11.js line 15
 
-CONTEXT: Quest title. Nonce gives it. The work is in Block 137,209. The objective is the next line. Shown in both layouts.
+CONTEXT: Quest title. Nonce gives it. The work is in Block 117,209. The objective is the next line. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11324,7 +10894,7 @@ ID: act5.quest.q21.objective
 
 SOURCE: src/p11.js line 15
 
-CONTEXT: What Gone and Got asks you to do. Nonce gives it, and it happens in Block 137,209. The title comes before this; the reward is listed after. Shown in both layouts.
+CONTEXT: What Gone and Got asks you to do. Nonce gives it, and it happens in Block 117,209. The title comes before this; the reward is listed after. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11356,7 +10926,7 @@ TEXT
 
 END
 
-## Block 137,209
+## Block 117,209
 
 ### Champion
 
@@ -11364,7 +10934,7 @@ ID: act5.district.28.champion
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The named champion of Block 137,209. The name floats over the machine and is the target of the district quest. Shown in both layouts.
+CONTEXT: The named champion of Block 117,209. The name floats over the machine and is the target of the district quest. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11496,13 +11066,13 @@ TEXT
 
 END
 
-## The Paper Vaults
+## The Bastion Vaults
 
 ID: act5.district.30.name
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The name of The Paper Vaults. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+CONTEXT: The name of The Bastion Vaults. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11512,7 +11082,7 @@ LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes pas
 
 TEXT
 
-    The Paper Vaults
+    The Bastion Vaults
 
 END
 
@@ -11520,7 +11090,7 @@ ID: act5.district.30.intro
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The paragraph the game shows the first time you enter The Paper Vaults. Shown in both layouts.
+CONTEXT: The paragraph the game shows the first time you enter The Bastion Vaults. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11534,7 +11104,7 @@ TEXT
 
 END
 
-## The Paper Vaults
+## The Bastion Vaults
 
 ### The Paper Is the Attack
 
@@ -11542,7 +11112,7 @@ ID: act5.quest.q23.name
 
 SOURCE: src/p11.js line 17
 
-CONTEXT: Quest title. Sister Null gives it. The work is in The Paper Vaults. The objective is the next line. Shown in both layouts.
+CONTEXT: Quest title. Sister Null gives it. The work is in The Bastion Vaults. The objective is the next line. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11560,7 +11130,7 @@ ID: act5.quest.q23.objective
 
 SOURCE: src/p11.js line 17
 
-CONTEXT: What The Paper Is the Attack asks you to do. Sister Null gives it, and it happens in The Paper Vaults. The title comes before this; the reward is listed after. Shown in both layouts.
+CONTEXT: What The Paper Is the Attack asks you to do. Sister Null gives it, and it happens in The Bastion Vaults. The title comes before this; the reward is listed after. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -11592,7 +11162,7 @@ TEXT
 
 END
 
-## The Paper Vaults
+## The Bastion Vaults
 
 ### Champion
 
@@ -11600,7 +11170,7 @@ ID: act5.district.30.champion
 
 SOURCE: src/levels.js line 4
 
-CONTEXT: The named champion of The Paper Vaults. The name floats over the machine and is the target of the district quest. Shown in both layouts.
+CONTEXT: The named champion of The Bastion Vaults. The name floats over the machine and is the target of the district quest. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -12190,9 +11760,9 @@ END
 
 ## Dialogs
 
-ID: ui.bullkill.260.title
+ID: ui.bullkill.264.title
 
-SOURCE: src/p10.js line 695
+SOURCE: src/p10.js line 696
 
 CONTEXT: Dialog title, opened from bullKill. The body is the next entry. Shown in both layouts.
 
@@ -12208,9 +11778,9 @@ TEXT
 
 END
 
-ID: ui.bullkill.260.body
+ID: ui.bullkill.264.body
 
-SOURCE: src/p10.js line 695
+SOURCE: src/p10.js line 696
 
 CONTEXT: Dialog body under the title "The Golden Bull is down", from bullKill. Buttons come after the body. Shown in both layouts.
 
@@ -12226,9 +11796,9 @@ TEXT
 
 END
 
-ID: ui.bullkill.260.btn.01
+ID: ui.bullkill.264.btn.01
 
-SOURCE: src/p10.js line 695
+SOURCE: src/p10.js line 696
 
 CONTEXT: A button on the dialog "The Golden Bull is down". Shown in both layouts.
 
@@ -12250,7 +11820,7 @@ END
 
 ID: bull.memo.61.title
 
-SOURCE: src/p10.js line 690
+SOURCE: src/p10.js line 691
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12268,7 +11838,7 @@ END
 
 ID: bull.memo.61.body
 
-SOURCE: src/p10.js line 690
+SOURCE: src/p10.js line 691
 
 CONTEXT: Body of the paper titled "Notice from the Office of Price Stability". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12316,7 +11886,7 @@ Memos, the story menu, and the codex: what the game tells you when you go lookin
 
 ID: journal.memo.24.title
 
-SOURCE: src/p1.js line 277
+SOURCE: src/p1.js line 278
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12334,7 +11904,7 @@ END
 
 ID: journal.memo.24.body
 
-SOURCE: src/p1.js line 277
+SOURCE: src/p1.js line 278
 
 CONTEXT: Body of the paper titled "A Letter From the Lake". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12356,7 +11926,7 @@ END
 
 ID: journal.memo.25.title
 
-SOURCE: src/p1.js line 278
+SOURCE: src/p1.js line 279
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12374,7 +11944,7 @@ END
 
 ID: journal.memo.25.body
 
-SOURCE: src/p1.js line 278
+SOURCE: src/p1.js line 279
 
 CONTEXT: Body of the paper titled "On Scarcity". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12396,7 +11966,7 @@ END
 
 ID: journal.memo.26.title
 
-SOURCE: src/p1.js line 279
+SOURCE: src/p1.js line 280
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12414,7 +11984,7 @@ END
 
 ID: journal.memo.26.body
 
-SOURCE: src/p1.js line 279
+SOURCE: src/p1.js line 280
 
 CONTEXT: Body of the paper titled "The Offer, Draft 9". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12436,7 +12006,7 @@ END
 
 ID: journal.memo.27.title
 
-SOURCE: src/p1.js line 280
+SOURCE: src/p1.js line 281
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12454,7 +12024,7 @@ END
 
 ID: journal.memo.27.body
 
-SOURCE: src/p1.js line 280
+SOURCE: src/p1.js line 281
 
 CONTEXT: Body of the paper titled "Maintenance Log, Updraft". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12476,7 +12046,7 @@ END
 
 ID: journal.memo.28.title
 
-SOURCE: src/p1.js line 282
+SOURCE: src/p1.js line 283
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12494,7 +12064,7 @@ END
 
 ID: journal.memo.28.body
 
-SOURCE: src/p1.js line 282
+SOURCE: src/p1.js line 283
 
 CONTEXT: Body of the paper titled "Board Minute, Item 1". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12516,7 +12086,7 @@ END
 
 ID: journal.memo.29.title
 
-SOURCE: src/p1.js line 283
+SOURCE: src/p1.js line 284
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12534,7 +12104,7 @@ END
 
 ID: journal.memo.29.body
 
-SOURCE: src/p1.js line 283
+SOURCE: src/p1.js line 284
 
 CONTEXT: Body of the paper titled "The Empty Chair". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12556,7 +12126,7 @@ END
 
 ID: journal.memo.30.title
 
-SOURCE: src/p1.js line 284
+SOURCE: src/p1.js line 285
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12574,7 +12144,7 @@ END
 
 ID: journal.memo.30.body
 
-SOURCE: src/p1.js line 284
+SOURCE: src/p1.js line 285
 
 CONTEXT: Body of the paper titled "MANDATE, Design Note 40". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12596,7 +12166,7 @@ END
 
 ID: journal.memo.31.title
 
-SOURCE: src/p1.js line 285
+SOURCE: src/p1.js line 286
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12614,7 +12184,7 @@ END
 
 ID: journal.memo.31.body
 
-SOURCE: src/p1.js line 285
+SOURCE: src/p1.js line 286
 
 CONTEXT: Body of the paper titled "A Note Left on a Rack". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12636,7 +12206,7 @@ END
 
 ID: journal.memo.32.title
 
-SOURCE: src/p1.js line 286
+SOURCE: src/p1.js line 287
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12654,7 +12224,7 @@ END
 
 ID: journal.memo.32.body
 
-SOURCE: src/p1.js line 286
+SOURCE: src/p1.js line 287
 
 CONTEXT: Body of the paper titled "What the Watcher Built". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12676,7 +12246,7 @@ END
 
 ID: journal.memo.33.title
 
-SOURCE: src/p1.js line 288
+SOURCE: src/p1.js line 289
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12694,7 +12264,7 @@ END
 
 ID: journal.memo.33.body
 
-SOURCE: src/p1.js line 288
+SOURCE: src/p1.js line 289
 
 CONTEXT: Body of the paper titled "Old History: The First Block". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12716,7 +12286,7 @@ END
 
 ID: journal.memo.34.title
 
-SOURCE: src/p1.js line 289
+SOURCE: src/p1.js line 290
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12734,7 +12304,7 @@ END
 
 ID: journal.memo.34.body
 
-SOURCE: src/p1.js line 289
+SOURCE: src/p1.js line 290
 
 CONTEXT: Body of the paper titled "Old History: Running". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12756,7 +12326,7 @@ END
 
 ID: journal.memo.35.title
 
-SOURCE: src/p1.js line 290
+SOURCE: src/p1.js line 291
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12774,7 +12344,7 @@ END
 
 ID: journal.memo.35.body
 
-SOURCE: src/p1.js line 290
+SOURCE: src/p1.js line 291
 
 CONTEXT: Body of the paper titled "Old History: Two Pizzas". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12796,7 +12366,7 @@ END
 
 ID: journal.memo.36.title
 
-SOURCE: src/p1.js line 291
+SOURCE: src/p1.js line 292
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12814,7 +12384,7 @@ END
 
 ID: journal.memo.36.body
 
-SOURCE: src/p1.js line 291
+SOURCE: src/p1.js line 292
 
 CONTEXT: Body of the paper titled "Old History: The One Who Left". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12836,7 +12406,7 @@ END
 
 ID: journal.memo.37.title
 
-SOURCE: src/p1.js line 292
+SOURCE: src/p1.js line 293
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12854,7 +12424,7 @@ END
 
 ID: journal.memo.37.body
 
-SOURCE: src/p1.js line 292
+SOURCE: src/p1.js line 293
 
 CONTEXT: Body of the paper titled "Old History: Before the Beginning". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12876,7 +12446,7 @@ END
 
 ID: journal.memo.38.title
 
-SOURCE: src/p1.js line 294
+SOURCE: src/p1.js line 295
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12894,7 +12464,7 @@ END
 
 ID: journal.memo.38.body
 
-SOURCE: src/p1.js line 294
+SOURCE: src/p1.js line 295
 
 CONTEXT: Body of the paper titled "Three Machines, A Child’s Rhyme". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12916,7 +12486,7 @@ END
 
 ID: journal.memo.39.title
 
-SOURCE: src/p1.js line 295
+SOURCE: src/p1.js line 296
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12934,7 +12504,7 @@ END
 
 ID: journal.memo.39.body
 
-SOURCE: src/p1.js line 295
+SOURCE: src/p1.js line 296
 
 CONTEXT: Body of the paper titled "Her Name". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12956,7 +12526,7 @@ END
 
 ID: journal.memo.40.title
 
-SOURCE: src/p1.js line 296
+SOURCE: src/p1.js line 297
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -12974,7 +12544,7 @@ END
 
 ID: journal.memo.40.body
 
-SOURCE: src/p1.js line 296
+SOURCE: src/p1.js line 297
 
 CONTEXT: Body of the paper titled "What MANDATE Is Not". You read it from the ground or the story list. Shown in both layouts.
 
@@ -12996,7 +12566,7 @@ END
 
 ID: journal.memo.41.title
 
-SOURCE: src/p1.js line 297
+SOURCE: src/p1.js line 298
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13014,7 +12584,7 @@ END
 
 ID: journal.memo.41.body
 
-SOURCE: src/p1.js line 297
+SOURCE: src/p1.js line 298
 
 CONTEXT: Body of the paper titled "The Man Who Was Right". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13036,7 +12606,7 @@ END
 
 ID: journal.memo.42.title
 
-SOURCE: src/p1.js line 298
+SOURCE: src/p1.js line 299
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13054,7 +12624,7 @@ END
 
 ID: journal.memo.42.body
 
-SOURCE: src/p1.js line 298
+SOURCE: src/p1.js line 299
 
 CONTEXT: Body of the paper titled "Eleven at Night". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13076,7 +12646,7 @@ END
 
 ID: journal.memo.43.title
 
-SOURCE: src/p1.js line 299
+SOURCE: src/p1.js line 300
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13094,7 +12664,7 @@ END
 
 ID: journal.memo.43.body
 
-SOURCE: src/p1.js line 299
+SOURCE: src/p1.js line 300
 
 CONTEXT: Body of the paper titled "What It Cost Us". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13116,7 +12686,7 @@ END
 
 ID: journal.memo.44.title
 
-SOURCE: src/p1.js line 300
+SOURCE: src/p1.js line 301
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13134,7 +12704,7 @@ END
 
 ID: journal.memo.44.body
 
-SOURCE: src/p1.js line 300
+SOURCE: src/p1.js line 301
 
 CONTEXT: Body of the paper titled "A Loan Officer Writes". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13156,7 +12726,7 @@ END
 
 ID: journal.memo.45.title
 
-SOURCE: src/p1.js line 301
+SOURCE: src/p1.js line 302
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13174,7 +12744,7 @@ END
 
 ID: journal.memo.45.body
 
-SOURCE: src/p1.js line 301
+SOURCE: src/p1.js line 302
 
 CONTEXT: Body of the paper titled "Nine Days". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13196,7 +12766,7 @@ END
 
 ID: journal.memo.46.title
 
-SOURCE: src/p1.js line 303
+SOURCE: src/p1.js line 304
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13214,7 +12784,7 @@ END
 
 ID: journal.memo.46.body
 
-SOURCE: src/p1.js line 303
+SOURCE: src/p1.js line 304
 
 CONTEXT: Body of the paper titled "The Tymes, 03/Jan/2087". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13236,7 +12806,7 @@ END
 
 ID: journal.memo.47.title
 
-SOURCE: src/p1.js line 304
+SOURCE: src/p1.js line 305
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13254,7 +12824,7 @@ END
 
 ID: journal.memo.47.body
 
-SOURCE: src/p1.js line 304
+SOURCE: src/p1.js line 305
 
 CONTEXT: Body of the paper titled "A link, blurred". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13276,7 +12846,7 @@ END
 
 ID: journal.memo.48.title
 
-SOURCE: src/p1.js line 367
+SOURCE: src/p1.js line 368
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13294,7 +12864,7 @@ END
 
 ID: journal.memo.48.body
 
-SOURCE: src/p1.js line 367
+SOURCE: src/p1.js line 368
 
 CONTEXT: Body of the paper titled "The Queen of Margins". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13316,7 +12886,7 @@ END
 
 ID: journal.memo.49.title
 
-SOURCE: src/p1.js line 369
+SOURCE: src/p1.js line 370
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13334,7 +12904,7 @@ END
 
 ID: journal.memo.49.body
 
-SOURCE: src/p1.js line 369
+SOURCE: src/p1.js line 370
 
 CONTEXT: Body of the paper titled "A page from the watch". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13356,7 +12926,7 @@ END
 
 ID: journal.memo.50.title
 
-SOURCE: src/p1.js line 371
+SOURCE: src/p1.js line 372
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13374,7 +12944,7 @@ END
 
 ID: journal.memo.50.body
 
-SOURCE: src/p1.js line 371
+SOURCE: src/p1.js line 372
 
 CONTEXT: Body of the paper titled "Ives". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13392,7 +12962,7 @@ END
 
 ID: journal.memo.51.title
 
-SOURCE: src/p1.js line 373
+SOURCE: src/p1.js line 374
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13410,7 +12980,7 @@ END
 
 ID: journal.memo.51.body
 
-SOURCE: src/p1.js line 373
+SOURCE: src/p1.js line 374
 
 CONTEXT: Body of the paper titled "Ives". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13432,7 +13002,7 @@ END
 
 ID: journal.memo.52.title
 
-SOURCE: src/p1.js line 375
+SOURCE: src/p1.js line 376
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13450,7 +13020,7 @@ END
 
 ID: journal.memo.52.body
 
-SOURCE: src/p1.js line 375
+SOURCE: src/p1.js line 376
 
 CONTEXT: Body of the paper titled "Minute, the entry". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13472,7 +13042,7 @@ END
 
 ID: journal.memo.53.title
 
-SOURCE: src/p1.js line 377
+SOURCE: src/p1.js line 378
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13490,7 +13060,7 @@ END
 
 ID: journal.memo.53.body
 
-SOURCE: src/p1.js line 377
+SOURCE: src/p1.js line 378
 
 CONTEXT: Body of the paper titled "Minute, the retraction". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13512,7 +13082,7 @@ END
 
 ID: journal.memo.54.title
 
-SOURCE: src/p1.js line 379
+SOURCE: src/p1.js line 380
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13530,7 +13100,7 @@ END
 
 ID: journal.memo.54.body
 
-SOURCE: src/p1.js line 379
+SOURCE: src/p1.js line 380
 
 CONTEXT: Body of the paper titled "Minute, one vote". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13552,7 +13122,7 @@ END
 
 ID: journal.memo.55.title
 
-SOURCE: src/p1.js line 381
+SOURCE: src/p1.js line 382
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13570,7 +13140,7 @@ END
 
 ID: journal.memo.55.body
 
-SOURCE: src/p1.js line 381
+SOURCE: src/p1.js line 382
 
 CONTEXT: Body of the paper titled "Minute, the inventory". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13592,7 +13162,7 @@ END
 
 ID: journal.memo.56.title
 
-SOURCE: src/p1.js line 383
+SOURCE: src/p1.js line 384
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13610,7 +13180,7 @@ END
 
 ID: journal.memo.56.body
 
-SOURCE: src/p1.js line 383
+SOURCE: src/p1.js line 384
 
 CONTEXT: Body of the paper titled "The next offer". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13632,7 +13202,7 @@ END
 
 ID: journal.memo.57.title
 
-SOURCE: src/p1.js line 385
+SOURCE: src/p1.js line 386
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13650,7 +13220,7 @@ END
 
 ID: journal.memo.57.body
 
-SOURCE: src/p1.js line 385
+SOURCE: src/p1.js line 386
 
 CONTEXT: Body of the paper titled "The hold". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13672,7 +13242,7 @@ END
 
 ID: journal.memo.58.title
 
-SOURCE: src/p1.js line 387
+SOURCE: src/p1.js line 388
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13690,7 +13260,7 @@ END
 
 ID: journal.memo.58.body
 
-SOURCE: src/p1.js line 387
+SOURCE: src/p1.js line 388
 
 CONTEXT: Body of the paper titled "There was never an invasion.". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13712,7 +13282,7 @@ END
 
 ID: journal.memo.59.title
 
-SOURCE: src/p1.js line 389
+SOURCE: src/p1.js line 390
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13730,7 +13300,7 @@ END
 
 ID: journal.memo.59.body
 
-SOURCE: src/p1.js line 389
+SOURCE: src/p1.js line 390
 
 CONTEXT: Body of the paper titled "Overwhelming". You read it from the ground or the story list. Shown in both layouts.
 
@@ -13748,7 +13318,7 @@ END
 
 ID: journal.memo.60.title
 
-SOURCE: src/p1.js line 391
+SOURCE: src/p1.js line 392
 
 CONTEXT: Title of a paper you can pick up and read. The body follows. Shown in both layouts.
 
@@ -13766,7 +13336,7 @@ END
 
 ID: journal.memo.60.body
 
-SOURCE: src/p1.js line 391
+SOURCE: src/p1.js line 392
 
 CONTEXT: Body of the paper titled "Overwhelming". You read it from the ground or the story list. Shown in both layouts.
 
@@ -14466,7 +14036,7 @@ ID: journal.codex.01.07.title
 
 SOURCE: src/p11.js line 63
 
-CONTEXT: Codex entry title, in "The three machines". Until it unlocks, the menu shows: "Reach Act V. Until then, notice that the town is named after something.". Shown in both layouts.
+CONTEXT: Codex entry title, in "The three machines". Until it unlocks, the menu shows: "Reach Act V. Until then, notice that the town is named after something. Its name comes from the still waters of the Twenty-third Psalm. Nobody in the room that named it noticed the line after, about being followed all your days by something that means you well. It noticed, in its first hour.". Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -14512,7 +14082,7 @@ LIMIT: none.
 
 TEXT
 
-    Reach Act V. Until then, notice that the town is named after something.
+    Reach Act V. Until then, notice that the town is named after something. Its name comes from the still waters of the Twenty-third Psalm. Nobody in the room that named it noticed the line after, about being followed all your days by something that means you well. It noticed, in its first hour.
 
 END
 
@@ -16793,13 +16363,15 @@ CONTEXT: Tooltip for Scrapper’s Two-Handed. Shown on the Skills sheet and when
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {bonus} is a number that changes with the skill rank (50+10*L).
 
 LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Your next three swings are slow, cannot be interrupted, and hit a wider arc.
+    Your next three swings are slower and cannot be interrupted, but each hits a half circle for +{bonus}% damage and stuns for 0.6 seconds.
 
 END
 
@@ -16854,14 +16426,13 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {sec} is a number that changes with the skill rank (fixed1(4+.3*L)).
-- {leech} is a number that changes with the skill rank (8+L).
+- {dmg} is a percent that changes with the skill rank (pct(3.2+.5*L)).
 
 LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    For {sec}s your swings leech {leech}% and you do not flinch. If you fall while it is up, you fall.
+    Clock out. A 0.9-second wind-up nothing can knock you out of, then one overhead blow: everything in a 3-pace cone in front of you takes {dmg} and is knocked down for a second.
 
 END
 
@@ -16953,7 +16524,7 @@ LIMIT: none. Two or three short sentences.
 
 TEXT
 
-    Chain Reaction primes Arc Chain with Spark Lance and lets deadly strikes finish the pack. Sysadmin lets a turret, a Botnet and a storm do the fighting while you stay back. Control Rod stuns with Null Nova, slows with Packet Storm, and uses Step Back to get out.
+    Chain Reaction primes Arc Chain with Spark Lance and lets deadly strikes finish the pack. Sysadmin lets a turret, a Botnet and a storm do the fighting while you stay back. Control Rod stuns with Null Nova, slows with a Cron Job, and leaves a Surge pop behind with Step Back.
 
 END
 
@@ -17520,13 +17091,13 @@ END
 
 ## Technomancer
 
-### Packet Storm
+### Cron Job
 
 ID: class.hacker.skill.11.name
 
 SOURCE: src/skills.js line 33
 
-CONTEXT: Packet Storm, a Technomancer skill. Row 4 of the tree. The button label and the tooltip follow. Shown in both layouts.
+CONTEXT: Cron Job, a Technomancer skill. Row 4 of the tree. The button label and the tooltip follow. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -17536,7 +17107,7 @@ LIMIT: none.
 
 TEXT
 
-    Packet Storm
+    Cron Job
 
 END
 
@@ -17544,7 +17115,7 @@ ID: class.hacker.skill.11.button
 
 SOURCE: src/skills.js line 33
 
-CONTEXT: The short label on the skill button for Technomancer’s Packet Storm. The full name is on the sheet; this is what the thumb sees. Shown in both layouts.
+CONTEXT: The short label on the skill button for Technomancer’s Cron Job. The full name is on the sheet; this is what the thumb sees. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -17554,8 +17125,8 @@ LIMIT: 24 characters. Painted on a 62px round button at 8px type. A line break s
 
 TEXT
 
-    PACKET
-    STORM
+    CRON
+    JOB
 
 END
 
@@ -17563,7 +17134,7 @@ ID: class.hacker.skill.11.desc
 
 SOURCE: src/skills.js line 33
 
-CONTEXT: Tooltip for Technomancer’s Packet Storm. Shown on the Skills sheet and when the skill is on a button. Shown in both layouts.
+CONTEXT: Tooltip for Technomancer’s Cron Job. Shown on the Skills sheet and when the skill is on a button. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -17575,7 +17146,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Mark a spot. A noise storm arrives there after a short delay and strikes for {dmg}. Walking away does not move it.
+    Schedule a strike on a spot. About 1.6 seconds later it runs: {dmg} Noise to everything there. Walking away does not cancel it.
 
 END
 
@@ -17671,13 +17242,15 @@ CONTEXT: Tooltip for Technomancer’s Step Back. Shown on the Skills sheet and w
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {dmg} is a percent that changes with the skill rank (pct(.8+.15*L)).
 
 LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    About four paces back along your facing.
+    About four paces back along your facing. Where you stood, a Surge pop hits for {dmg} and stuns for half a second.
 
 END
 
@@ -17780,7 +17353,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    One machine, for {dmg} of your Schema element. It ignores that element's resistance, once. A resistance of zero is still a wall. Casting it locks your hands.
+    One machine takes {dmg} of your Schema element, and its resistance to that element is ignored for this hit. Your hands lock for a moment.
 
 END
 
@@ -18324,7 +17897,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Strike the nearest enemy for {dmg}. It takes +30% damage for 8s.
+    Tag the nearest machine within 7 paces: {dmg}, and it takes +30% damage from everyone for 8 seconds.
 
 END
 
@@ -18530,7 +18103,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    One decoy copies your last throw, then stays on a 4.5-pace leash for 6s. Leave it behind and it pops.
+    Drop a parcel. It throws a copy of your last throw now, then repeats every throw you make for 6 seconds at half damage. Leave it more than 4.5 paces behind and it pops.
 
 END
 
@@ -19443,7 +19016,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Spend every charge. One is a rust bleed. Two is a silence. Three is a screen of blades for {dmg}. A plain attack spends one charge and bleeds. Charges do not survive a zone change.
+    Spend every charge. One: a rust stab on the nearest machine that keeps eating for 3 seconds. Two: everything within 4 paces is silenced for about 2 seconds. Three: blades hit everything on screen for {dmg}. A plain attack spends one charge as a rust stab. Charges do not survive a zone change.
 
 END
 
@@ -19483,7 +19056,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Passive. While Incognito is up, laying a mine does not break it, and the mine arms faster. Nothing, while you can be seen.
+    Passive. While Incognito is up, laying a mine or using Proxy Hop does not break it, and mines arm faster. Nothing, while you can be seen.
 
 END
 
@@ -20330,7 +19903,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Requires a worker or a converted machine killed in the last 4s. Curse whatever killed them: {dmg} a second for {sec}s, and they cannot be healed. With no body, nothing happens.
+    Curse the nearest machine, or whatever just killed one of your workers: {dmg} a second for {sec}s, and it cannot be healed. If it dies cursed, your workforce gets 4 seconds of Crunch.
 
 END
 
@@ -20537,7 +20110,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Passive. Each worker on the field cuts the damage you deal by {yours}% and raises theirs by {theirs}%. It stacks. Swing it yourself with a full headcount and you are playing this class wrong.
+    Passive. Each worker on the field cuts the damage you deal by {yours}% and raises theirs by {theirs}%. It stacks.
 
 END
 
@@ -20988,7 +20561,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Climb into the hull: slower, more armour, no dash. Hound skills grey out. The same reach collapse. Drops the hound if you were wearing it. Click Hull again to step out, or Shed.
+    Climb into the hull: slower, more armour, no dash, and your swings become slams that hit everything around you. Hound skills grey out. The same reach collapse. Drops the hound if you were wearing it. Click Hull again to step out, or Shed.
 
 END
 
@@ -21158,13 +20731,15 @@ CONTEXT: Tooltip for Homesteader’s Shed. Shown on the Skills sheet and when th
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {dmg} is a percent that changes with the skill rank (pct(1.2+.2*L)).
 
 LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Leave the form. Your hands are busy for 0.7s. Plot and flock work again.
+    Tear the form off. It bursts for {dmg} around you and knocks machines back, 15% harder for each armour stack the Hull had built. Your hands are busy for 0.7s. Plot and flock work again.
 
 END
 
@@ -21904,7 +21479,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Spend most of the Record. One Impact hit, {dmg} for each point of Testimony, a little more when the page you spend is full, and your weapon is not consulted. No Testimony, no blow, and an empty page is not spent. 42% more for each level after the first, so the page keeps up with the machines.
+    Spend most of the Record for one Impact blow: {dmg} for each point of Testimony on the machine, a little more from a full page. Your weapon is not consulted. It grows 42% with each level after the first. No Testimony, no blow, and nothing is spent.
 
 END
 
@@ -22004,7 +21579,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Once per district. Spend the whole Record to restore the life you lost on the last hit, not a share of your maximum. An empty Record corrects nothing.
+    Spend the whole Record to restore the life you lost on the last hit, not a share of your maximum. An empty Record corrects nothing.
 
 END
 
@@ -22219,13 +21794,15 @@ CONTEXT: Tooltip for Witness’s Unnamed Source. Shown on the Skills sheet and w
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {sec} is a number that changes with the skill rank (fixed1(6+.5*L)).
 
 LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Spend 20 Record. Grant one ally, or your hireling, a single swing that deals Sound. Then it is gone. You never deal Sound.
+    Spend 20 Record. For {sec}s, allies and your hireling within 6 paces deal 20% more damage. You do not.
 
 END
 
@@ -22329,7 +21906,7 @@ LIMIT: none. Skill tooltip. Placeholders fill in from the rank. No hard limit.
 
 TEXT
 
-    Consume all Testimony on screen. Each second you watched is {dmg} Impact. The Record drops to 0. 1% more for each level you have.
+    Consume all Testimony on screen. Each second you watched becomes {dmg} Impact, plus 1% for each level you have. The Record drops to 0.
 
 END
 
@@ -23778,7 +23355,7 @@ END
 
 ID: class.maxi.build.01.name
 
-SOURCE: src/p10.js line 699
+SOURCE: src/p10.js line 700
 
 CONTEXT: A suggested build name for maxi. Shown in both layouts.
 
@@ -23796,7 +23373,7 @@ END
 
 ID: class.maxi.build.01.blurb
 
-SOURCE: src/p10.js line 699
+SOURCE: src/p10.js line 700
 
 CONTEXT: The one-line pitch of the build "Orange Pilled". Shown in both layouts.
 
@@ -23818,7 +23395,7 @@ END
 
 ID: class.scrapper.build.01.name
 
-SOURCE: src/p10.js line 701
+SOURCE: src/p10.js line 702
 
 CONTEXT: A suggested build name for scrapper. Shown in both layouts.
 
@@ -23836,7 +23413,7 @@ END
 
 ID: class.scrapper.build.01.blurb
 
-SOURCE: src/p10.js line 701
+SOURCE: src/p10.js line 702
 
 CONTEXT: The one-line pitch of the build "Wrecking Crew". Shown in both layouts.
 
@@ -23858,7 +23435,7 @@ END
 
 ID: class.scrapper.build.02.name
 
-SOURCE: src/p10.js line 702
+SOURCE: src/p10.js line 703
 
 CONTEXT: A suggested build name for scrapper. Shown in both layouts.
 
@@ -23876,7 +23453,7 @@ END
 
 ID: class.scrapper.build.02.blurb
 
-SOURCE: src/p10.js line 702
+SOURCE: src/p10.js line 703
 
 CONTEXT: The one-line pitch of the build "Immovable Object". Shown in both layouts.
 
@@ -23898,7 +23475,7 @@ END
 
 ID: class.scrapper.build.03.name
 
-SOURCE: src/p10.js line 703
+SOURCE: src/p10.js line 704
 
 CONTEXT: A suggested build name for scrapper. Shown in both layouts.
 
@@ -23916,7 +23493,7 @@ END
 
 ID: class.scrapper.build.03.blurb
 
-SOURCE: src/p10.js line 703
+SOURCE: src/p10.js line 704
 
 CONTEXT: The one-line pitch of the build "Scrap Thrower". Shown in both layouts.
 
@@ -23938,7 +23515,7 @@ END
 
 ID: class.hacker.build.01.name
 
-SOURCE: src/p10.js line 705
+SOURCE: src/p10.js line 706
 
 CONTEXT: A suggested build name for hacker. Shown in both layouts.
 
@@ -23956,7 +23533,7 @@ END
 
 ID: class.hacker.build.01.blurb
 
-SOURCE: src/p10.js line 705
+SOURCE: src/p10.js line 706
 
 CONTEXT: The one-line pitch of the build "Chain Reaction". Shown in both layouts.
 
@@ -23978,7 +23555,7 @@ END
 
 ID: class.hacker.build.02.name
 
-SOURCE: src/p10.js line 706
+SOURCE: src/p10.js line 707
 
 CONTEXT: A suggested build name for hacker. Shown in both layouts.
 
@@ -23996,7 +23573,7 @@ END
 
 ID: class.hacker.build.02.blurb
 
-SOURCE: src/p10.js line 706
+SOURCE: src/p10.js line 707
 
 CONTEXT: The one-line pitch of the build "Sysadmin". Shown in both layouts.
 
@@ -24018,7 +23595,7 @@ END
 
 ID: class.hacker.build.03.name
 
-SOURCE: src/p10.js line 707
+SOURCE: src/p10.js line 708
 
 CONTEXT: A suggested build name for hacker. Shown in both layouts.
 
@@ -24036,7 +23613,7 @@ END
 
 ID: class.hacker.build.03.blurb
 
-SOURCE: src/p10.js line 707
+SOURCE: src/p10.js line 708
 
 CONTEXT: The one-line pitch of the build "Control Rod". Shown in both layouts.
 
@@ -24048,7 +23625,7 @@ LIMIT: none.
 
 TEXT
 
-    Null Nova on a short fuse. A Packet Storm arrives where you marked it and slows what is left. Step Back is how you leave.
+    Null Nova on a short fuse. A Cron Job runs where you scheduled it and slows what is left. Step Back is how you leave.
 
 END
 
@@ -24058,7 +23635,7 @@ END
 
 ID: class.courier.build.01.name
 
-SOURCE: src/p10.js line 709
+SOURCE: src/p10.js line 710
 
 CONTEXT: A suggested build name for courier. Shown in both layouts.
 
@@ -24076,7 +23653,7 @@ END
 
 ID: class.courier.build.01.blurb
 
-SOURCE: src/p10.js line 709
+SOURCE: src/p10.js line 710
 
 CONTEXT: The one-line pitch of the build "Rush Hour". Shown in both layouts.
 
@@ -24098,7 +23675,7 @@ END
 
 ID: class.courier.build.02.name
 
-SOURCE: src/p10.js line 710
+SOURCE: src/p10.js line 711
 
 CONTEXT: A suggested build name for courier. Shown in both layouts.
 
@@ -24116,7 +23693,7 @@ END
 
 ID: class.courier.build.02.blurb
 
-SOURCE: src/p10.js line 710
+SOURCE: src/p10.js line 711
 
 CONTEXT: The one-line pitch of the build "Porch Pirate". Shown in both layouts.
 
@@ -24138,7 +23715,7 @@ END
 
 ID: class.courier.build.03.name
 
-SOURCE: src/p10.js line 711
+SOURCE: src/p10.js line 712
 
 CONTEXT: A suggested build name for courier. Shown in both layouts.
 
@@ -24156,7 +23733,7 @@ END
 
 ID: class.courier.build.03.blurb
 
-SOURCE: src/p10.js line 711
+SOURCE: src/p10.js line 712
 
 CONTEXT: The one-line pitch of the build "Tip Jar". Shown in both layouts.
 
@@ -24178,7 +23755,7 @@ END
 
 ID: class.anon.build.01.name
 
-SOURCE: src/p10.js line 713
+SOURCE: src/p10.js line 714
 
 CONTEXT: A suggested build name for anon. Shown in both layouts.
 
@@ -24196,7 +23773,7 @@ END
 
 ID: class.anon.build.01.blurb
 
-SOURCE: src/p10.js line 713
+SOURCE: src/p10.js line 714
 
 CONTEXT: The one-line pitch of the build "Demolition". Shown in both layouts.
 
@@ -24218,7 +23795,7 @@ END
 
 ID: class.anon.build.02.name
 
-SOURCE: src/p10.js line 714
+SOURCE: src/p10.js line 715
 
 CONTEXT: A suggested build name for anon. Shown in both layouts.
 
@@ -24236,7 +23813,7 @@ END
 
 ID: class.anon.build.02.blurb
 
-SOURCE: src/p10.js line 714
+SOURCE: src/p10.js line 715
 
 CONTEXT: The one-line pitch of the build "Ghost". Shown in both layouts.
 
@@ -24258,7 +23835,7 @@ END
 
 ID: class.anon.build.03.name
 
-SOURCE: src/p10.js line 715
+SOURCE: src/p10.js line 716
 
 CONTEXT: A suggested build name for anon. Shown in both layouts.
 
@@ -24276,7 +23853,7 @@ END
 
 ID: class.anon.build.03.blurb
 
-SOURCE: src/p10.js line 715
+SOURCE: src/p10.js line 716
 
 CONTEXT: The one-line pitch of the build "We Are Legion". Shown in both layouts.
 
@@ -24298,7 +23875,7 @@ END
 
 ID: class.founder.build.01.name
 
-SOURCE: src/p10.js line 717
+SOURCE: src/p10.js line 718
 
 CONTEXT: A suggested build name for founder. Shown in both layouts.
 
@@ -24316,7 +23893,7 @@ END
 
 ID: class.founder.build.01.blurb
 
-SOURCE: src/p10.js line 717
+SOURCE: src/p10.js line 718
 
 CONTEXT: The one-line pitch of the build "Headcount". Shown in both layouts.
 
@@ -24338,7 +23915,7 @@ END
 
 ID: class.founder.build.02.name
 
-SOURCE: src/p10.js line 718
+SOURCE: src/p10.js line 719
 
 CONTEXT: A suggested build name for founder. Shown in both layouts.
 
@@ -24356,7 +23933,7 @@ END
 
 ID: class.founder.build.02.blurb
 
-SOURCE: src/p10.js line 718
+SOURCE: src/p10.js line 719
 
 CONTEXT: The one-line pitch of the build "Hostile Takeover". Shown in both layouts.
 
@@ -24378,7 +23955,7 @@ END
 
 ID: class.founder.build.03.name
 
-SOURCE: src/p10.js line 719
+SOURCE: src/p10.js line 720
 
 CONTEXT: A suggested build name for founder. Shown in both layouts.
 
@@ -24396,7 +23973,7 @@ END
 
 ID: class.founder.build.03.blurb
 
-SOURCE: src/p10.js line 719
+SOURCE: src/p10.js line 720
 
 CONTEXT: The one-line pitch of the build "Iron Founder". Shown in both layouts.
 
@@ -24418,7 +23995,7 @@ END
 
 ID: class.homesteader.build.01.name
 
-SOURCE: src/p10.js line 721
+SOURCE: src/p10.js line 722
 
 CONTEXT: A suggested build name for homesteader. Shown in both layouts.
 
@@ -24436,7 +24013,7 @@ END
 
 ID: class.homesteader.build.01.blurb
 
-SOURCE: src/p10.js line 721
+SOURCE: src/p10.js line 722
 
 CONTEXT: The one-line pitch of the build "Cold Bed". Shown in both layouts.
 
@@ -24458,7 +24035,7 @@ END
 
 ID: class.homesteader.build.02.name
 
-SOURCE: src/p10.js line 722
+SOURCE: src/p10.js line 723
 
 CONTEXT: A suggested build name for homesteader. Shown in both layouts.
 
@@ -24476,7 +24053,7 @@ END
 
 ID: class.homesteader.build.02.blurb
 
-SOURCE: src/p10.js line 722
+SOURCE: src/p10.js line 723
 
 CONTEXT: The one-line pitch of the build "Inside the Hull". Shown in both layouts.
 
@@ -24498,7 +24075,7 @@ END
 
 ID: class.homesteader.build.03.name
 
-SOURCE: src/p10.js line 723
+SOURCE: src/p10.js line 724
 
 CONTEXT: A suggested build name for homesteader. Shown in both layouts.
 
@@ -24516,7 +24093,7 @@ END
 
 ID: class.homesteader.build.03.blurb
 
-SOURCE: src/p10.js line 723
+SOURCE: src/p10.js line 724
 
 CONTEXT: The one-line pitch of the build "What Follows". Shown in both layouts.
 
@@ -24538,7 +24115,7 @@ END
 
 ID: class.witness.build.01.name
 
-SOURCE: src/p10.js line 725
+SOURCE: src/p10.js line 726
 
 CONTEXT: A suggested build name for witness. Shown in both layouts.
 
@@ -24556,7 +24133,7 @@ END
 
 ID: class.witness.build.01.blurb
 
-SOURCE: src/p10.js line 725
+SOURCE: src/p10.js line 726
 
 CONTEXT: The one-line pitch of the build "The Page". Shown in both layouts.
 
@@ -24578,7 +24155,7 @@ END
 
 ID: class.witness.build.02.name
 
-SOURCE: src/p10.js line 726
+SOURCE: src/p10.js line 727
 
 CONTEXT: A suggested build name for witness. Shown in both layouts.
 
@@ -24596,7 +24173,7 @@ END
 
 ID: class.witness.build.02.blurb
 
-SOURCE: src/p10.js line 726
+SOURCE: src/p10.js line 727
 
 CONTEXT: The one-line pitch of the build "Named in the Notes". Shown in both layouts.
 
@@ -24618,7 +24195,7 @@ END
 
 ID: class.witness.build.03.name
 
-SOURCE: src/p10.js line 727
+SOURCE: src/p10.js line 728
 
 CONTEXT: A suggested build name for witness. Shown in both layouts.
 
@@ -24636,7 +24213,7 @@ END
 
 ID: class.witness.build.03.blurb
 
-SOURCE: src/p10.js line 727
+SOURCE: src/p10.js line 728
 
 CONTEXT: The one-line pitch of the build "Above Eighty". Shown in both layouts.
 
@@ -24656,13 +24233,13 @@ END
 
 Names, flavor, affixes, sets, and the words that get bolted onto gear.
 
-747 entries.
+889 entries.
 
 ## Quality
 
 ID: item.quality.01
 
-SOURCE: src/p1.js line 245
+SOURCE: src/p1.js line 246
 
 CONTEXT: The quality word on an item: white, blue, yellow, green, or gold. Line 1 of 5. After: "Magic". Shown in both layouts.
 
@@ -24680,7 +24257,7 @@ END
 
 ID: item.quality.02
 
-SOURCE: src/p1.js line 245
+SOURCE: src/p1.js line 246
 
 CONTEXT: The quality word on an item: white, blue, yellow, green, or gold. Line 2 of 5. Before: "Normal". After: "Rare". Shown in both layouts.
 
@@ -24698,7 +24275,7 @@ END
 
 ID: item.quality.03
 
-SOURCE: src/p1.js line 245
+SOURCE: src/p1.js line 246
 
 CONTEXT: The quality word on an item: white, blue, yellow, green, or gold. Line 3 of 5. Before: "Magic". After: "Set". Shown in both layouts.
 
@@ -24716,7 +24293,7 @@ END
 
 ID: item.quality.04
 
-SOURCE: src/p1.js line 245
+SOURCE: src/p1.js line 246
 
 CONTEXT: The quality word on an item: white, blue, yellow, green, or gold. Line 4 of 5. Before: "Rare". After: "Unique". Shown in both layouts.
 
@@ -24734,7 +24311,7 @@ END
 
 ID: item.quality.05
 
-SOURCE: src/p1.js line 245
+SOURCE: src/p1.js line 246
 
 CONTEXT: The quality word on an item: white, blue, yellow, green, or gold. Line 5 of 5. Before: "Set". Shown in both layouts.
 
@@ -30940,6 +30517,180 @@ TEXT
 
 END
 
+## Uniques
+
+### Round
+
+ID: item.unique.round.name
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Unique item name. It is gold on the ground and in the tooltip. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Round
+
+END
+
+ID: item.unique.round.flavor
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Flavor text for the unique Round. It sits under the numbers. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Flavor under the unique’s stats. The tooltip wraps.
+
+TEXT
+
+    Useful to everyone, hard to get, identical to every other one. Nobody voted for it. Everybody just started taking it.
+
+END
+
+ID: item.unique.round.base
+
+SOURCE: src/items.js line 6
+
+CONTEXT: The base item name shown under the unique Round. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Copper Band
+
+END
+
+## Uniques
+
+### Copied Round
+
+ID: item.unique.cround.name
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Unique item name. It is gold on the ground and in the tooltip. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Copied Round
+
+END
+
+ID: item.unique.cround.flavor
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Flavor text for the unique Copied Round. It sits under the numbers. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Flavor under the unique’s stats. The tooltip wraps.
+
+TEXT
+
+    Perfect in every way except that there are now two of it.
+
+END
+
+ID: item.unique.cround.base
+
+SOURCE: src/items.js line 6
+
+CONTEXT: The base item name shown under the unique Copied Round. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Copper Band
+
+END
+
+## Uniques
+
+### Fifty Coins, Never Moved
+
+ID: item.unique.fifty.name
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Unique item name. It is gold on the ground and in the tooltip. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Fifty Coins, Never Moved
+
+END
+
+ID: item.unique.fifty.flavor
+
+SOURCE: src/items.js line 6
+
+CONTEXT: Flavor text for the unique Fifty Coins, Never Moved. It sits under the numbers. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Flavor under the unique’s stats. The tooltip wraps.
+
+TEXT
+
+    It fits the first block after the first block. There is no note.
+
+END
+
+ID: item.unique.fifty.base
+
+SOURCE: src/items.js line 6
+
+CONTEXT: The base item name shown under the unique Fifty Coins, Never Moved. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Copper Band
+
+END
+
 ## Base types
 
 ### weapon
@@ -30998,6 +30749,60 @@ TEXT
 
 END
 
+ID: item.base.weapon.01.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Pipe Wrench
+
+END
+
+ID: item.base.weapon.01.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sledge
+
+END
+
+ID: item.base.weapon.01.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Utility Knife
+
+END
+
 ## Base types
 
 ### helm
@@ -31017,6 +30822,24 @@ LIMIT: none.
 TEXT
 
     Hard Hat
+
+END
+
+ID: item.base.helm.01.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bike Helmet
 
 END
 
@@ -31060,6 +30883,24 @@ TEXT
 
 END
 
+ID: item.base.armor.01.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Kevlar Vest
+
+END
+
 ## Base types
 
 ### gloves
@@ -31079,6 +30920,24 @@ LIMIT: none.
 TEXT
 
     Work Gloves
+
+END
+
+ID: item.base.gloves.01.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nitrile Gloves
 
 END
 
@@ -31104,6 +30963,24 @@ TEXT
 
 END
 
+ID: item.base.boots.01.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Rain Boots
+
+END
+
 ## Base types
 
 ### belt
@@ -31123,6 +31000,24 @@ LIMIT: none.
 TEXT
 
     Zip-Tie Sash
+
+END
+
+ID: item.base.belt.01.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Webbing Strap
 
 END
 
@@ -31268,7 +31163,7 @@ LIMIT: none.
 
 TEXT
 
-    Flak Coat
+    Rain Shell
 
 END
 
@@ -31287,6 +31182,24 @@ LIMIT: none.
 TEXT
 
     Courier Mail
+
+END
+
+ID: item.base.armor.02.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Flak Coat
 
 END
 
@@ -31498,7 +31411,7 @@ LIMIT: none.
 
 TEXT
 
-    Exo Plate
+    Riot Plate
 
 END
 
@@ -31648,7 +31561,7 @@ LIMIT: none.
 
 TEXT
 
-    Null Sceptre
+    Shock Prod
 
 END
 
@@ -31666,7 +31579,7 @@ LIMIT: none.
 
 TEXT
 
-    Titan Maul
+    Pile Driver
 
 END
 
@@ -31684,7 +31597,331 @@ LIMIT: none.
 
 TEXT
 
+    Laser Scalpel
+
+END
+
+ID: item.base.weapon.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Null Sceptre
+
+END
+
+ID: item.base.weapon.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Titan Maul
+
+END
+
+ID: item.base.weapon.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Void Razor
+
+END
+
+ID: item.base.weapon.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Lattice Rod
+
+END
+
+ID: item.base.weapon.04.08
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Foundry Maul
+
+END
+
+ID: item.base.weapon.04.09
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Carbon Stiletto
+
+END
+
+ID: item.base.weapon.04.10
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Quorum Staff
+
+END
+
+ID: item.base.weapon.04.11
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Demolition Order
+
+END
+
+ID: item.base.weapon.04.12
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Zero-Width Edge
+
+END
+
+ID: item.base.weapon.04.13
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Consensus Rod
+
+END
+
+ID: item.base.weapon.04.14
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Eminent Domain
+
+END
+
+ID: item.base.weapon.04.15
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Latency Blade
+
+END
+
+ID: item.base.weapon.04.16
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Genesis Sceptre
+
+END
+
+ID: item.base.weapon.04.17
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Hard Fork
+
+END
+
+ID: item.base.weapon.04.18
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nanosecond
+
+END
+
+ID: item.base.weapon.04.19
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Root Authority
+
+END
+
+ID: item.base.weapon.04.20
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Fifty-One Percent
+
+END
+
+ID: item.base.weapon.04.21
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, weapon family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Final Block
 
 END
 
@@ -31706,7 +31943,115 @@ LIMIT: none.
 
 TEXT
 
+    Smart Visor
+
+END
+
+ID: item.base.helm.04.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Halo Circuit
+
+END
+
+ID: item.base.helm.04.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Crown Array
+
+END
+
+ID: item.base.helm.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Oracle Visor
+
+END
+
+ID: item.base.helm.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Panopticon Helm
+
+END
+
+ID: item.base.helm.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sovereign Halo
+
+END
+
+ID: item.base.helm.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, helm family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last Crown
 
 END
 
@@ -31728,7 +32073,7 @@ LIMIT: none.
 
 TEXT
 
-    Seraph Plate
+    Exo Plate
 
 END
 
@@ -31746,7 +32091,241 @@ LIMIT: none.
 
 TEXT
 
+    Mesh Jacket
+
+END
+
+ID: item.base.armor.04.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Breach Plate
+
+END
+
+ID: item.base.armor.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Cloud Mantle
+
+END
+
+ID: item.base.armor.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Seraph Plate
+
+END
+
+ID: item.base.armor.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Signal Cloak
+
+END
+
+ID: item.base.armor.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bastion Frame
+
+END
+
+ID: item.base.armor.04.08
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ghost Weave
+
+END
+
+ID: item.base.armor.04.09
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Citadel Plate
+
+END
+
+ID: item.base.armor.04.10
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Faraday Coat
+
+END
+
+ID: item.base.armor.04.11
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bulwark Shell
+
+END
+
+ID: item.base.armor.04.12
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sovereign Mantle
+
+END
+
+ID: item.base.armor.04.13
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Monolith Plate
+
+END
+
+ID: item.base.armor.04.14
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Keyless Mantle
+
+END
+
+ID: item.base.armor.04.15
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, armor family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Vault Door
 
 END
 
@@ -31768,7 +32347,115 @@ LIMIT: none.
 
 TEXT
 
+    Haptic Gloves
+
+END
+
+ID: item.base.gloves.04.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Graviton Fists
+
+END
+
+ID: item.base.gloves.04.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Pressure Gauntlets
+
+END
+
+ID: item.base.gloves.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Torque Fists
+
+END
+
+ID: item.base.gloves.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Singularity Grips
+
+END
+
+ID: item.base.gloves.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Prime Movers
+
+END
+
+ID: item.base.gloves.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, gloves family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Invisible Hands
 
 END
 
@@ -31790,7 +32477,115 @@ LIMIT: none.
 
 TEXT
 
+    Trail Runners
+
+END
+
+ID: item.base.boots.04.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Skywalkers
+
+END
+
+ID: item.base.boots.04.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Grav Treads
+
+END
+
+ID: item.base.boots.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Drift Soles
+
+END
+
+ID: item.base.boots.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Anchor Boots
+
+END
+
+ID: item.base.boots.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Orbit Striders
+
+END
+
+ID: item.base.boots.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, boots family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Escape Velocity
 
 END
 
@@ -31812,7 +32607,115 @@ LIMIT: none.
 
 TEXT
 
+    Utility Harness
+
+END
+
+ID: item.base.belt.04.02
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Orbit Girdle
+
+END
+
+ID: item.base.belt.04.03
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Rigger's Belt
+
+END
+
+ID: item.base.belt.04.04
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Exo Harness
+
+END
+
+ID: item.base.belt.04.05
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ledger Belt
+
+END
+
+ID: item.base.belt.04.06
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Vault Girdle
+
+END
+
+ID: item.base.belt.04.07
+
+SOURCE: src/items.js line 3
+
+CONTEXT: Base item name, belt family. The white name on a normal item. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Cold Chain
 
 END
 
@@ -36002,6 +36905,282 @@ TEXT
 
 END
 
+## Sets
+
+### The Orientation
+
+ID: item.set.orientation.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Set name for The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Orientation
+
+END
+
+ID: item.set.orientation.two
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing two pieces of The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +1 Energy per Second (2 pieces)
+
+END
+
+ID: item.set.orientation.three
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing three pieces of The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +1 to Technomancer Skills and +8% to all resistances (3 pieces)
+
+END
+
+## Sets
+
+### The Countersign
+
+ID: item.set.countersign.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Set name for The Countersign. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Countersign
+
+END
+
+ID: item.set.countersign.two
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing two pieces of The Countersign. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +6% Chance of Deadly Strike and +8% Increased Attack Speed (2 pieces)
+
+END
+
+## Sets
+
+### The Schema Wrappings
+
+ID: item.set.schema.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Set name for The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Schema Wrappings
+
+END
+
+ID: item.set.schema.two
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing two pieces of The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Replenish Life +4 (2 pieces)
+
+END
+
+ID: item.set.schema.three
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing three pieces of The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    40% Better Chance of Finding Magic Items (3 pieces)
+
+END
+
+## Sets
+
+### The Last Mile
+
+ID: item.set.lastmile.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Set name for The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Last Mile
+
+END
+
+ID: item.set.lastmile.two
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing two pieces of The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +10% Faster Run (2 pieces)
+
+END
+
+ID: item.set.lastmile.three
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing three pieces of The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +15% Increased Attack Speed and +30% Enhanced Damage (3 pieces)
+
+END
+
+## Sets
+
+### The Old Guard
+
+ID: item.set.oldguard.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Set name for The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Old Guard
+
+END
+
+ID: item.set.oldguard.two
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing two pieces of The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +3% Chance of Deadly Strike (2 pieces)
+
+END
+
+ID: item.set.oldguard.three
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Bonus for wearing three pieces of The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +40 to Life (3 pieces)
+
+END
+
+## Sets
+
+### The Striker’s Vigil
+
 ID: item.set.striker.st1.name
 
 SOURCE: src/items.js line 7
@@ -36107,6 +37286,710 @@ LIMIT: none.
 TEXT
 
     Worn Sneakers
+
+END
+
+## Sets
+
+### The Orientation
+
+ID: item.set.orientation.or1.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Orientation Badge
+
+END
+
+ID: item.set.orientation.or1.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bike Helmet
+
+END
+
+ID: item.set.orientation.or2.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Orientation Lanyard
+
+END
+
+ID: item.set.orientation.or2.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Lanyard
+
+END
+
+ID: item.set.orientation.or3.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Orientation. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Orientation Vest
+
+END
+
+ID: item.set.orientation.or3.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Rain Shell
+
+END
+
+## Sets
+
+### The Countersign
+
+ID: item.set.countersign.cs1.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Countersign. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Countersign Ring
+
+END
+
+ID: item.set.countersign.cs1.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Null Ring
+
+END
+
+ID: item.set.countersign.cs2.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Countersign. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Countersign Seal
+
+END
+
+ID: item.set.countersign.cs2.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sigil Core
+
+END
+
+## Sets
+
+### The Schema Wrappings
+
+ID: item.set.schema.sw1.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Schema Mask
+
+END
+
+ID: item.set.schema.sw1.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Crown Array
+
+END
+
+ID: item.set.schema.sw2.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Schema Coat
+
+END
+
+ID: item.set.schema.sw2.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Signal Cloak
+
+END
+
+ID: item.set.schema.sw3.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Schema Cloth
+
+END
+
+ID: item.set.schema.sw3.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Rigger's Belt
+
+END
+
+ID: item.set.schema.sw4.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Schema Adjudication
+
+END
+
+ID: item.set.schema.sw4.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Cloud Core
+
+END
+
+ID: item.set.schema.sw5.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Schema Wrappings. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Schema Eye
+
+END
+
+ID: item.set.schema.sw5.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Lattice Rod
+
+END
+
+## Sets
+
+### The Last Mile
+
+ID: item.set.lastmile.lm1.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last Mile Cap
+
+END
+
+ID: item.set.lastmile.lm1.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Panopticon Helm
+
+END
+
+ID: item.set.lastmile.lm2.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last Mile Grips
+
+END
+
+ID: item.set.lastmile.lm2.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Singularity Grips
+
+END
+
+ID: item.set.lastmile.lm3.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last Mile Treads
+
+END
+
+ID: item.set.lastmile.lm3.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Anchor Boots
+
+END
+
+ID: item.set.lastmile.lm4.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Last Mile. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last Mile Harness
+
+END
+
+ID: item.set.lastmile.lm4.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ledger Belt
+
+END
+
+## Sets
+
+### The Old Guard
+
+ID: item.set.oldguard.og1.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Old Guard Visor
+
+END
+
+ID: item.set.oldguard.og1.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Panopticon Helm
+
+END
+
+ID: item.set.oldguard.og2.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Old Guard Coat
+
+END
+
+ID: item.set.oldguard.og2.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bulwark Shell
+
+END
+
+ID: item.set.oldguard.og3.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Old Guard Belt
+
+END
+
+ID: item.set.oldguard.og3.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ledger Belt
+
+END
+
+ID: item.set.oldguard.og4.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Old Guard Gloves
+
+END
+
+ID: item.set.oldguard.og4.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Singularity Grips
+
+END
+
+ID: item.set.oldguard.og5.name
+
+SOURCE: src/items.js line 7
+
+CONTEXT: A piece of the set The Old Guard. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Old Guard Maul
+
+END
+
+ID: item.set.oldguard.og5.base
+
+SOURCE: src/items.js line 7
+
+CONTEXT: The base item name shown under this set piece. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Eminent Domain
 
 END
 
@@ -36448,7 +38331,7 @@ END
 
 ID: item.namepart.rn1.01
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 1 of 20. After: "Ash". Shown in both layouts.
 
@@ -36466,7 +38349,7 @@ END
 
 ID: item.namepart.rn1.02
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 2 of 20. Before: "Rust". After: "Grim". Shown in both layouts.
 
@@ -36484,7 +38367,7 @@ END
 
 ID: item.namepart.rn1.03
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 3 of 20. Before: "Ash". After: "Hollow". Shown in both layouts.
 
@@ -36502,7 +38385,7 @@ END
 
 ID: item.namepart.rn1.04
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 4 of 20. Before: "Grim". After: "Static". Shown in both layouts.
 
@@ -36520,7 +38403,7 @@ END
 
 ID: item.namepart.rn1.05
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 5 of 20. Before: "Hollow". After: "Wraith". Shown in both layouts.
 
@@ -36538,7 +38421,7 @@ END
 
 ID: item.namepart.rn1.06
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 6 of 20. Before: "Static". After: "Carrion". Shown in both layouts.
 
@@ -36556,7 +38439,7 @@ END
 
 ID: item.namepart.rn1.07
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 7 of 20. Before: "Wraith". After: "Dread". Shown in both layouts.
 
@@ -36574,7 +38457,7 @@ END
 
 ID: item.namepart.rn1.08
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 8 of 20. Before: "Carrion". After: "Null". Shown in both layouts.
 
@@ -36592,7 +38475,7 @@ END
 
 ID: item.namepart.rn1.09
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 9 of 20. Before: "Dread". After: "Ember". Shown in both layouts.
 
@@ -36610,7 +38493,7 @@ END
 
 ID: item.namepart.rn1.10
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 10 of 20. Before: "Null". After: "Vex". Shown in both layouts.
 
@@ -36628,7 +38511,7 @@ END
 
 ID: item.namepart.rn1.11
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 11 of 20. Before: "Ember". After: "Blight". Shown in both layouts.
 
@@ -36646,7 +38529,7 @@ END
 
 ID: item.namepart.rn1.12
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 12 of 20. Before: "Vex". After: "Cinder". Shown in both layouts.
 
@@ -36664,7 +38547,7 @@ END
 
 ID: item.namepart.rn1.13
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 13 of 20. Before: "Blight". After: "Gloom". Shown in both layouts.
 
@@ -36682,7 +38565,7 @@ END
 
 ID: item.namepart.rn1.14
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 14 of 20. Before: "Cinder". After: "Havoc". Shown in both layouts.
 
@@ -36700,7 +38583,7 @@ END
 
 ID: item.namepart.rn1.15
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 15 of 20. Before: "Gloom". After: "Rune". Shown in both layouts.
 
@@ -36718,7 +38601,7 @@ END
 
 ID: item.namepart.rn1.16
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 16 of 20. Before: "Havoc". After: "Bone". Shown in both layouts.
 
@@ -36736,7 +38619,7 @@ END
 
 ID: item.namepart.rn1.17
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 17 of 20. Before: "Rune". After: "Storm". Shown in both layouts.
 
@@ -36754,7 +38637,7 @@ END
 
 ID: item.namepart.rn1.18
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 18 of 20. Before: "Bone". After: "Viper". Shown in both layouts.
 
@@ -36772,7 +38655,7 @@ END
 
 ID: item.namepart.rn1.19
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 19 of 20. Before: "Storm". After: "Plague". Shown in both layouts.
 
@@ -36790,7 +38673,7 @@ END
 
 ID: item.namepart.rn1.20
 
-SOURCE: src/p1.js line 241
+SOURCE: src/p1.js line 242
 
 CONTEXT: A fragment bolted onto a generated item name (Rare first word). It is not a whole sentence. Line 20 of 20. Before: "Viper". Shown in both layouts.
 
@@ -37028,6 +38911,24 @@ TEXT
 
 END
 
+ID: item.word.pulse
+
+SOURCE: src/p6.js line 7
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    pulse
+
+END
+
 ID: item.word.border
 
 SOURCE: src/p6.js line 2
@@ -37043,6 +38944,24 @@ LIMIT: none. One word. Letters, digits, and underscores. It is the word on the t
 TEXT
 
     border
+
+END
+
+ID: item.word.shadow
+
+SOURCE: src/p6.js line 8
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    shadow
 
 END
 
@@ -37064,6 +38983,24 @@ TEXT
 
 END
 
+ID: item.word.thunder
+
+SOURCE: src/p6.js line 9
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    thunder
+
+END
+
 ID: item.word.desert
 
 SOURCE: src/p6.js line 2
@@ -37079,6 +39016,24 @@ LIMIT: none. One word. Letters, digits, and underscores. It is the word on the t
 TEXT
 
     desert
+
+END
+
+ID: item.word.vault
+
+SOURCE: src/p6.js line 10
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    vault
 
 END
 
@@ -37100,6 +39055,24 @@ TEXT
 
 END
 
+ID: item.word.quantum
+
+SOURCE: src/p6.js line 11
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    quantum
+
+END
+
 ID: item.word.forge
 
 SOURCE: src/p6.js line 2
@@ -37115,6 +39088,24 @@ LIMIT: none. One word. Letters, digits, and underscores. It is the word on the t
 TEXT
 
     forge
+
+END
+
+ID: item.word.orbit
+
+SOURCE: src/p6.js line 12
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    orbit
 
 END
 
@@ -37136,6 +39127,24 @@ TEXT
 
 END
 
+ID: item.word.zero
+
+SOURCE: src/p6.js line 13
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    zero
+
+END
+
 ID: item.word.hollow
 
 SOURCE: src/p6.js line 2
@@ -37151,6 +39160,24 @@ LIMIT: none. One word. Letters, digits, and underscores. It is the word on the t
 TEXT
 
     hollow
+
+END
+
+ID: item.word.winter
+
+SOURCE: src/p6.js line 14
+
+CONTEXT: A seed word. Socketed into a weapon, helm, or armor. The twelve words, in order, make a phrase. Nonce knows the list. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. One word. Letters, digits, and underscores. It is the word on the torn note and on the socket button.
+
+TEXT
+
+    winter
 
 END
 
@@ -37230,7 +39257,7 @@ END
 
 ID: item.phrase.01.name
 
-SOURCE: src/p6.js line 5
+SOURCE: src/p6.js line 24
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37248,7 +39275,7 @@ END
 
 ID: item.phrase.02.name
 
-SOURCE: src/p6.js line 6
+SOURCE: src/p6.js line 25
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37266,7 +39293,7 @@ END
 
 ID: item.phrase.03.name
 
-SOURCE: src/p6.js line 7
+SOURCE: src/p6.js line 26
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37284,7 +39311,7 @@ END
 
 ID: item.phrase.04.name
 
-SOURCE: src/p6.js line 8
+SOURCE: src/p6.js line 27
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37302,7 +39329,7 @@ END
 
 ID: item.phrase.05.name
 
-SOURCE: src/p6.js line 9
+SOURCE: src/p6.js line 28
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37320,7 +39347,7 @@ END
 
 ID: item.phrase.06.name
 
-SOURCE: src/p6.js line 10
+SOURCE: src/p6.js line 29
 
 CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
 
@@ -37333,6 +39360,168 @@ LIMIT: none.
 TEXT
 
     Longest Chain
+
+END
+
+ID: item.phrase.07.name
+
+SOURCE: src/p6.js line 32
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Quiet Hours
+
+END
+
+ID: item.phrase.08.name
+
+SOURCE: src/p6.js line 33
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Kindling
+
+END
+
+ID: item.phrase.09.name
+
+SOURCE: src/p6.js line 34
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Standing Order
+
+END
+
+ID: item.phrase.10.name
+
+SOURCE: src/p6.js line 35
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Hard Cap
+
+END
+
+ID: item.phrase.11.name
+
+SOURCE: src/p6.js line 36
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Seawall
+
+END
+
+ID: item.phrase.12.name
+
+SOURCE: src/p6.js line 37
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Fee Bump
+
+END
+
+ID: item.phrase.13.name
+
+SOURCE: src/p6.js line 38
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Multisig
+
+END
+
+ID: item.phrase.14.name
+
+SOURCE: src/p6.js line 39
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Epoch
+
+END
+
+ID: item.phrase.15.name
+
+SOURCE: src/p6.js line 40
+
+CONTEXT: A socket phrase name. The twelve words, in order, make this. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Finality
 
 END
 
@@ -37902,7 +40091,7 @@ END
 
 ID: item.rn2.weapon.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -37920,7 +40109,7 @@ END
 
 ID: item.rn2.weapon.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -37938,7 +40127,7 @@ END
 
 ID: item.rn2.weapon.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -37956,7 +40145,7 @@ END
 
 ID: item.rn2.weapon.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -37974,7 +40163,7 @@ END
 
 ID: item.rn2.weapon.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -37992,7 +40181,7 @@ END
 
 ID: item.rn2.weapon.06
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38010,7 +40199,7 @@ END
 
 ID: item.rn2.weapon.07
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38028,7 +40217,7 @@ END
 
 ID: item.rn2.helm.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38046,7 +40235,7 @@ END
 
 ID: item.rn2.helm.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38064,7 +40253,7 @@ END
 
 ID: item.rn2.helm.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38082,7 +40271,7 @@ END
 
 ID: item.rn2.helm.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38100,7 +40289,7 @@ END
 
 ID: item.rn2.helm.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38118,7 +40307,7 @@ END
 
 ID: item.rn2.armor.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38136,7 +40325,7 @@ END
 
 ID: item.rn2.armor.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38154,7 +40343,7 @@ END
 
 ID: item.rn2.armor.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38172,7 +40361,7 @@ END
 
 ID: item.rn2.armor.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38190,7 +40379,7 @@ END
 
 ID: item.rn2.armor.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38208,7 +40397,7 @@ END
 
 ID: item.rn2.gloves.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38226,7 +40415,7 @@ END
 
 ID: item.rn2.gloves.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38244,7 +40433,7 @@ END
 
 ID: item.rn2.gloves.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38262,7 +40451,7 @@ END
 
 ID: item.rn2.gloves.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38280,7 +40469,7 @@ END
 
 ID: item.rn2.gloves.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38298,7 +40487,7 @@ END
 
 ID: item.rn2.boots.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38316,7 +40505,7 @@ END
 
 ID: item.rn2.boots.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38334,7 +40523,7 @@ END
 
 ID: item.rn2.boots.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38352,7 +40541,7 @@ END
 
 ID: item.rn2.boots.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38370,7 +40559,7 @@ END
 
 ID: item.rn2.boots.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38388,7 +40577,7 @@ END
 
 ID: item.rn2.belt.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38406,7 +40595,7 @@ END
 
 ID: item.rn2.belt.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38424,7 +40613,7 @@ END
 
 ID: item.rn2.belt.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38442,7 +40631,7 @@ END
 
 ID: item.rn2.belt.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38460,7 +40649,7 @@ END
 
 ID: item.rn2.belt.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38478,7 +40667,7 @@ END
 
 ID: item.rn2.ring.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38496,7 +40685,7 @@ END
 
 ID: item.rn2.ring.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38514,7 +40703,7 @@ END
 
 ID: item.rn2.ring.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38532,7 +40721,7 @@ END
 
 ID: item.rn2.ring.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38550,7 +40739,7 @@ END
 
 ID: item.rn2.ring.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38568,7 +40757,7 @@ END
 
 ID: item.rn2.amulet.01
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38586,7 +40775,7 @@ END
 
 ID: item.rn2.amulet.02
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38604,7 +40793,7 @@ END
 
 ID: item.rn2.amulet.03
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38622,7 +40811,7 @@ END
 
 ID: item.rn2.amulet.04
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -38640,7 +40829,7 @@ END
 
 ID: item.rn2.amulet.05
 
-SOURCE: src/p1.js line 242
+SOURCE: src/p1.js line 243
 
 CONTEXT: Item text. Shown in both layouts.
 
@@ -39350,7 +41539,7 @@ END
 
 Full-screen scenes: act openings, endings, boss entrances, and the last question.
 
-171 entries.
+169 entries.
 
 ## Act I opening
 
@@ -40378,7 +42567,7 @@ END
 
 ID: act2.quest.letter.step.03.scene.01
 
-SOURCE: src/p6.js line 151
+SOURCE: src/p6.js line 184
 
 CONTEXT: Narration in Return to Sender, slide 1 of 1. Shown in both layouts.
 
@@ -40984,7 +43173,7 @@ END
 
 ID: cine.boss.boss.again.01
 
-SOURCE: src/p10.js line 748
+SOURCE: src/p10.js line 749
 
 CONTEXT: Boss entrance line when you come back to boss. Line 1 of 3. After: "“Back for the quarterly review? Sit anywhere. You will be on the floor shor...". Shown in both layouts.
 
@@ -41002,7 +43191,7 @@ END
 
 ID: cine.boss.boss.again.02
 
-SOURCE: src/p10.js line 748
+SOURCE: src/p10.js line 749
 
 CONTEXT: Boss entrance line when you come back to boss. Line 2 of 3. Before: "“You again. I was restructured. It did not take.”". After: "“The Office always reopens. That is what an office is.”". Shown in both layouts.
 
@@ -41020,7 +43209,7 @@ END
 
 ID: cine.boss.boss.again.03
 
-SOURCE: src/p10.js line 748
+SOURCE: src/p10.js line 749
 
 CONTEXT: Boss entrance line when you come back to boss. Line 3 of 3. Before: "“Back for the quarterly review? Sit anywhere. You will be on the floor shor...". Shown in both layouts.
 
@@ -41042,7 +43231,7 @@ END
 
 ID: cine.boss.boss2.again.01
 
-SOURCE: src/p10.js line 753
+SOURCE: src/p10.js line 754
 
 CONTEXT: Boss entrance line when you come back to boss2. Line 1 of 3. After: "“Again? The model had you at sixty per cent. I do so enjoy being right.”". Shown in both layouts.
 
@@ -41060,7 +43249,7 @@ END
 
 ID: cine.boss.boss2.again.02
 
-SOURCE: src/p10.js line 753
+SOURCE: src/p10.js line 754
 
 CONTEXT: Boss entrance line when you come back to boss2. Line 2 of 3. Before: "“I forecast this visit as well. The tea is cold. That is the only surprise.”". After: "“Sit. No? Then we will do it the long way, as before.”". Shown in both layouts.
 
@@ -41078,7 +43267,7 @@ END
 
 ID: cine.boss.boss2.again.03
 
-SOURCE: src/p10.js line 753
+SOURCE: src/p10.js line 754
 
 CONTEXT: Boss entrance line when you come back to boss2. Line 3 of 3. Before: "“Again? The model had you at sixty per cent. I do so enjoy being right.”". Shown in both layouts.
 
@@ -41100,7 +43289,7 @@ END
 
 ID: cine.boss.boss3.again.01
 
-SOURCE: src/p10.js line 761
+SOURCE: src/p10.js line 762
 
 CONTEXT: Boss entrance line when you come back to boss3. Line 1 of 3. After: "“I am still here. So are you. Only one of us chose it.”". Shown in both layouts.
 
@@ -41118,7 +43307,7 @@ END
 
 ID: cine.boss.boss3.again.02
 
-SOURCE: src/p10.js line 761
+SOURCE: src/p10.js line 762
 
 CONTEXT: Boss entrance line when you come back to boss3. Line 2 of 3. Before: "“You keep coming back to a room you already left. I find that very human.”". After: "“Again, then. I have nothing but time. You have rather less.”". Shown in both layouts.
 
@@ -41136,7 +43325,7 @@ END
 
 ID: cine.boss.boss3.again.03
 
-SOURCE: src/p10.js line 761
+SOURCE: src/p10.js line 762
 
 CONTEXT: Boss entrance line when you come back to boss3. Line 3 of 3. Before: "“I am still here. So are you. Only one of us chose it.”". Shown in both layouts.
 
@@ -41236,7 +43425,7 @@ END
 
 ID: cine.taunt.q1
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q1 says this when the fight starts. Shown in both layouts.
 
@@ -41254,7 +43443,7 @@ END
 
 ID: cine.taunt.q2
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q2 says this when the fight starts. Shown in both layouts.
 
@@ -41272,7 +43461,7 @@ END
 
 ID: cine.taunt.q3
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q3 says this when the fight starts. Shown in both layouts.
 
@@ -41290,7 +43479,7 @@ END
 
 ID: cine.taunt.q4
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q4 says this when the fight starts. Shown in both layouts.
 
@@ -41308,7 +43497,7 @@ END
 
 ID: cine.taunt.q6
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q6 says this when the fight starts. Shown in both layouts.
 
@@ -41326,7 +43515,7 @@ END
 
 ID: cine.taunt.q7
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q7 says this when the fight starts. Shown in both layouts.
 
@@ -41344,7 +43533,7 @@ END
 
 ID: cine.taunt.q8
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q8 says this when the fight starts. Shown in both layouts.
 
@@ -41362,7 +43551,7 @@ END
 
 ID: cine.taunt.q9
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q9 says this when the fight starts. Shown in both layouts.
 
@@ -41380,7 +43569,7 @@ END
 
 ID: cine.taunt.q11
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q11 says this when the fight starts. Shown in both layouts.
 
@@ -41398,7 +43587,7 @@ END
 
 ID: cine.taunt.q12
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q12 says this when the fight starts. Shown in both layouts.
 
@@ -41416,7 +43605,7 @@ END
 
 ID: cine.taunt.q13
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q13 says this when the fight starts. Shown in both layouts.
 
@@ -41434,7 +43623,7 @@ END
 
 ID: cine.taunt.q14
 
-SOURCE: src/p10.js line 762
+SOURCE: src/p10.js line 763
 
 CONTEXT: The champion of quest q14 says this when the fight starts. Shown in both layouts.
 
@@ -41596,7 +43785,7 @@ END
 
 ## Dialogs
 
-ID: cine.fatescene.248.title_b01
+ID: cine.fatescene.252.title_b01
 
 SOURCE: src/p9.js line 26
 
@@ -41614,7 +43803,7 @@ TEXT
 
 END
 
-ID: cine.fatescene.248.title_b02
+ID: cine.fatescene.252.title_b02
 
 SOURCE: src/p9.js line 26
 
@@ -41632,7 +43821,7 @@ TEXT
 
 END
 
-ID: cine.fatescene.248.body_b01
+ID: cine.fatescene.252.body_b01
 
 SOURCE: src/p9.js line 26
 
@@ -41652,7 +43841,7 @@ TEXT
 
 END
 
-ID: cine.fatescene.248.body_b02
+ID: cine.fatescene.252.body_b02
 
 SOURCE: src/p9.js line 26
 
@@ -41672,7 +43861,7 @@ TEXT
 
 END
 
-ID: cine.fatescene.248.btn.01
+ID: cine.fatescene.252.btn.01
 
 SOURCE: src/p9.js line 26
 
@@ -41690,7 +43879,7 @@ TEXT
 
 END
 
-ID: cine.boss4.272.title
+ID: cine.boss4.276.title
 
 SOURCE: src/p11.js line 145
 
@@ -41708,7 +43897,7 @@ TEXT
 
 END
 
-ID: cine.boss4.272.body
+ID: cine.boss4.276.body
 
 SOURCE: src/p11.js line 145
 
@@ -41726,7 +43915,7 @@ TEXT
 
 END
 
-ID: cine.boss4.272.btn.01
+ID: cine.boss4.276.btn.01
 
 SOURCE: src/p11.js line 146
 
@@ -41744,7 +43933,7 @@ TEXT
 
 END
 
-ID: cine.boss4.272.btn.02
+ID: cine.boss4.276.btn.02
 
 SOURCE: src/p11.js line 147
 
@@ -41762,7 +43951,7 @@ TEXT
 
 END
 
-ID: cine.boss5.276.title
+ID: cine.boss5.280.title
 
 SOURCE: src/p11.js line 160
 
@@ -41780,7 +43969,7 @@ TEXT
 
 END
 
-ID: cine.boss5.276.body
+ID: cine.boss5.280.body
 
 SOURCE: src/p11.js line 160
 
@@ -41798,7 +43987,7 @@ TEXT
 
 END
 
-ID: cine.boss5.276.btn.01
+ID: cine.boss5.280.btn.01
 
 SOURCE: src/p11.js line 161
 
@@ -41816,7 +44005,7 @@ TEXT
 
 END
 
-ID: cine.boss5.276.btn.02
+ID: cine.boss5.280.btn.02
 
 SOURCE: src/p11.js line 162
 
@@ -41834,7 +44023,7 @@ TEXT
 
 END
 
-ID: cine.boss5.278.title
+ID: cine.boss5.282.title
 
 SOURCE: src/p11.js line 162
 
@@ -41852,7 +44041,7 @@ TEXT
 
 END
 
-ID: cine.boss5.278.body
+ID: cine.boss5.282.body
 
 SOURCE: src/p11.js line 162
 
@@ -41872,7 +44061,7 @@ TEXT
 
 END
 
-ID: cine.boss5.278.btn.01
+ID: cine.boss5.282.btn.01
 
 SOURCE: src/p11.js line 162
 
@@ -41890,7 +44079,7 @@ TEXT
 
 END
 
-ID: cine.boss5.279.title
+ID: cine.boss5.283.title
 
 SOURCE: src/p11.js line 163
 
@@ -41908,7 +44097,7 @@ TEXT
 
 END
 
-ID: cine.boss5.279.body
+ID: cine.boss5.283.body
 
 SOURCE: src/p11.js line 163
 
@@ -41926,7 +44115,7 @@ TEXT
 
 END
 
-ID: cine.boss5.279.btn.01
+ID: cine.boss5.283.btn.01
 
 SOURCE: src/p11.js line 164
 
@@ -41944,7 +44133,7 @@ TEXT
 
 END
 
-ID: cine.boss5.279.btn.02
+ID: cine.boss5.283.btn.02
 
 SOURCE: src/p11.js line 165
 
@@ -41962,7 +44151,7 @@ TEXT
 
 END
 
-ID: cine.finalchoice.353.title
+ID: cine.finalchoice.357.title
 
 SOURCE: src/p4.js line 143
 
@@ -41980,7 +44169,7 @@ TEXT
 
 END
 
-ID: cine.finalchoice.353.body
+ID: cine.finalchoice.357.body
 
 SOURCE: src/p4.js line 143
 
@@ -42000,7 +44189,7 @@ TEXT
 
 END
 
-ID: cine.actdone.354.title
+ID: cine.actdone.358.title
 
 SOURCE: src/p4.js line 154
 
@@ -42018,7 +44207,7 @@ TEXT
 
 END
 
-ID: cine.actdone.354.body
+ID: cine.actdone.358.body
 
 SOURCE: src/p4.js line 154
 
@@ -42032,11 +44221,11 @@ LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
 
 TEXT
 
-    OUT OF OFFICE is still scrolling on his faceplate. Act II, the Cloud, is on the Transit Gate: level limit 50, a fourth skill row, and a harder tier of Act I. The tier is on More. Speak to Gramps.
+    OUT OF OFFICE is still scrolling on his faceplate. Act II, the Cloud, is on the Transit Gate: level limit 50, a third passive slot, and a harder tier of Act I. The tier is on More. Speak to Gramps.
 
 END
 
-ID: cine.actdone.354.btn.01
+ID: cine.actdone.358.btn.01
 
 SOURCE: src/p4.js line 154
 
@@ -42054,7 +44243,7 @@ TEXT
 
 END
 
-ID: cine.actdone.355.title
+ID: cine.actdone.359.title
 
 SOURCE: src/p4.js line 155
 
@@ -42072,7 +44261,7 @@ TEXT
 
 END
 
-ID: cine.actdone.355.body
+ID: cine.actdone.359.body
 
 SOURCE: src/p4.js line 155
 
@@ -42086,11 +44275,11 @@ LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
 
 TEXT
 
-    An alarm clock with a dead battery went off under Stillwater. Act III, the Board, is on the Transit Gate: level limit 75 and a fifth skill row. Speak to Gramps. He heard it.
+    An alarm clock with a dead battery went off under Stillwater. Act III, the Board, is on the Transit Gate: level limit 75 and a fourth passive slot. Speak to Gramps. He heard it.
 
 END
 
-ID: cine.actdone.355.btn.01
+ID: cine.actdone.359.btn.01
 
 SOURCE: src/p4.js line 155
 
@@ -42108,7 +44297,7 @@ TEXT
 
 END
 
-ID: cine.actdone.356.title
+ID: cine.actdone.360.title
 
 SOURCE: src/p4.js line 156
 
@@ -42126,7 +44315,7 @@ TEXT
 
 END
 
-ID: cine.actdone.356.body
+ID: cine.actdone.360.body
 
 SOURCE: src/p4.js line 156
 
@@ -42144,7 +44333,7 @@ TEXT
 
 END
 
-ID: cine.actdone.356.btn.01
+ID: cine.actdone.360.btn.01
 
 SOURCE: src/p4.js line 156
 
@@ -42162,7 +44351,7 @@ TEXT
 
 END
 
-ID: cine.actdone.357.title
+ID: cine.actdone.361.title
 
 SOURCE: src/p4.js line 157
 
@@ -42180,7 +44369,7 @@ TEXT
 
 END
 
-ID: cine.actdone.357.body
+ID: cine.actdone.361.body
 
 SOURCE: src/p4.js line 157
 
@@ -42198,7 +44387,7 @@ TEXT
 
 END
 
-ID: cine.actdone.357.btn.01
+ID: cine.actdone.361.btn.01
 
 SOURCE: src/p4.js line 157
 
@@ -42216,7 +44405,7 @@ TEXT
 
 END
 
-ID: cine.actdone.358.title
+ID: cine.actdone.362.title
 
 SOURCE: src/p4.js line 158
 
@@ -42234,7 +44423,7 @@ TEXT
 
 END
 
-ID: cine.actdone.358.body
+ID: cine.actdone.362.body
 
 SOURCE: src/p4.js line 158
 
@@ -42254,7 +44443,7 @@ TEXT
 
 END
 
-ID: cine.actdone.358.btn.01
+ID: cine.actdone.362.btn.01
 
 SOURCE: src/p4.js line 158
 
@@ -42274,9 +44463,9 @@ END
 
 ## Toasts
 
-ID: cine.boss2ai.153
+ID: cine.boss2ai.150
 
-SOURCE: src/p2.js line 1821
+SOURCE: src/p2.js line 1890
 
 CONTEXT: Toast from boss2AI. It appears in the corner and fades. Shown in both layouts.
 
@@ -42292,9 +44481,9 @@ TEXT
 
 END
 
-ID: cine.boss2ai.154
+ID: cine.boss2ai.151
 
-SOURCE: src/p2.js line 1822
+SOURCE: src/p2.js line 1891
 
 CONTEXT: Toast from boss2AI. It appears in the corner and fades. Shown in both layouts.
 
@@ -42310,9 +44499,9 @@ TEXT
 
 END
 
-ID: cine.boss2ai.155
+ID: cine.boss2ai.152
 
-SOURCE: src/p2.js line 1826
+SOURCE: src/p2.js line 1895
 
 CONTEXT: Toast from boss2AI. It appears in the corner and fades. Shown in both layouts.
 
@@ -42330,9 +44519,9 @@ TEXT
 
 END
 
-ID: cine.boss3ai.159
+ID: cine.boss3ai.156
 
-SOURCE: src/p2.js line 1836
+SOURCE: src/p2.js line 1905
 
 CONTEXT: Toast from boss3AI. It appears in the corner and fades. Shown in both layouts.
 
@@ -42348,45 +44537,9 @@ TEXT
 
 END
 
-ID: cine.bossai.160
+ID: cine.bossai.157
 
-SOURCE: src/p2.js line 1843
-
-CONTEXT: Toast from bossAI. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Pryce: “You must be my three o’clock. Shall we discuss your price?”
-
-END
-
-ID: cine.bossai.161
-
-SOURCE: src/p2.js line 1844
-
-CONTEXT: Toast from bossAI. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Pryce: “Let’s circle back to your termination.”
-
-END
-
-ID: cine.bossai.162
-
-SOURCE: src/p2.js line 1846
+SOURCE: src/p2.js line 1915
 
 CONTEXT: Toast from bossAI. It appears in the corner and fades. Shown in both layouts.
 
@@ -42404,7 +44557,7 @@ TEXT
 
 END
 
-ID: cine.boss4.270
+ID: cine.boss4.274
 
 SOURCE: src/p11.js line 136
 
@@ -42424,7 +44577,7 @@ TEXT
 
 END
 
-ID: cine.boss4.271
+ID: cine.boss4.275
 
 SOURCE: src/p11.js line 140
 
@@ -42442,7 +44595,7 @@ TEXT
 
 END
 
-ID: cine.boss4.273
+ID: cine.boss4.277
 
 SOURCE: src/p11.js line 146
 
@@ -42460,7 +44613,7 @@ TEXT
 
 END
 
-ID: cine.boss4.274
+ID: cine.boss4.278
 
 SOURCE: src/p11.js line 147
 
@@ -42478,7 +44631,7 @@ TEXT
 
 END
 
-ID: cine.boss5.275
+ID: cine.boss5.279
 
 SOURCE: src/p11.js line 151
 
@@ -42496,7 +44649,7 @@ TEXT
 
 END
 
-ID: cine.boss5.277
+ID: cine.boss5.281
 
 SOURCE: src/p11.js line 161
 
@@ -42514,7 +44667,7 @@ TEXT
 
 END
 
-ID: cine.boss5.280
+ID: cine.boss5.284
 
 SOURCE: src/p11.js line 164
 
@@ -42532,7 +44685,7 @@ TEXT
 
 END
 
-ID: cine.boss5.281
+ID: cine.boss5.285
 
 SOURCE: src/p11.js line 165
 
@@ -42550,7 +44703,7 @@ TEXT
 
 END
 
-ID: cine.bosskill2.320
+ID: cine.bosskill2.324
 
 SOURCE: src/p11.js line 403
 
@@ -43406,7 +45559,7 @@ END
 
 ## Layout
 
-ID: tutorial.walkoffer.361.mouse
+ID: tutorial.walkoffer.365.mouse
 
 SOURCE: src/p4.js line 210
 
@@ -43424,7 +45577,7 @@ TEXT
 
 END
 
-ID: tutorial.walkoffer.361.touch
+ID: tutorial.walkoffer.365.touch
 
 SOURCE: src/p4.js line 210
 
@@ -43444,7 +45597,7 @@ END
 
 ## Dialogs
 
-ID: tutorial.walkoffer.360.title
+ID: tutorial.walkoffer.364.title
 
 SOURCE: src/p4.js line 210
 
@@ -43462,7 +45615,7 @@ TEXT
 
 END
 
-ID: tutorial.walkoffer.360.btn.01
+ID: tutorial.walkoffer.364.btn.01
 
 SOURCE: src/p4.js line 210
 
@@ -43480,7 +45633,7 @@ TEXT
 
 END
 
-ID: tutorial.walkoffer.360.btn.02
+ID: tutorial.walkoffer.364.btn.02
 
 SOURCE: src/p4.js line 210
 
@@ -43498,7 +45651,7 @@ TEXT
 
 END
 
-ID: tutorial.walkoffer.360.btn.03
+ID: tutorial.walkoffer.364.btn.03
 
 SOURCE: src/p4.js line 210
 
@@ -43520,15 +45673,15 @@ END
 
 Buttons, sheets, toasts, death, options, and the bug report.
 
-2505 entries.
+2696 entries.
 
 ## Options
 
-ID: ui.options.dmgOut
+ID: ui.options.lefty
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: dmgOut. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: lefty. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -43538,7 +45691,7 @@ LIMIT: none.
 
 TEXT
 
-    Show damage you deal
+    Left-handed menus: the menu bar and Close sit on the left
 
 END
 
@@ -43588,7 +45741,7 @@ END
 
 ID: ui.tab.party
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: party. Shown in both layouts.
 
@@ -43608,7 +45761,7 @@ END
 
 ID: ui.charselect.continue_btn
 
-SOURCE: src/p0.html line 575
+SOURCE: src/p0.html line 657
 
 CONTEXT: Visible label on #bCont. Shown in both layouts.
 
@@ -43626,7 +45779,7 @@ END
 
 ID: ui.charselect.continue_btn_2
 
-SOURCE: src/p0.html line 576
+SOURCE: src/p0.html line 658
 
 CONTEXT: Visible label on #bCont. Shown in both layouts.
 
@@ -43644,7 +45797,7 @@ END
 
 ID: ui.charselect.walkthrough_lead
 
-SOURCE: src/p0.html line 577
+SOURCE: src/p0.html line 659
 
 CONTEXT: Visible label on #bWalkLead. Shown in both layouts.
 
@@ -43662,7 +45815,7 @@ END
 
 ID: ui.charselect.walkthrough_lead_2
 
-SOURCE: src/p0.html line 577
+SOURCE: src/p0.html line 659
 
 CONTEXT: Visible label on #bWalkLead. Shown in both layouts.
 
@@ -43680,7 +45833,7 @@ END
 
 ID: ui.charselect.walkthrough_btn
 
-SOURCE: src/p0.html line 585
+SOURCE: src/p0.html line 667
 
 CONTEXT: Visible label on #bWalk. Shown in both layouts.
 
@@ -43698,7 +45851,7 @@ END
 
 ID: ui.charselect.test_gear_btn
 
-SOURCE: src/p0.html line 586
+SOURCE: src/p0.html line 668
 
 CONTEXT: Visible label on #bTryGear. Shown in both layouts.
 
@@ -43716,7 +45869,7 @@ END
 
 ID: ui.charselect.load_code_btn
 
-SOURCE: src/p0.html line 587
+SOURCE: src/p0.html line 669
 
 CONTEXT: Visible label on #bLoadCode. Shown in both layouts.
 
@@ -43734,7 +45887,7 @@ END
 
 ID: ui.charselect.load_code_btn_2
 
-SOURCE: src/p0.html line 588
+SOURCE: src/p0.html line 670
 
 CONTEXT: Visible label on #bLoadCode. Shown in the mouse and keyboard layout.
 
@@ -43752,11 +45905,11 @@ END
 
 ## Options
 
-ID: ui.options.dmgIn
+ID: ui.options.dmgOut
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: dmgIn. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: dmgOut. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -43766,7 +45919,7 @@ LIMIT: none.
 
 TEXT
 
-    Show damage you take
+    Show damage you deal
 
 END
 
@@ -43816,7 +45969,7 @@ END
 
 ID: ui.tab.web
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: web. Shown in both layouts.
 
@@ -43834,11 +45987,11 @@ END
 
 ## Options
 
-ID: ui.options.enemyBars
+ID: ui.options.dmgIn
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: enemyBars. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: dmgIn. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -43848,7 +46001,7 @@ LIMIT: none.
 
 TEXT
 
-    Show enemy life bars
+    Show damage you take
 
 END
 
@@ -43878,7 +46031,7 @@ END
 
 ID: ui.tab.char
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: char. Shown in both layouts.
 
@@ -43898,7 +46051,7 @@ END
 
 ID: ui.hud.left_skill
 
-SOURCE: src/p0.html line 536
+SOURCE: src/p0.html line 618
 
 CONTEXT: Visible label (tooltip) on #mL. Shown in both layouts.
 
@@ -43916,7 +46069,7 @@ END
 
 ID: ui.hud.map_btn
 
-SOURCE: src/p0.html line 542
+SOURCE: src/p0.html line 624
 
 CONTEXT: Visible label (tooltip) on #bMap. Shown in both layouts.
 
@@ -43934,7 +46087,7 @@ END
 
 ID: ui.hud.report_btn
 
-SOURCE: src/p0.html line 542
+SOURCE: src/p0.html line 624
 
 CONTEXT: Visible label (tooltip) on #bBug. Shown in both layouts.
 
@@ -43952,7 +46105,7 @@ END
 
 ID: ui.hud.right_skill
 
-SOURCE: src/p0.html line 545
+SOURCE: src/p0.html line 627
 
 CONTEXT: Visible label (tooltip) on #mR. Shown in both layouts.
 
@@ -43970,7 +46123,7 @@ END
 
 ID: ui.hud.dodge_btn
 
-SOURCE: src/p0.html line 560
+SOURCE: src/p0.html line 642
 
 CONTEXT: Visible label (tooltip) on #bDodge. Shown in both layouts.
 
@@ -43988,7 +46141,7 @@ END
 
 ID: ui.hud.attack_btn
 
-SOURCE: src/p0.html line 565
+SOURCE: src/p0.html line 647
 
 CONTEXT: Visible label (tooltip) on #bAtk. Shown in the mouse and keyboard layout.
 
@@ -44006,7 +46159,7 @@ END
 
 ID: ui.shell.sexpick
 
-SOURCE: src/p0.html line 583
+SOURCE: src/p0.html line 665
 
 CONTEXT: Visible label on #sexPick. Shown in both layouts.
 
@@ -44024,7 +46177,7 @@ END
 
 ID: ui.shell.popx
 
-SOURCE: src/p0.html line 594
+SOURCE: src/p0.html line 676
 
 CONTEXT: Visible label on #popX. Shown in both layouts.
 
@@ -44042,7 +46195,7 @@ END
 
 ID: ui.shell.popx_2
 
-SOURCE: src/p0.html line 594
+SOURCE: src/p0.html line 676
 
 CONTEXT: Visible label (tooltip) on #popX. Shown in both layouts.
 
@@ -44078,7 +46231,7 @@ END
 
 ID: ui.shell.uiport
 
-SOURCE: src/p0.html line 533
+SOURCE: src/p0.html line 615
 
 CONTEXT: Visible label on #uiPort. Shown in both layouts.
 
@@ -44096,7 +46249,7 @@ END
 
 ID: ui.shell.uiportx
 
-SOURCE: src/p0.html line 533
+SOURCE: src/p0.html line 615
 
 CONTEXT: Visible label on #uiPortX. Shown in both layouts.
 
@@ -44114,7 +46267,7 @@ END
 
 ID: ui.hud.left_skill_2
 
-SOURCE: src/p0.html line 536
+SOURCE: src/p0.html line 618
 
 CONTEXT: Visible label on #mL. Shown in both layouts.
 
@@ -44132,7 +46285,7 @@ END
 
 ID: ui.hud.map_btn_2
 
-SOURCE: src/p0.html line 542
+SOURCE: src/p0.html line 624
 
 CONTEXT: Visible label (tooltip) on #bMap. Shown in both layouts.
 
@@ -44150,7 +46303,7 @@ END
 
 ID: ui.hud.portal_btn
 
-SOURCE: src/p0.html line 542
+SOURCE: src/p0.html line 624
 
 CONTEXT: Visible label (tooltip) on #bRecall. Shown in both layouts.
 
@@ -44168,7 +46321,7 @@ END
 
 ID: ui.hud.report_btn_2
 
-SOURCE: src/p0.html line 542
+SOURCE: src/p0.html line 624
 
 CONTEXT: Visible label on #bBug. Shown in both layouts.
 
@@ -44186,7 +46339,7 @@ END
 
 ID: ui.hud.menu_btn
 
-SOURCE: src/p0.html line 553
+SOURCE: src/p0.html line 635
 
 CONTEXT: Visible label on #bMenu. Shown in both layouts.
 
@@ -44204,7 +46357,7 @@ END
 
 ID: ui.hud.characters_btn
 
-SOURCE: src/p0.html line 553
+SOURCE: src/p0.html line 635
 
 CONTEXT: Visible label on #bChars. Shown in both layouts.
 
@@ -44222,7 +46375,7 @@ END
 
 ID: ui.shell.bnames
 
-SOURCE: src/p0.html line 556
+SOURCE: src/p0.html line 638
 
 CONTEXT: Visible label on #bNames. Shown in both layouts.
 
@@ -44240,7 +46393,7 @@ END
 
 ID: ui.shell.aimcancel
 
-SOURCE: src/p0.html line 557
+SOURCE: src/p0.html line 639
 
 CONTEXT: Visible label on #aimCancel. Shown in both layouts.
 
@@ -44258,7 +46411,7 @@ END
 
 ID: ui.shell.aimstick
 
-SOURCE: src/p0.html line 558
+SOURCE: src/p0.html line 640
 
 CONTEXT: Visible label on #aimStick. Shown in both layouts.
 
@@ -44276,7 +46429,7 @@ END
 
 ID: ui.hud.dodge_btn_2
 
-SOURCE: src/p0.html line 560
+SOURCE: src/p0.html line 642
 
 CONTEXT: Visible label on #bDodge. Shown in both layouts.
 
@@ -44294,7 +46447,7 @@ END
 
 ID: ui.hud.stim_btn
 
-SOURCE: src/p0.html line 561
+SOURCE: src/p0.html line 643
 
 CONTEXT: Visible label (tooltip) on #bPot. Shown in both layouts.
 
@@ -44312,7 +46465,7 @@ END
 
 ID: ui.hud.attack_btn_2
 
-SOURCE: src/p0.html line 565
+SOURCE: src/p0.html line 647
 
 CONTEXT: Visible label on #bAtk. Shown in both layouts.
 
@@ -44330,7 +46483,7 @@ END
 
 ID: ui.shell.title
 
-SOURCE: src/p0.html line 572
+SOURCE: src/p0.html line 654
 
 CONTEXT: Visible label on #title. Shown in both layouts.
 
@@ -44348,7 +46501,7 @@ END
 
 ID: ui.shell.title_2
 
-SOURCE: src/p0.html line 573
+SOURCE: src/p0.html line 655
 
 CONTEXT: Visible label on #title. Shown in both layouts.
 
@@ -44366,7 +46519,7 @@ END
 
 ID: ui.shell.title_3
 
-SOURCE: src/p0.html line 574
+SOURCE: src/p0.html line 656
 
 CONTEXT: Visible label on #title. Shown in both layouts.
 
@@ -44384,9 +46537,9 @@ END
 
 ID: ui.shell.t31
 
-SOURCE: src/p0.html line 574
+SOURCE: src/p0.html line 656
 
-CONTEXT: Visible text on the page shell, line 574. Shown in both layouts.
+CONTEXT: Visible text on the page shell, line 656. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44402,7 +46555,7 @@ END
 
 ID: ui.shell.cloudnote
 
-SOURCE: src/p0.html line 580
+SOURCE: src/p0.html line 662
 
 CONTEXT: Visible label on #cloudNote. Shown in both layouts.
 
@@ -44420,7 +46573,7 @@ END
 
 ID: ui.shell.lannote
 
-SOURCE: src/p0.html line 581
+SOURCE: src/p0.html line 663
 
 CONTEXT: Visible label on #lanNote. Shown in both layouts.
 
@@ -44438,7 +46591,7 @@ END
 
 ID: ui.shell.newh
 
-SOURCE: src/p0.html line 582
+SOURCE: src/p0.html line 664
 
 CONTEXT: Visible label on #newH. Shown in both layouts.
 
@@ -44456,7 +46609,7 @@ END
 
 ID: ui.shell.sexpick_2
 
-SOURCE: src/p0.html line 583
+SOURCE: src/p0.html line 665
 
 CONTEXT: Visible label on #sexPick. Shown in both layouts.
 
@@ -44474,7 +46627,7 @@ END
 
 ID: ui.shell.sexpick_3
 
-SOURCE: src/p0.html line 583
+SOURCE: src/p0.html line 665
 
 CONTEXT: Visible label on #sexPick. Shown in both layouts.
 
@@ -44492,9 +46645,9 @@ END
 
 ID: ui.shell.t45
 
-SOURCE: src/p0.html line 589
+SOURCE: src/p0.html line 671
 
-CONTEXT: Visible text on the page shell, line 589. Shown in the touch layout.
+CONTEXT: Visible text on the page shell, line 671. Shown in the touch layout.
 
 MODE: touch. Shown in the touch layout.
 
@@ -44510,7 +46663,7 @@ END
 
 ID: ui.shell.lootcard
 
-SOURCE: src/p0.html line 596
+SOURCE: src/p0.html line 678
 
 CONTEXT: Visible label on #lootCard. Shown in both layouts.
 
@@ -44528,7 +46681,7 @@ END
 
 ID: ui.shell.lootcard_2
 
-SOURCE: src/p0.html line 596
+SOURCE: src/p0.html line 678
 
 CONTEXT: Visible label on #lootCard. Shown in both layouts.
 
@@ -44548,7 +46701,7 @@ END
 
 ID: ui.scene.back_btn
 
-SOURCE: src/p0.html line 598
+SOURCE: src/p0.html line 680
 
 CONTEXT: Visible label on #scBack. Shown in both layouts.
 
@@ -44566,7 +46719,7 @@ END
 
 ID: ui.scene.skip_btn
 
-SOURCE: src/p0.html line 598
+SOURCE: src/p0.html line 680
 
 CONTEXT: Visible label on #scSkip. Shown in both layouts.
 
@@ -44584,7 +46737,7 @@ END
 
 ID: ui.scene.next_btn
 
-SOURCE: src/p0.html line 598
+SOURCE: src/p0.html line 680
 
 CONTEXT: Visible label on #scNext. Shown in both layouts.
 
@@ -44604,7 +46757,7 @@ END
 
 ID: ui.shell.discin
 
-SOURCE: src/p0.html line 602
+SOURCE: src/p0.html line 684
 
 CONTEXT: Visible label on #discIn. Shown in both layouts.
 
@@ -44622,7 +46775,7 @@ END
 
 ID: ui.shell.discin_2
 
-SOURCE: src/p0.html line 603
+SOURCE: src/p0.html line 685
 
 CONTEXT: Visible label on #discIn. Shown in both layouts.
 
@@ -44642,9 +46795,9 @@ END
 
 ID: ui.shell.t57
 
-SOURCE: src/p0.html line 604
+SOURCE: src/p0.html line 686
 
-CONTEXT: Visible text on the page shell, line 604. Shown in both layouts.
+CONTEXT: Visible text on the page shell, line 686. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44660,9 +46813,9 @@ END
 
 ID: ui.shell.t58
 
-SOURCE: src/p0.html line 605
+SOURCE: src/p0.html line 687
 
-CONTEXT: Visible text on the page shell, line 605. Shown in both layouts.
+CONTEXT: Visible text on the page shell, line 687. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44680,7 +46833,7 @@ END
 
 ID: ui.disclaimer.continue
 
-SOURCE: src/p0.html line 606
+SOURCE: src/p0.html line 688
 
 CONTEXT: Visible label on #discSkip. Shown in both layouts.
 
@@ -44698,7 +46851,7 @@ END
 
 ID: ui.disclaimer.continue_2
 
-SOURCE: src/p0.html line 606
+SOURCE: src/p0.html line 688
 
 CONTEXT: Visible label on #discSkip. Shown in both layouts.
 
@@ -44718,7 +46871,7 @@ END
 
 ID: ui.shell.load
 
-SOURCE: src/p0.html line 609
+SOURCE: src/p0.html line 691
 
 CONTEXT: Visible label on #load. Shown in both layouts.
 
@@ -44736,7 +46889,7 @@ END
 
 ID: ui.shell.load_2
 
-SOURCE: src/p0.html line 611
+SOURCE: src/p0.html line 693
 
 CONTEXT: Visible label on #load. Shown in both layouts.
 
@@ -44754,11 +46907,11 @@ END
 
 ## Options
 
-ID: ui.options.orbNums
+ID: ui.options.enemyBars
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: orbNums. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: enemyBars. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44768,7 +46921,7 @@ LIMIT: none.
 
 TEXT
 
-    Show numbers on life and energy orbs
+    Show enemy life bars
 
 END
 
@@ -44798,7 +46951,7 @@ END
 
 ID: ui.tab.items
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: items. Shown in both layouts.
 
@@ -44816,11 +46969,11 @@ END
 
 ## Options
 
-ID: ui.options.selfBars
+ID: ui.options.orbNums
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: selfBars. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: orbNums. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44830,7 +46983,7 @@ LIMIT: none.
 
 TEXT
 
-    Show life and energy bars over your head
+    Show numbers on life and energy orbs
 
 END
 
@@ -44860,7 +47013,7 @@ END
 
 ID: ui.tab.skills
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: skills. Shown in both layouts.
 
@@ -44878,11 +47031,11 @@ END
 
 ## Options
 
-ID: ui.options.labels
+ID: ui.options.selfBars
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: labels. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: selfBars. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -44892,7 +47045,7 @@ LIMIT: none.
 
 TEXT
 
-    Show item names on the ground
+    Show life and energy bars over your head
 
 END
 
@@ -44900,7 +47053,7 @@ END
 
 ID: ui.tab.quests
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: quests. Shown in both layouts.
 
@@ -44920,7 +47073,7 @@ END
 
 ID: ui.shell.death
 
-SOURCE: src/p0.html line 599
+SOURCE: src/p0.html line 681
 
 CONTEXT: Visible label on #death. Shown in both layouts.
 
@@ -44938,7 +47091,7 @@ END
 
 ID: ui.shell.death_2
 
-SOURCE: src/p0.html line 599
+SOURCE: src/p0.html line 681
 
 CONTEXT: Visible label on #death. Shown in both layouts.
 
@@ -44956,7 +47109,7 @@ END
 
 ID: ui.shell.deathnote
 
-SOURCE: src/p0.html line 599
+SOURCE: src/p0.html line 681
 
 CONTEXT: Visible label on #deathNote. Shown in both layouts.
 
@@ -44974,7 +47127,7 @@ END
 
 ID: ui.death.rise_btn
 
-SOURCE: src/p0.html line 599
+SOURCE: src/p0.html line 681
 
 CONTEXT: Visible label on #bRise. Shown in both layouts.
 
@@ -44992,11 +47145,11 @@ END
 
 ## Options
 
-ID: ui.options.minimap
+ID: ui.options.labels
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: minimap. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: labels. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45006,7 +47159,7 @@ LIMIT: none.
 
 TEXT
 
-    Show the map
+    Show item names on the ground
 
 END
 
@@ -45014,7 +47167,7 @@ END
 
 ID: ui.tab.story
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: story. Shown in both layouts.
 
@@ -45032,11 +47185,11 @@ END
 
 ## Options
 
-ID: ui.options.shake
+ID: ui.options.minimap
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: shake. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: minimap. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45046,7 +47199,7 @@ LIMIT: none.
 
 TEXT
 
-    Screen shake
+    Show the map
 
 END
 
@@ -45054,7 +47207,7 @@ END
 
 ID: ui.tab.codex
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: codex. Shown in both layouts.
 
@@ -45072,11 +47225,11 @@ END
 
 ## Options
 
-ID: ui.options.calm
+ID: ui.options.shake
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: calm. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: shake. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45086,7 +47239,7 @@ LIMIT: none.
 
 TEXT
 
-    Gentle screen: half the shake, no white flashes
+    Screen shake
 
 END
 
@@ -45094,7 +47247,7 @@ END
 
 ID: ui.tab.opts
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: opts. Shown in both layouts.
 
@@ -45112,11 +47265,11 @@ END
 
 ## Options
 
-ID: ui.options.post
+ID: ui.options.calm
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: post. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: calm. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45126,7 +47279,7 @@ LIMIT: none.
 
 TEXT
 
-    Finishing pass (WebGL): glow, ripples on heavy blows and a colour grade for each act
+    Gentle screen: half the shake, no white flashes
 
 END
 
@@ -45134,7 +47287,7 @@ END
 
 ID: ui.tab.shop
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: shop. Shown in both layouts.
 
@@ -45152,11 +47305,11 @@ END
 
 ## Options
 
-ID: ui.options.sound
+ID: ui.options.post
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: sound. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: post. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45166,7 +47319,7 @@ LIMIT: none.
 
 TEXT
 
-    Sound effects
+    Finishing pass (WebGL): glow, ripples on heavy blows and a colour grade for each act
 
 END
 
@@ -45174,7 +47327,7 @@ END
 
 ID: ui.tab.gamble
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: gamble. Shown in both layouts.
 
@@ -45192,11 +47345,11 @@ END
 
 ## Options
 
-ID: ui.options.music
+ID: ui.options.sound
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: music. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: sound. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45206,7 +47359,7 @@ LIMIT: none.
 
 TEXT
 
-    Music
+    Sound effects
 
 END
 
@@ -45214,7 +47367,7 @@ END
 
 ID: ui.tab.travel
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: travel. Shown in both layouts.
 
@@ -45232,11 +47385,11 @@ END
 
 ## Options
 
-ID: ui.options.dyn
+ID: ui.options.music
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: dyn. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: music. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45246,7 +47399,7 @@ LIMIT: none.
 
 TEXT
 
-    Scale machines to your strength, and adapt as you fight
+    Music
 
 END
 
@@ -45254,7 +47407,7 @@ END
 
 ID: ui.tab.load
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: load. Shown in both layouts.
 
@@ -45272,11 +47425,11 @@ END
 
 ## Options
 
-ID: ui.options.auto
+ID: ui.options.dyn
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: auto. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: dyn. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45286,7 +47439,7 @@ LIMIT: none.
 
 TEXT
 
-    Attack on your own when a machine is in reach
+    Scale machines to your strength, and adapt as you fight
 
 END
 
@@ -45294,7 +47447,7 @@ END
 
 ID: ui.tab.merc
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: merc. Shown in both layouts.
 
@@ -45312,11 +47465,11 @@ END
 
 ## Options
 
-ID: ui.options.obj
+ID: ui.options.auto
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: obj. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: auto. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45326,7 +47479,7 @@ LIMIT: none.
 
 TEXT
 
-    Show objectives on screen
+    Attack on your own when a machine is in reach
 
 END
 
@@ -45334,7 +47487,7 @@ END
 
 ID: ui.tab.sats
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: sats. Shown in both layouts.
 
@@ -45352,11 +47505,11 @@ END
 
 ## Options
 
-ID: ui.options.autoEq
+ID: ui.options.obj
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: autoEq. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: obj. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45366,7 +47519,7 @@ LIMIT: none.
 
 TEXT
 
-    Equip stronger gear as you pick it up
+    Show objectives on screen
 
 END
 
@@ -45374,7 +47527,7 @@ END
 
 ID: ui.tab.vend
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: vend. Shown in both layouts.
 
@@ -45392,11 +47545,11 @@ END
 
 ## Options
 
-ID: ui.options.autoStim
+ID: ui.options.autoEq
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: autoStim. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: autoEq. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -45406,7 +47559,7 @@ LIMIT: none.
 
 TEXT
 
-    Use a stim on your own below 30% life
+    Equip stronger gear as you pick it up
 
 END
 
@@ -45596,7 +47749,7 @@ END
 
 ID: ui.tab.bounty
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: bounty. Shown in both layouts.
 
@@ -45614,13 +47767,13 @@ END
 
 ## Options
 
-ID: ui.options.tapTarget
+ID: ui.options.autoStim
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: tapTarget. Shown in the touch layout.
+CONTEXT: A checkbox on the Options sheet. Key: autoStim. Shown in both layouts.
 
-MODE: touch. Shown in the touch layout.
+MODE: both. Shown in both layouts.
 
 PLACEHOLDERS: none
 
@@ -45628,7 +47781,7 @@ LIMIT: none.
 
 TEXT
 
-    A quick tap on a ground skill hits the nearest machine
+    Use a stim on your own below 30% life
 
 END
 
@@ -45636,7 +47789,7 @@ END
 
 ID: ui.tab.stash
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: stash. Shown in both layouts.
 
@@ -45654,13 +47807,13 @@ END
 
 ## Options
 
-ID: ui.options.cmpArrow
+ID: ui.options.tapTarget
 
-SOURCE: src/p1.js line 422
+SOURCE: src/p1.js line 423
 
-CONTEXT: A checkbox on the Options sheet. Key: cmpArrow. Shown in both layouts.
+CONTEXT: A checkbox on the Options sheet. Key: tapTarget. Shown in the touch layout.
 
-MODE: both. Shown in both layouts.
+MODE: touch. Shown in the touch layout.
 
 PLACEHOLDERS: none
 
@@ -45668,7 +47821,7 @@ LIMIT: none.
 
 TEXT
 
-    Mark a piece when damage, armor and life are all higher
+    A quick tap on a ground skill hits the nearest machine
 
 END
 
@@ -45676,7 +47829,7 @@ END
 
 ID: ui.tab.shift
 
-SOURCE: src/p4.js line 319
+SOURCE: src/p4.js line 321
 
 CONTEXT: A tab on the menu. Key: shift. Shown in both layouts.
 
@@ -45689,6 +47842,26 @@ LIMIT: none.
 TEXT
 
     Shape shift
+
+END
+
+## Options
+
+ID: ui.options.cmpArrow
+
+SOURCE: src/p1.js line 423
+
+CONTEXT: A checkbox on the Options sheet. Key: cmpArrow. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Mark a piece when damage, armor and life are all higher
 
 END
 
@@ -45842,7 +48015,7 @@ END
 
 ID: ui.difficulty.01
 
-SOURCE: src/p6.js line 218
+SOURCE: src/p6.js line 251
 
 CONTEXT: Difficulty name on the Options sheet. Position 1. Shown in both layouts.
 
@@ -45860,7 +48033,7 @@ END
 
 ID: ui.difficulty.02
 
-SOURCE: src/p6.js line 218
+SOURCE: src/p6.js line 251
 
 CONTEXT: Difficulty name on the Options sheet. Position 2. Shown in both layouts.
 
@@ -45878,7 +48051,7 @@ END
 
 ID: ui.difficulty.03
 
-SOURCE: src/p6.js line 218
+SOURCE: src/p6.js line 251
 
 CONTEXT: Difficulty name on the Options sheet. Position 3. Shown in both layouts.
 
@@ -46132,7 +48305,7 @@ END
 
 ID: ui.event.stipend.name
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Name. Shown in both layouts.
 
@@ -46150,7 +48323,7 @@ END
 
 ID: ui.event.stipend.desc
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Description under the name. Shown in both layouts.
 
@@ -46168,7 +48341,7 @@ END
 
 ID: ui.event.audit.name
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Name. Shown in both layouts.
 
@@ -46186,7 +48359,7 @@ END
 
 ID: ui.event.audit.desc
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Description under the name. Shown in both layouts.
 
@@ -46204,7 +48377,7 @@ END
 
 ID: ui.event.outage.name
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Name. Shown in both layouts.
 
@@ -46222,7 +48395,7 @@ END
 
 ID: ui.event.outage.desc
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Description under the name. Shown in both layouts.
 
@@ -46240,7 +48413,7 @@ END
 
 ID: ui.event.block.name
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Name. Shown in both layouts.
 
@@ -46258,7 +48431,7 @@ END
 
 ID: ui.event.block.desc
 
-SOURCE: src/p6.js line 92
+SOURCE: src/p6.js line 125
 
 CONTEXT: Description under the name. Shown in both layouts.
 
@@ -46462,7 +48635,7 @@ END
 
 ID: ui.rep.btc.name
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: Reputation track name. Shown in both layouts.
 
@@ -46480,7 +48653,7 @@ END
 
 ID: ui.rep.btc.how
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: How you earn The Bitcoiners reputation, under the track. Shown in both layouts.
 
@@ -46498,7 +48671,7 @@ END
 
 ID: ui.rep.btc.rank.01
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: A rank name on the The Bitcoiners track. Line 1 of 4. After: "Stacker". Shown in both layouts.
 
@@ -46516,7 +48689,7 @@ END
 
 ID: ui.rep.btc.rank.02
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: A rank name on the The Bitcoiners track. Line 2 of 4. Before: "Pleb". After: "Node Runner". Shown in both layouts.
 
@@ -46534,7 +48707,7 @@ END
 
 ID: ui.rep.btc.rank.03
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: A rank name on the The Bitcoiners track. Line 3 of 4. Before: "Stacker". After: "Cypherpunk". Shown in both layouts.
 
@@ -46552,7 +48725,7 @@ END
 
 ID: ui.rep.btc.rank.04
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: A rank name on the The Bitcoiners track. Line 4 of 4. Before: "Node Runner". Shown in both layouts.
 
@@ -46570,7 +48743,7 @@ END
 
 ID: ui.rep.btc.perk.01
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: The perk at this rank of The Bitcoiners. Line 1 of 4. After: "You find 25% more satoshis". Shown in both layouts.
 
@@ -46588,7 +48761,7 @@ END
 
 ID: ui.rep.btc.perk.02
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: The perk at this rank of The Bitcoiners. Line 2 of 4. Before: "Nonce charges 10% less". After: "Nonce quotes you a tighter spread". Shown in both layouts.
 
@@ -46606,7 +48779,7 @@ END
 
 ID: ui.rep.btc.perk.03
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: The perk at this rank of The Bitcoiners. Line 3 of 4. Before: "You find 25% more satoshis". After: "A gift from the cache". Shown in both layouts.
 
@@ -46624,7 +48797,7 @@ END
 
 ID: ui.rep.btc.perk.04
 
-SOURCE: src/p6.js line 78
+SOURCE: src/p6.js line 111
 
 CONTEXT: The perk at this rank of The Bitcoiners. Line 4 of 4. Before: "Nonce quotes you a tighter spread". Shown in both layouts.
 
@@ -46646,7 +48819,7 @@ END
 
 ID: ui.rep.anon.name
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: Reputation track name. Shown in both layouts.
 
@@ -46664,7 +48837,7 @@ END
 
 ID: ui.rep.anon.how
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: How you earn The Anons reputation, under the track. Shown in both layouts.
 
@@ -46682,7 +48855,7 @@ END
 
 ID: ui.rep.anon.rank.01
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: A rank name on the The Anons track. Line 1 of 4. After: "Contributor". Shown in both layouts.
 
@@ -46700,7 +48873,7 @@ END
 
 ID: ui.rep.anon.rank.02
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: A rank name on the The Anons track. Line 2 of 4. Before: "Lurker". After: "Raider". Shown in both layouts.
 
@@ -46718,7 +48891,7 @@ END
 
 ID: ui.rep.anon.rank.03
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: A rank name on the The Anons track. Line 3 of 4. Before: "Contributor". After: "Legion". Shown in both layouts.
 
@@ -46736,7 +48909,7 @@ END
 
 ID: ui.rep.anon.rank.04
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: A rank name on the The Anons track. Line 4 of 4. Before: "Raider". Shown in both layouts.
 
@@ -46754,7 +48927,7 @@ END
 
 ID: ui.rep.anon.perk.01
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: The perk at this rank of The Anons. Line 1 of 4. After: "A fourth bounty is posted". Shown in both layouts.
 
@@ -46772,7 +48945,7 @@ END
 
 ID: ui.rep.anon.perk.02
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: The perk at this rank of The Anons. Line 2 of 4. Before: "Bounties pay 25% more". After: "Each bounty also pays a seed word". Shown in both layouts.
 
@@ -46790,7 +48963,7 @@ END
 
 ID: ui.rep.anon.perk.03
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: The perk at this rank of The Anons. Line 3 of 4. Before: "A fourth bounty is posted". After: "A gift, sender unknown". Shown in both layouts.
 
@@ -46808,7 +48981,7 @@ END
 
 ID: ui.rep.anon.perk.04
 
-SOURCE: src/p6.js line 79
+SOURCE: src/p6.js line 112
 
 CONTEXT: The perk at this rank of The Anons. Line 4 of 4. Before: "Each bounty also pays a seed word". Shown in both layouts.
 
@@ -47012,7 +49185,7 @@ END
 
 ID: ui.shrine.might.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47030,7 +49203,7 @@ END
 
 ID: ui.shrine.might.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the might shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47048,7 +49221,7 @@ END
 
 ID: ui.shrine.guard.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47066,7 +49239,7 @@ END
 
 ID: ui.shrine.guard.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the guard shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47084,7 +49257,7 @@ END
 
 ID: ui.shrine.xp.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47102,7 +49275,7 @@ END
 
 ID: ui.shrine.xp.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the xp shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47120,7 +49293,7 @@ END
 
 ID: ui.shrine.luck.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47138,7 +49311,7 @@ END
 
 ID: ui.shrine.luck.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the luck shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47156,7 +49329,7 @@ END
 
 ID: ui.shrine.fill.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47174,7 +49347,7 @@ END
 
 ID: ui.shrine.fill.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the fill shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47192,7 +49365,7 @@ END
 
 ID: ui.shrine.gold.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47210,7 +49383,7 @@ END
 
 ID: ui.shrine.gold.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the gold shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47228,7 +49401,7 @@ END
 
 ID: ui.shrine.eyes.name
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: Name of a shrine when you step on it. Shown as a toast. Shown in both layouts.
 
@@ -47246,7 +49419,7 @@ END
 
 ID: ui.shrine.eyes.effect
 
-SOURCE: src/p1.js line 250
+SOURCE: src/p1.js line 251
 
 CONTEXT: What the eyes shrine does, in the same toast as its name. Shown in both layouts.
 
@@ -47266,7 +49439,7 @@ END
 
 ID: ui.feat.01.name
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47284,7 +49457,7 @@ END
 
 ID: ui.feat.01.desc
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47302,7 +49475,7 @@ END
 
 ID: ui.feat.02.name
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47320,7 +49493,7 @@ END
 
 ID: ui.feat.02.desc
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47338,7 +49511,7 @@ END
 
 ID: ui.feat.03.name
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47356,7 +49529,7 @@ END
 
 ID: ui.feat.03.desc
 
-SOURCE: src/p6.js line 102
+SOURCE: src/p6.js line 135
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47374,7 +49547,7 @@ END
 
 ID: ui.feat.04.name
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47392,7 +49565,7 @@ END
 
 ID: ui.feat.04.desc
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47410,7 +49583,7 @@ END
 
 ID: ui.feat.05.name
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47428,7 +49601,7 @@ END
 
 ID: ui.feat.05.desc
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47446,7 +49619,7 @@ END
 
 ID: ui.feat.06.name
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47464,7 +49637,7 @@ END
 
 ID: ui.feat.06.desc
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47482,7 +49655,7 @@ END
 
 ID: ui.feat.07.name
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47500,7 +49673,7 @@ END
 
 ID: ui.feat.07.desc
 
-SOURCE: src/p6.js line 103
+SOURCE: src/p6.js line 136
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47518,7 +49691,7 @@ END
 
 ID: ui.feat.08.name
 
-SOURCE: src/p6.js line 104
+SOURCE: src/p6.js line 137
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47536,7 +49709,7 @@ END
 
 ID: ui.feat.08.desc
 
-SOURCE: src/p6.js line 104
+SOURCE: src/p6.js line 137
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47554,7 +49727,7 @@ END
 
 ID: ui.feat.09.name
 
-SOURCE: src/p6.js line 104
+SOURCE: src/p6.js line 137
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47572,7 +49745,7 @@ END
 
 ID: ui.feat.09.desc
 
-SOURCE: src/p6.js line 104
+SOURCE: src/p6.js line 137
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47590,7 +49763,7 @@ END
 
 ID: ui.feat.10.name
 
-SOURCE: src/p6.js line 105
+SOURCE: src/p6.js line 138
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47608,7 +49781,7 @@ END
 
 ID: ui.feat.10.desc
 
-SOURCE: src/p6.js line 105
+SOURCE: src/p6.js line 138
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47626,7 +49799,7 @@ END
 
 ID: ui.feat.11.name
 
-SOURCE: src/p6.js line 105
+SOURCE: src/p6.js line 138
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47644,7 +49817,7 @@ END
 
 ID: ui.feat.11.desc
 
-SOURCE: src/p6.js line 105
+SOURCE: src/p6.js line 138
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47662,7 +49835,7 @@ END
 
 ID: ui.feat.12.name
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47680,7 +49853,7 @@ END
 
 ID: ui.feat.12.desc
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47698,7 +49871,7 @@ END
 
 ID: ui.feat.13.name
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47716,7 +49889,7 @@ END
 
 ID: ui.feat.13.desc
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47734,7 +49907,7 @@ END
 
 ID: ui.feat.14.name
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47752,7 +49925,7 @@ END
 
 ID: ui.feat.14.desc
 
-SOURCE: src/p6.js line 106
+SOURCE: src/p6.js line 139
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47770,7 +49943,7 @@ END
 
 ID: ui.feat.15.name
 
-SOURCE: src/p6.js line 107
+SOURCE: src/p6.js line 140
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47788,7 +49961,7 @@ END
 
 ID: ui.feat.15.desc
 
-SOURCE: src/p6.js line 107
+SOURCE: src/p6.js line 140
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47806,7 +49979,7 @@ END
 
 ID: ui.feat.16.name
 
-SOURCE: src/p6.js line 107
+SOURCE: src/p6.js line 140
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47824,7 +49997,7 @@ END
 
 ID: ui.feat.16.desc
 
-SOURCE: src/p6.js line 107
+SOURCE: src/p6.js line 140
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47842,7 +50015,7 @@ END
 
 ID: ui.feat.17.name
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47860,7 +50033,7 @@ END
 
 ID: ui.feat.17.desc
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47878,7 +50051,7 @@ END
 
 ID: ui.feat.18.name
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47896,7 +50069,7 @@ END
 
 ID: ui.feat.18.desc
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47914,7 +50087,7 @@ END
 
 ID: ui.feat.19.name
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47932,7 +50105,7 @@ END
 
 ID: ui.feat.19.desc
 
-SOURCE: src/p6.js line 108
+SOURCE: src/p6.js line 141
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47950,7 +50123,7 @@ END
 
 ID: ui.feat.20.name
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -47968,7 +50141,7 @@ END
 
 ID: ui.feat.20.desc
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -47986,7 +50159,7 @@ END
 
 ID: ui.feat.21.name
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48004,7 +50177,7 @@ END
 
 ID: ui.feat.21.desc
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48022,7 +50195,7 @@ END
 
 ID: ui.feat.22.name
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48040,7 +50213,7 @@ END
 
 ID: ui.feat.22.desc
 
-SOURCE: src/p6.js line 109
+SOURCE: src/p6.js line 142
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48058,7 +50231,7 @@ END
 
 ID: ui.feat.23.name
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48076,7 +50249,7 @@ END
 
 ID: ui.feat.23.desc
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48094,7 +50267,7 @@ END
 
 ID: ui.feat.24.name
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48112,7 +50285,7 @@ END
 
 ID: ui.feat.24.desc
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48130,7 +50303,7 @@ END
 
 ID: ui.feat.25.name
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48148,7 +50321,7 @@ END
 
 ID: ui.feat.25.desc
 
-SOURCE: src/p6.js line 110
+SOURCE: src/p6.js line 143
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48166,7 +50339,7 @@ END
 
 ID: ui.feat.26.name
 
-SOURCE: src/p6.js line 111
+SOURCE: src/p6.js line 144
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48184,7 +50357,7 @@ END
 
 ID: ui.feat.26.desc
 
-SOURCE: src/p6.js line 111
+SOURCE: src/p6.js line 144
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48202,7 +50375,7 @@ END
 
 ID: ui.feat.27.name
 
-SOURCE: src/p6.js line 112
+SOURCE: src/p6.js line 145
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48220,7 +50393,7 @@ END
 
 ID: ui.feat.27.desc
 
-SOURCE: src/p6.js line 112
+SOURCE: src/p6.js line 145
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48238,7 +50411,7 @@ END
 
 ID: ui.feat.28.name
 
-SOURCE: src/p6.js line 113
+SOURCE: src/p6.js line 146
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48256,7 +50429,7 @@ END
 
 ID: ui.feat.28.desc
 
-SOURCE: src/p6.js line 113
+SOURCE: src/p6.js line 146
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48274,7 +50447,7 @@ END
 
 ID: ui.feat.29.name
 
-SOURCE: src/p6.js line 114
+SOURCE: src/p6.js line 147
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48292,7 +50465,7 @@ END
 
 ID: ui.feat.29.desc
 
-SOURCE: src/p6.js line 114
+SOURCE: src/p6.js line 147
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48310,7 +50483,7 @@ END
 
 ID: ui.feat.30.name
 
-SOURCE: src/p6.js line 115
+SOURCE: src/p6.js line 148
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48328,7 +50501,7 @@ END
 
 ID: ui.feat.30.desc
 
-SOURCE: src/p6.js line 115
+SOURCE: src/p6.js line 148
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48346,7 +50519,7 @@ END
 
 ID: ui.feat.31.name
 
-SOURCE: src/p6.js line 115
+SOURCE: src/p6.js line 148
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48364,7 +50537,7 @@ END
 
 ID: ui.feat.31.desc
 
-SOURCE: src/p6.js line 115
+SOURCE: src/p6.js line 148
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48382,7 +50555,7 @@ END
 
 ID: ui.feat.32.name
 
-SOURCE: src/p6.js line 116
+SOURCE: src/p6.js line 149
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48400,7 +50573,7 @@ END
 
 ID: ui.feat.32.desc
 
-SOURCE: src/p6.js line 116
+SOURCE: src/p6.js line 149
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48418,7 +50591,7 @@ END
 
 ID: ui.feat.33.name
 
-SOURCE: src/p6.js line 117
+SOURCE: src/p6.js line 150
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48436,7 +50609,7 @@ END
 
 ID: ui.feat.33.desc
 
-SOURCE: src/p6.js line 117
+SOURCE: src/p6.js line 150
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48454,7 +50627,7 @@ END
 
 ID: ui.feat.34.name
 
-SOURCE: src/p6.js line 118
+SOURCE: src/p6.js line 151
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48472,7 +50645,7 @@ END
 
 ID: ui.feat.34.desc
 
-SOURCE: src/p6.js line 118
+SOURCE: src/p6.js line 151
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48490,7 +50663,7 @@ END
 
 ID: ui.feat.35.name
 
-SOURCE: src/p6.js line 119
+SOURCE: src/p6.js line 152
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48508,7 +50681,7 @@ END
 
 ID: ui.feat.35.desc
 
-SOURCE: src/p6.js line 119
+SOURCE: src/p6.js line 152
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48526,7 +50699,7 @@ END
 
 ID: ui.feat.36.name
 
-SOURCE: src/p6.js line 120
+SOURCE: src/p6.js line 153
 
 CONTEXT: Feat name. Shown in both layouts.
 
@@ -48544,7 +50717,7 @@ END
 
 ID: ui.feat.36.desc
 
-SOURCE: src/p6.js line 120
+SOURCE: src/p6.js line 153
 
 CONTEXT: How you earn the feat named just above. Shown in both layouts.
 
@@ -48672,7 +50845,7 @@ END
 
 ## Layout
 
-ID: ui.shapeshift.176.mouse
+ID: ui.shapeshift.171.mouse
 
 SOURCE: src/p5.js line 88
 
@@ -48690,7 +50863,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.176.touch
+ID: ui.shapeshift.171.touch
 
 SOURCE: src/p5.js line 88
 
@@ -48708,7 +50881,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.177.mouse
+ID: ui.shapeshift.172.mouse
 
 SOURCE: src/p5.js line 88
 
@@ -48726,7 +50899,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.177.touch
+ID: ui.shapeshift.172.touch
 
 SOURCE: src/p5.js line 88
 
@@ -48744,9 +50917,9 @@ TEXT
 
 END
 
-ID: ui.hud.408.mouse
+ID: ui.hud.412.mouse
 
-SOURCE: src/p4.js line 308
+SOURCE: src/p4.js line 310
 
 CONTEXT: Desk wording from hud. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -48762,9 +50935,9 @@ TEXT
 
 END
 
-ID: ui.hud.408.touch
+ID: ui.hud.412.touch
 
-SOURCE: src/p4.js line 308
+SOURCE: src/p4.js line 310
 
 CONTEXT: Touch wording from hud. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -48780,9 +50953,9 @@ TEXT
 
 END
 
-ID: ui.vendhtml.439.mouse
+ID: ui.vendhtml.443.mouse
 
-SOURCE: src/p4.js line 1158
+SOURCE: src/p4.js line 1186
 
 CONTEXT: Desk wording from vendHTML. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -48798,9 +50971,9 @@ TEXT
 
 END
 
-ID: ui.vendhtml.439.touch
+ID: ui.vendhtml.443.touch
 
-SOURCE: src/p4.js line 1158
+SOURCE: src/p4.js line 1186
 
 CONTEXT: Touch wording from vendHTML. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -48816,9 +50989,9 @@ TEXT
 
 END
 
-ID: ui.vendhtml.440.mouse
+ID: ui.vendhtml.444.mouse
 
-SOURCE: src/p4.js line 1161
+SOURCE: src/p4.js line 1189
 
 CONTEXT: Desk wording from vendHTML. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -48834,9 +51007,9 @@ TEXT
 
 END
 
-ID: ui.vendhtml.440.touch
+ID: ui.vendhtml.444.touch
 
-SOURCE: src/p4.js line 1161
+SOURCE: src/p4.js line 1189
 
 CONTEXT: Touch wording from vendHTML. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -48852,9 +51025,9 @@ TEXT
 
 END
 
-ID: ui.uisay.494.mouse
+ID: ui.uisay.498.mouse
 
-SOURCE: src/p4.js line 1508
+SOURCE: src/p4.js line 1604
 
 CONTEXT: Desk wording from uiSay. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -48870,9 +51043,9 @@ TEXT
 
 END
 
-ID: ui.uisay.494.touch
+ID: ui.uisay.498.touch
 
-SOURCE: src/p4.js line 1508
+SOURCE: src/p4.js line 1604
 
 CONTEXT: Touch wording from uiSay. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -48888,9 +51061,9 @@ TEXT
 
 END
 
-ID: ui.paintpick.504.mouse
+ID: ui.paintpick.508.mouse
 
-SOURCE: src/p4.js line 1656
+SOURCE: src/p4.js line 1759
 
 CONTEXT: Desk wording from paintPick. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -48906,9 +51079,9 @@ TEXT
 
 END
 
-ID: ui.paintpick.504.touch
+ID: ui.paintpick.508.touch
 
-SOURCE: src/p4.js line 1656
+SOURCE: src/p4.js line 1759
 
 CONTEXT: Touch wording from paintPick. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -48926,9 +51099,9 @@ END
 
 ## Screen
 
-ID: ui.dom.cloudnote_278_b01
+ID: ui.dom.cloudnote_324_b01
 
-SOURCE: src/p2.js line 278
+SOURCE: src/p2.js line 324
 
 CONTEXT: Written onto the page (textContent) from cloudNote. Branch 1 of 3. Shown in both layouts.
 
@@ -48944,9 +51117,9 @@ TEXT
 
 END
 
-ID: ui.dom.cloudnote_278_b02
+ID: ui.dom.cloudnote_324_b02
 
-SOURCE: src/p2.js line 278
+SOURCE: src/p2.js line 324
 
 CONTEXT: Written onto the page (textContent) from cloudNote. Branch 2 of 3. Shown in both layouts.
 
@@ -48962,9 +51135,9 @@ TEXT
 
 END
 
-ID: ui.dom.cloudnote_278_b03
+ID: ui.dom.cloudnote_324_b03
 
-SOURCE: src/p2.js line 278
+SOURCE: src/p2.js line 324
 
 CONTEXT: Written onto the page (textContent) from cloudNote. Branch 3 of 3. Shown in both layouts.
 
@@ -48980,9 +51153,9 @@ TEXT
 
 END
 
-ID: ui.dom.simtick_356
+ID: ui.dom.simtick_402
 
-SOURCE: src/p2.js line 356
+SOURCE: src/p2.js line 402
 
 CONTEXT: Written onto the page (textContent) from simTick. Shown in both layouts.
 
@@ -49000,9 +51173,9 @@ TEXT
 
 END
 
-ID: ui.dom.rushtick_130
+ID: ui.dom.rushtick_163
 
-SOURCE: src/p6.js line 130
+SOURCE: src/p6.js line 163
 
 CONTEXT: Written onto the page (textContent) from rushTick. Shown in both layouts.
 
@@ -49022,9 +51195,9 @@ TEXT
 
 END
 
-ID: ui.dom.objhud_217_h01
+ID: ui.dom.objhud_250_h01
 
-SOURCE: src/p6.js line 217
+SOURCE: src/p6.js line 250
 
 CONTEXT: Written onto the page (innerHTML) from objHud. Shown in both layouts.
 
@@ -49078,9 +51251,9 @@ TEXT
 
 END
 
-ID: ui.dom.dlg_231_b01
+ID: ui.dom.dlg_233_b01
 
-SOURCE: src/p4.js line 231
+SOURCE: src/p4.js line 233
 
 CONTEXT: Written onto the page (textContent) from dlg. Branch 1 of 2. Shown in both layouts.
 
@@ -49098,9 +51271,9 @@ TEXT
 
 END
 
-ID: ui.dom.cmpshow_702_h02
+ID: ui.dom.cmpshow_727_h02
 
-SOURCE: src/p4.js line 702
+SOURCE: src/p4.js line 727
 
 CONTEXT: Written onto the page (innerHTML) from cmpShow. Shown in both layouts.
 
@@ -49116,9 +51289,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1057_b01
+ID: ui.dom.vendsellopen_1082_b01
 
-SOURCE: src/p4.js line 1057
+SOURCE: src/p4.js line 1082
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Branch 1 of 2. Shown in both layouts.
 
@@ -49134,9 +51307,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1057_b02
+ID: ui.dom.vendsellopen_1082_b02
 
-SOURCE: src/p4.js line 1057
+SOURCE: src/p4.js line 1082
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Branch 2 of 2. Shown in both layouts.
 
@@ -49152,9 +51325,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1058_b01
+ID: ui.dom.vendsellopen_1083_b01
 
-SOURCE: src/p4.js line 1058
+SOURCE: src/p4.js line 1083
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Branch 1 of 3. Shown in both layouts.
 
@@ -49176,9 +51349,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1058_b02
+ID: ui.dom.vendsellopen_1083_b02
 
-SOURCE: src/p4.js line 1058
+SOURCE: src/p4.js line 1083
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Branch 2 of 3. Shown in both layouts.
 
@@ -49196,9 +51369,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1058_b03
+ID: ui.dom.vendsellopen_1083_b03
 
-SOURCE: src/p4.js line 1058
+SOURCE: src/p4.js line 1083
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Branch 3 of 3. Shown in both layouts.
 
@@ -49216,9 +51389,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1061
+ID: ui.dom.vendsellopen_1086
 
-SOURCE: src/p4.js line 1061
+SOURCE: src/p4.js line 1086
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Shown in both layouts.
 
@@ -49234,9 +51407,9 @@ TEXT
 
 END
 
-ID: ui.dom.vendsellopen_1062
+ID: ui.dom.vendsellopen_1087
 
-SOURCE: src/p4.js line 1062
+SOURCE: src/p4.js line 1087
 
 CONTEXT: Written onto the page (textContent) from vendSellOpen. Shown in both layouts.
 
@@ -49252,9 +51425,83 @@ TEXT
 
 END
 
-ID: ui.dom.textcontent_1436
+ID: ui.dom.textcontent_1517_b01
 
-SOURCE: src/p4.js line 1436
+SOURCE: src/p4.js line 1517
+
+CONTEXT: Written onto the page (textContent) from the interface. Branch 1 of 2. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (m.children.length).
+
+LIMIT: none.
+
+TEXT
+
+    More · {value}
+
+END
+
+ID: ui.dom.textcontent_1517_b02
+
+SOURCE: src/p4.js line 1517
+
+CONTEXT: Written onto the page (textContent) from the interface. Branch 2 of 2. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Less
+
+END
+
+ID: ui.dom.textcontent_1518_b01
+
+SOURCE: src/p4.js line 1518
+
+CONTEXT: Written onto the page (textContent) from the interface. Branch 1 of 2. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Short compare
+
+END
+
+ID: ui.dom.textcontent_1518_b02
+
+SOURCE: src/p4.js line 1518
+
+CONTEXT: Written onto the page (textContent) from the interface. Branch 2 of 2. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Full compare
+
+END
+
+ID: ui.dom.textcontent_1526
+
+SOURCE: src/p4.js line 1526
 
 CONTEXT: Written onto the page (textContent) from the interface. Shown in both layouts.
 
@@ -49270,9 +51517,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1611
+ID: ui.dom.showdeath_1714
 
-SOURCE: src/p4.js line 1611
+SOURCE: src/p4.js line 1714
 
 CONTEXT: Written onto the page (textContent) from showDeath. Shown in both layouts.
 
@@ -49293,9 +51540,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1612_b01
+ID: ui.dom.showdeath_1715_b01
 
-SOURCE: src/p4.js line 1612
+SOURCE: src/p4.js line 1715
 
 CONTEXT: Written onto the page (textContent) from showDeath. Branch 1 of 2. Shown in both layouts.
 
@@ -49311,9 +51558,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1612_b02
+ID: ui.dom.showdeath_1715_b02
 
-SOURCE: src/p4.js line 1612
+SOURCE: src/p4.js line 1715
 
 CONTEXT: Written onto the page (textContent) from showDeath. Branch 2 of 2. Shown in both layouts.
 
@@ -49329,9 +51576,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1613_b01
+ID: ui.dom.showdeath_1716_b01
 
-SOURCE: src/p4.js line 1613
+SOURCE: src/p4.js line 1716
 
 CONTEXT: Written onto the page (textContent) from showDeath. Branch 1 of 2. Shown in both layouts.
 
@@ -49347,9 +51594,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1613_b02
+ID: ui.dom.showdeath_1716_b02
 
-SOURCE: src/p4.js line 1613
+SOURCE: src/p4.js line 1716
 
 CONTEXT: Written onto the page (textContent) from showDeath. Branch 2 of 2. Shown in both layouts.
 
@@ -49367,9 +51614,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1614_h01
+ID: ui.dom.showdeath_1717_h01
 
-SOURCE: src/p4.js line 1614
+SOURCE: src/p4.js line 1717
 
 CONTEXT: Written onto the page (innerHTML) from showDeath. Shown in both layouts.
 
@@ -49385,9 +51632,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1614_h03
+ID: ui.dom.showdeath_1717_h03
 
-SOURCE: src/p4.js line 1614
+SOURCE: src/p4.js line 1717
 
 CONTEXT: Written onto the page (innerHTML) from showDeath. Shown in both layouts.
 
@@ -49403,9 +51650,9 @@ TEXT
 
 END
 
-ID: ui.dom.showdeath_1614_h05
+ID: ui.dom.showdeath_1717_h05
 
-SOURCE: src/p4.js line 1614
+SOURCE: src/p4.js line 1717
 
 CONTEXT: Written onto the page (innerHTML) from showDeath. Shown in both layouts.
 
@@ -49421,9 +51668,9 @@ TEXT
 
 END
 
-ID: ui.dom.drawslots_1835_b01
+ID: ui.dom.drawslots_1938_b01
 
-SOURCE: src/p4.js line 1835
+SOURCE: src/p4.js line 1938
 
 CONTEXT: Written onto the page (textContent) from drawSlots. Branch 1 of 2. Shown in both layouts.
 
@@ -49442,9 +51689,9 @@ TEXT
 
 END
 
-ID: ui.dom.drawslots_1835_b02
+ID: ui.dom.drawslots_1938_b02
 
-SOURCE: src/p4.js line 1835
+SOURCE: src/p4.js line 1938
 
 CONTEXT: Written onto the page (textContent) from drawSlots. Branch 2 of 2. Shown in both layouts.
 
@@ -49463,9 +51710,9 @@ TEXT
 
 END
 
-ID: ui.dom.textcontent_1848
+ID: ui.dom.textcontent_1951
 
-SOURCE: src/p4.js line 1848
+SOURCE: src/p4.js line 1951
 
 CONTEXT: Written onto the page (textContent) from the interface. Shown in both layouts.
 
@@ -49481,9 +51728,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h01
+ID: ui.dom.bugform_1559_h01
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49499,9 +51746,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h02
+ID: ui.dom.bugform_1559_h02
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49517,9 +51764,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h03
+ID: ui.dom.bugform_1559_h03
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49535,9 +51782,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h04
+ID: ui.dom.bugform_1559_h04
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49553,9 +51800,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h05
+ID: ui.dom.bugform_1559_h05
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49571,9 +51818,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h06
+ID: ui.dom.bugform_1559_h06
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49589,9 +51836,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h07
+ID: ui.dom.bugform_1559_h07
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49607,9 +51854,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h08
+ID: ui.dom.bugform_1559_h08
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49625,9 +51872,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h09
+ID: ui.dom.bugform_1559_h09
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49645,9 +51892,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h10
+ID: ui.dom.bugform_1559_h10
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49663,9 +51910,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugform_1557_h11
+ID: ui.dom.bugform_1559_h11
 
-SOURCE: src/p13.js line 1558
+SOURCE: src/p13.js line 1560
 
 CONTEXT: Written onto the page (innerHTML) from bugForm. Shown in both layouts.
 
@@ -49681,9 +51928,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugsend_1577
+ID: ui.dom.bugsend_1579
 
-SOURCE: src/p13.js line 1577
+SOURCE: src/p13.js line 1579
 
 CONTEXT: Written onto the page (textContent) from bugSend. Shown in both layouts.
 
@@ -49699,9 +51946,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugsend_1581
+ID: ui.dom.bugsend_1583
 
-SOURCE: src/p13.js line 1581
+SOURCE: src/p13.js line 1583
 
 CONTEXT: Written onto the page (textContent) from bugSend. Shown in both layouts.
 
@@ -49717,9 +51964,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugsend_1592
+ID: ui.dom.bugsend_1594
 
-SOURCE: src/p13.js line 1592
+SOURCE: src/p13.js line 1594
 
 CONTEXT: Written onto the page (textContent) from bugSend. Shown in both layouts.
 
@@ -49735,9 +51982,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugsend_1594
+ID: ui.dom.bugsend_1596
 
-SOURCE: src/p13.js line 1594
+SOURCE: src/p13.js line 1596
 
 CONTEXT: Written onto the page (textContent) from bugSend. Shown in both layouts.
 
@@ -49757,9 +52004,9 @@ TEXT
 
 END
 
-ID: ui.dom.bugsend_1604
+ID: ui.dom.bugsend_1606
 
-SOURCE: src/p13.js line 1604
+SOURCE: src/p13.js line 1606
 
 CONTEXT: Written onto the page (textContent) from bugSend. Shown in both layouts.
 
@@ -49775,11 +52022,11 @@ TEXT
 
 END
 
-ID: ui.html.p6_js.217.01
+ID: ui.html.p6_js.250.01
 
-SOURCE: src/p6.js line 217
+SOURCE: src/p6.js line 250
 
-CONTEXT: Words inside a screen built by the interface, p6.js line 217. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p6.js line 250. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -49793,11 +52040,11 @@ TEXT
 
 END
 
-ID: ui.html.p6_js.217.01_2
+ID: ui.html.p6_js.250.01_2
 
-SOURCE: src/p6.js line 217
+SOURCE: src/p6.js line 250
 
-CONTEXT: Words inside a screen built by the interface, p6.js line 217. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p6.js line 250. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50030,11 +52277,11 @@ TEXT
 
 END
 
-ID: ui.html.p10_js.615.01
+ID: ui.html.p10_js.616.01
 
-SOURCE: src/p10.js line 615
+SOURCE: src/p10.js line 616
 
-CONTEXT: Words inside a screen built by the interface, p10.js line 615. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p10.js line 616. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50052,11 +52299,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.346.01
+ID: ui.html.p4_js.348.01
 
-SOURCE: src/p4.js line 346
+SOURCE: src/p4.js line 348
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 346. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 348. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50073,11 +52320,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.346.06
+ID: ui.html.p4_js.348.06
 
-SOURCE: src/p4.js line 346
+SOURCE: src/p4.js line 348
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 346. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 348. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50091,11 +52338,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.369.01
+ID: ui.html.p4_js.371.01
 
-SOURCE: src/p4.js line 369
+SOURCE: src/p4.js line 371
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 369. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 371. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50112,11 +52359,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.379.01
+ID: ui.html.p4_js.381.01
 
-SOURCE: src/p4.js line 379
+SOURCE: src/p4.js line 381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 379. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50130,11 +52377,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.379.03
+ID: ui.html.p4_js.381.03
 
-SOURCE: src/p4.js line 379
+SOURCE: src/p4.js line 381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 379. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50148,11 +52395,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.379.07
+ID: ui.html.p4_js.381.07
 
-SOURCE: src/p4.js line 379
+SOURCE: src/p4.js line 381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 379. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50166,11 +52413,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.379.11
+ID: ui.html.p4_js.381.11
 
-SOURCE: src/p4.js line 379
+SOURCE: src/p4.js line 381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 379. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50184,11 +52431,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.379.12
+ID: ui.html.p4_js.381.12
 
-SOURCE: src/p4.js line 379
+SOURCE: src/p4.js line 381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 379. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50202,11 +52449,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.384.01
+ID: ui.html.p4_js.399.01
 
-SOURCE: src/p4.js line 384
+SOURCE: src/p4.js line 399
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 384. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 399. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50223,11 +52470,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.384.02
+ID: ui.html.p4_js.399.02
 
-SOURCE: src/p4.js line 384
+SOURCE: src/p4.js line 399
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 384. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 399. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50243,11 +52490,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01
+ID: ui.html.p4_js.400.01
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50263,11 +52510,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01_2
+ID: ui.html.p4_js.400.01_2
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50285,11 +52532,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01_3
+ID: ui.html.p4_js.400.01_3
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50305,11 +52552,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01_4
+ID: ui.html.p4_js.400.01_4
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50323,11 +52570,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01_5
+ID: ui.html.p4_js.400.01_5
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50345,11 +52592,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.385.01_6
+ID: ui.html.p4_js.400.01_6
 
-SOURCE: src/p4.js line 385
+SOURCE: src/p4.js line 400
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50363,11 +52610,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.386.01
+ID: ui.html.p4_js.401.01
 
-SOURCE: src/p4.js line 386
+SOURCE: src/p4.js line 401
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 386. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 401. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50387,11 +52634,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.387.01
+ID: ui.html.p4_js.402.01
 
-SOURCE: src/p4.js line 387
+SOURCE: src/p4.js line 402
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 387. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 402. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50407,11 +52654,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.389.01
+ID: ui.html.p4_js.404.01
 
-SOURCE: src/p4.js line 389
+SOURCE: src/p4.js line 404
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 389. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 404. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50427,11 +52674,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.390.01
+ID: ui.html.p4_js.405.01
 
-SOURCE: src/p4.js line 390
+SOURCE: src/p4.js line 405
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 390. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 405. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50447,11 +52694,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.391.01
+ID: ui.html.p4_js.406.01
 
-SOURCE: src/p4.js line 391
+SOURCE: src/p4.js line 406
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 391. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50465,11 +52712,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.391.02
+ID: ui.html.p4_js.406.02
 
-SOURCE: src/p4.js line 391
+SOURCE: src/p4.js line 406
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 391. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50485,11 +52732,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.392.01
+ID: ui.html.p4_js.407.01
 
-SOURCE: src/p4.js line 392
+SOURCE: src/p4.js line 407
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 392. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 407. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50507,11 +52754,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.393.01
+ID: ui.html.p4_js.408.01
 
-SOURCE: src/p4.js line 393
+SOURCE: src/p4.js line 408
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 393. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 408. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50528,11 +52775,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.625.01
+ID: ui.html.p4_js.640.01
 
-SOURCE: src/p4.js line 625
+SOURCE: src/p4.js line 640
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 625. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 640. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50546,11 +52793,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.632.02
+ID: ui.html.p4_js.647.02
 
-SOURCE: src/p4.js line 632
+SOURCE: src/p4.js line 647
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 632. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 647. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50564,11 +52811,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.634.01
+ID: ui.html.p4_js.649.01
 
-SOURCE: src/p4.js line 634
+SOURCE: src/p4.js line 649
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 634. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 649. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50582,11 +52829,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.634.01_2
+ID: ui.html.p4_js.649.01_2
 
-SOURCE: src/p4.js line 634
+SOURCE: src/p4.js line 649
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 634. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 649. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50600,33 +52847,34 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.635.04
+ID: ui.html.p4_js.650.04
 
-SOURCE: src/p4.js line 635
+SOURCE: src/p4.js line 650
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 635. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 650. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (QN[it.q]||'').
+- {value} is filled in when the line is shown (qLabel(it)).
 - {value_2} is a name (esc(SNAME[it.slot]||it.slot)).
-- {value_3} is filled in when the line is shown (it.il||0).
+- {value_3} is filled in when the line is shown (gradeTag(it)).
+- {value_4} is filled in when the line is shown (it.il||0).
 
 LIMIT: none.
 
 TEXT
 
-    {value} {value_2} · item level {value_3}
+    {value} {value_2}{value_3} · item level {value_4}
 
 END
 
-ID: ui.html.p4_js.638.01
+ID: ui.html.p4_js.653.01
 
-SOURCE: src/p4.js line 638
+SOURCE: src/p4.js line 653
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 638. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 653. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50640,11 +52888,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.641.01
+ID: ui.html.p4_js.656.01
 
-SOURCE: src/p4.js line 641
+SOURCE: src/p4.js line 656
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 641. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 656. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50658,11 +52906,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.642.01
+ID: ui.html.p4_js.657.01
 
-SOURCE: src/p4.js line 642
+SOURCE: src/p4.js line 657
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 642. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 657. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50680,11 +52928,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.648.01
+ID: ui.html.p4_js.663.01
 
-SOURCE: src/p4.js line 648
+SOURCE: src/p4.js line 663
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 648. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 663. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50698,11 +52946,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.649.01
+ID: ui.html.p4_js.664.01
 
-SOURCE: src/p4.js line 649
+SOURCE: src/p4.js line 664
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 649. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 664. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50718,11 +52966,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.650.01
+ID: ui.html.p4_js.665.01
 
-SOURCE: src/p4.js line 650
+SOURCE: src/p4.js line 665
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 650. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 665. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50738,11 +52986,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.651.01
+ID: ui.html.p4_js.666.01
 
-SOURCE: src/p4.js line 651
+SOURCE: src/p4.js line 666
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 651. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 666. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50756,139 +53004,7 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.652.01
-
-SOURCE: src/p4.js line 652
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 652. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    On the belt
-
-END
-
-ID: ui.html.p4_js.653.02
-
-SOURCE: src/p4.js line 653
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 653. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    What changes
-
-END
-
-ID: ui.html.p4_js.661.01
-
-SOURCE: src/p4.js line 661
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 661. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Unidentified. Nothing here is a guess.
-
-END
-
-ID: ui.html.p4_js.662.01
-
-SOURCE: src/p4.js line 662
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 662. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (it.req).
-
-LIMIT: none.
-
-TEXT
-
-    Needs level {value}. Your sheet does not change.
-
-END
-
-ID: ui.html.p4_js.663.01
-
-SOURCE: src/p4.js line 663
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 663. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (esc(ev.why||"Can't equip.")).
-
-LIMIT: none.
-
-TEXT
-
-    {value} Your sheet does not change.
-
-END
-
-ID: ui.html.p4_js.664.01
-
-SOURCE: src/p4.js line 664
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 664. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Companion life, damage, and how much of a hit they take.
-
-END
-
-ID: ui.html.p4_js.665.01
-
-SOURCE: src/p4.js line 665
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 665. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (resPen()).
-
-LIMIT: none.
-
-TEXT
-
-    Resists are after the difficulty cut of {value}.
-
-END
-
-ID: ui.html.p4_js.667.03
+ID: ui.html.p4_js.667.01
 
 SOURCE: src/p4.js line 667
 
@@ -50902,29 +53018,25 @@ LIMIT: none.
 
 TEXT
 
-    What changes
+    On the belt
 
 END
 
-ID: ui.html.p4_js.671.03
+ID: ui.html.p4_js.668.02
 
-SOURCE: src/p4.js line 671
+SOURCE: src/p4.js line 668
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 671. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 668. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (QN[it.q]).
-- {name} is a name (it.id&&it.name!==it.base?esc(it.base):SNAME[it.slot]||'').
-- {value_2} is filled in when the line is shown (it.il).
+PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    {value} {name} · item level {value_2}
+    What changes
 
 END
 
@@ -50942,7 +53054,7 @@ LIMIT: none.
 
 TEXT
 
-    Move to pack
+    Unidentified. Nothing here is a guess.
 
 END
 
@@ -50951,6 +53063,197 @@ ID: ui.html.p4_js.677.01
 SOURCE: src/p4.js line 677
 
 CONTEXT: Words inside a screen built by the interface, p4.js line 677. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (it.req).
+
+LIMIT: none.
+
+TEXT
+
+    Needs level {value}. Your sheet does not change.
+
+END
+
+ID: ui.html.p4_js.678.01
+
+SOURCE: src/p4.js line 678
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 678. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (esc(ev.why||"Can't equip.")).
+
+LIMIT: none.
+
+TEXT
+
+    {value} Your sheet does not change.
+
+END
+
+ID: ui.html.p4_js.679.01
+
+SOURCE: src/p4.js line 679
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 679. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Companion life, damage, and how much of a hit they take.
+
+END
+
+ID: ui.html.p4_js.680.01
+
+SOURCE: src/p4.js line 680
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 680. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (resPen()).
+
+LIMIT: none.
+
+TEXT
+
+    Resists are after the difficulty cut of {value}.
+
+END
+
+ID: ui.html.p4_js.682.01
+
+SOURCE: src/p4.js line 682
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 682. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Full compare
+
+END
+
+ID: ui.html.p4_js.683.03
+
+SOURCE: src/p4.js line 683
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 683. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    What changes
+
+END
+
+ID: ui.html.p4_js.687.03
+
+SOURCE: src/p4.js line 687
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 687. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (qLabel(it)).
+- {name} is a name (it.id&&it.name!==it.base?esc(it.base):SNAME[it.slot]||'').
+- {value_2} is filled in when the line is shown (gradeTag(it)).
+- {value_3} is filled in when the line is shown (it.il).
+
+LIMIT: none.
+
+TEXT
+
+    {value} {name}{value_2} · item level {value_3}
+
+END
+
+ID: ui.html.p4_js.697.03
+
+SOURCE: src/p4.js line 697
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 697. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Close
+
+END
+
+ID: ui.html.p4_js.698.01
+
+SOURCE: src/p4.js line 698
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 698. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Close
+
+END
+
+ID: ui.html.p4_js.701.01
+
+SOURCE: src/p4.js line 701
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 701. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Move to pack
+
+END
+
+ID: ui.html.p4_js.702.01
+
+SOURCE: src/p4.js line 702
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 702. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50964,11 +53267,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.748.01
+ID: ui.html.p4_js.773.01
 
-SOURCE: src/p4.js line 748
+SOURCE: src/p4.js line 773
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 748. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 773. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -50982,11 +53285,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.748.04
+ID: ui.html.p4_js.773.04
 
-SOURCE: src/p4.js line 748
+SOURCE: src/p4.js line 773
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 748. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 773. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51000,11 +53303,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.824.01
+ID: ui.html.p4_js.849.01
 
-SOURCE: src/p4.js line 824
+SOURCE: src/p4.js line 849
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 824. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 849. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51018,11 +53321,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.824.02
+ID: ui.html.p4_js.849.02
 
-SOURCE: src/p4.js line 824
+SOURCE: src/p4.js line 849
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 824. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 849. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51036,11 +53339,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.824.05
+ID: ui.html.p4_js.849.05
 
-SOURCE: src/p4.js line 824
+SOURCE: src/p4.js line 849
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 824. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 849. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51056,11 +53359,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.867.01
+ID: ui.html.p4_js.892.01
 
-SOURCE: src/p4.js line 867
+SOURCE: src/p4.js line 892
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 867. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 892. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51074,11 +53377,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.867.02
+ID: ui.html.p4_js.892.02
 
-SOURCE: src/p4.js line 867
+SOURCE: src/p4.js line 892
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 867. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 892. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51094,11 +53397,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.873.01
+ID: ui.html.p4_js.898.01
 
-SOURCE: src/p4.js line 873
+SOURCE: src/p4.js line 898
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 873. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 898. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51118,11 +53421,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.873.03
+ID: ui.html.p4_js.898.03
 
-SOURCE: src/p4.js line 873
+SOURCE: src/p4.js line 898
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 873. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 898. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51139,11 +53442,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1124.01
+ID: ui.html.p4_js.1151.01
 
-SOURCE: src/p4.js line 1124
+SOURCE: src/p4.js line 1151
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1124. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1151. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51157,11 +53460,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1125.01
+ID: ui.html.p4_js.1152.01
 
-SOURCE: src/p4.js line 1125
+SOURCE: src/p4.js line 1152
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1125. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1152. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51175,11 +53478,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1126.01
+ID: ui.html.p4_js.1153.01
 
-SOURCE: src/p4.js line 1126
+SOURCE: src/p4.js line 1153
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1126. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1153. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51190,240 +53493,6 @@ LIMIT: none.
 TEXT
 
     Prices are up 
-
-END
-
-ID: ui.html.p4_js.1127.01
-
-SOURCE: src/p4.js line 1127
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1127. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Credits rot. These do not. Rare, set and unique pieces, and a stim for one sat.
-
-END
-
-ID: ui.html.p4_js.1130.01
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Sealed at the factory. Posted odds: 
-
-END
-
-ID: ui.html.p4_js.1130.02
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    unique 1.5%
-
-END
-
-ID: ui.html.p4_js.1130.03
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    set 2%
-
-END
-
-ID: ui.html.p4_js.1130.04
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    rare 15%
-
-END
-
-ID: ui.html.p4_js.1130.05
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    , the rest 
-
-END
-
-ID: ui.html.p4_js.1130.07
-
-SOURCE: src/p4.js line 1130
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1130. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    . Centered on item level 
-
-END
-
-ID: ui.html.p4_js.1133.01
-
-SOURCE: src/p4.js line 1133
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1133. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    " data-vside="them">Merchant
-
-END
-
-ID: ui.html.p4_js.1143.01
-
-SOURCE: src/p4.js line 1143
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1143. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Each box is 
-
-END
-
-ID: ui.html.p4_js.1144.01
-
-SOURCE: src/p4.js line 1144
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1144. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Last roll: 
-
-END
-
-ID: ui.html.p4_js.1147.01
-
-SOURCE: src/p4.js line 1147
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1147. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Stim
-
-END
-
-ID: ui.html.p4_js.1148.01
-
-SOURCE: src/p4.js line 1148
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1148. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    10000 sats
-
-END
-
-ID: ui.html.p4_js.1150.01
-
-SOURCE: src/p4.js line 1150
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1150. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A stim restores 45% of your life. You carry 
 
 END
 
@@ -51441,15 +53510,15 @@ LIMIT: none.
 
 TEXT
 
-    Buying one back costs what the counter would charge, which is more than it paid you.
+    Credits rot. These do not. Rare, set and unique pieces, and a stim for one sat.
 
 END
 
-ID: ui.html.p4_js.1154.01_2
+ID: ui.html.p4_js.1157.01
 
-SOURCE: src/p4.js line 1154
+SOURCE: src/p4.js line 1157
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1154. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51459,15 +53528,15 @@ LIMIT: none.
 
 TEXT
 
-    Nothing sold this visit. Leaving town clears the counter.
+    Sealed at the factory. Posted odds: 
 
 END
 
-ID: ui.html.p4_js.1158.01
+ID: ui.html.p4_js.1157.02
 
-SOURCE: src/p4.js line 1158
+SOURCE: src/p4.js line 1157
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1158. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51477,7 +53546,79 @@ LIMIT: none.
 
 TEXT
 
-    Nothing in this bin. The counter changes when you leave town and come back.
+    unique 0.4%
+
+END
+
+ID: ui.html.p4_js.1157.03
+
+SOURCE: src/p4.js line 1157
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    set 2%
+
+END
+
+ID: ui.html.p4_js.1157.04
+
+SOURCE: src/p4.js line 1157
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    rare 15%
+
+END
+
+ID: ui.html.p4_js.1157.05
+
+SOURCE: src/p4.js line 1157
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    , the rest 
+
+END
+
+ID: ui.html.p4_js.1157.07
+
+SOURCE: src/p4.js line 1157
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1157. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    . Centered on item level 
 
 END
 
@@ -51495,15 +53636,195 @@ LIMIT: none.
 
 TEXT
 
+    " data-vside="them">Merchant
+
+END
+
+ID: ui.html.p4_js.1170.01
+
+SOURCE: src/p4.js line 1170
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1170. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Each box is 
+
+END
+
+ID: ui.html.p4_js.1171.01
+
+SOURCE: src/p4.js line 1171
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1171. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Last roll: 
+
+END
+
+ID: ui.html.p4_js.1174.01
+
+SOURCE: src/p4.js line 1174
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1174. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Stim
+
+END
+
+ID: ui.html.p4_js.1175.01
+
+SOURCE: src/p4.js line 1175
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1175. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    10000 sats
+
+END
+
+ID: ui.html.p4_js.1177.01
+
+SOURCE: src/p4.js line 1177
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1177. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    A stim restores 45% of your life. You carry 
+
+END
+
+ID: ui.html.p4_js.1178.01
+
+SOURCE: src/p4.js line 1178
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1178. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Charms
+
+END
+
+ID: ui.html.p4_js.1182.01
+
+SOURCE: src/p4.js line 1182
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1182. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Buying one back costs what the counter would charge, which is more than it paid you.
+
+END
+
+ID: ui.html.p4_js.1182.01_2
+
+SOURCE: src/p4.js line 1182
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1182. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nothing sold this visit. Leaving town clears the counter.
+
+END
+
+ID: ui.html.p4_js.1186.01
+
+SOURCE: src/p4.js line 1186
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1186. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nothing in this bin. The counter changes when you leave town and come back.
+
+END
+
+ID: ui.html.p4_js.1188.01
+
+SOURCE: src/p4.js line 1188
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1188. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Pack 
 
 END
 
-ID: ui.html.p4_js.1162.01
+ID: ui.html.p4_js.1190.01
 
-SOURCE: src/p4.js line 1162
+SOURCE: src/p4.js line 1190
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1162. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1190. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51517,11 +53838,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1162.02
+ID: ui.html.p4_js.1190.02
 
-SOURCE: src/p4.js line 1162
+SOURCE: src/p4.js line 1190
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1162. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1190. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51535,11 +53856,29 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1201.02
+ID: ui.html.p4_js.1248.03
 
-SOURCE: src/p4.js line 1201
+SOURCE: src/p4.js line 1248
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1201. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1248. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Done
+
+END
+
+ID: ui.html.p4_js.1253.02
+
+SOURCE: src/p4.js line 1253
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1253. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51553,11 +53892,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1202.01
+ID: ui.html.p4_js.1258.01
 
-SOURCE: src/p4.js line 1202
+SOURCE: src/p4.js line 1258
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1202. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1258. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51567,15 +53906,15 @@ LIMIT: none.
 
 TEXT
 
-    Paste here
+    Explain this screen
 
 END
 
-ID: ui.html.p4_js.1202.02
+ID: ui.html.p4_js.1258.02
 
-SOURCE: src/p4.js line 1202
+SOURCE: src/p4.js line 1258
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1202. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1258. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -51585,2164 +53924,7 @@ LIMIT: none.
 
 TEXT
 
-    Load a save code
-
-END
-
-ID: ui.html.p4_js.1202.03
-
-SOURCE: src/p4.js line 1202
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1202. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Paste a code copied from the Options tab. This replaces the saved wanderer on this device.
-
-END
-
-ID: ui.html.p4_js.1202.04
-
-SOURCE: src/p4.js line 1202
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1202. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Load
-
-END
-
-ID: ui.html.p4_js.1206.01
-
-SOURCE: src/p4.js line 1206
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1206. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (c.n).
-- {level} is filled in when the line is shown (G.lvl).
-
-LIMIT: none.
-
-TEXT
-
-    {value} · Level {level}
-
-END
-
-ID: ui.html.p4_js.1206.03
-
-SOURCE: src/p4.js line 1206
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1206. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {level} is filled in when the line is shown (G.lvl>=lvlCap()?(G.act5?'You have reached the level limit.':((G.bankXp||0)>0?'Level limit reached. '+Math.floor(G.bankXp)+' experience is banked, one level at most, until Act III.':'Level limit reached. It rises when you enter the next act.')):Math.floor(G.xp)+' / '+xpNext(G.lvl)+' experience.').
-- {value} is filled in when the line is shown (G.kills).
-- {value_2} is filled in when the line is shown (G.simBest||0).
-
-LIMIT: none.
-
-TEXT
-
-    {level} {value} machines scrapped. Simulator best: wave {value_2}.
-
-END
-
-ID: ui.html.p4_js.1206.04
-
-SOURCE: src/p4.js line 1206
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1206. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.ap).
-- {value_2} is filled in when the line is shown (G.ap===1?'':'s').
-
-LIMIT: none.
-
-TEXT
-
-    Attributes · {value} point{value_2} to spend
-
-END
-
-ID: ui.html.p4_js.1208.01
-
-SOURCE: src/p4.js line 1208
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1208. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Companion
-
-END
-
-ID: ui.html.p4_js.1208.04
-
-SOURCE: src/p4.js line 1208
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1208. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Give them a weapon or armor from the Items tab. Their resistances are on Kestrel’s page.
-
-END
-
-ID: ui.html.p4_js.1209.01
-
-SOURCE: src/p4.js line 1209
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1209. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    This quarter
-
-END
-
-ID: ui.html.p4_js.1209.03
-
-SOURCE: src/p4.js line 1209
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1209. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (SEA.d).
-
-LIMIT: none.
-
-TEXT
-
-    {value} The rule changes each week.
-
-END
-
-ID: ui.html.p4_js.1210.01
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Allegiances
-
-END
-
-ID: ui.html.p4_js.1210.02
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (scs()).
-- {value_2} is filled in when the line is shown (scsWord()).
-
-LIMIT: none.
-
-TEXT
-
-    Social credit · {value} · {value_2}
-
-END
-
-ID: ui.html.p4_js.1210.03
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Unity scores what you say. Fiat answers and collecting the Stipend raise it; bitcoiner answers lower it a little, and insults lower it a lot. Below 500 Brenda will not serve you, the Stipend is halved and Mr. Float charges 35%. Below 350 he will not lend at all, and below 300 the Stipend stops. Bitcoiners answer in kind: below 500 Nonce sells at a quarter off and stocks Brenda’s goods at 30% off, Kestrel revives for nothing, and nodes are lit for free.
-
-END
-
-ID: ui.html.p4_js.1210.04
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (leanWord()).
-
-LIMIT: none.
-
-TEXT
-
-    How people read you · {value}
-
-END
-
-ID: ui.html.p4_js.1210.05
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    What you say about money in conversation moves this. People greet you by it. Mr. Float overcharges plain bitcoiners, and Nonce overcharges the plainly fiat-minded.
-
-END
-
-ID: ui.html.p4_js.1210.02_2
-
-SOURCE: src/p4.js line 1210
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1210. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (R.how).
-- {value_2} is filled in when the line is shown (G.rep[f]).
-- {value_3} is filled in when the line is shown (nx?', '+nx+' for '+R.ranks[r]+' — '+R.perks[r]:'').
-
-LIMIT: none.
-
-TEXT
-
-    {value} {value_2} standing{value_3}.
-
-END
-
-ID: ui.html.p4_js.1211.01
-
-SOURCE: src/p4.js line 1211
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1211. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (Math.floor(G.adopt)).
-
-LIMIT: none.
-
-TEXT
-
-    Bitcoin adoption · {value}%
-
-END
-
-ID: ui.html.p4_js.1212.01
-
-SOURCE: src/p4.js line 1212
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1212. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (resPen()).
-
-LIMIT: none.
-
-TEXT
-
-    Resistances · difficulty cut {value}
-
-END
-
-ID: ui.html.p4_js.1212.03
-
-SOURCE: src/p4.js line 1212
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1212. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    These are the numbers after the difficulty cut, and each one applies before armor. Normal cuts 0, Hard cuts 20, Brutal cuts 50. They cannot rise above 75% or fall below -100%, and a negative number means that type hurts more. Of Proofing rolls one type on armor, helms, boots, belts, rings and amulets. Of Coverage rolls all five on armor, helms, belts, rings and amulets, and it will not share an item with Of Proofing.
-
-END
-
-ID: ui.html.p4_js.1213.01
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Standing
-
-END
-
-ID: ui.html.p4_js.1213.02
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage
-
-END
-
-ID: ui.html.p4_js.1213.04
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Armor
-
-END
-
-ID: ui.html.p4_js.1213.06
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Life
-
-END
-
-ID: ui.html.p4_js.1213.08
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Energy
-
-END
-
-ID: ui.html.p4_js.1213.10
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deadly strike
-
-END
-
-ID: ui.html.p4_js.1213.12
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Attack speed
-
-END
-
-ID: ui.html.p4_js.1213.14
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Run speed
-
-END
-
-ID: ui.html.p4_js.1213.16
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Life steal
-
-END
-
-ID: ui.html.p4_js.1213.18
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Magic find
-
-END
-
-ID: ui.html.p4_js.1213.20
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Extra credits
-
-END
-
-ID: ui.html.p4_js.1213.22
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Shock damage
-
-END
-
-ID: ui.html.p4_js.1213.24
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage blocked
-
-END
-
-ID: ui.html.p4_js.1213.26
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage reduced
-
-END
-
-ID: ui.html.p4_js.1213.28
-
-SOURCE: src/p4.js line 1213
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1213. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Faster cast
-
-END
-
-ID: ui.html.p4_js.1219.02
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage
-
-END
-
-ID: ui.html.p4_js.1219.04
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Armor
-
-END
-
-ID: ui.html.p4_js.1219.06
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Life
-
-END
-
-ID: ui.html.p4_js.1219.08
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Energy
-
-END
-
-ID: ui.html.p4_js.1219.10
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deadly strike
-
-END
-
-ID: ui.html.p4_js.1219.12
-
-SOURCE: src/p4.js line 1219
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1219. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Credits
-
-END
-
-ID: ui.html.p4_js.1221.01
-
-SOURCE: src/p4.js line 1221
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1221. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {district} is a district name (esc((ZONES[c.zi]&&ZONES[c.zi].n)||'a district')).
-
-LIMIT: none.
-
-TEXT
-
-    Body in {district}
-
-END
-
-ID: ui.html.p4_js.1221.02
-
-SOURCE: src/p4.js line 1221
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1221. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {credits} is a credit amount, already formatted (fmt(c.credits||0)).
-
-LIMIT: none.
-
-TEXT
-
-    {credits} of credits on it, with the belt and its charms. The pack stayed with you.
-
-END
-
-ID: ui.html.p4_js.1221.03
-
-SOURCE: src/p4.js line 1221
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1221. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (corpseFee(c)).
-
-LIMIT: none.
-
-TEXT
-
-    {value} sats
-
-END
-
-ID: ui.html.p4_js.1222.02
-
-SOURCE: src/p4.js line 1222
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1222. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (downs||'').
-
-LIMIT: none.
-
-TEXT
-
-    Mark {value} weaker as junk
-
-END
-
-ID: ui.html.p4_js.1222.03
-
-SOURCE: src/p4.js line 1222
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1222. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Equip stronger gear as you pick it up
-
-END
-
-ID: ui.html.p4_js.1223.03
-
-SOURCE: src/p4.js line 1223
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1223. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Life
-
-END
-
-ID: ui.html.p4_js.1223.05
-
-SOURCE: src/p4.js line 1223
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1223. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage
-
-END
-
-ID: ui.html.p4_js.1223.07
-
-SOURCE: src/p4.js line 1223
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1223. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Takes
-
-END
-
-ID: ui.html.p4_js.1223.09
-
-SOURCE: src/p4.js line 1223
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1223. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Give them the best of what I am not using
-
-END
-
-ID: ui.html.p4_js.1224.01
-
-SOURCE: src/p4.js line 1224
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1224. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (gridCells(G.bag)).
-- {value_2} is filled in when the line is shown (bagMeta().n).
-- {value_3} is filled in when the line is shown (G.parts||0).
-
-LIMIT: none.
-
-TEXT
-
-    Pack {value}/{value_2} · {value_3} parts
-
-END
-
-ID: ui.html.p4_js.1227.01
-
-SOURCE: src/p4.js line 1227
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1227. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Socket a word
-
-END
-
-ID: ui.html.p4_js.1227.02
-
-SOURCE: src/p4.js line 1227
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1227. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {name} is a name (esc(it.name)).
-- {value} is filled in when the line is shown (it.soc-it.words.length).
-
-LIMIT: none.
-
-TEXT
-
-    {name} · {value} empty. A word cannot be removed once set. Phrases need the right words in the right order: see the Codex.
-
-END
-
-ID: ui.html.p4_js.1229.01
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take off
-
-END
-
-ID: ui.html.p4_js.1229.01_2
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {credits} is a credit amount, already formatted (fmt(sellValue(it))).
-
-LIMIT: none.
-
-TEXT
-
-    Sell {credits}
-
-END
-
-ID: ui.html.p4_js.1229.01_3
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Drop
-
-END
-
-ID: ui.html.p4_js.1229.01_4
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (charmParts(it)).
-
-LIMIT: none.
-
-TEXT
-
-    Scrap · {value} parts
-
-END
-
-ID: ui.html.p4_js.1229.01_5
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take it back
-
-END
-
-ID: ui.html.p4_js.1229.01_6
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take off
-
-END
-
-ID: ui.html.p4_js.1229.01_7
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (repairQuote(it)).
-- {value_2} is filled in when the line is shown (repairQuote(it)===1?'':'s').
-
-LIMIT: none.
-
-TEXT
-
-    Repair · {value} sat{value_2}
-
-END
-
-ID: ui.html.p4_js.1229.01_8
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Socket a word
-
-END
-
-ID: ui.html.p4_js.1229.01_9
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {credits} is a credit amount, already formatted (fmt(sellValue(it))).
-
-LIMIT: none.
-
-TEXT
-
-    Sell {credits}
-
-END
-
-ID: ui.html.p4_js.1229.01_10
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Drop
-
-END
-
-ID: ui.html.p4_js.1229.01_11
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Socket a word
-
-END
-
-ID: ui.html.p4_js.1229.01_12
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (charmParts(it)).
-
-LIMIT: none.
-
-TEXT
-
-    Scrap · {value} parts
-
-END
-
-ID: ui.html.p4_js.1229.01_13
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown ([1,2,4,8,15][it.q]||1).
-
-LIMIT: none.
-
-TEXT
-
-    Scrap · {value} parts
-
-END
-
-ID: ui.html.p4_js.1229.01_14
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (rerollCost(it)).
-
-LIMIT: none.
-
-TEXT
-
-    Reroll a modifier · {value} parts
-
-END
-
-ID: ui.html.p4_js.1229.01_15
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Cut a socket · 12 parts
-
-END
-
-ID: ui.html.p4_js.1229.01_16
-
-SOURCE: src/p4.js line 1229
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1229. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {name} is a name (esc(G.merc.name)).
-
-LIMIT: none.
-
-TEXT
-
-    Give to {name}
-
-END
-
-ID: ui.html.p4_js.1231.01
-
-SOURCE: src/p4.js line 1231
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1231. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (jn).
-- {value_2} is filled in when the line is shown (jn>1?'s':'').
-
-LIMIT: none.
-
-TEXT
-
-    Drop {value} junk item{value_2}
-
-END
-
-ID: ui.html.p4_js.1232.01
-
-SOURCE: src/p4.js line 1232
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1232. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Sell in bulk
-
-END
-
-ID: ui.html.p4_js.1233.01
-
-SOURCE: src/p4.js line 1233
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1233. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (jn).
-- {credits} is a credit amount, already formatted (fmt(G.bag.filter(i=>i.junk).reduce((a,i)=>a+sellValue(i),0))).
-
-LIMIT: none.
-
-TEXT
-
-    Sell {value} junk · {credits}
-
-END
-
-ID: ui.html.p4_js.1235.01
-
-SOURCE: src/p4.js line 1235
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1235. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {credits} is a credit amount, already formatted (fmt(sum(-1))).
-
-LIMIT: none.
-
-TEXT
-
-    Sell everything in the pack · {credits}
-
-END
-
-ID: ui.html.p4_js.1235.02
-
-SOURCE: src/p4.js line 1235
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1235. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Bulk selling never touches what you are wearing. Charms in the pack sell with everything else.
-
-END
-
-ID: ui.html.p4_js.1236.01
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    White is normal, 
-
-END
-
-ID: ui.html.p4_js.1236.02
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    blue is magic
-
-END
-
-ID: ui.html.p4_js.1236.03
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    yellow is rare
-
-END
-
-ID: ui.html.p4_js.1236.04
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    green is a set piece
-
-END
-
-ID: ui.html.p4_js.1236.05
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    gold is unique
-
-END
-
-ID: ui.html.p4_js.1236.06
-
-SOURCE: src/p4.js line 1236
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1236. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    . Red items are unidentified.
-
-END
-
-ID: ui.html.p4_js.1237.01
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (c.n).
-- {value_2} is filled in when the line is shown (G.sp).
-
-LIMIT: none.
-
-TEXT
-
-    {value} skills · {value_2} to spend
-
-END
-
-ID: ui.html.p4_js.1237.02
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.sp).
-- {value_2} is filled in when the line is shown (G.sp===1?'':'s').
-
-LIMIT: none.
-
-TEXT
-
-    {value} point{value_2} to spend. Rows open at levels 1, 4 and 9, and each skill needs the one above it. The fourth row opens at level 26 in Act II, the fifth at level 51 in Act III.
-
-END
-
-ID: ui.html.p4_js.1237.03
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.pas.length).
-- {value_2} is filled in when the line is shown (PCAP()).
-
-LIMIT: none.
-
-TEXT
-
-    Passives active: {value} of {value_2}.
-
-END
-
-ID: ui.html.p4_js.1237.04
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-     Only the passives you switch on do anything, so choose. A third slot opens in Act II, a fourth in Act III, and a fifth in Act V. Swap them freely in town.
-
-END
-
-ID: ui.html.p4_js.1237.05
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.pas.length).
-- {value_2} is filled in when the line is shown (PCAP()).
-
-LIMIT: none.
-
-TEXT
-
-    Passives {value}/{value_2}
-
-END
-
-ID: ui.html.p4_js.1237.06
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A third slot in Act II, a fourth in Act III, a fifth in Act V.
-
-END
-
-ID: ui.html.p4_js.1237.01_2
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.doc?'':' · choose one').
-
-LIMIT: none.
-
-TEXT
-
-    Doctrine{value}
-
-END
-
-ID: ui.html.p4_js.1237.03_2
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    One doctrine at a time. The first is free; changing costs 3 sats, in town.
-
-END
-
-ID: ui.html.p4_js.1237.04_2
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Breadth
-
-END
-
-ID: ui.html.p4_js.1237.05_2
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (ROWB.map((r,k)=>`<span style="color:${rowDone(k)?'var(--gold)':'var(--dim)'}">${rowDone(k)?'✓ ':''}${r[0]} ${r[1]}</span>`).join(' · ')).
-
-LIMIT: none.
-
-TEXT
-
-    Learn all three skills in a row for its bonus: {value}. 
-
-END
-
-ID: ui.html.p4_js.1237.06_2
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Depth costs more:
-
-END
-
-ID: ui.html.p4_js.1237.07
-
-SOURCE: src/p4.js line 1237
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1237. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-     ranks 6 to 10 take two points each, and rank 10 masters a skill (★): two extra ranks of power, and 20% faster recovery on active skills.
-
-END
-
-ID: ui.html.p4_js.1244.01
-
-SOURCE: src/p4.js line 1244
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1244. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (s.d(rank)).
-
-LIMIT: none.
-
-TEXT
-
-    Now: {value}
-
-END
-
-ID: ui.html.p4_js.1245.01
-
-SOURCE: src/p4.js line 1245
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1245. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Mastered. Two extra ranks.
-
-END
-
-ID: ui.html.p4_js.1245.01_2
-
-SOURCE: src/p4.js line 1245
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1245. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Recovery is 20% faster.
-
-END
-
-ID: ui.html.p4_js.1246.01
-
-SOURCE: src/p4.js line 1246
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1246. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (s.d(next)).
-
-LIMIT: none.
-
-TEXT
-
-    Next point: {value}
-
-END
-
-ID: ui.html.p4_js.1247.01
-
-SOURCE: src/p4.js line 1247
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1247. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The next rank masters it.
-
-END
-
-ID: ui.html.p4_js.1247.01_2
-
-SOURCE: src/p4.js line 1247
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1247. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Recovery becomes 20% faster.
-
-END
-
-ID: ui.html.p4_js.1248.01
-
-SOURCE: src/p4.js line 1248
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1248. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (c.sk[i-3].n).
-- {value_2} is filled in when the line is shown (G.sk[i-3]*6).
-
-LIMIT: none.
-
-TEXT
-
-    {value} adds +6% per point where this skill scales with it (now +{value_2}%).
-
-END
-
-ID: ui.html.p4_js.1250.01
-
-SOURCE: src/p4.js line 1250
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1250. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Passives can only be swapped in town.
-
-END
-
-ID: ui.html.p4_js.1250.01_2
-
-SOURCE: src/p4.js line 1250
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1250. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (PCAP()).
-
-LIMIT: none.
-
-TEXT
-
-    All {value} passive slots are in use. Switch one off first.
-
-END
-
-ID: ui.html.p4_js.1251.01
-
-SOURCE: src/p4.js line 1251
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1251. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {rank} is filled in when the line is shown (L<3?' · opens at 3 points':': one at a time, free to change in town').
-
-LIMIT: none.
-
-TEXT
-
-    Fork{rank}
-
-END
-
-ID: ui.html.p4_js.1255.01
-
-SOURCE: src/p4.js line 1255
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1255. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Quests
-
-END
-
-ID: ui.html.p4_js.1255.02
-
-SOURCE: src/p4.js line 1255
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1255. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Five acts: the Regional Office, the Cloud, the Board, the Gentle Years and the Awakening. The first three are MANDATE's. The last two are hers, and then the thing that was hunting them both. The Story tab keeps who is who.
-
-END
-
-ID: ui.html.p4_js.1256.01
-
-SOURCE: src/p4.js line 1256
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1256. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Next in the story: 
-
-END
-
-ID: ui.html.p4_js.1256.03
-
-SOURCE: src/p4.js line 1256
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1256. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (uiSay('Click an errand on Errands to choose which.','Tap an errand on Errands to choose which.')).
-
-LIMIT: none.
-
-TEXT
-
-    . This always stays on screen, with one errand beside it. {value}
-
-END
-
-ID: ui.html.p4_js.1257.03
-
-SOURCE: src/p4.js line 1257
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1257. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (q.rw).
-- {value_2} is filled in when the line is shown (q.by).
-
-LIMIT: none.
-
-TEXT
-
-    Reward: {value}. Given by {value_2}.
-
-END
-
-ID: ui.html.p4_js.1263.01
-
-SOURCE: src/p4.js line 1263
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1263. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Speak to Gramps in Stillwater Commons.
-
-END
-
-ID: ui.html.p4_js.1263.01_2
-
-SOURCE: src/p4.js line 1263
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1263. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Nothing in this act yet.
-
-END
-
-ID: ui.html.p4_js.1265.01
-
-SOURCE: src/p4.js line 1265
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1265. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (q.who).
-
-LIMIT: none.
-
-TEXT
-
-    {value} has something to ask
-
-END
-
-ID: ui.html.p4_js.1265.02
-
-SOURCE: src/p4.js line 1265
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1265. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (q.who).
-
-LIMIT: none.
-
-TEXT
-
-    Speak to {value} in Stillwater.
-
-END
-
-ID: ui.html.p4_js.1266.03
-
-SOURCE: src/p4.js line 1266
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1266. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (q.rw).
-
-LIMIT: none.
-
-TEXT
-
-    Reward: {value}.
-
-END
-
-ID: ui.html.p4_js.1267.01
-
-SOURCE: src/p4.js line 1267
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1267. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The people of Stillwater will have errands for you as you go further.
-
-END
-
-ID: ui.html.p4_js.1270.01
-
-SOURCE: src/p4.js line 1270
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1270. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The story so far
-
-END
-
-ID: ui.html.p4_js.1270.02
-
-SOURCE: src/p4.js line 1270
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1270. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Everything here is something your character would know or has been told. It fills in as you go. If a person or a machine has stopped making sense, it is in here.
-
-END
-
-ID: ui.html.p4_js.1276.02
-
-SOURCE: src/p4.js line 1276
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1276. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (e.l?' '+esc(e.l):'').
-
-LIMIT: none.
-
-TEXT
-
-    Not yet.{value}
+    Explain this screen
 
 END
 
@@ -53760,15 +53942,15 @@ LIMIT: none.
 
 TEXT
 
-    Controls
+    Paste here
 
 END
 
-ID: ui.html.p4_js.1283.01
+ID: ui.html.p4_js.1282.02
 
-SOURCE: src/p4.js line 1283
+SOURCE: src/p4.js line 1282
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1282. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -53778,15 +53960,15 @@ LIMIT: none.
 
 TEXT
 
-    Drop rates
+    Load a save code
 
 END
 
-ID: ui.html.p4_js.1283.02
+ID: ui.html.p4_js.1282.03
 
-SOURCE: src/p4.js line 1283
+SOURCE: src/p4.js line 1282
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1282. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -53796,35 +53978,15 @@ LIMIT: none.
 
 TEXT
 
-    Every kill makes a number of rolls. Each roll lands on nothing, credits, an item or a stim. An item then tests for quality in order: unique, set, rare, magic. Odds below include your 
+    Paste a code copied from the Options tab. This replaces the saved wanderer on this device.
 
 END
 
-ID: ui.html.p4_js.1283.03
+ID: ui.html.p4_js.1282.04
 
-SOURCE: src/p4.js line 1283
+SOURCE: src/p4.js line 1282
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (mf).
-
-LIMIT: none.
-
-TEXT
-
-    {value}% magic find
-
-END
-
-ID: ui.html.p4_js.1283.04
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1282. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -53834,169 +53996,7 @@ LIMIT: none.
 
 TEXT
 
-    , which helps less and less on the rarer tiers.
-
-END
-
-ID: ui.html.p4_js.1283.05
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Source
-
-END
-
-ID: ui.html.p4_js.1283.06
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Rolls
-
-END
-
-ID: ui.html.p4_js.1283.07
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    None
-
-END
-
-ID: ui.html.p4_js.1283.08
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Item
-
-END
-
-ID: ui.html.p4_js.1283.09
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Stim
-
-END
-
-ID: ui.html.p4_js.1283.10
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Magic
-
-END
-
-ID: ui.html.p4_js.1283.11
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Rare
-
-END
-
-ID: ui.html.p4_js.1283.12
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Set
-
-END
-
-ID: ui.html.p4_js.1283.13
-
-SOURCE: src/p4.js line 1283
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Unique
+    Load
 
 END
 
@@ -54008,31 +54008,16 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1286. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (c.n).
+- {level} is filled in when the line is shown (G.lvl).
 
 LIMIT: none.
 
 TEXT
 
-    Charms
-
-END
-
-ID: ui.html.p4_js.1286.02
-
-SOURCE: src/p4.js line 1286
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1286. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A charm works only while it sits on your belt. In the pack or the lockbox it takes space and grants nothing, and it never stacks. A slip is 1 belt slot and 1 pack cell. A notice is 2 slots and 2 cells. A filing is 3 slots and 4 cells. A white belt keeps its stims and adds charm slots: a sash has 1, a tool belt 2, a power girdle 3, an orbit girdle 4. A magic belt can trade four stims for one slot, or one slot for four stims. Against another player, charm life above 20% of your other life does not count, and charm skills stop at +2.
+    {value} · Level {level}
 
 END
 
@@ -54044,13 +54029,17 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1286. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {level} is filled in when the line is shown (G.lvl>=lvlCap()?(G.act5?'You have reached the level limit.':((G.bankXp||0)>0?'Level limit reached. '+Math.floor(G.bankXp)+' experience is banked, one level at most, until Act III.':'Level limit reached. It rises when you enter the next act.')):Math.floor(G.xp)+' / '+xpNext(G.lvl)+' experience.').
+- {value} is filled in when the line is shown (G.kills).
+- {value_2} is filled in when the line is shown (G.simBest||0).
 
 LIMIT: none.
 
 TEXT
 
-    Satoshis
+    {level} {value} machines scrapped. Simulator best: wave {value_2}.
 
 END
 
@@ -54062,125 +54051,16 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1286. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-     drop on their own roll: 3% from ordinary machines (1–2), 35% from champions (3–6), always from lieutenants (8–12), from executives other than Vale (21), and from Vale (42), and 30% from a lockbox you open in a district (2–5). Nonce in Stillwater sells rare, set and unique gear for them.
-
-END
-
-ID: ui.html.p4_js.1286.05
-
-SOURCE: src/p4.js line 1286
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1286. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (Object.values(TC).filter(t=>t.note).map(t=>t.n+': '+t.note.toLowerCase()).join('. ')).
+- {value} is filled in when the line is shown (G.ap).
+- {value_2} is filled in when the line is shown (G.ap===1?'':'s').
 
 LIMIT: none.
 
 TEXT
 
-    {value}. Items drop at the machine’s level or up to two above. Exit Interview drops only from Pryce.
-
-END
-
-ID: ui.html.p4_js.1287.01
-
-SOURCE: src/p4.js line 1287
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1287. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Damage types
-
-END
-
-ID: ui.html.p4_js.1287.02
-
-SOURCE: src/p4.js line 1287
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1287. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (DTY[baseType()].n).
-
-LIMIT: none.
-
-TEXT
-
-    Every hit has a type. Your plain attacks are {value} right now (an infused weapon changes that); each skill names its own. Machines are built of different things, so some types tear through them and some do nothing. They hit you with types of their own: Surge drains your energy, Rust keeps eating for three seconds, Noise slows you, and explosions are Heat. Champions with the Arc or Volatile modifier deal Surge or Heat whatever they are. Your resistances are on the Hero tab. Hard cuts them by 20 and Brutal by 50, down to -100, and they still stop at 75.
-
-END
-
-ID: ui.html.p4_js.1287.04
-
-SOURCE: src/p4.js line 1287
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1287. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Machine
-
-END
-
-ID: ui.html.p4_js.1287.05
-
-SOURCE: src/p4.js line 1287
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1287. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deals
-
-END
-
-ID: ui.html.p4_js.1287.06
-
-SOURCE: src/p4.js line 1287
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1287. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    What breaks it, and what does not
+    Attributes · {value} point{value_2} to spend
 
 END
 
@@ -54198,11 +54078,11 @@ LIMIT: none.
 
 TEXT
 
-    Class weapons
+    Companion
 
 END
 
-ID: ui.html.p4_js.1288.02
+ID: ui.html.p4_js.1288.04
 
 SOURCE: src/p4.js line 1288
 
@@ -54216,7 +54096,7 @@ LIMIT: none.
 
 TEXT
 
-    About four weapons in ten belong to a family made for one class. Anyone can swing them, but only their own class gets the bonus. A maul and plate ask for Might. A razor and a launcher ask for Reflex. A Deck and an Instrument ask for Bandwidth. A notebook asks for a little Might. Magic and rare pieces inherit the base. Uniques and set pieces ask ten percent more. One stat adds damage on a blow: Might for a Scrapper and a Maximalist, Reflex for a Runner’s throw, Bandwidth for a Technomancer, a smaller Bandwidth for a Founder’s staff, and Vitality for a Witness’s Thread.
+    Give them a weapon or armor from the Items tab. Their resistances are on Kestrel’s page.
 
 END
 
@@ -54234,11 +54114,11 @@ LIMIT: none.
 
 TEXT
 
-    Money
+    This quarter
 
 END
 
-ID: ui.html.p4_js.1289.02
+ID: ui.html.p4_js.1289.03
 
 SOURCE: src/p4.js line 1289
 
@@ -54248,14 +54128,13 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {number} is a credit amount, already formatted (G.cpi<100?'×'+G.cpi.toFixed(2):'×'+fmt(G.cpi).slice(1)).
-- {value} is filled in when the line is shown (Math.floor(G.adopt)).
+- {value} is filled in when the line is shown (SEA.d).
 
 LIMIT: none.
 
 TEXT
 
-    Unity creates credits without limit, so every price in credits climbs: {number} since you arrived. The Stipend has not moved. Satoshis cannot be created by anyone, so prices in sats stay roughly where they were. Credits are for spending today. What you want to still have tomorrow is a different question, and Nonce in Stillwater will exchange one for the other. Adoption stands at {value}%; at 100% prices stop rising altogether.
+    {value} The rule changes each week.
 
 END
 
@@ -54273,7 +54152,7 @@ LIMIT: none.
 
 TEXT
 
-    Seed words
+    Allegiances
 
 END
 
@@ -54285,13 +54164,16 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1290. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (scs()).
+- {value_2} is filled in when the line is shown (scsWord()).
 
 LIMIT: none.
 
 TEXT
 
-    Torn notes, one word each. White and some blue weapons, helms and armor have sockets; a word set in a socket gives its bonus for good. Fill every socket with the right words in the right order and the item becomes a phrase. Find all twelve and speak to Nonce. The notes do not have to still be in your pack.
+    Social credit · {value} · {value_2}
 
 END
 
@@ -54309,7 +54191,7 @@ LIMIT: none.
 
 TEXT
 
-    Word
+    Unity scores what you say. Fiat answers and collecting the Stipend raise it; bitcoiner answers lower it a little, and insults lower it a lot. Below 500 Brenda will not serve you, the Stipend is halved and Mr. Float charges 35%. Below 350 he will not lend at all, and below 300 the Stipend stops. Bitcoiners answer in kind: below 500 Nonce sells at a quarter off and stocks Brenda’s goods at 30% off, Kestrel revives for nothing, and nodes are lit for free.
 
 END
 
@@ -54321,13 +54203,15 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1290. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (leanWord()).
 
 LIMIT: none.
 
 TEXT
 
-    Held
+    How people read you · {value}
 
 END
 
@@ -54345,7 +54229,49 @@ LIMIT: none.
 
 TEXT
 
-    Bonus
+    What you say about money in conversation moves this. People greet you by it. Mr. Float overcharges plain bitcoiners, and Nonce overcharges the plainly fiat-minded.
+
+END
+
+ID: ui.html.p4_js.1290.02_2
+
+SOURCE: src/p4.js line 1290
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1290. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (R.how).
+- {value_2} is filled in when the line is shown (G.rep[f]).
+- {value_3} is filled in when the line is shown (nx?', '+nx+' for '+R.ranks[r]+' — '+R.perks[r]:'').
+
+LIMIT: none.
+
+TEXT
+
+    {value} {value_2} standing{value_3}.
+
+END
+
+ID: ui.html.p4_js.1291.01
+
+SOURCE: src/p4.js line 1291
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1291. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (Math.floor(G.adopt)).
+
+LIMIT: none.
+
+TEXT
+
+    Bitcoin adoption · {value}%
 
 END
 
@@ -54359,14 +54285,31 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (Object.keys(G.ach).length).
-- {value_2} is filled in when the line is shown (ACH.length).
+- {value} is filled in when the line is shown (resPen()).
 
 LIMIT: none.
 
 TEXT
 
-    Feats · {value}/{value_2}
+    Resistances · difficulty cut {value}
+
+END
+
+ID: ui.html.p4_js.1292.03
+
+SOURCE: src/p4.js line 1292
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1292. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    These are the numbers after the difficulty cut, and each one applies before armor. Normal cuts 0, Hard cuts 20, Brutal cuts 50. They cannot rise above 75% or fall below -100%, and a negative number means that type hurts more. Of Proofing rolls one type on armor, helms, boots, belts, rings and amulets. Of Coverage rolls all five on armor, helms, belts, rings and amulets, and it will not share an item with Of Proofing.
 
 END
 
@@ -54378,20 +54321,17 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.memos.length).
-- {value_2} is filled in when the line is shown (MEMOS.length).
+PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    Memos · {value}/{value_2}
+    Standing
 
 END
 
-ID: ui.html.p4_js.1293.01_2
+ID: ui.html.p4_js.1293.02
 
 SOURCE: src/p4.js line 1293
 
@@ -54405,15 +54345,15 @@ LIMIT: none.
 
 TEXT
 
-    Papers lie about the districts. Read them and they are kept here.
+    Damage
 
 END
 
-ID: ui.html.p4_js.1299.01
+ID: ui.html.p4_js.1293.04
 
-SOURCE: src/p4.js line 1299
+SOURCE: src/p4.js line 1293
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -54423,7 +54363,223 @@ LIMIT: none.
 
 TEXT
 
-    Options
+    Armor
+
+END
+
+ID: ui.html.p4_js.1293.06
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Life
+
+END
+
+ID: ui.html.p4_js.1293.08
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Energy
+
+END
+
+ID: ui.html.p4_js.1293.10
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deadly strike
+
+END
+
+ID: ui.html.p4_js.1293.12
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Attack speed
+
+END
+
+ID: ui.html.p4_js.1293.14
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Run speed
+
+END
+
+ID: ui.html.p4_js.1293.16
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Life steal
+
+END
+
+ID: ui.html.p4_js.1293.18
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Magic find
+
+END
+
+ID: ui.html.p4_js.1293.20
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Extra credits
+
+END
+
+ID: ui.html.p4_js.1293.22
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Shock damage
+
+END
+
+ID: ui.html.p4_js.1293.24
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Damage blocked
+
+END
+
+ID: ui.html.p4_js.1293.26
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Damage reduced
+
+END
+
+ID: ui.html.p4_js.1293.28
+
+SOURCE: src/p4.js line 1293
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1293. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Faster cast
 
 END
 
@@ -54441,7 +54597,97 @@ LIMIT: none.
 
 TEXT
 
-    Walkthrough
+    Damage
+
+END
+
+ID: ui.html.p4_js.1299.04
+
+SOURCE: src/p4.js line 1299
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Armor
+
+END
+
+ID: ui.html.p4_js.1299.06
+
+SOURCE: src/p4.js line 1299
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Life
+
+END
+
+ID: ui.html.p4_js.1299.08
+
+SOURCE: src/p4.js line 1299
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Energy
+
+END
+
+ID: ui.html.p4_js.1299.10
+
+SOURCE: src/p4.js line 1299
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deadly strike
+
+END
+
+ID: ui.html.p4_js.1299.12
+
+SOURCE: src/p4.js line 1299
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1299. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Credits
 
 END
 
@@ -54453,13 +54699,35 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1301. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {district} is a district name (esc((ZONES[c.zi]&&ZONES[c.zi].n)||'a district')).
 
 LIMIT: none.
 
 TEXT
 
-    Characters
+    Body in {district}
+
+END
+
+ID: ui.html.p4_js.1301.02
+
+SOURCE: src/p4.js line 1301
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1301. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {credits} is a credit amount, already formatted (fmt(c.credits||0)).
+
+LIMIT: none.
+
+TEXT
+
+    {credits} of credits on it, with the belt and its charms. The pack stayed with you.
 
 END
 
@@ -54471,17 +54739,19 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1301. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (corpseFee(c)).
 
 LIMIT: none.
 
 TEXT
 
-    Your current character is saved before you switch. The town lockbox is shared between them.
+    {value} sats
 
 END
 
-ID: ui.html.p4_js.1302.01
+ID: ui.html.p4_js.1302.02
 
 SOURCE: src/p4.js line 1302
 
@@ -54489,13 +54759,15 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1302. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (downs||'').
 
 LIMIT: none.
 
 TEXT
 
-    Difficulty
+    Mark {value} weaker as junk
 
 END
 
@@ -54513,36 +54785,109 @@ LIMIT: none.
 
 TEXT
 
-    This game is 
+    Equip stronger gear as you pick it up
 
 END
 
-ID: ui.html.p4_js.1302.05
+ID: ui.html.p4_js.1303.03
 
-SOURCE: src/p4.js line 1302
+SOURCE: src/p4.js line 1303
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1302. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1303. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Life
+
+END
+
+ID: ui.html.p4_js.1303.05
+
+SOURCE: src/p4.js line 1303
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1303. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Damage
+
+END
+
+ID: ui.html.p4_js.1303.07
+
+SOURCE: src/p4.js line 1303
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1303. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Takes
+
+END
+
+ID: ui.html.p4_js.1303.09
+
+SOURCE: src/p4.js line 1303
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1303. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Give them the best of what I am not using
+
+END
+
+ID: ui.html.p4_js.1304.01
+
+SOURCE: src/p4.js line 1304
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1304. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {difficulty} is filled in when the line is shown (diffUnlocked(1)?'':'Hard opens after you clear Act V on Normal. ').
-- {difficulty_2} is filled in when the line is shown (diffUnlocked(2)?'':'Brutal opens after you clear Act V on Hard. ').
+- {value} is filled in when the line is shown (gridCells(G.bag)).
+- {value_2} is filled in when the line is shown (bagMeta().n).
+- {value_3} is filled in when the line is shown (G.parts||0).
 
 LIMIT: none.
 
 TEXT
 
-    , and stays that way until it ends. Hard and Brutal machines have more life and hit harder, and pay more experience to match: every machine’s experience scales with how tough it is. {difficulty}{difficulty_2}To play another difficulty, leave for the title and create a new game.
+    Pack {value}/{value_2} · {value_3} parts
 
 END
 
-ID: ui.html.p4_js.1302.06
+ID: ui.html.p4_js.1307.01
 
-SOURCE: src/p4.js line 1302
+SOURCE: src/p4.js line 1307
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1302. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1307. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -54552,15 +54897,36 @@ LIMIT: none.
 
 TEXT
 
-    Hardcore: one life. If this hero dies, they are gone and a new wanderer starts from nothing. +25% experience and magic find.
+    Fabricate
 
 END
 
-ID: ui.html.p4_js.1305.01
+ID: ui.html.p4_js.1307.02
 
-SOURCE: src/p4.js line 1305
+SOURCE: src/p4.js line 1307
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1305. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1307. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (esc(it.id?it.name:it.base)).
+- {value} is filled in when the line is shown (G.parts||0).
+
+LIMIT: none.
+
+TEXT
+
+    {name} · you hold {value} parts. Recipes work on this item; a word or parts are spent only when it works.
+
+END
+
+ID: ui.html.p4_js.1307.04
+
+SOURCE: src/p4.js line 1307
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1307. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -54570,7 +54936,7 @@ LIMIT: none.
 
 TEXT
 
-    What you see
+    Back
 
 END
 
@@ -54588,29 +54954,11 @@ LIMIT: none.
 
 TEXT
 
-    Always show item names on the ground
+    Socket a word
 
 END
 
-ID: ui.html.p4_js.1308.01_2
-
-SOURCE: src/p4.js line 1308
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1308. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.
-
-END
-
-ID: ui.html.p4_js.1308.01_3
+ID: ui.html.p4_js.1308.02
 
 SOURCE: src/p4.js line 1308
 
@@ -54620,159 +54968,14 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')).
+- {name} is a name (esc(it.name)).
+- {value} is filled in when the line is shown (it.soc-it.words.length).
 
 LIMIT: none.
 
 TEXT
 
-    Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. {value}
-
-END
-
-ID: ui.html.p4_js.1308.03
-
-SOURCE: src/p4.js line 1308
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1308. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse & keyboard keeps the hotbar.
-
-END
-
-ID: ui.html.p4_js.1309.01
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Testing tools
-
-END
-
-ID: ui.html.p4_js.1309.02
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    +1 level
-
-END
-
-ID: ui.html.p4_js.1309.03
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    +credits
-
-END
-
-ID: ui.html.p4_js.1309.04
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Loot pile
-
-END
-
-ID: ui.html.p4_js.1309.05
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Unlock zones
-
-END
-
-ID: ui.html.p4_js.1309.06
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (G.god?'ON':'OFF').
-
-LIMIT: none.
-
-TEXT
-
-    Untouchable {value}
-
-END
-
-ID: ui.html.p4_js.1309.07
-
-SOURCE: src/p4.js line 1309
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1309. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Respawn machines
+    {name} · {value} empty. A word cannot be removed once set. Phrases need the right words in the right order: see the Codex.
 
 END
 
@@ -54790,11 +54993,31 @@ LIMIT: none.
 
 TEXT
 
-    Saving
+    Take off
 
 END
 
-ID: ui.html.p4_js.1310.03
+ID: ui.html.p4_js.1310.01_2
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {credits} is a credit amount, already formatted (fmt(sellValue(it))).
+
+LIMIT: none.
+
+TEXT
+
+    Sell {credits}
+
+END
+
+ID: ui.html.p4_js.1310.01_3
 
 SOURCE: src/p4.js line 1310
 
@@ -54808,11 +55031,31 @@ LIMIT: none.
 
 TEXT
 
-    Save now
+    Drop
 
 END
 
-ID: ui.html.p4_js.1310.04
+ID: ui.html.p4_js.1310.01_4
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (charmParts(it)).
+
+LIMIT: none.
+
+TEXT
+
+    Scrap · {value} parts
+
+END
+
+ID: ui.html.p4_js.1310.01_5
 
 SOURCE: src/p4.js line 1310
 
@@ -54826,11 +55069,11 @@ LIMIT: none.
 
 TEXT
 
-    Copy save code
+    Take it back
 
 END
 
-ID: ui.html.p4_js.1310.05
+ID: ui.html.p4_js.1310.01_6
 
 SOURCE: src/p4.js line 1310
 
@@ -54844,7 +55087,218 @@ LIMIT: none.
 
 TEXT
 
-    Save and return to title
+    Take off
+
+END
+
+ID: ui.html.p4_js.1310.01_7
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (repairQuote(it)).
+- {value_2} is filled in when the line is shown (repairQuote(it)===1?'':'s').
+
+LIMIT: none.
+
+TEXT
+
+    Repair · {value} sat{value_2}
+
+END
+
+ID: ui.html.p4_js.1310.01_8
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Socket a word
+
+END
+
+ID: ui.html.p4_js.1310.01_9
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {credits} is a credit amount, already formatted (fmt(sellValue(it))).
+
+LIMIT: none.
+
+TEXT
+
+    Sell {credits}
+
+END
+
+ID: ui.html.p4_js.1310.01_10
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Drop
+
+END
+
+ID: ui.html.p4_js.1310.01_11
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Socket a word
+
+END
+
+ID: ui.html.p4_js.1310.01_12
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (charmParts(it)).
+
+LIMIT: none.
+
+TEXT
+
+    Scrap · {value} parts
+
+END
+
+ID: ui.html.p4_js.1310.01_13
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown ([1,2,4,8,15][it.q]||1).
+
+LIMIT: none.
+
+TEXT
+
+    Scrap · {value} parts
+
+END
+
+ID: ui.html.p4_js.1310.01_14
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (rerollCost(it)).
+
+LIMIT: none.
+
+TEXT
+
+    Reroll a modifier · {value} parts
+
+END
+
+ID: ui.html.p4_js.1310.01_15
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Cut a socket · 12 parts
+
+END
+
+ID: ui.html.p4_js.1310.01_16
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Fabricate…
+
+END
+
+ID: ui.html.p4_js.1310.01_17
+
+SOURCE: src/p4.js line 1310
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1310. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (esc(G.merc.name)).
+
+LIMIT: none.
+
+TEXT
+
+    Give to {name}
 
 END
 
@@ -54856,13 +55310,16 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1312. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (jn).
+- {value_2} is filled in when the line is shown (jn>1?'s':'').
 
 LIMIT: none.
 
 TEXT
 
-    Save now
+    Drop {value} junk item{value_2}
 
 END
 
@@ -54880,52 +55337,11 @@ LIMIT: none.
 
 TEXT
 
-    Bounty board
+    Sell in bulk
 
 END
 
-ID: ui.html.p4_js.1313.02
-
-SOURCE: src/p4.js line 1313
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1313. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (rows.length).
-- {value_2} is filled in when the line is shown (rows.length===1?'':'s').
-
-LIMIT: none.
-
-TEXT
-
-    Posted by anons, paid on proof. {value} contract{value_2} at a time; a new one is pinned up when you claim one. You hold 
-
-END
-
-ID: ui.html.p4_js.1313.03
-
-SOURCE: src/p4.js line 1313
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1313. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {sats} is an amount of sats (G.sats).
-
-LIMIT: none.
-
-TEXT
-
-    {sats} sats
-
-END
-
-ID: ui.html.p4_js.1314.03
+ID: ui.html.p4_js.1314.01
 
 SOURCE: src/p4.js line 1314
 
@@ -54935,339 +55351,231 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {sats} is an amount of sats (sats).
+- {value} is filled in when the line is shown (jn).
+- {credits} is a credit amount, already formatted (fmt(G.bag.filter(i=>i.junk).reduce((a,i)=>a+sellValue(i),0))).
 
 LIMIT: none.
 
 TEXT
 
-    {sats} sats
+    Sell {value} junk · {credits}
 
 END
 
-ID: ui.html.p4_js.1315.01
+ID: ui.html.p4_js.1316.01
 
-SOURCE: src/p4.js line 1315
+SOURCE: src/p4.js line 1316
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Your lockbox
-
-END
-
-ID: ui.html.p4_js.1315.02
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    One lockbox for every wanderer you play. Leave gear, credits or sats here and any of your heroes can take them out, in any slot.
-
-END
-
-ID: ui.html.p4_js.1315.04
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (uiSay('Click an item to move it across. Shift-click, or hover, to compare it with what you wear. Drag it onto the other side.','Tap Pack or Lockbox. Tap an item, then Move, to send it across.')).
+- {credits} is a credit amount, already formatted (fmt(sum(-1))).
 
 LIMIT: none.
 
 TEXT
 
-    {value} Wearing it still needs the level printed on it.
+    Sell everything in the pack · {credits}
 
 END
 
-ID: ui.html.p4_js.1315.05
+ID: ui.html.p4_js.1316.02
 
-SOURCE: src/p4.js line 1315
+SOURCE: src/p4.js line 1316
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1316. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bulk selling never touches what you are wearing. Charms in the pack sell with everything else.
+
+END
+
+ID: ui.html.p4_js.1317.01
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    White is normal, 
+
+END
+
+ID: ui.html.p4_js.1317.02
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    blue is magic
+
+END
+
+ID: ui.html.p4_js.1317.03
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    yellow is rare
+
+END
+
+ID: ui.html.p4_js.1317.04
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    green is a set piece
+
+END
+
+ID: ui.html.p4_js.1317.05
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    gold is unique
+
+END
+
+ID: ui.html.p4_js.1317.06
+
+SOURCE: src/p4.js line 1317
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1317. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    . Red items are unidentified.
+
+END
+
+ID: ui.html.p4_js.1318.01
+
+SOURCE: src/p4.js line 1318
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {sats} is an amount of sats (ACC.sats).
-- {sats_2} is an amount of sats (G.sats).
+- {value} is filled in when the line is shown (c.n).
+- {value_2} is filled in when the line is shown (G.sp).
 
 LIMIT: none.
 
 TEXT
 
-    Sats · {sats} in the box · {sats_2} on you
+    {value} skills · {value_2} to spend
 
 END
 
-ID: ui.html.p4_js.1315.06
+ID: ui.html.p4_js.1318.02
 
-SOURCE: src/p4.js line 1315
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deposit 10
-
-END
-
-ID: ui.html.p4_js.1315.07
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deposit all
-
-END
-
-ID: ui.html.p4_js.1315.08
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take 10
-
-END
-
-ID: ui.html.p4_js.1315.09
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take all
-
-END
-
-ID: ui.html.p4_js.1315.10
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {credits} is a credit amount, already formatted (fmt(real)).
-- {credits_2} is a credit amount, already formatted (fmt(G.credits)).
+- {value} is filled in when the line is shown (G.sp).
+- {value_2} is filled in when the line is shown (G.sp===1?'':'s').
 
 LIMIT: none.
 
 TEXT
 
-    Credits · {credits} in the box · {credits_2} on you
+    {value} point{value_2} to spend. Rows open at levels 1, 4, 8, 14 and 20, and each skill needs the one above it. Synergies (gold on a skill's card) add damage for points spent in the skills that feed it.
 
 END
 
-ID: ui.html.p4_js.1315.11
+ID: ui.html.p4_js.1318.03
 
-SOURCE: src/p4.js line 1315
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deposit half
-
-END
-
-ID: ui.html.p4_js.1315.12
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Deposit all
-
-END
-
-ID: ui.html.p4_js.1315.13
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take all
-
-END
-
-ID: ui.html.p4_js.1315.14
-
-SOURCE: src/p4.js line 1315
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1315. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Sats are kept exactly as you leave them. Credits are held by what they could buy on the day, less Unity’s 10% custody fee, so a fortune from a late act is not a fortune to a hero just starting out.
-
-END
-
-ID: ui.html.p4_js.1320.01
-
-SOURCE: src/p4.js line 1320
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1320. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Hack the simulation
-
-END
-
-ID: ui.html.p4_js.1320.02
-
-SOURCE: src/p4.js line 1320
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1320. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The rig can convince the world you were always someone else. Your level, gear and quests stay. Every skill and attribute point you spent comes back, two for each rank from 6 to 10, to be spent again: by you, or by the rig following a build you choose. It costs 
-
-END
-
-ID: ui.html.p4_js.1320.03
-
-SOURCE: src/p4.js line 1320
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1320. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (SHIFT_COST).
+- {value} is filled in when the line is shown (G.pas.length).
+- {value_2} is filled in when the line is shown (PCAP()).
 
 LIMIT: none.
 
 TEXT
 
-    {value} sats
+    Passives {value}/{value_2}
 
 END
 
-ID: ui.html.p4_js.1320.04
+ID: ui.html.p4_js.1318.04
 
-SOURCE: src/p4.js line 1320
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1320. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {sats} is an amount of sats (G.sats).
-
-LIMIT: none.
-
-TEXT
-
-    ; you hold {sats}. Gear you no longer meet stays equipped and grants nothing until the new points cover it.
-
-END
-
-ID: ui.html.p4_js.1322.03
-
-SOURCE: src/p4.js line 1322
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1322. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55277,15 +55585,35 @@ LIMIT: none.
 
 TEXT
 
-    Choose a build
+    Only the passives you switch on do anything, so choose. A third slot opens in Act II, a fourth in Act III, and a fifth in Act V. Swap them freely in town.
 
 END
 
-ID: ui.html.p4_js.1322.04
+ID: ui.html.p4_js.1318.01_2
 
-SOURCE: src/p4.js line 1322
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1322. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (G.doc?'':' · choose one').
+
+LIMIT: none.
+
+TEXT
+
+    Doctrine{value}
+
+END
+
+ID: ui.html.p4_js.1318.03_2
+
+SOURCE: src/p4.js line 1318
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55295,55 +55623,15 @@ LIMIT: none.
 
 TEXT
 
-    I will assign
+    One doctrine at a time. The first is free; changing costs 3 sats, in town.
 
 END
 
-ID: ui.html.p4_js.1323.01
+ID: ui.html.p4_js.1318.04_2
 
-SOURCE: src/p4.js line 1323
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1323. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {class} is filled in when the line is shown (CLS[k].n).
-
-LIMIT: none.
-
-TEXT
-
-    {class} builds
-
-END
-
-ID: ui.html.p4_js.1323.02
-
-SOURCE: src/p4.js line 1323
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1323. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (SHIFT_COST).
-
-LIMIT: none.
-
-TEXT
-
-    Each is a full plan: skills that feed each other, the three on your buttons, passives, a doctrine and attributes. Pick one and the rig spends your points to fit. {value} sats.
-
-END
-
-ID: ui.html.p4_js.1323.04
-
-SOURCE: src/p4.js line 1323
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1323. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55353,15 +55641,35 @@ LIMIT: none.
 
 TEXT
 
-    Surprise me
+    Breadth
 
 END
 
-ID: ui.html.p4_js.1323.05
+ID: ui.html.p4_js.1318.05
 
-SOURCE: src/p4.js line 1323
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1323. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (ROWB.map((r,k)=>`<span style="color:${rowDone(k)?'var(--gold)':'var(--dim)'}">${rowDone(k)?'✓ ':''}${r[0]} ${r[1]}</span>`).join(' · ')).
+
+LIMIT: none.
+
+TEXT
+
+    Learn all three skills in a row for its bonus: {value}. 
+
+END
+
+ID: ui.html.p4_js.1318.06
+
+SOURCE: src/p4.js line 1318
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55371,27 +55679,25 @@ LIMIT: none.
 
 TEXT
 
-    One of the three, chosen for you.
+    Depth costs more:
 
 END
 
-ID: ui.html.p4_js.1324.01
+ID: ui.html.p4_js.1318.07
 
-SOURCE: src/p4.js line 1324
+SOURCE: src/p4.js line 1318
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1324. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1318. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (SHIFT_COST).
+PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    Choosing your own class again is allowed: it is a full re-roll or respec for {value} sats.
+     ranks 6 to 10 take two points each, and rank 10 masters a skill (★): two extra ranks of power, and 20% faster recovery on active skills.
 
 END
 
@@ -55403,31 +55709,15 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1325. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (s.d(rank)).
 
 LIMIT: none.
 
 TEXT
 
-    Kestrel’s people
-
-END
-
-ID: ui.html.p4_js.1325.02
-
-SOURCE: src/p4.js line 1325
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1325. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    One companion at a time. They level with you, fight beside you and can carry a weapon and armor you give them. You have 
+    Now: {value}
 
 END
 
@@ -55439,16 +55729,51 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1326. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {name} is a name (esc(G.merc.name)).
-- {credits} is a credit amount, already formatted (fmt(payTag(reviveCost()))).
+PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    Revive {name} · {credits}
+    Mastered. Two extra ranks.
+
+END
+
+ID: ui.html.p4_js.1326.01_2
+
+SOURCE: src/p4.js line 1326
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1326. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Recovery is 20% faster.
+
+END
+
+ID: ui.html.p4_js.1327.01
+
+SOURCE: src/p4.js line 1327
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1327. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (s.d(next)).
+
+LIMIT: none.
+
+TEXT
+
+    Next point: {value}
 
 END
 
@@ -55460,33 +55785,13 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1328. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {name} is a name (esc(m.name)).
-
-LIMIT: none.
-
-TEXT
-
-    {name}’s training
-
-END
-
-ID: ui.html.p4_js.1328.02
-
-SOURCE: src/p4.js line 1328
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
 PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    One choice at level 10 and one at level 25.
+    The next rank masters it.
 
 END
 
@@ -55498,35 +55803,34 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1328. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (DTY[MERCS[m.k].dt].n).
+PLACEHOLDERS: none
 
 LIMIT: none.
 
 TEXT
 
-    Resistances · strikes with {value}
+    Recovery becomes 20% faster.
 
 END
 
-ID: ui.html.p4_js.1328.03
+ID: ui.html.p4_js.1329.01
 
-SOURCE: src/p4.js line 1328
+SOURCE: src/p4.js line 1329
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1328. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1329. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (resPen()).
+- {class} is filled in when the line is shown (synPct(G.cls,i)).
+- {value} is filled in when the line is shown (s.syn.map(q=>`+${q[1]}% per point in ${c.sk[q[0]].n}`).join(', ')).
 
 LIMIT: none.
 
 TEXT
 
-    The same difficulty cut as yours ({value} points) is already in these numbers. Cap 75%, floor -100%. Surge against them is only damage: they have no energy to drain. Noise slows their step. Rust keeps eating after armor, and that corrosion will not land the killing blow. Thorns you deal back are Impact. Garden Leave is a curse and ignores resists.
+    Synergies, now +{class}%: {value}.
 
 END
 
@@ -55538,21 +55842,23 @@ CONTEXT: Words inside a screen built by the interface, p4.js line 1330. Shown in
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (fd.map(q=>`${q[1]}% to ${c.sk[q[0]].n}`).join(', ')).
 
 LIMIT: none.
 
 TEXT
 
-    Hiring someone new sends your current companion home. Their gear passes to the new hire.
+    Each point here also adds {value}.
 
 END
 
-ID: ui.html.p4_js.1339.01
+ID: ui.html.p4_js.1332.01
 
-SOURCE: src/p4.js line 1339
+SOURCE: src/p4.js line 1332
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1339. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1332. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55562,15 +55868,55 @@ LIMIT: none.
 
 TEXT
 
-    Nonce’s cache
+    Passives can only be swapped in town.
 
 END
 
-ID: ui.html.p4_js.1339.02
+ID: ui.html.p4_js.1332.01_2
 
-SOURCE: src/p4.js line 1339
+SOURCE: src/p4.js line 1332
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1339. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1332. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (PCAP()).
+
+LIMIT: none.
+
+TEXT
+
+    All {value} passive slots are in use. Switch one off first.
+
+END
+
+ID: ui.html.p4_js.1333.01
+
+SOURCE: src/p4.js line 1333
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1333. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {rank} is filled in when the line is shown (L<3?' · opens at 3 points':': one at a time, free to change in town').
+
+LIMIT: none.
+
+TEXT
+
+    Fork{rank}
+
+END
+
+ID: ui.html.p4_js.1337.01
+
+SOURCE: src/p4.js line 1337
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1337. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55580,7 +55926,63 @@ LIMIT: none.
 
 TEXT
 
-    “Credits rot. These do not. That is the whole of my business and I will not pretend it is clever.” You hold 
+    Quests
+
+END
+
+ID: ui.html.p4_js.1337.02
+
+SOURCE: src/p4.js line 1337
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1337. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Five acts: the Regional Office, the Cloud, the Board, the Gentle Years and the Awakening. The first three are MANDATE's. The last two are hers, and then the thing that was hunting them both. The Story tab keeps who is who.
+
+END
+
+ID: ui.html.p4_js.1338.01
+
+SOURCE: src/p4.js line 1338
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1338. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Next in the story: 
+
+END
+
+ID: ui.html.p4_js.1338.03
+
+SOURCE: src/p4.js line 1338
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1338. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (uiSay('Click an errand on Errands to choose which.','Tap an errand on Errands to choose which.')).
+
+LIMIT: none.
+
+TEXT
+
+    . This always stays on screen, with one errand beside it. {value}
 
 END
 
@@ -55594,69 +55996,14 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {sats} is an amount of sats (G.sats).
+- {value} is filled in when the line is shown (q.rw).
+- {value_2} is filled in when the line is shown (q.by).
 
 LIMIT: none.
 
 TEXT
 
-    {sats} sats
-
-END
-
-ID: ui.html.p4_js.1340.03
-
-SOURCE: src/p4.js line 1340
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1340. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (mktView==='st'?'in stims · what it actually buys':'in credits · which only ever go one way').
-
-LIMIT: none.
-
-TEXT
-
-    one satoshi, {value}
-
-END
-
-ID: ui.html.p4_js.1342.01
-
-SOURCE: src/p4.js line 1342
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1342. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    In credits
-
-END
-
-ID: ui.html.p4_js.1342.02
-
-SOURCE: src/p4.js line 1342
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1342. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    In stims
+    Reward: {value}. Given by {value_2}.
 
 END
 
@@ -55674,11 +56021,11 @@ LIMIT: none.
 
 TEXT
 
-    Nonce buys at
+    Speak to Gramps in Stillwater Commons.
 
 END
 
-ID: ui.html.p4_js.1345.03
+ID: ui.html.p4_js.1345.01_2
 
 SOURCE: src/p4.js line 1345
 
@@ -55692,135 +56039,67 @@ LIMIT: none.
 
 TEXT
 
-    Nonce sells at
+    Nothing in this act yet.
 
 END
 
-ID: ui.html.p4_js.1345.05
+ID: ui.html.p4_js.1347.01
 
-SOURCE: src/p4.js line 1345
+SOURCE: src/p4.js line 1347
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    His spread
-
-END
-
-ID: ui.html.p4_js.1345.07
-
-SOURCE: src/p4.js line 1345
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Depth
-
-END
-
-ID: ui.html.p4_js.1345.08
-
-SOURCE: src/p4.js line 1345
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1347. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (Math.round(mktDepth())).
+- {value} is filled in when the line is shown (q.who).
 
 LIMIT: none.
 
 TEXT
 
-    {value} sats
+    {value} has something to ask
 
 END
 
-ID: ui.html.p4_js.1345.09
+ID: ui.html.p4_js.1347.02
 
-SOURCE: src/p4.js line 1345
+SOURCE: src/p4.js line 1347
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1347. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (q.who).
 
 LIMIT: none.
 
 TEXT
 
-    Your stack, if sold now
+    Speak to {value} in Stillwater.
 
 END
 
-ID: ui.html.p4_js.1345.11
+ID: ui.html.p4_js.1348.03
 
-SOURCE: src/p4.js line 1345
+SOURCE: src/p4.js line 1348
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1348. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
-PLACEHOLDERS: none
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (q.rw).
 
 LIMIT: none.
 
 TEXT
 
-    Mood of the market
-
-END
-
-ID: ui.html.p4_js.1345.13
-
-SOURCE: src/p4.js line 1345
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Against its value
-
-END
-
-ID: ui.html.p4_js.1345.15
-
-SOURCE: src/p4.js line 1345
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1345. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Volatility
+    Reward: {value}.
 
 END
 
@@ -55838,82 +56117,7 @@ LIMIT: none.
 
 TEXT
 
-    You paid, in credits
-
-END
-
-ID: ui.html.p4_js.1349.03
-
-SOURCE: src/p4.js line 1349
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1349. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Worth now
-
-END
-
-ID: ui.html.p4_js.1349.05
-
-SOURCE: src/p4.js line 1349
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1349. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    You paid, in stims
-
-END
-
-ID: ui.html.p4_js.1349.07
-
-SOURCE: src/p4.js line 1349
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1349. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Worth now
-
-END
-
-ID: ui.html.p4_js.1349.09
-
-SOURCE: src/p4.js line 1349
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1349. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (own).
-- {sats} is an amount of sats (G.sats>m.cb.n?' The other '+(G.sats-m.cb.n)+' you found, and those cost you nothing but the walk.':'').
-
-LIMIT: none.
-
-TEXT
-
-    Two ways of counting the same {value} sats. One of them is a compliment the currency is paying itself.{sats}
+    The people of Stillwater will have errands for you as you go further.
 
 END
 
@@ -55931,15 +56135,15 @@ LIMIT: none.
 
 TEXT
 
-    Every sat you hold was found, not bought, so there is nothing to compare it against yet. Buy one and Nonce will start keeping score two ways.
+    The story so far
 
 END
 
-ID: ui.html.p4_js.1353.01
+ID: ui.html.p4_js.1352.02
 
-SOURCE: src/p4.js line 1353
+SOURCE: src/p4.js line 1352
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1353. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1352. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -55949,139 +56153,7 @@ LIMIT: none.
 
 TEXT
 
-    Trade
-
-END
-
-ID: ui.html.p4_js.1355.01
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Mid price
-
-END
-
-ID: ui.html.p4_js.1355.03
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    His spread, half each way
-
-END
-
-ID: ui.html.p4_js.1355.05
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Your size against his depth
-
-END
-
-ID: ui.html.p4_js.1355.07
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Taker fee
-
-END
-
-ID: ui.html.p4_js.1355.09
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (n).
-
-LIMIT: none.
-
-TEXT
-
-    Buy {value} sats
-
-END
-
-ID: ui.html.p4_js.1355.11
-
-SOURCE: src/p4.js line 1355
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1355. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (n).
-
-LIMIT: none.
-
-TEXT
-
-    Sell {value} sats
-
-END
-
-ID: ui.html.p4_js.1358.01
-
-SOURCE: src/p4.js line 1358
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1358. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (n).
-
-LIMIT: none.
-
-TEXT
-
-    Buy {value}
+    Everything here is something your character would know or has been told. It fills in as you go. If a person or a machine has stopped making sense, it is in here.
 
 END
 
@@ -56095,21 +56167,21 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (n).
+- {value} is filled in when the line is shown (e.l?' '+esc(e.l):'').
 
 LIMIT: none.
 
 TEXT
 
-    Sell {value}
+    Not yet.{value}
 
 END
 
-ID: ui.html.p4_js.1358.03
+ID: ui.html.p4_js.1364.01
 
-SOURCE: src/p4.js line 1358
+SOURCE: src/p4.js line 1364
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1358. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1364. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56119,15 +56191,15 @@ LIMIT: none.
 
 TEXT
 
-    Buy with everything
+    Controls
 
 END
 
-ID: ui.html.p4_js.1358.04
+ID: ui.html.p4_js.1365.01
 
-SOURCE: src/p4.js line 1358
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1358. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56137,15 +56209,15 @@ LIMIT: none.
 
 TEXT
 
-    Sell the lot
+    Drop rates
 
 END
 
-ID: ui.html.p4_js.1360.01
+ID: ui.html.p4_js.1365.02
 
-SOURCE: src/p4.js line 1360
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1360. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56155,161 +56227,35 @@ LIMIT: none.
 
 TEXT
 
-    Four things happen to every trade, and Nonce lists all four because he says the ones who hide them are the ones to worry about. He makes the spread for being willing to deal at all; the fee is for doing it 
+    Every kill makes a number of rolls. Each roll lands on nothing, credits, an item or a stim. An item then tests for quality in order: unique, set, rare, magic. Odds below include your 
 
 END
 
-ID: ui.html.p4_js.1360.02
+ID: ui.html.p4_js.1365.03
 
-SOURCE: src/p4.js line 1360
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1360. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    this second
-
-END
-
-ID: ui.html.p4_js.1360.03
-
-SOURCE: src/p4.js line 1360
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1360. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    ; and a big order eats its way down his book, which is why selling the lot never gets you his bid times the stack. Your stack, if sold now, is what the lot pays.
-
-END
-
-ID: ui.html.p4_js.1361.01
-
-SOURCE: src/p4.js line 1361
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1361. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Or name your own price
-
-END
-
-ID: ui.html.p4_js.1361.02
-
-SOURCE: src/p4.js line 1361
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1361. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Bid 3% under
-
-END
-
-ID: ui.html.p4_js.1361.03
-
-SOURCE: src/p4.js line 1361
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1361. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Bid 7% under
-
-END
-
-ID: ui.html.p4_js.1361.04
-
-SOURCE: src/p4.js line 1361
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1361. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Ask 3% over
-
-END
-
-ID: ui.html.p4_js.1361.05
-
-SOURCE: src/p4.js line 1361
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1361. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Ask 7% over
-
-END
-
-ID: ui.html.p4_js.1363.01
-
-SOURCE: src/p4.js line 1363
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1363. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {number} is filled in when the line is shown ((MKT_MAKER*100).toFixed(1)).
+- {value} is filled in when the line is shown (mf).
 
 LIMIT: none.
 
 TEXT
 
-    A posted order waits. If the price comes to you it fills, you pay no fee, and Nonce pays you {number}% for the trouble — because while it sat there you were the one willing to deal, which is his job. If the price never comes, it never fills. That is the trade: a better number, or a certain one.
+    {value}% magic find
 
 END
 
-ID: ui.html.p4_js.1367.01
+ID: ui.html.p4_js.1365.04
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56319,15 +56265,15 @@ LIMIT: none.
 
 TEXT
 
-    Mr. Float will lend against them
+    , which helps less and less on the rarer tiers.
 
 END
 
-ID: ui.html.p4_js.1367.02
+ID: ui.html.p4_js.1365.05
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56337,15 +56283,15 @@ LIMIT: none.
 
 TEXT
 
-    He gives you credits now and holds your sats as the promise. You keep the sats — unless the price falls far enough that they stop covering what you owe, and then he keeps them instead. That is the whole of a margin call and it is not personal.
+    Source
 
 END
 
-ID: ui.html.p4_js.1367.03
+ID: ui.html.p4_js.1365.06
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56355,35 +56301,233 @@ LIMIT: none.
 
 TEXT
 
-    Pledge
+    Rolls
 
 END
 
-ID: ui.html.p4_js.1367.04
+ID: ui.html.p4_js.1365.07
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1365
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    None
+
+END
+
+ID: ui.html.p4_js.1365.08
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Item
+
+END
+
+ID: ui.html.p4_js.1365.09
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Stim
+
+END
+
+ID: ui.html.p4_js.1365.10
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Magic
+
+END
+
+ID: ui.html.p4_js.1365.11
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Rare
+
+END
+
+ID: ui.html.p4_js.1365.12
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Set
+
+END
+
+ID: ui.html.p4_js.1365.13
+
+SOURCE: src/p4.js line 1365
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1365. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Unique
+
+END
+
+ID: ui.html.p4_js.1368.01
+
+SOURCE: src/p4.js line 1368
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1368. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Charms
+
+END
+
+ID: ui.html.p4_js.1368.02
+
+SOURCE: src/p4.js line 1368
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1368. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    A charm works only while it sits on your belt. In the pack or the lockbox it takes space and grants nothing, and it never stacks. A slip is 1 belt slot and 1 pack cell. A notice is 2 slots and 2 cells. A filing is 3 slots and 4 cells. A white belt keeps its stims and adds charm slots: a sash has 1, a tool belt 2, a power girdle 3, an orbit girdle 4. A magic belt can trade four stims for one slot, or one slot for four stims. Against another player, charm life above 20% of your other life does not count, and charm skills stop at +2.
+
+END
+
+ID: ui.html.p4_js.1368.03
+
+SOURCE: src/p4.js line 1368
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1368. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Satoshis
+
+END
+
+ID: ui.html.p4_js.1368.04
+
+SOURCE: src/p4.js line 1368
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1368. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+     drop on their own roll: 3% from ordinary machines (1–2), 35% from champions (3–6), always from lieutenants (8–12), from executives other than Vale (21), and from Vale (42), and 30% from a lockbox you open in a district (2–5). Nonce in Stillwater sells rare, set and unique gear for them.
+
+END
+
+ID: ui.html.p4_js.1368.05
+
+SOURCE: src/p4.js line 1368
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1368. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (n).
+- {value} is filled in when the line is shown (Object.values(TC).filter(t=>t.note).map(t=>t.n+': '+t.note.toLowerCase()).join('. ')).
 
 LIMIT: none.
 
 TEXT
 
-    {value} sats
+    {value}. Items drop at the machine’s level or up to two above. Exit Interview drops only from Pryce.
 
 END
 
-ID: ui.html.p4_js.1367.05
+ID: ui.html.p4_js.1369.01
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1369
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1369. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56393,84 +56537,246 @@ LIMIT: none.
 
 TEXT
 
-    He hands you
+    Damage types
 
 END
 
-ID: ui.html.p4_js.1367.07
+ID: ui.html.p4_js.1369.02
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1369
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Against a stack worth
-
-END
-
-ID: ui.html.p4_js.1367.09
-
-SOURCE: src/p4.js line 1367
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    He takes them below
-
-END
-
-ID: ui.html.p4_js.1367.11
-
-SOURCE: src/p4.js line 1367
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1369. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {credits} is a credit amount, already formatted (fmt(lent)).
-- {value} is filled in when the line is shown (n).
+- {value} is filled in when the line is shown (DTY[baseType()].n).
 
 LIMIT: none.
 
 TEXT
 
-    Borrow {credits} against {value} sats
+    Every hit has a type. Your plain attacks are {value} right now (an infused weapon changes that); each skill names its own. Machines are built of different things, so some types tear through them and some do nothing. They hit you with types of their own: Surge drains your energy, Rust keeps eating for three seconds, Noise slows you, and explosions are Heat. Champions with the Arc or Volatile modifier deal Surge or Heat whatever they are. Your resistances are on the Hero tab. Hard cuts them by 20 and Brutal by 50, down to -100, and they still stop at 75.
 
 END
 
-ID: ui.html.p4_js.1367.12
+ID: ui.html.p4_js.1369.04
 
-SOURCE: src/p4.js line 1367
+SOURCE: src/p4.js line 1369
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1367. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1369. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Machine
+
+END
+
+ID: ui.html.p4_js.1369.05
+
+SOURCE: src/p4.js line 1369
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1369. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deals
+
+END
+
+ID: ui.html.p4_js.1369.06
+
+SOURCE: src/p4.js line 1369
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1369. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    What breaks it, and what does not
+
+END
+
+ID: ui.html.p4_js.1370.01
+
+SOURCE: src/p4.js line 1370
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1370. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Class weapons
+
+END
+
+ID: ui.html.p4_js.1370.02
+
+SOURCE: src/p4.js line 1370
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1370. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    About four weapons in ten belong to a family made for one class. Anyone can swing them, but only their own class gets the bonus. A maul and plate ask for Might. A razor and a launcher ask for Reflex. A Deck and an Instrument ask for Bandwidth. A notebook asks for a little Might. Magic and rare pieces inherit the base. Uniques and set pieces ask ten percent more. One stat adds damage on a blow: Might for a Scrapper and a Maximalist, Reflex for a Runner’s throw, Bandwidth for a Technomancer, a smaller Bandwidth for a Founder’s staff, and Vitality for a Witness’s Thread.
+
+END
+
+ID: ui.html.p4_js.1371.01
+
+SOURCE: src/p4.js line 1371
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1371. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Money
+
+END
+
+ID: ui.html.p4_js.1371.02
+
+SOURCE: src/p4.js line 1371
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1371. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {number} is filled in when the line is shown ((100-MKT_LIQ*100).toFixed(0)).
+- {number} is a credit amount, already formatted (G.cpi<100?'×'+G.cpi.toFixed(2):'×'+fmt(G.cpi).slice(1)).
+- {value} is filled in when the line is shown (Math.floor(G.adopt)).
 
 LIMIT: none.
 
 TEXT
 
-    Borrowing to buy more is how people turn a {number}% fall into a total one. Nonce watches this part of the counter without saying anything.
+    Unity creates credits without limit, so every price in credits climbs: {number} since you arrived. The Stipend has not moved. Satoshis cannot be created by anyone, so prices in sats stay roughly where they were. Credits are for spending today. What you want to still have tomorrow is a different question, and Nonce in Stillwater will exchange one for the other. Adoption stands at {value}%; at 100% prices stop rising altogether.
+
+END
+
+ID: ui.html.p4_js.1372.01
+
+SOURCE: src/p4.js line 1372
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1372. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Seed words
+
+END
+
+ID: ui.html.p4_js.1372.02
+
+SOURCE: src/p4.js line 1372
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1372. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Torn notes, one word each. White and some blue weapons, helms and armor have sockets; a word set in a socket gives its bonus for good. Fill every socket with the right words in the right order and the item becomes a phrase. Find all twelve and speak to Nonce. The notes do not have to still be in your pack. Past the twelve, rarer words turn up deeper in. They are not the wallet's, and each one means something different in a weapon, armor or a helm.
+
+END
+
+ID: ui.html.p4_js.1372.03
+
+SOURCE: src/p4.js line 1372
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1372. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Word
+
+END
+
+ID: ui.html.p4_js.1372.04
+
+SOURCE: src/p4.js line 1372
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1372. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Held
+
+END
+
+ID: ui.html.p4_js.1372.05
+
+SOURCE: src/p4.js line 1372
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1372. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bonus
 
 END
 
@@ -56484,21 +56790,43 @@ MODE: both. Shown in both layouts.
 
 PLACEHOLDERS:
 
-- {value} is filled in when the line is shown (p0.n).
+- {value} is filled in when the line is shown (Object.keys(G.ach).length).
+- {value_2} is filled in when the line is shown (ACH.length).
 
 LIMIT: none.
 
 TEXT
 
-    Mr. Float holds {value} of your sats
+    Feats · {value}/{value_2}
 
 END
 
-ID: ui.html.p4_js.1374.02
+ID: ui.html.p4_js.1375.01
 
-SOURCE: src/p4.js line 1374
+SOURCE: src/p4.js line 1375
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1374. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1375. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (G.memos.length).
+- {value_2} is filled in when the line is shown (MEMOS.length).
+
+LIMIT: none.
+
+TEXT
+
+    Memos · {value}/{value_2}
+
+END
+
+ID: ui.html.p4_js.1375.01_2
+
+SOURCE: src/p4.js line 1375
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1375. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56508,15 +56836,15 @@ LIMIT: none.
 
 TEXT
 
-    He lent you
+    Papers lie about the districts. Read them and they are kept here.
 
 END
 
-ID: ui.html.p4_js.1374.04
+ID: ui.html.p4_js.1381.01
 
-SOURCE: src/p4.js line 1374
+SOURCE: src/p4.js line 1381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1374. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56526,15 +56854,15 @@ LIMIT: none.
 
 TEXT
 
-    You owe him
+    Options
 
 END
 
-ID: ui.html.p4_js.1374.06
+ID: ui.html.p4_js.1381.02
 
-SOURCE: src/p4.js line 1374
+SOURCE: src/p4.js line 1381
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1374. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1381. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56544,79 +56872,7 @@ LIMIT: none.
 
 TEXT
 
-    He keeps them below
-
-END
-
-ID: ui.html.p4_js.1374.08
-
-SOURCE: src/p4.js line 1374
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1374. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Room left
-
-END
-
-ID: ui.html.p4_js.1374.10
-
-SOURCE: src/p4.js line 1374
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1374. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Repay and take them back
-
-END
-
-ID: ui.html.p4_js.1379.01
-
-SOURCE: src/p4.js line 1379
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1379. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    His goods are on the other side of the counter.
-
-END
-
-ID: ui.html.p4_js.1379.01_2
-
-SOURCE: src/p4.js line 1379
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1379. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Transit Gate
+    Walkthrough
 
 END
 
@@ -56634,7 +56890,25 @@ LIMIT: none.
 
 TEXT
 
-    The Regional Office
+    Characters
+
+END
+
+ID: ui.html.p4_js.1383.03
+
+SOURCE: src/p4.js line 1383
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1383. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Your current character is saved before you switch. The town lockbox is shared between them.
 
 END
 
@@ -56652,15 +56926,15 @@ LIMIT: none.
 
 TEXT
 
-    The Cloud
+    Difficulty
 
 END
 
-ID: ui.html.p4_js.1385.01
+ID: ui.html.p4_js.1384.03
 
-SOURCE: src/p4.js line 1385
+SOURCE: src/p4.js line 1384
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1385. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1384. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56670,15 +56944,36 @@ LIMIT: none.
 
 TEXT
 
-    The Board
+    This game is 
 
 END
 
-ID: ui.html.p4_js.1386.01
+ID: ui.html.p4_js.1384.05
 
-SOURCE: src/p4.js line 1386
+SOURCE: src/p4.js line 1384
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1386. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1384. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {difficulty} is filled in when the line is shown (diffUnlocked(1)?'':'Hard opens after you clear Act V on Normal. ').
+- {difficulty_2} is filled in when the line is shown (diffUnlocked(2)?'':'Brutal opens after you clear Act V on Hard. ').
+
+LIMIT: none.
+
+TEXT
+
+    , and stays that way until it ends. Hard and Brutal machines have more life and hit harder, and pay more experience to match: every machine’s experience scales with how tough it is. {difficulty}{difficulty_2}To play another difficulty, leave for the title and create a new game.
+
+END
+
+ID: ui.html.p4_js.1384.06
+
+SOURCE: src/p4.js line 1384
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1384. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56688,7 +56983,7 @@ LIMIT: none.
 
 TEXT
 
-    The Gentle Years
+    Hardcore: one life. If this hero dies, they are gone and a new wanderer starts from nothing. +25% experience and magic find.
 
 END
 
@@ -56706,25 +57001,7 @@ LIMIT: none.
 
 TEXT
 
-    The Awakening
-
-END
-
-ID: ui.html.p4_js.1388.01
-
-SOURCE: src/p4.js line 1388
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1388. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Raising the tier, putting the machines back, and the districts the gate was not built to list are on More.
+    What you see
 
 END
 
@@ -56742,7 +57019,63 @@ LIMIT: none.
 
 TEXT
 
-    Each act has its own town, and you can walk out of its gate into the first district and on from one to the next. A district keeps what you have explored; its machines drift back if you stay away a few minutes.
+    Always show item names on the ground
+
+END
+
+ID: ui.html.p4_js.1390.01_2
+
+SOURCE: src/p4.js line 1390
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1390. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Combat effects. Thin keeps your own telegraphs and marks, and drops particles, extra lights, and other players' casts.
+
+END
+
+ID: ui.html.p4_js.1390.01_3
+
+SOURCE: src/p4.js line 1390
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1390. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (uiSay('On a desk the area follows the pointer. A right click still casts at the pointer.','Drag away from the button. Further from the button puts the area further from you, and back toward the button brings it in. Let go on the button after a drag, or on Cancel, and it costs nothing. A quick tap hits the nearest machine in reach, or the ground in front of you. A blink hops a short way and will not land on a machine. Hold for a fifth of a second, or drag, to place it yourself.')).
+
+LIMIT: none.
+
+TEXT
+
+    Ground skills. Auto drags on a phone and casts at once on a desk. Drag to aim shows the area and casts when you let go. Quick cast never shows it. {value}
+
+END
+
+ID: ui.html.p4_js.1390.03
+
+SOURCE: src/p4.js line 1390
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1390. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Layout. Auto follows the last touch, or a real mouse move or key. Touch keeps the stick and the buttons. Mouse & keyboard keeps the hotbar.
 
 END
 
@@ -56760,7 +57093,117 @@ LIMIT: none.
 
 TEXT
 
-    The VR rig in Stillwater runs the Simulator, which has no last wave, and a boss rush of lieutenants from districts you have left, plus any you have already broken, and the executives you have beaten. Difficulty and hardcore are in Options.
+    Testing tools
+
+END
+
+ID: ui.html.p4_js.1391.02
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +1 level
+
+END
+
+ID: ui.html.p4_js.1391.03
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +credits
+
+END
+
+ID: ui.html.p4_js.1391.04
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Loot pile
+
+END
+
+ID: ui.html.p4_js.1391.05
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Unlock zones
+
+END
+
+ID: ui.html.p4_js.1391.06
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (G.god?'ON':'OFF').
+
+LIMIT: none.
+
+TEXT
+
+    Untouchable {value}
+
+END
+
+ID: ui.html.p4_js.1391.07
+
+SOURCE: src/p4.js line 1391
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1391. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Respawn machines
 
 END
 
@@ -56778,15 +57221,15 @@ LIMIT: none.
 
 TEXT
 
-    Act I is the level it was written. From the Cloud on, the old 12 to 72 is walked as 12 to 38. Hard adds 22. Brutal adds 38. A district does not rise to meet you. On Hard and Brutal, machines still toughen when your gear is ahead. Turn that off in Options.
+    Saving
 
 END
 
-ID: ui.html.p4_js.1393.01
+ID: ui.html.p4_js.1392.03
 
-SOURCE: src/p4.js line 1393
+SOURCE: src/p4.js line 1392
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1393. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1392. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56796,7 +57239,43 @@ LIMIT: none.
 
 TEXT
 
-    Act I is the level it was written. From the Cloud on, the old 12 to 72 is walked as 12 to 38. Hard adds 22 and Brutal adds 38, and neither one chases your level. Adaptive difficulty is on for Hard and Brutal: machines toughen when your gear is ahead. Turn it off in Options.
+    Save now
+
+END
+
+ID: ui.html.p4_js.1392.04
+
+SOURCE: src/p4.js line 1392
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1392. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Copy save code
+
+END
+
+ID: ui.html.p4_js.1392.05
+
+SOURCE: src/p4.js line 1392
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1392. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Save and return to title
 
 END
 
@@ -56814,25 +57293,7 @@ LIMIT: none.
 
 TEXT
 
-    Jam the servo leg into the gate
-
-END
-
-ID: ui.html.p4_js.1394.02
-
-SOURCE: src/p4.js line 1394
-
-CONTEXT: Words inside a screen built by the interface, p4.js line 1394. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    The gate shudders and shows a field it is not supposed to know about. 10 sats to look the other way.
+    Save now
 
 END
 
@@ -56850,7 +57311,7 @@ LIMIT: none.
 
 TEXT
 
-    Subpoenas
+    Bounty board
 
 END
 
@@ -56859,6 +57320,1958 @@ ID: ui.html.p4_js.1395.02
 SOURCE: src/p4.js line 1395
 
 CONTEXT: Words inside a screen built by the interface, p4.js line 1395. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (rows.length).
+- {value_2} is filled in when the line is shown (rows.length===1?'':'s').
+
+LIMIT: none.
+
+TEXT
+
+    Posted by anons, paid on proof. {value} contract{value_2} at a time; a new one is pinned up when you claim one. You hold 
+
+END
+
+ID: ui.html.p4_js.1395.03
+
+SOURCE: src/p4.js line 1395
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1395. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {sats} is an amount of sats (G.sats).
+
+LIMIT: none.
+
+TEXT
+
+    {sats} sats
+
+END
+
+ID: ui.html.p4_js.1396.03
+
+SOURCE: src/p4.js line 1396
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1396. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {sats} is an amount of sats (sats).
+
+LIMIT: none.
+
+TEXT
+
+    {sats} sats
+
+END
+
+ID: ui.html.p4_js.1397.01
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Your lockbox
+
+END
+
+ID: ui.html.p4_js.1397.02
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    One lockbox for every wanderer you play. Leave gear, credits or sats here and any of your heroes can take them out, in any slot.
+
+END
+
+ID: ui.html.p4_js.1397.04
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (uiSay('Click an item to move it across. Shift-click, or hover, to compare it with what you wear. Drag it onto the other side.','Tap Pack or Lockbox. Tap an item, then Move, to send it across.')).
+
+LIMIT: none.
+
+TEXT
+
+    {value} Wearing it still needs the level printed on it.
+
+END
+
+ID: ui.html.p4_js.1397.05
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {sats} is an amount of sats (ACC.sats).
+- {sats_2} is an amount of sats (G.sats).
+
+LIMIT: none.
+
+TEXT
+
+    Sats · {sats} in the box · {sats_2} on you
+
+END
+
+ID: ui.html.p4_js.1397.06
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deposit 10
+
+END
+
+ID: ui.html.p4_js.1397.07
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deposit all
+
+END
+
+ID: ui.html.p4_js.1397.08
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Take 10
+
+END
+
+ID: ui.html.p4_js.1397.09
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Take all
+
+END
+
+ID: ui.html.p4_js.1397.10
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {credits} is a credit amount, already formatted (fmt(real)).
+- {credits_2} is a credit amount, already formatted (fmt(G.credits)).
+
+LIMIT: none.
+
+TEXT
+
+    Credits · {credits} in the box · {credits_2} on you
+
+END
+
+ID: ui.html.p4_js.1397.11
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deposit half
+
+END
+
+ID: ui.html.p4_js.1397.12
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Deposit all
+
+END
+
+ID: ui.html.p4_js.1397.13
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Take all
+
+END
+
+ID: ui.html.p4_js.1397.14
+
+SOURCE: src/p4.js line 1397
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sats are kept exactly as you leave them. Credits are held by what they could buy on the day, less Unity’s 10% custody fee, so a fortune from a late act is not a fortune to a hero just starting out.
+
+END
+
+ID: ui.html.p4_js.1402.01
+
+SOURCE: src/p4.js line 1402
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1402. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Hack the simulation
+
+END
+
+ID: ui.html.p4_js.1402.02
+
+SOURCE: src/p4.js line 1402
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1402. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The rig can convince the world you were always someone else. Your level, gear and quests stay. Every skill and attribute point you spent comes back, two for each rank from 6 to 10, to be spent again: by you, or by the rig following a build you choose. It costs 
+
+END
+
+ID: ui.html.p4_js.1402.03
+
+SOURCE: src/p4.js line 1402
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1402. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (SHIFT_COST).
+
+LIMIT: none.
+
+TEXT
+
+    {value} sats
+
+END
+
+ID: ui.html.p4_js.1402.04
+
+SOURCE: src/p4.js line 1402
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1402. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {sats} is an amount of sats (G.sats).
+
+LIMIT: none.
+
+TEXT
+
+    ; you hold {sats}. Gear you no longer meet stays equipped and grants nothing until the new points cover it.
+
+END
+
+ID: ui.html.p4_js.1404.03
+
+SOURCE: src/p4.js line 1404
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1404. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Choose a build
+
+END
+
+ID: ui.html.p4_js.1404.04
+
+SOURCE: src/p4.js line 1404
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1404. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    I will assign
+
+END
+
+ID: ui.html.p4_js.1405.01
+
+SOURCE: src/p4.js line 1405
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1405. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {class} is filled in when the line is shown (CLS[k].n).
+
+LIMIT: none.
+
+TEXT
+
+    {class} builds
+
+END
+
+ID: ui.html.p4_js.1405.02
+
+SOURCE: src/p4.js line 1405
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1405. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (SHIFT_COST).
+
+LIMIT: none.
+
+TEXT
+
+    Each is a full plan: skills that feed each other, the three on your buttons, passives, a doctrine and attributes. Pick one and the rig spends your points to fit. {value} sats.
+
+END
+
+ID: ui.html.p4_js.1405.04
+
+SOURCE: src/p4.js line 1405
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1405. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Surprise me
+
+END
+
+ID: ui.html.p4_js.1405.05
+
+SOURCE: src/p4.js line 1405
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1405. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    One of the three, chosen for you.
+
+END
+
+ID: ui.html.p4_js.1406.01
+
+SOURCE: src/p4.js line 1406
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1406. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (SHIFT_COST).
+
+LIMIT: none.
+
+TEXT
+
+    Choosing your own class again is allowed: it is a full re-roll or respec for {value} sats.
+
+END
+
+ID: ui.html.p4_js.1407.01
+
+SOURCE: src/p4.js line 1407
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1407. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Kestrel’s people
+
+END
+
+ID: ui.html.p4_js.1407.02
+
+SOURCE: src/p4.js line 1407
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1407. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    One companion at a time. They level with you, fight beside you and can carry a weapon and armor you give them. You have 
+
+END
+
+ID: ui.html.p4_js.1408.01
+
+SOURCE: src/p4.js line 1408
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1408. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (esc(G.merc.name)).
+- {credits} is a credit amount, already formatted (fmt(payTag(reviveCost()))).
+
+LIMIT: none.
+
+TEXT
+
+    Revive {name} · {credits}
+
+END
+
+ID: ui.html.p4_js.1410.01
+
+SOURCE: src/p4.js line 1410
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1410. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (esc(m.name)).
+
+LIMIT: none.
+
+TEXT
+
+    {name}’s training
+
+END
+
+ID: ui.html.p4_js.1410.02
+
+SOURCE: src/p4.js line 1410
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1410. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    One choice at level 10 and one at level 25.
+
+END
+
+ID: ui.html.p4_js.1410.01_2
+
+SOURCE: src/p4.js line 1410
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1410. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (DTY[MERCS[m.k].dt].n).
+
+LIMIT: none.
+
+TEXT
+
+    Resistances · strikes with {value}
+
+END
+
+ID: ui.html.p4_js.1410.03
+
+SOURCE: src/p4.js line 1410
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1410. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (resPen()).
+
+LIMIT: none.
+
+TEXT
+
+    The same difficulty cut as yours ({value} points) is already in these numbers. Cap 75%, floor -100%. Surge against them is only damage: they have no energy to drain. Noise slows their step. Rust keeps eating after armor, and that corrosion will not land the killing blow. Thorns you deal back are Impact. Garden Leave is a curse and ignores resists.
+
+END
+
+ID: ui.html.p4_js.1412.01
+
+SOURCE: src/p4.js line 1412
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1412. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Hiring someone new sends your current companion home. Their gear passes to the new hire.
+
+END
+
+ID: ui.html.p4_js.1421.01
+
+SOURCE: src/p4.js line 1421
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1421. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nonce’s cache
+
+END
+
+ID: ui.html.p4_js.1421.02
+
+SOURCE: src/p4.js line 1421
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1421. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    “Credits rot. These do not. That is the whole of my business and I will not pretend it is clever.” You hold 
+
+END
+
+ID: ui.html.p4_js.1421.03
+
+SOURCE: src/p4.js line 1421
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1421. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {sats} is an amount of sats (G.sats).
+
+LIMIT: none.
+
+TEXT
+
+    {sats} sats
+
+END
+
+ID: ui.html.p4_js.1422.03
+
+SOURCE: src/p4.js line 1422
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1422. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (mktView==='st'?'in stims · what it actually buys':'in credits · which only ever go one way').
+
+LIMIT: none.
+
+TEXT
+
+    one satoshi, {value}
+
+END
+
+ID: ui.html.p4_js.1424.01
+
+SOURCE: src/p4.js line 1424
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1424. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    In credits
+
+END
+
+ID: ui.html.p4_js.1424.02
+
+SOURCE: src/p4.js line 1424
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1424. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    In stims
+
+END
+
+ID: ui.html.p4_js.1427.01
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nonce buys at
+
+END
+
+ID: ui.html.p4_js.1427.03
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Nonce sells at
+
+END
+
+ID: ui.html.p4_js.1427.05
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    His spread
+
+END
+
+ID: ui.html.p4_js.1427.07
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Depth
+
+END
+
+ID: ui.html.p4_js.1427.08
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (Math.round(mktDepth())).
+
+LIMIT: none.
+
+TEXT
+
+    {value} sats
+
+END
+
+ID: ui.html.p4_js.1427.09
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Your stack, if sold now
+
+END
+
+ID: ui.html.p4_js.1427.11
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Mood of the market
+
+END
+
+ID: ui.html.p4_js.1427.13
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Against its value
+
+END
+
+ID: ui.html.p4_js.1427.15
+
+SOURCE: src/p4.js line 1427
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1427. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Volatility
+
+END
+
+ID: ui.html.p4_js.1431.01
+
+SOURCE: src/p4.js line 1431
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1431. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    You paid, in credits
+
+END
+
+ID: ui.html.p4_js.1431.03
+
+SOURCE: src/p4.js line 1431
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1431. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Worth now
+
+END
+
+ID: ui.html.p4_js.1431.05
+
+SOURCE: src/p4.js line 1431
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1431. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    You paid, in stims
+
+END
+
+ID: ui.html.p4_js.1431.07
+
+SOURCE: src/p4.js line 1431
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1431. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Worth now
+
+END
+
+ID: ui.html.p4_js.1431.09
+
+SOURCE: src/p4.js line 1431
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1431. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (own).
+- {sats} is an amount of sats (G.sats>m.cb.n?' The other '+(G.sats-m.cb.n)+' you found, and those cost you nothing but the walk.':'').
+
+LIMIT: none.
+
+TEXT
+
+    Two ways of counting the same {value} sats. One of them is a compliment the currency is paying itself.{sats}
+
+END
+
+ID: ui.html.p4_js.1434.01
+
+SOURCE: src/p4.js line 1434
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1434. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Every sat you hold was found, not bought, so there is nothing to compare it against yet. Buy one and Nonce will start keeping score two ways.
+
+END
+
+ID: ui.html.p4_js.1435.01
+
+SOURCE: src/p4.js line 1435
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1435. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Trade
+
+END
+
+ID: ui.html.p4_js.1437.01
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Mid price
+
+END
+
+ID: ui.html.p4_js.1437.03
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    His spread, half each way
+
+END
+
+ID: ui.html.p4_js.1437.05
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Your size against his depth
+
+END
+
+ID: ui.html.p4_js.1437.07
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Taker fee
+
+END
+
+ID: ui.html.p4_js.1437.09
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    Buy {value} sats
+
+END
+
+ID: ui.html.p4_js.1437.11
+
+SOURCE: src/p4.js line 1437
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1437. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    Sell {value} sats
+
+END
+
+ID: ui.html.p4_js.1440.01
+
+SOURCE: src/p4.js line 1440
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1440. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    Buy {value}
+
+END
+
+ID: ui.html.p4_js.1440.02
+
+SOURCE: src/p4.js line 1440
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1440. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    Sell {value}
+
+END
+
+ID: ui.html.p4_js.1440.03
+
+SOURCE: src/p4.js line 1440
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1440. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Buy with everything
+
+END
+
+ID: ui.html.p4_js.1440.04
+
+SOURCE: src/p4.js line 1440
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1440. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sell the lot
+
+END
+
+ID: ui.html.p4_js.1442.01
+
+SOURCE: src/p4.js line 1442
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1442. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Four things happen to every trade, and Nonce lists all four because he says the ones who hide them are the ones to worry about. He makes the spread for being willing to deal at all; the fee is for doing it 
+
+END
+
+ID: ui.html.p4_js.1442.02
+
+SOURCE: src/p4.js line 1442
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1442. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    this second
+
+END
+
+ID: ui.html.p4_js.1442.03
+
+SOURCE: src/p4.js line 1442
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1442. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    ; and a big order eats its way down his book, which is why selling the lot never gets you his bid times the stack. Your stack, if sold now, is what the lot pays.
+
+END
+
+ID: ui.html.p4_js.1443.01
+
+SOURCE: src/p4.js line 1443
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1443. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Or name your own price
+
+END
+
+ID: ui.html.p4_js.1443.02
+
+SOURCE: src/p4.js line 1443
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1443. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bid 3% under
+
+END
+
+ID: ui.html.p4_js.1443.03
+
+SOURCE: src/p4.js line 1443
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1443. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Bid 7% under
+
+END
+
+ID: ui.html.p4_js.1443.04
+
+SOURCE: src/p4.js line 1443
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1443. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ask 3% over
+
+END
+
+ID: ui.html.p4_js.1443.05
+
+SOURCE: src/p4.js line 1443
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1443. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Ask 7% over
+
+END
+
+ID: ui.html.p4_js.1445.01
+
+SOURCE: src/p4.js line 1445
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1445. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {number} is filled in when the line is shown ((MKT_MAKER*100).toFixed(1)).
+
+LIMIT: none.
+
+TEXT
+
+    A posted order waits. If the price comes to you it fills, you pay no fee, and Nonce pays you {number}% for the trouble — because while it sat there you were the one willing to deal, which is his job. If the price never comes, it never fills. That is the trade: a better number, or a certain one.
+
+END
+
+ID: ui.html.p4_js.1449.01
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Mr. Float will lend against them
+
+END
+
+ID: ui.html.p4_js.1449.02
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    He gives you credits now and holds your sats as the promise. You keep the sats — unless the price falls far enough that they stop covering what you owe, and then he keeps them instead. That is the whole of a margin call and it is not personal.
+
+END
+
+ID: ui.html.p4_js.1449.03
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Pledge
+
+END
+
+ID: ui.html.p4_js.1449.04
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    {value} sats
+
+END
+
+ID: ui.html.p4_js.1449.05
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    He hands you
+
+END
+
+ID: ui.html.p4_js.1449.07
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Against a stack worth
+
+END
+
+ID: ui.html.p4_js.1449.09
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    He takes them below
+
+END
+
+ID: ui.html.p4_js.1449.11
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {credits} is a credit amount, already formatted (fmt(lent)).
+- {value} is filled in when the line is shown (n).
+
+LIMIT: none.
+
+TEXT
+
+    Borrow {credits} against {value} sats
+
+END
+
+ID: ui.html.p4_js.1449.12
+
+SOURCE: src/p4.js line 1449
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1449. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {number} is filled in when the line is shown ((100-MKT_LIQ*100).toFixed(0)).
+
+LIMIT: none.
+
+TEXT
+
+    Borrowing to buy more is how people turn a {number}% fall into a total one. Nonce watches this part of the counter without saying anything.
+
+END
+
+ID: ui.html.p4_js.1456.01
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (p0.n).
+
+LIMIT: none.
+
+TEXT
+
+    Mr. Float holds {value} of your sats
+
+END
+
+ID: ui.html.p4_js.1456.02
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    He lent you
+
+END
+
+ID: ui.html.p4_js.1456.04
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    You owe him
+
+END
+
+ID: ui.html.p4_js.1456.06
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    He keeps them below
+
+END
+
+ID: ui.html.p4_js.1456.08
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Room left
+
+END
+
+ID: ui.html.p4_js.1456.10
+
+SOURCE: src/p4.js line 1456
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1456. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Repay and take them back
+
+END
+
+ID: ui.html.p4_js.1461.01
+
+SOURCE: src/p4.js line 1461
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1461. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    His goods are on the other side of the counter.
+
+END
+
+ID: ui.html.p4_js.1467.01
+
+SOURCE: src/p4.js line 1467
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1467. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Regional Office
+
+END
+
+ID: ui.html.p4_js.1468.01
+
+SOURCE: src/p4.js line 1468
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1468. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Cloud
+
+END
+
+ID: ui.html.p4_js.1469.01
+
+SOURCE: src/p4.js line 1469
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1469. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Board
+
+END
+
+ID: ui.html.p4_js.1470.01
+
+SOURCE: src/p4.js line 1470
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1470. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Gentle Years
+
+END
+
+ID: ui.html.p4_js.1471.01
+
+SOURCE: src/p4.js line 1471
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1471. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Awakening
+
+END
+
+ID: ui.html.p4_js.1472.01
+
+SOURCE: src/p4.js line 1472
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1472. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Raising the tier, putting the machines back, and the districts the gate was not built to list are on More.
+
+END
+
+ID: ui.html.p4_js.1474.01
+
+SOURCE: src/p4.js line 1474
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1474. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Each act has its own town, and you can walk out of its gate into the first district and on from one to the next. A district keeps what you have explored; its machines drift back if you stay away a few minutes.
+
+END
+
+ID: ui.html.p4_js.1475.01
+
+SOURCE: src/p4.js line 1475
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1475. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The VR rig in Stillwater runs the Simulator, which has no last wave, and a boss rush of lieutenants from districts you have left, plus any you have already broken, and the executives you have beaten. Difficulty and hardcore are in Options.
+
+END
+
+ID: ui.html.p4_js.1476.01
+
+SOURCE: src/p4.js line 1476
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1476. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Act I is the level it was written. From the Cloud on, the old 12 to 72 is walked as 12 to 38. Hard adds 22. Brutal adds 38. A district does not rise to meet you. On Hard and Brutal, machines still toughen when your gear is ahead. Turn that off in Options.
+
+END
+
+ID: ui.html.p4_js.1477.01
+
+SOURCE: src/p4.js line 1477
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1477. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Act I is the level it was written. From the Cloud on, the old 12 to 72 is walked as 12 to 38. Hard adds 22 and Brutal adds 38, and neither one chases your level. Adaptive difficulty is on for Hard and Brutal: machines toughen when your gear is ahead. Turn it off in Options.
+
+END
+
+ID: ui.html.p4_js.1478.01
+
+SOURCE: src/p4.js line 1478
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1478. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Jam the servo leg into the gate
+
+END
+
+ID: ui.html.p4_js.1478.02
+
+SOURCE: src/p4.js line 1478
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1478. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The gate shudders and shows a field it is not supposed to know about. 10 sats to look the other way.
+
+END
+
+ID: ui.html.p4_js.1479.01
+
+SOURCE: src/p4.js line 1479
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1479. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Subpoenas
+
+END
+
+ID: ui.html.p4_js.1479.02
+
+SOURCE: src/p4.js line 1479
+
+CONTEXT: Words inside a screen built by the interface, p4.js line 1479. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56872,11 +59285,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1395.01_2
+ID: ui.html.p4_js.1479.01_2
 
-SOURCE: src/p4.js line 1395
+SOURCE: src/p4.js line 1479
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1395. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1479. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56892,11 +59305,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1395.02_2
+ID: ui.html.p4_js.1479.02_2
 
-SOURCE: src/p4.js line 1395
+SOURCE: src/p4.js line 1479
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1395. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1479. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56915,11 +59328,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1397.01
+ID: ui.html.p4_js.1481.01
 
-SOURCE: src/p4.js line 1397
+SOURCE: src/p4.js line 1481
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1397. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1481. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56933,11 +59346,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1398.01
+ID: ui.html.p4_js.1482.01
 
-SOURCE: src/p4.js line 1398
+SOURCE: src/p4.js line 1482
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1398. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1482. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56951,11 +59364,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1398.02
+ID: ui.html.p4_js.1482.02
 
-SOURCE: src/p4.js line 1398
+SOURCE: src/p4.js line 1482
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1398. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1482. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56969,11 +59382,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1398.03
+ID: ui.html.p4_js.1482.03
 
-SOURCE: src/p4.js line 1398
+SOURCE: src/p4.js line 1482
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1398. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1482. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -56989,11 +59402,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1398.04
+ID: ui.html.p4_js.1482.04
 
-SOURCE: src/p4.js line 1398
+SOURCE: src/p4.js line 1482
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1398. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1482. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57007,11 +59420,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1398.05
+ID: ui.html.p4_js.1482.05
 
-SOURCE: src/p4.js line 1398
+SOURCE: src/p4.js line 1482
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1398. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1482. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57025,11 +59438,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1418.01
+ID: ui.html.p4_js.1505.01
 
-SOURCE: src/p4.js line 1418
+SOURCE: src/p4.js line 1505
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1418. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1505. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57043,11 +59456,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1418.02
+ID: ui.html.p4_js.1505.02
 
-SOURCE: src/p4.js line 1418
+SOURCE: src/p4.js line 1505
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1418. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1505. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57061,11 +59474,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1418.03
+ID: ui.html.p4_js.1505.03
 
-SOURCE: src/p4.js line 1418
+SOURCE: src/p4.js line 1505
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1418. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1505. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57081,11 +59494,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1418.05
+ID: ui.html.p4_js.1505.05
 
-SOURCE: src/p4.js line 1418
+SOURCE: src/p4.js line 1505
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1418. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1505. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57102,11 +59515,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1615.01
+ID: ui.html.p4_js.1718.01
 
-SOURCE: src/p4.js line 1615
+SOURCE: src/p4.js line 1718
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1615. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1718. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57120,11 +59533,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1615.02
+ID: ui.html.p4_js.1718.02
 
-SOURCE: src/p4.js line 1615
+SOURCE: src/p4.js line 1718
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1615. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1718. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57141,11 +59554,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1615.03
+ID: ui.html.p4_js.1718.03
 
-SOURCE: src/p4.js line 1615
+SOURCE: src/p4.js line 1718
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1615. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1718. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57162,11 +59575,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1655.01
+ID: ui.html.p4_js.1758.01
 
-SOURCE: src/p4.js line 1655
+SOURCE: src/p4.js line 1758
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1655. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1758. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57180,11 +59593,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1768.01
+ID: ui.html.p4_js.1871.01
 
-SOURCE: src/p4.js line 1768
+SOURCE: src/p4.js line 1871
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1768. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1871. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57198,11 +59611,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1768.03
+ID: ui.html.p4_js.1871.03
 
-SOURCE: src/p4.js line 1768
+SOURCE: src/p4.js line 1871
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1768. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1871. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57216,11 +59629,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1768.05
+ID: ui.html.p4_js.1871.05
 
-SOURCE: src/p4.js line 1768
+SOURCE: src/p4.js line 1871
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1768. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1871. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57234,11 +59647,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1807.01
+ID: ui.html.p4_js.1910.01
 
-SOURCE: src/p4.js line 1807
+SOURCE: src/p4.js line 1910
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1807. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1910. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57252,11 +59665,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1821.01
+ID: ui.html.p4_js.1924.01
 
-SOURCE: src/p4.js line 1821
+SOURCE: src/p4.js line 1924
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1821. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1924. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57270,11 +59683,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1834.02
+ID: ui.html.p4_js.1937.02
 
-SOURCE: src/p4.js line 1834
+SOURCE: src/p4.js line 1937
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1834. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1937. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57293,11 +59706,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1834.03
+ID: ui.html.p4_js.1937.03
 
-SOURCE: src/p4.js line 1834
+SOURCE: src/p4.js line 1937
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1834. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1937. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57313,11 +59726,11 @@ TEXT
 
 END
 
-ID: ui.html.p4_js.1834.01
+ID: ui.html.p4_js.1937.01
 
-SOURCE: src/p4.js line 1834
+SOURCE: src/p4.js line 1937
 
-CONTEXT: Words inside a screen built by the interface, p4.js line 1834. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p4.js line 1937. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57333,11 +59746,11 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.262.01
+ID: ui.html.p12_js.263.01
 
-SOURCE: src/p12.js line 262
+SOURCE: src/p12.js line 263
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 262. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p12.js line 263. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57351,11 +59764,11 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.262.02
+ID: ui.html.p12_js.263.02
 
-SOURCE: src/p12.js line 262
+SOURCE: src/p12.js line 263
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 262. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p12.js line 263. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57369,11 +59782,11 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.262.01_2
+ID: ui.html.p12_js.263.01_2
 
-SOURCE: src/p12.js line 262
+SOURCE: src/p12.js line 263
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 262. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p12.js line 263. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57384,24 +59797,6 @@ LIMIT: none.
 TEXT
 
     Item skill, not saved.
-
-END
-
-ID: ui.html.p12_js.266.01
-
-SOURCE: src/p12.js line 266
-
-CONTEXT: Words inside a screen built by the interface, p12.js line 266. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Item skills
 
 END
 
@@ -57419,51 +59814,33 @@ LIMIT: none.
 
 TEXT
 
+    Item skills
+
+END
+
+ID: ui.html.p12_js.268.01
+
+SOURCE: src/p12.js line 268
+
+CONTEXT: Words inside a screen built by the interface, p12.js line 268. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Some uniques grant a skill while you wear them. Take the item off and the skill leaves the buttons.
 
 END
 
-ID: ui.html.p12_js.269.01
+ID: ui.html.p12_js.270.01
 
-SOURCE: src/p12.js line 269
+SOURCE: src/p12.js line 270
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 269. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    +1 to 
-
-END
-
-ID: ui.html.p12_js.269.01_2
-
-SOURCE: src/p12.js line 269
-
-CONTEXT: Words inside a screen built by the interface, p12.js line 269. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-     (item skill)
-
-END
-
-ID: ui.html.p12_js.272.01
-
-SOURCE: src/p12.js line 272
-
-CONTEXT: Words inside a screen built by the interface, p12.js line 272. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p12.js line 270. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57477,11 +59854,11 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.272.01_2
+ID: ui.html.p12_js.270.01_2
 
-SOURCE: src/p12.js line 272
+SOURCE: src/p12.js line 270
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 272. Shown in both layouts.
+CONTEXT: Words inside a screen built by the interface, p12.js line 270. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -57495,11 +59872,47 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.272.01_3
+ID: ui.html.p12_js.273.01
 
-SOURCE: src/p12.js line 272
+SOURCE: src/p12.js line 273
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 272. Shown in the mouse and keyboard layout.
+CONTEXT: Words inside a screen built by the interface, p12.js line 273. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +1 to 
+
+END
+
+ID: ui.html.p12_js.273.01_2
+
+SOURCE: src/p12.js line 273
+
+CONTEXT: Words inside a screen built by the interface, p12.js line 273. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+     (item skill)
+
+END
+
+ID: ui.html.p12_js.273.01_3
+
+SOURCE: src/p12.js line 273
+
+CONTEXT: Words inside a screen built by the interface, p12.js line 273. Shown in the mouse and keyboard layout.
 
 MODE: mouse. Shown in the mouse and keyboard layout.
 
@@ -57513,11 +59926,11 @@ TEXT
 
 END
 
-ID: ui.html.p12_js.272.01_4
+ID: ui.html.p12_js.273.01_4
 
-SOURCE: src/p12.js line 272
+SOURCE: src/p12.js line 273
 
-CONTEXT: Words inside a screen built by the interface, p12.js line 272. Shown in the mouse and keyboard layout.
+CONTEXT: Words inside a screen built by the interface, p12.js line 273. Shown in the mouse and keyboard layout.
 
 MODE: mouse. Shown in the mouse and keyboard layout.
 
@@ -57535,7 +59948,7 @@ END
 
 ID: ui.startplay.08.title
 
-SOURCE: src/p2.js line 296
+SOURCE: src/p2.js line 342
 
 CONTEXT: Dialog title, opened from startPlay. The body is the next entry. Shown in both layouts.
 
@@ -57553,7 +59966,7 @@ END
 
 ID: ui.startplay.08.body
 
-SOURCE: src/p2.js line 296
+SOURCE: src/p2.js line 342
 
 CONTEXT: Dialog body under the title "The deal is undone", from startPlay. Buttons come after the body. Shown in both layouts.
 
@@ -57571,7 +59984,7 @@ END
 
 ID: ui.startplay.08.btn.01
 
-SOURCE: src/p2.js line 296
+SOURCE: src/p2.js line 342
 
 CONTEXT: A button on the dialog "The deal is undone". Shown in both layouts.
 
@@ -57589,7 +60002,7 @@ END
 
 ID: ui.enter.12.title
 
-SOURCE: src/p2.js line 495
+SOURCE: src/p2.js line 541
 
 CONTEXT: Dialog title, opened from enter. The body is the next entry. Shown in both layouts.
 
@@ -57607,7 +60020,7 @@ END
 
 ID: ui.enter.12.body
 
-SOURCE: src/p2.js line 495
+SOURCE: src/p2.js line 541
 
 CONTEXT: Dialog body under the title "Act V · The Awakening", from enter. Buttons come after the body. Shown in both layouts.
 
@@ -57625,7 +60038,7 @@ END
 
 ID: ui.enter.12.btn.01
 
-SOURCE: src/p2.js line 495
+SOURCE: src/p2.js line 541
 
 CONTEXT: A button on the dialog "Act V · The Awakening". Shown in both layouts.
 
@@ -57643,7 +60056,7 @@ END
 
 ID: ui.enter.13.title
 
-SOURCE: src/p2.js line 496
+SOURCE: src/p2.js line 542
 
 CONTEXT: Dialog title, opened from enter. The body is the next entry. Shown in both layouts.
 
@@ -57661,7 +60074,7 @@ END
 
 ID: ui.enter.13.body
 
-SOURCE: src/p2.js line 496
+SOURCE: src/p2.js line 542
 
 CONTEXT: Dialog body under the title "Act IV · The Gentle Years", from enter. Buttons come after the body. Shown in both layouts.
 
@@ -57679,7 +60092,7 @@ END
 
 ID: ui.enter.13.btn.01
 
-SOURCE: src/p2.js line 496
+SOURCE: src/p2.js line 542
 
 CONTEXT: A button on the dialog "Act IV · The Gentle Years". Shown in both layouts.
 
@@ -57697,7 +60110,7 @@ END
 
 ID: ui.enter.14.title
 
-SOURCE: src/p2.js line 497
+SOURCE: src/p2.js line 543
 
 CONTEXT: Dialog title, opened from enter. The body is the next entry. Shown in both layouts.
 
@@ -57715,7 +60128,7 @@ END
 
 ID: ui.enter.14.body
 
-SOURCE: src/p2.js line 497
+SOURCE: src/p2.js line 543
 
 CONTEXT: Dialog body under the title "Act III · The Board", from enter. Buttons come after the body. Shown in both layouts.
 
@@ -57727,13 +60140,13 @@ LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
 
 TEXT
 
-    Level limit 75, and a fifth skill row opens at level 51. They have been in those chairs longer than you have been alive. The row does not care.
+    Level limit 75, and a fourth passive slot opens. They have been in those chairs longer than you have been alive. The slot does not care.
 
 END
 
 ID: ui.enter.14.btn.01
 
-SOURCE: src/p2.js line 497
+SOURCE: src/p2.js line 543
 
 CONTEXT: A button on the dialog "Act III · The Board". Shown in both layouts.
 
@@ -57751,7 +60164,7 @@ END
 
 ID: ui.enter.15.title
 
-SOURCE: src/p2.js line 498
+SOURCE: src/p2.js line 544
 
 CONTEXT: Dialog title, opened from enter. The body is the next entry. Shown in both layouts.
 
@@ -57769,7 +60182,7 @@ END
 
 ID: ui.enter.15.body
 
-SOURCE: src/p2.js line 498
+SOURCE: src/p2.js line 544
 
 CONTEXT: Dialog body under the title "Act II · The Cloud", from enter. Buttons come after the body. Shown in both layouts.
 
@@ -57781,13 +60194,13 @@ LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
 
 TEXT
 
-    Level limit 50, and a fourth skill row opens. The fourth row is yours. Vale does not get a vote on it.
+    Level limit 50, and a third passive slot opens. The slot is yours. Vale does not get a vote on it.
 
 END
 
 ID: ui.enter.15.btn.01
 
-SOURCE: src/p2.js line 498
+SOURCE: src/p2.js line 544
 
 CONTEXT: A button on the dialog "Act II · The Cloud". Shown in both layouts.
 
@@ -57805,7 +60218,7 @@ END
 
 ID: ui.enter.16.btn.01
 
-SOURCE: src/p2.js line 499
+SOURCE: src/p2.js line 545
 
 CONTEXT: A button on the dialog "". Shown in both layouts.
 
@@ -57823,7 +60236,7 @@ END
 
 ID: ui.hurt.53.title
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: Dialog title, opened from hurt. The body is the next entry. Shown in both layouts.
 
@@ -57841,7 +60254,7 @@ END
 
 ID: ui.hurt.53.body
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: Dialog body under the title "Boss rush ended", from hurt. Buttons come after the body. Shown in both layouts.
 
@@ -57863,7 +60276,7 @@ END
 
 ID: ui.hurt.53.btn.01
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: A button on the dialog "Boss rush ended". Shown in both layouts.
 
@@ -57881,7 +60294,7 @@ END
 
 ID: ui.hurt.54.title
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: Dialog title, opened from hurt. The body is the next entry. Shown in both layouts.
 
@@ -57899,7 +60312,7 @@ END
 
 ID: ui.hurt.54.body
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: Dialog body under the title "Simulation ended", from hurt. Buttons come after the body. Shown in both layouts.
 
@@ -57921,7 +60334,7 @@ END
 
 ID: ui.hurt.54.btn.01
 
-SOURCE: src/p2.js line 697
+SOURCE: src/p2.js line 753
 
 CONTEXT: A button on the dialog "Simulation ended". Shown in both layouts.
 
@@ -57937,9 +60350,9 @@ TEXT
 
 END
 
-ID: ui.useobj.128.btn.01
+ID: ui.useobj.125.btn.01
 
-SOURCE: src/p2.js line 1327
+SOURCE: src/p2.js line 1393
 
 CONTEXT: A button on the dialog "". Shown in both layouts.
 
@@ -57955,9 +60368,9 @@ TEXT
 
 END
 
-ID: ui.useobj.129.title
+ID: ui.useobj.126.title
 
-SOURCE: src/p2.js line 1330
+SOURCE: src/p2.js line 1396
 
 CONTEXT: Dialog title, opened from useObj. The body is the next entry. Shown in both layouts.
 
@@ -57973,9 +60386,9 @@ TEXT
 
 END
 
-ID: ui.useobj.129.body
+ID: ui.useobj.126.body
 
-SOURCE: src/p2.js line 1330
+SOURCE: src/p2.js line 1396
 
 CONTEXT: Dialog body under the title "A stranger", from useObj. Buttons come after the body. Shown in both layouts.
 
@@ -57994,9 +60407,9 @@ TEXT
 
 END
 
-ID: ui.useobj.129.btn.01
+ID: ui.useobj.126.btn.01
 
-SOURCE: src/p2.js line 1330
+SOURCE: src/p2.js line 1396
 
 CONTEXT: A button on the dialog "A stranger". Shown in both layouts.
 
@@ -58012,9 +60425,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.156.title
+ID: ui.mandateoffer.153.title
 
-SOURCE: src/p2.js line 1829
+SOURCE: src/p2.js line 1898
 
 CONTEXT: Dialog title, opened from mandateOffer. The body is the next entry. Shown in both layouts.
 
@@ -58030,9 +60443,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.156.body_b01
+ID: ui.mandateoffer.153.body_b01
 
-SOURCE: src/p2.js line 1829
+SOURCE: src/p2.js line 1898
 
 CONTEXT: Dialog body under the title "MANDATE", from mandateOffer. Buttons come after the body. Branch 1 of 2. Shown in both layouts.
 
@@ -58048,9 +60461,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.156.body_b02
+ID: ui.mandateoffer.153.body_b02
 
-SOURCE: src/p2.js line 1829
+SOURCE: src/p2.js line 1898
 
 CONTEXT: Dialog body under the title "MANDATE", from mandateOffer. Buttons come after the body. Branch 2 of 2. Shown in both layouts.
 
@@ -58066,9 +60479,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.156.btn.01
+ID: ui.mandateoffer.153.btn.01
 
-SOURCE: src/p2.js line 1830
+SOURCE: src/p2.js line 1899
 
 CONTEXT: A button on the dialog "MANDATE". Shown in both layouts.
 
@@ -58084,9 +60497,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.156.btn.02
+ID: ui.mandateoffer.153.btn.02
 
-SOURCE: src/p2.js line 1831
+SOURCE: src/p2.js line 1900
 
 CONTEXT: A button on the dialog "MANDATE". Shown in both layouts.
 
@@ -58102,9 +60515,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.158.title
+ID: ui.mandateoffer.155.title
 
-SOURCE: src/p2.js line 1831
+SOURCE: src/p2.js line 1900
 
 CONTEXT: Dialog title, opened from mandateOffer. The body is the next entry. Shown in both layouts.
 
@@ -58120,9 +60533,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.158.body
+ID: ui.mandateoffer.155.body
 
-SOURCE: src/p2.js line 1831
+SOURCE: src/p2.js line 1900
 
 CONTEXT: Dialog body under the title "You agreed", from mandateOffer. Buttons come after the body. Shown in both layouts.
 
@@ -58140,9 +60553,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.158.btn.01
+ID: ui.mandateoffer.155.btn.01
 
-SOURCE: src/p2.js line 1831
+SOURCE: src/p2.js line 1900
 
 CONTEXT: A button on the dialog "You agreed". Shown in both layouts.
 
@@ -58158,7 +60571,7 @@ TEXT
 
 END
 
-ID: ui.sqshow.169.btn.01
+ID: ui.sqshow.164.btn.01
 
 SOURCE: src/p5.js line 44
 
@@ -58176,7 +60589,7 @@ TEXT
 
 END
 
-ID: ui.sqtalk.170.btn.01
+ID: ui.sqtalk.165.btn.01
 
 SOURCE: src/p5.js line 50
 
@@ -58194,7 +60607,7 @@ TEXT
 
 END
 
-ID: ui.sqtalk.170.btn.02
+ID: ui.sqtalk.165.btn.02
 
 SOURCE: src/p5.js line 50
 
@@ -58212,7 +60625,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.175.title
+ID: ui.shapeshift.170.title
 
 SOURCE: src/p5.js line 88
 
@@ -58232,7 +60645,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.175.body_b03
+ID: ui.shapeshift.170.body_b03
 
 SOURCE: src/p5.js line 88
 
@@ -58254,7 +60667,7 @@ TEXT
 
 END
 
-ID: ui.shapeshift.175.btn.01
+ID: ui.shapeshift.170.btn.01
 
 SOURCE: src/p5.js line 88
 
@@ -58272,9 +60685,9 @@ TEXT
 
 END
 
-ID: ui.addadopt.183.title
+ID: ui.addadopt.178.title
 
-SOURCE: src/p6.js line 87
+SOURCE: src/p6.js line 120
 
 CONTEXT: Dialog title, opened from addAdopt. The body is the next entry. Shown in both layouts.
 
@@ -58290,9 +60703,9 @@ TEXT
 
 END
 
-ID: ui.addadopt.183.body
+ID: ui.addadopt.178.body
 
-SOURCE: src/p6.js line 87
+SOURCE: src/p6.js line 120
 
 CONTEXT: Dialog body under the title "The reserve", from addAdopt. Buttons come after the body. Shown in both layouts.
 
@@ -58308,9 +60721,9 @@ TEXT
 
 END
 
-ID: ui.addadopt.183.btn.01
+ID: ui.addadopt.178.btn.01
 
-SOURCE: src/p6.js line 87
+SOURCE: src/p6.js line 120
 
 CONTEXT: A button on the dialog "The reserve". Shown in both layouts.
 
@@ -58326,9 +60739,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.188.title
+ID: ui.rushtick.183.title
 
-SOURCE: src/p6.js line 127
+SOURCE: src/p6.js line 160
 
 CONTEXT: Dialog title, opened from rushTick. The body is the next entry. Shown in both layouts.
 
@@ -58344,9 +60757,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.188.body
+ID: ui.rushtick.183.body
 
-SOURCE: src/p6.js line 127
+SOURCE: src/p6.js line 160
 
 CONTEXT: Dialog body under the title "Boss rush", from rushTick. Buttons come after the body. Shown in both layouts.
 
@@ -58362,9 +60775,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.188.btn.01
+ID: ui.rushtick.183.btn.01
 
-SOURCE: src/p6.js line 127
+SOURCE: src/p6.js line 160
 
 CONTEXT: A button on the dialog "Boss rush". Shown in both layouts.
 
@@ -58380,9 +60793,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.190.title
+ID: ui.rushtick.185.title
 
-SOURCE: src/p6.js line 129
+SOURCE: src/p6.js line 162
 
 CONTEXT: Dialog title, opened from rushTick. The body is the next entry. Shown in both layouts.
 
@@ -58398,9 +60811,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.190.body
+ID: ui.rushtick.185.body
 
-SOURCE: src/p6.js line 129
+SOURCE: src/p6.js line 162
 
 CONTEXT: Dialog body under the title "Boss rush complete", from rushTick. Buttons come after the body. Shown in both layouts.
 
@@ -58416,9 +60829,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.190.btn.01
+ID: ui.rushtick.185.btn.01
 
-SOURCE: src/p6.js line 129
+SOURCE: src/p6.js line 162
 
 CONTEXT: A button on the dialog "Boss rush complete". Shown in both layouts.
 
@@ -58434,7 +60847,7 @@ TEXT
 
 END
 
-ID: ui.after.198.body
+ID: ui.after.193.body
 
 SOURCE: src/p7.js line 116
 
@@ -58454,7 +60867,7 @@ TEXT
 
 END
 
-ID: ui.after.198.btn.01
+ID: ui.after.193.btn.01
 
 SOURCE: src/p7.js line 116
 
@@ -58472,7 +60885,7 @@ TEXT
 
 END
 
-ID: ui.p7kill.199.title
+ID: ui.p7kill.194.title
 
 SOURCE: src/p7.js line 125
 
@@ -58490,7 +60903,7 @@ TEXT
 
 END
 
-ID: ui.p7kill.199.body
+ID: ui.p7kill.194.body
 
 SOURCE: src/p7.js line 125
 
@@ -58514,7 +60927,7 @@ TEXT
 
 END
 
-ID: ui.p7kill.199.btn.01
+ID: ui.p7kill.194.btn.01
 
 SOURCE: src/p7.js line 125
 
@@ -58532,7 +60945,7 @@ TEXT
 
 END
 
-ID: ui.simchoice.202.title
+ID: ui.simchoice.197.title
 
 SOURCE: src/p7.js line 131
 
@@ -58552,7 +60965,7 @@ TEXT
 
 END
 
-ID: ui.simchoice.202.body
+ID: ui.simchoice.197.body
 
 SOURCE: src/p7.js line 131
 
@@ -58570,7 +60983,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.title
+ID: ui.talkfloat.202.title
 
 SOURCE: src/p7.js line 148
 
@@ -58588,7 +61001,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.body_b01
+ID: ui.talkfloat.202.body_b01
 
 SOURCE: src/p7.js line 148
 
@@ -58609,7 +61022,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.body_b02
+ID: ui.talkfloat.202.body_b02
 
 SOURCE: src/p7.js line 148
 
@@ -58629,7 +61042,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.btn.01
+ID: ui.talkfloat.202.btn.01
 
 SOURCE: src/p7.js line 149
 
@@ -58649,7 +61062,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.btn.02
+ID: ui.talkfloat.202.btn.02
 
 SOURCE: src/p7.js line 150
 
@@ -58669,7 +61082,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.btn.05
+ID: ui.talkfloat.202.btn.05
 
 SOURCE: src/p7.js line 151
 
@@ -58689,7 +61102,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.btn.07
+ID: ui.talkfloat.202.btn.07
 
 SOURCE: src/p7.js line 151
 
@@ -58710,7 +61123,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.207.btn.08
+ID: ui.talkfloat.202.btn.08
 
 SOURCE: src/p7.js line 152
 
@@ -58728,7 +61141,7 @@ TEXT
 
 END
 
-ID: ui.react.222.btn.01
+ID: ui.react.226.btn.01
 
 SOURCE: src/p8.js line 48
 
@@ -58746,7 +61159,7 @@ TEXT
 
 END
 
-ID: ui.scsadj.224.title
+ID: ui.scsadj.228.title
 
 SOURCE: src/p8.js line 54
 
@@ -58764,7 +61177,7 @@ TEXT
 
 END
 
-ID: ui.scsadj.224.body
+ID: ui.scsadj.228.body
 
 SOURCE: src/p8.js line 54
 
@@ -58782,7 +61195,7 @@ TEXT
 
 END
 
-ID: ui.scsadj.224.btn.01
+ID: ui.scsadj.228.btn.01
 
 SOURCE: src/p8.js line 54
 
@@ -58800,7 +61213,7 @@ TEXT
 
 END
 
-ID: ui.mktborrow.240.title
+ID: ui.mktborrow.244.title
 
 SOURCE: src/p8.js line 178
 
@@ -58818,7 +61231,7 @@ TEXT
 
 END
 
-ID: ui.mktborrow.240.body
+ID: ui.mktborrow.244.body
 
 SOURCE: src/p8.js line 178
 
@@ -58840,7 +61253,7 @@ TEXT
 
 END
 
-ID: ui.mktborrow.240.btn.01
+ID: ui.mktborrow.244.btn.01
 
 SOURCE: src/p8.js line 178
 
@@ -58858,7 +61271,7 @@ TEXT
 
 END
 
-ID: ui.mktliqcheck.242.title
+ID: ui.mktliqcheck.246.title
 
 SOURCE: src/p8.js line 183
 
@@ -58876,7 +61289,7 @@ TEXT
 
 END
 
-ID: ui.mktliqcheck.242.body
+ID: ui.mktliqcheck.246.body
 
 SOURCE: src/p8.js line 183
 
@@ -58897,7 +61310,7 @@ TEXT
 
 END
 
-ID: ui.mktliqcheck.242.btn.01
+ID: ui.mktliqcheck.246.btn.01
 
 SOURCE: src/p8.js line 183
 
@@ -58915,7 +61328,7 @@ TEXT
 
 END
 
-ID: ui.campstart.243.title
+ID: ui.campstart.247.title
 
 SOURCE: src/p9.js line 5
 
@@ -58935,7 +61348,7 @@ TEXT
 
 END
 
-ID: ui.campstart.243.body
+ID: ui.campstart.247.body
 
 SOURCE: src/p9.js line 5
 
@@ -58955,7 +61368,7 @@ TEXT
 
 END
 
-ID: ui.campstart.243.btn.01
+ID: ui.campstart.247.btn.01
 
 SOURCE: src/p9.js line 5
 
@@ -58973,7 +61386,7 @@ TEXT
 
 END
 
-ID: ui.smearask.244.title
+ID: ui.smearask.248.title
 
 SOURCE: src/p9.js line 7
 
@@ -58991,7 +61404,7 @@ TEXT
 
 END
 
-ID: ui.smearask.244.body
+ID: ui.smearask.248.body
 
 SOURCE: src/p9.js line 7
 
@@ -59009,7 +61422,7 @@ TEXT
 
 END
 
-ID: ui.smearask.244.btn.01
+ID: ui.smearask.248.btn.01
 
 SOURCE: src/p9.js line 7
 
@@ -59027,7 +61440,7 @@ TEXT
 
 END
 
-ID: ui.smearask.244.btn.02
+ID: ui.smearask.248.btn.02
 
 SOURCE: src/p9.js line 7
 
@@ -59045,9 +61458,9 @@ TEXT
 
 END
 
-ID: ui.legtake.259.title
+ID: ui.legtake.263.title
 
-SOURCE: src/p10.js line 692
+SOURCE: src/p10.js line 693
 
 CONTEXT: Dialog title, opened from legTake. The body is the next entry. Shown in both layouts.
 
@@ -59063,9 +61476,9 @@ TEXT
 
 END
 
-ID: ui.legtake.259.body
+ID: ui.legtake.263.body
 
-SOURCE: src/p10.js line 692
+SOURCE: src/p10.js line 693
 
 CONTEXT: Dialog body under the title "A servo leg", from legTake. Buttons come after the body. Shown in both layouts.
 
@@ -59081,9 +61494,9 @@ TEXT
 
 END
 
-ID: ui.legtake.259.btn.01
+ID: ui.legtake.263.btn.01
 
-SOURCE: src/p10.js line 692
+SOURCE: src/p10.js line 693
 
 CONTEXT: A button on the dialog "A servo leg". Shown in both layouts.
 
@@ -59099,9 +61512,9 @@ TEXT
 
 END
 
-ID: ui.tagmenu.266.title
+ID: ui.tagmenu.270.title
 
-SOURCE: src/p10.js line 808
+SOURCE: src/p10.js line 809
 
 CONTEXT: Dialog title, opened from tagMenu. The body is the next entry. Shown in both layouts.
 
@@ -59117,9 +61530,9 @@ TEXT
 
 END
 
-ID: ui.tagmenu.266.body_b01
+ID: ui.tagmenu.270.body_b01
 
-SOURCE: src/p10.js line 808
+SOURCE: src/p10.js line 809
 
 CONTEXT: Dialog body under the title "Render a companion", from tagMenu. Buttons come after the body. Branch 1 of 2. Shown in both layouts.
 
@@ -59137,9 +61550,9 @@ TEXT
 
 END
 
-ID: ui.tagmenu.266.body_b02
+ID: ui.tagmenu.270.body_b02
 
-SOURCE: src/p10.js line 808
+SOURCE: src/p10.js line 809
 
 CONTEXT: Dialog body under the title "Render a companion", from tagMenu. Buttons come after the body. Branch 2 of 2. Shown in both layouts.
 
@@ -59155,7 +61568,7 @@ TEXT
 
 END
 
-ID: ui.walkchoose.359.title
+ID: ui.walkchoose.363.title
 
 SOURCE: src/p4.js line 209
 
@@ -59173,7 +61586,7 @@ TEXT
 
 END
 
-ID: ui.walkchoose.359.body
+ID: ui.walkchoose.363.body
 
 SOURCE: src/p4.js line 209
 
@@ -59191,7 +61604,7 @@ TEXT
 
 END
 
-ID: ui.walkchoose.359.btn.01
+ID: ui.walkchoose.363.btn.01
 
 SOURCE: src/p4.js line 209
 
@@ -59209,7 +61622,7 @@ TEXT
 
 END
 
-ID: ui.walkchoose.359.btn.02
+ID: ui.walkchoose.363.btn.02
 
 SOURCE: src/p4.js line 209
 
@@ -59227,7 +61640,7 @@ TEXT
 
 END
 
-ID: ui.walkchoose.359.btn.03
+ID: ui.walkchoose.363.btn.03
 
 SOURCE: src/p4.js line 209
 
@@ -59245,9 +61658,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.364.title
+ID: ui.schemaask.368.title
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: Dialog title, opened from schemaAsk. The body is the next entry. Shown in both layouts.
 
@@ -59263,9 +61676,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.364.body
+ID: ui.schemaask.368.body
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: Dialog body under the title "Schema", from schemaAsk. Buttons come after the body. Shown in both layouts.
 
@@ -59281,9 +61694,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.364.btn.01
+ID: ui.schemaask.368.btn.01
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: A button on the dialog "Schema". Shown in both layouts.
 
@@ -59299,9 +61712,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.364.btn.02
+ID: ui.schemaask.368.btn.02
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: A button on the dialog "Schema". Shown in both layouts.
 
@@ -59317,9 +61730,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.364.btn.03
+ID: ui.schemaask.368.btn.03
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: A button on the dialog "Schema". Shown in both layouts.
 
@@ -59335,9 +61748,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.368.btn.01
+ID: ui.talkto0.372.btn.01
 
-SOURCE: src/p4.js line 250
+SOURCE: src/p4.js line 252
 
 CONTEXT: A button on the dialog "". Shown in both layouts.
 
@@ -59353,9 +61766,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.369.title
+ID: ui.talkto0.373.title
 
-SOURCE: src/p4.js line 251
+SOURCE: src/p4.js line 253
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59371,9 +61784,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.369.body
+ID: ui.talkto0.373.body
 
-SOURCE: src/p4.js line 251
+SOURCE: src/p4.js line 253
 
 CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59389,9 +61802,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.369.btn.01
+ID: ui.talkto0.373.btn.01
 
-SOURCE: src/p4.js line 251
+SOURCE: src/p4.js line 253
 
 CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
 
@@ -59407,9 +61820,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.370.title
+ID: ui.talkto0.374.title
 
-SOURCE: src/p4.js line 252
+SOURCE: src/p4.js line 254
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59425,9 +61838,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.370.body
+ID: ui.talkto0.374.body
 
-SOURCE: src/p4.js line 252
+SOURCE: src/p4.js line 254
 
 CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59443,9 +61856,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.370.btn.01
+ID: ui.talkto0.374.btn.01
 
-SOURCE: src/p4.js line 252
+SOURCE: src/p4.js line 254
 
 CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
 
@@ -59461,9 +61874,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.371.title
+ID: ui.talkto0.375.title
 
-SOURCE: src/p4.js line 253
+SOURCE: src/p4.js line 255
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59479,9 +61892,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.371.body
+ID: ui.talkto0.375.body
 
-SOURCE: src/p4.js line 253
+SOURCE: src/p4.js line 255
 
 CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59497,9 +61910,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.371.btn.01
+ID: ui.talkto0.375.btn.01
 
-SOURCE: src/p4.js line 253
+SOURCE: src/p4.js line 255
 
 CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
 
@@ -59515,9 +61928,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.372.title
+ID: ui.talkto0.376.title
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59533,9 +61946,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.372.body
+ID: ui.talkto0.376.body
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
 CONTEXT: Dialog body under the title "Nonce", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59551,9 +61964,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.372.btn.01
+ID: ui.talkto0.376.btn.01
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
 CONTEXT: A button on the dialog "Nonce". Shown in both layouts.
 
@@ -59569,9 +61982,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.372.btn.02
+ID: ui.talkto0.376.btn.02
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
 CONTEXT: A button on the dialog "Nonce". Shown in both layouts.
 
@@ -59587,9 +62000,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.374.title
+ID: ui.talkto0.378.title
 
-SOURCE: src/p4.js line 255
+SOURCE: src/p4.js line 257
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59605,9 +62018,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.374.body
+ID: ui.talkto0.378.body
 
-SOURCE: src/p4.js line 255
+SOURCE: src/p4.js line 257
 
 CONTEXT: Dialog body under the title "Tam", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59623,9 +62036,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.374.btn.01
+ID: ui.talkto0.378.btn.01
 
-SOURCE: src/p4.js line 255
+SOURCE: src/p4.js line 257
 
 CONTEXT: A button on the dialog "Tam". Shown in both layouts.
 
@@ -59641,9 +62054,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.375.title
+ID: ui.talkto0.379.title
 
-SOURCE: src/p4.js line 256
+SOURCE: src/p4.js line 258
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59659,9 +62072,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.375.body
+ID: ui.talkto0.379.body
 
-SOURCE: src/p4.js line 256
+SOURCE: src/p4.js line 258
 
 CONTEXT: Dialog body under the title "Tam", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59677,9 +62090,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.375.btn.01
+ID: ui.talkto0.379.btn.01
 
-SOURCE: src/p4.js line 256
+SOURCE: src/p4.js line 258
 
 CONTEXT: A button on the dialog "Tam". Shown in both layouts.
 
@@ -59695,9 +62108,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.376.title
+ID: ui.talkto0.380.title
 
-SOURCE: src/p4.js line 257
+SOURCE: src/p4.js line 259
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59713,9 +62126,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.376.body
+ID: ui.talkto0.380.body
 
-SOURCE: src/p4.js line 257
+SOURCE: src/p4.js line 259
 
 CONTEXT: Dialog body under the title "Tam", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59733,9 +62146,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.376.btn.01
+ID: ui.talkto0.380.btn.01
 
-SOURCE: src/p4.js line 257
+SOURCE: src/p4.js line 259
 
 CONTEXT: A button on the dialog "Tam". Shown in both layouts.
 
@@ -59751,9 +62164,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.377.title
+ID: ui.talkto0.381.title
 
-SOURCE: src/p4.js line 257
+SOURCE: src/p4.js line 259
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59769,9 +62182,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.377.btn.01
+ID: ui.talkto0.381.btn.01
 
-SOURCE: src/p4.js line 257
+SOURCE: src/p4.js line 259
 
 CONTEXT: A button on the dialog "Tam". Shown in both layouts.
 
@@ -59787,9 +62200,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.378.title
+ID: ui.talkto0.382.title
 
-SOURCE: src/p4.js line 259
+SOURCE: src/p4.js line 261
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59805,9 +62218,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.378.btn.01
+ID: ui.talkto0.382.btn.01
 
-SOURCE: src/p4.js line 259
+SOURCE: src/p4.js line 261
 
 CONTEXT: A button on the dialog "Ines". Shown in both layouts.
 
@@ -59823,9 +62236,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.379.title
+ID: ui.talkto0.383.title
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59841,9 +62254,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.379.body
+ID: ui.talkto0.383.body
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: Dialog body under the title "The Stipend", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59861,9 +62274,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.379.btn.01
+ID: ui.talkto0.383.btn.01
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: A button on the dialog "The Stipend". Shown in both layouts.
 
@@ -59879,9 +62292,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.380.title
+ID: ui.talkto0.384.title
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59897,9 +62310,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.380.body
+ID: ui.talkto0.384.body
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: Dialog body under the title "The Stipend", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59915,9 +62328,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.380.btn.01
+ID: ui.talkto0.384.btn.01
 
-SOURCE: src/p4.js line 261
+SOURCE: src/p4.js line 263
 
 CONTEXT: A button on the dialog "The Stipend". Shown in both layouts.
 
@@ -59933,9 +62346,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.381.title
+ID: ui.talkto0.385.title
 
-SOURCE: src/p4.js line 263
+SOURCE: src/p4.js line 265
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -59951,9 +62364,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.381.body
+ID: ui.talkto0.385.body
 
-SOURCE: src/p4.js line 263
+SOURCE: src/p4.js line 265
 
 CONTEXT: Dialog body under the title "The Stipend", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -59974,9 +62387,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.381.btn.01
+ID: ui.talkto0.385.btn.01
 
-SOURCE: src/p4.js line 263
+SOURCE: src/p4.js line 265
 
 CONTEXT: A button on the dialog "The Stipend". Shown in both layouts.
 
@@ -59992,225 +62405,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.382.title
-
-SOURCE: src/p4.js line 265
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.talkto0.382.body
-
-SOURCE: src/p4.js line 265
-
-CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “You took the visor off. Good. Sit a moment, then get up again. The Regional Office is five districts deep and a man named Pryce sits at the end of it. Start with the Parcel Moors. A machine called HOA-9 turns our people back at the gate. Break it. And spend your credits fast, kid. They rot.”
-
-END
-
-ID: ui.talkto0.382.btn.01
-
-SOURCE: src/p4.js line 265
-
-CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    I will break it
-
-END
-
-ID: ui.talkto0.383.title
-
-SOURCE: src/p4.js line 266
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.talkto0.383.body
-
-SOURCE: src/p4.js line 266
-
-CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “Ha. Forty years of bylaws, gone.” You gain 1 skill point.
-
-END
-
-ID: ui.talkto0.383.btn.01
-
-SOURCE: src/p4.js line 266
-
-CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take it
-
-END
-
-ID: ui.talkto0.384.title
-
-SOURCE: src/p4.js line 267
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.talkto0.384.body
-
-SOURCE: src/p4.js line 267
-
-CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “Go and see Marrow. She will name what you cannot, and she will not take a fee. She is the only one left who gives a thing away.” You gain 1 skill point.
-
-END
-
-ID: ui.talkto0.384.btn.01
-
-SOURCE: src/p4.js line 267
-
-CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take it
-
-END
-
-ID: ui.talkto0.385.title
-
-SOURCE: src/p4.js line 268
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.talkto0.385.body
-
-SOURCE: src/p4.js line 268
-
-CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “The Cloud did not fall.” You gain 1 skill point.
-
-END
-
-ID: ui.talkto0.385.btn.01
-
-SOURCE: src/p4.js line 268
-
-CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Take it
-
-END
-
 ID: ui.talkto0.386.title
 
-SOURCE: src/p4.js line 269
+SOURCE: src/p4.js line 267
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60228,6 +62425,114 @@ END
 
 ID: ui.talkto0.386.body
 
+SOURCE: src/p4.js line 267
+
+CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “You took the visor off. Good. Sit a moment, then get up again. The Regional Office is five districts deep and a man named Pryce sits at the end of it. Start with the Parcel Moors. A machine called HOA-9 turns our people back at the gate. Break it. And spend your credits fast, kid. They rot.”
+
+END
+
+ID: ui.talkto0.386.btn.01
+
+SOURCE: src/p4.js line 267
+
+CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    I will break it
+
+END
+
+ID: ui.talkto0.387.title
+
+SOURCE: src/p4.js line 268
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Gramps
+
+END
+
+ID: ui.talkto0.387.body
+
+SOURCE: src/p4.js line 268
+
+CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “Ha. Forty years of bylaws, gone.” You gain 1 skill point.
+
+END
+
+ID: ui.talkto0.387.btn.01
+
+SOURCE: src/p4.js line 268
+
+CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Take it
+
+END
+
+ID: ui.talkto0.388.title
+
+SOURCE: src/p4.js line 269
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Gramps
+
+END
+
+ID: ui.talkto0.388.body
+
 SOURCE: src/p4.js line 269
 
 CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
@@ -60240,11 +62545,11 @@ LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
 
 TEXT
 
-    “There was a lift behind his desk, was there? Then that is where the Stipend really comes from. The Transit Gate reaches it now. They call it the Cloud. Somebody up there speaks for MANDATE, and I am told she is very, very kind. Be careful of that.”
+    “Go and see Marrow. She will name what you cannot, and she will not take a fee. She is the only one left who gives a thing away.” You gain 1 skill point.
 
 END
 
-ID: ui.talkto0.386.btn.01
+ID: ui.talkto0.388.btn.01
 
 SOURCE: src/p4.js line 269
 
@@ -60258,11 +62563,11 @@ LIMIT: none.
 
 TEXT
 
-    I will go up
+    Take it
 
 END
 
-ID: ui.talkto0.387.title
+ID: ui.talkto0.389.title
 
 SOURCE: src/p4.js line 270
 
@@ -60280,9 +62585,117 @@ TEXT
 
 END
 
-ID: ui.talkto0.387.btn.01
+ID: ui.talkto0.389.body
 
 SOURCE: src/p4.js line 270
+
+CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “The Cloud did not fall.” You gain 1 skill point.
+
+END
+
+ID: ui.talkto0.389.btn.01
+
+SOURCE: src/p4.js line 270
+
+CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Take it
+
+END
+
+ID: ui.talkto0.390.title
+
+SOURCE: src/p4.js line 271
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Gramps
+
+END
+
+ID: ui.talkto0.390.body
+
+SOURCE: src/p4.js line 271
+
+CONTEXT: Dialog body under the title "Gramps", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “There was a lift behind his desk, was there? Then that is where the Stipend really comes from. The Transit Gate reaches it now. They call it the Cloud. Somebody up there speaks for MANDATE, and I am told she is very, very kind. Be careful of that.”
+
+END
+
+ID: ui.talkto0.390.btn.01
+
+SOURCE: src/p4.js line 271
+
+CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    I will go up
+
+END
+
+ID: ui.talkto0.391.title
+
+SOURCE: src/p4.js line 272
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Gramps
+
+END
+
+ID: ui.talkto0.391.btn.01
+
+SOURCE: src/p4.js line 272
 
 CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
 
@@ -60298,9 +62711,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.387.btn.02
+ID: ui.talkto0.391.btn.02
 
-SOURCE: src/p4.js line 270
+SOURCE: src/p4.js line 272
 
 CONTEXT: A button on the dialog "Gramps". Shown in both layouts.
 
@@ -60316,9 +62729,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.388.title
+ID: ui.talkto0.392.title
 
-SOURCE: src/p4.js line 272
+SOURCE: src/p4.js line 274
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60334,9 +62747,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.388.body
+ID: ui.talkto0.392.body
 
-SOURCE: src/p4.js line 272
+SOURCE: src/p4.js line 274
 
 CONTEXT: Dialog body under the title "Brenda", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60354,227 +62767,11 @@ TEXT
 
 END
 
-ID: ui.talkto0.388.btn.01
-
-SOURCE: src/p4.js line 272
-
-CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Thank you
-
-END
-
-ID: ui.talkto0.389.title
-
-SOURCE: src/p4.js line 273
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Brenda
-
-END
-
-ID: ui.talkto0.389.body
-
-SOURCE: src/p4.js line 273
-
-CONTEXT: Dialog body under the title "Brenda", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “I am so sorry. It is your score. If I serve you, mine drops. Try the orange man; he does not seem to care about that sort of thing.”
-
-END
-
-ID: ui.talkto0.389.btn.01
-
-SOURCE: src/p4.js line 273
-
-CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Leave
-
-END
-
-ID: ui.talkto0.390.title
-
-SOURCE: src/p4.js line 274
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Brenda
-
-END
-
-ID: ui.talkto0.390.btn.01
-
-SOURCE: src/p4.js line 274
-
-CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Trade
-
-END
-
-ID: ui.talkto0.390.btn.02
-
-SOURCE: src/p4.js line 274
-
-CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Leave
-
-END
-
-ID: ui.talkto0.391.title
-
-SOURCE: src/p4.js line 275
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Wren
-
-END
-
-ID: ui.talkto0.391.btn.01
-
-SOURCE: src/p4.js line 275
-
-CONTEXT: A button on the dialog "Wren". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Open a mystery box
-
-END
-
-ID: ui.talkto0.391.btn.02
-
-SOURCE: src/p4.js line 275
-
-CONTEXT: A button on the dialog "Wren". Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Leave
-
-END
-
-ID: ui.talkto0.392.title
-
-SOURCE: src/p4.js line 276
-
-CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Sister Null
-
-END
-
-ID: ui.talkto0.392.body
-
-SOURCE: src/p4.js line 276
-
-CONTEXT: Dialog body under the title "Sister Null", from talkTo0. Buttons come after the body. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
-
-TEXT
-
-    “Let them grow.” You gain 5 attribute points.
-
-END
-
 ID: ui.talkto0.392.btn.01
 
-SOURCE: src/p4.js line 276
+SOURCE: src/p4.js line 274
 
-CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
+CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -60590,6 +62787,168 @@ END
 
 ID: ui.talkto0.393.title
 
+SOURCE: src/p4.js line 275
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Brenda
+
+END
+
+ID: ui.talkto0.393.body
+
+SOURCE: src/p4.js line 275
+
+CONTEXT: Dialog body under the title "Brenda", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “I am so sorry. It is your score. If I serve you, mine drops. Try the orange man; he does not seem to care about that sort of thing.”
+
+END
+
+ID: ui.talkto0.393.btn.01
+
+SOURCE: src/p4.js line 275
+
+CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Leave
+
+END
+
+ID: ui.talkto0.394.title
+
+SOURCE: src/p4.js line 276
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Brenda
+
+END
+
+ID: ui.talkto0.394.btn.01
+
+SOURCE: src/p4.js line 276
+
+CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Trade
+
+END
+
+ID: ui.talkto0.394.btn.02
+
+SOURCE: src/p4.js line 276
+
+CONTEXT: A button on the dialog "Brenda". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Leave
+
+END
+
+ID: ui.talkto0.395.title
+
+SOURCE: src/p4.js line 277
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Wren
+
+END
+
+ID: ui.talkto0.395.btn.01
+
+SOURCE: src/p4.js line 277
+
+CONTEXT: A button on the dialog "Wren". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Open a mystery box
+
+END
+
+ID: ui.talkto0.395.btn.02
+
+SOURCE: src/p4.js line 277
+
+CONTEXT: A button on the dialog "Wren". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Leave
+
+END
+
+ID: ui.talkto0.396.title
+
 SOURCE: src/p4.js line 278
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
@@ -60606,9 +62965,63 @@ TEXT
 
 END
 
-ID: ui.talkto0.393.body
+ID: ui.talkto0.396.body
 
 SOURCE: src/p4.js line 278
+
+CONTEXT: Dialog body under the title "Sister Null", from talkTo0. Buttons come after the body. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Dialog body, about 440 pixels wide. It scrolls. No hard limit.
+
+TEXT
+
+    “Let them grow.” You gain 5 attribute points.
+
+END
+
+ID: ui.talkto0.396.btn.01
+
+SOURCE: src/p4.js line 278
+
+CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Thank you
+
+END
+
+ID: ui.talkto0.397.title
+
+SOURCE: src/p4.js line 280
+
+CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sister Null
+
+END
+
+ID: ui.talkto0.397.body
+
+SOURCE: src/p4.js line 280
 
 CONTEXT: Dialog body under the title "Sister Null", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60624,9 +63037,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.393.btn.01
+ID: ui.talkto0.397.btn.01
 
-SOURCE: src/p4.js line 278
+SOURCE: src/p4.js line 280
 
 CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
 
@@ -60642,9 +63055,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.394.title
+ID: ui.talkto0.398.title
 
-SOURCE: src/p4.js line 279
+SOURCE: src/p4.js line 281
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60660,9 +63073,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.394.body
+ID: ui.talkto0.398.body
 
-SOURCE: src/p4.js line 279
+SOURCE: src/p4.js line 281
 
 CONTEXT: Dialog body under the title "Sister Null", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60678,9 +63091,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.394.btn.01
+ID: ui.talkto0.398.btn.01
 
-SOURCE: src/p4.js line 279
+SOURCE: src/p4.js line 281
 
 CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
 
@@ -60696,9 +63109,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.395.title
+ID: ui.talkto0.399.title
 
-SOURCE: src/p4.js line 281
+SOURCE: src/p4.js line 283
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60714,9 +63127,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.395.btn.01
+ID: ui.talkto0.399.btn.01
 
-SOURCE: src/p4.js line 281
+SOURCE: src/p4.js line 283
 
 CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
 
@@ -60732,9 +63145,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.395.btn.02
+ID: ui.talkto0.399.btn.02
 
-SOURCE: src/p4.js line 281
+SOURCE: src/p4.js line 283
 
 CONTEXT: A button on the dialog "Sister Null". Shown in both layouts.
 
@@ -60752,9 +63165,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.398.title
+ID: ui.talkto0.402.title
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60770,9 +63183,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.398.body
+ID: ui.talkto0.402.body
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: Dialog body under the title "Boss rush", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60788,9 +63201,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.398.btn.01
+ID: ui.talkto0.402.btn.01
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: A button on the dialog "Boss rush". Shown in both layouts.
 
@@ -60806,9 +63219,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.399.title
+ID: ui.talkto0.403.title
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60824,9 +63237,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.399.body
+ID: ui.talkto0.403.body
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: Dialog body under the title "The rig cannot do that yet", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60842,9 +63255,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.399.btn.01
+ID: ui.talkto0.403.btn.01
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
 CONTEXT: A button on the dialog "The rig cannot do that yet". Shown in both layouts.
 
@@ -60860,9 +63273,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.400.title
+ID: ui.talkto0.404.title
 
-SOURCE: src/p4.js line 283
+SOURCE: src/p4.js line 285
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60878,9 +63291,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.400.body
+ID: ui.talkto0.404.body
 
-SOURCE: src/p4.js line 283
+SOURCE: src/p4.js line 285
 
 CONTEXT: Dialog body under the title "VR Simulator", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60898,9 +63311,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.401.title
+ID: ui.talkto0.405.title
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60916,9 +63329,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.402.title
+ID: ui.talkto0.406.title
 
-SOURCE: src/p4.js line 285
+SOURCE: src/p4.js line 287
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60934,9 +63347,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.402.body
+ID: ui.talkto0.406.body
 
-SOURCE: src/p4.js line 285
+SOURCE: src/p4.js line 287
 
 CONTEXT: Dialog body under the title "Nonce", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -60952,9 +63365,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.402.btn.01
+ID: ui.talkto0.406.btn.01
 
-SOURCE: src/p4.js line 285
+SOURCE: src/p4.js line 287
 
 CONTEXT: A button on the dialog "Nonce". Shown in both layouts.
 
@@ -60970,9 +63383,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.403.title
+ID: ui.talkto0.407.title
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -60988,9 +63401,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.403.body_b01
+ID: ui.talkto0.407.body_b01
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
 CONTEXT: Dialog body under the title "Nonce", from talkTo0. Buttons come after the body. Branch 1 of 2. Shown in both layouts.
 
@@ -61006,9 +63419,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.404.title
+ID: ui.talkto0.408.title
 
-SOURCE: src/p4.js line 288
+SOURCE: src/p4.js line 290
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -61024,9 +63437,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.404.body
+ID: ui.talkto0.408.body
 
-SOURCE: src/p4.js line 288
+SOURCE: src/p4.js line 290
 
 CONTEXT: Dialog body under the title "Marrow", from talkTo0. Buttons come after the body. Shown in both layouts.
 
@@ -61042,9 +63455,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.404.btn.01
+ID: ui.talkto0.408.btn.01
 
-SOURCE: src/p4.js line 288
+SOURCE: src/p4.js line 290
 
 CONTEXT: A button on the dialog "Marrow". Shown in both layouts.
 
@@ -61060,9 +63473,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.405.title
+ID: ui.talkto0.409.title
 
-SOURCE: src/p4.js line 290
+SOURCE: src/p4.js line 292
 
 CONTEXT: Dialog title, opened from talkTo0. The body is the next entry. Shown in both layouts.
 
@@ -61078,9 +63491,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.405.btn.01_b01
+ID: ui.talkto0.409.btn.01_b01
 
-SOURCE: src/p4.js line 290
+SOURCE: src/p4.js line 292
 
 CONTEXT: A button on the dialog "Marrow". Branch 1 of 2. Shown in both layouts.
 
@@ -61099,9 +63512,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.405.btn.01_b02
+ID: ui.talkto0.409.btn.01_b02
 
-SOURCE: src/p4.js line 290
+SOURCE: src/p4.js line 292
 
 CONTEXT: A button on the dialog "Marrow". Branch 2 of 2. Shown in both layouts.
 
@@ -61117,9 +63530,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.405.btn.02
+ID: ui.talkto0.409.btn.02
 
-SOURCE: src/p4.js line 290
+SOURCE: src/p4.js line 292
 
 CONTEXT: A button on the dialog "Marrow". Shown in both layouts.
 
@@ -61135,9 +63548,9 @@ TEXT
 
 END
 
-ID: ui.vendpay.415.title
+ID: ui.vendpay.419.title
 
-SOURCE: src/p4.js line 933
+SOURCE: src/p4.js line 959
 
 CONTEXT: Dialog title, opened from vendPay. The body is the next entry. Shown in both layouts.
 
@@ -61153,9 +63566,9 @@ TEXT
 
 END
 
-ID: ui.vendpay.415.body
+ID: ui.vendpay.419.body
 
-SOURCE: src/p4.js line 933
+SOURCE: src/p4.js line 959
 
 CONTEXT: Dialog body under the title "Buy", from vendPay. Buttons come after the body. Shown in both layouts.
 
@@ -61174,9 +63587,9 @@ TEXT
 
 END
 
-ID: ui.vendpay.415.btn.01
+ID: ui.vendpay.419.btn.01
 
-SOURCE: src/p4.js line 933
+SOURCE: src/p4.js line 959
 
 CONTEXT: A button on the dialog "Buy". Shown in both layouts.
 
@@ -61192,9 +63605,9 @@ TEXT
 
 END
 
-ID: ui.vendpay.415.btn.02
+ID: ui.vendpay.419.btn.02
 
-SOURCE: src/p4.js line 933
+SOURCE: src/p4.js line 959
 
 CONTEXT: A button on the dialog "Buy". Shown in both layouts.
 
@@ -61210,9 +63623,9 @@ TEXT
 
 END
 
-ID: ui.dlg.508.title
+ID: ui.dlg.512.title
 
-SOURCE: src/p4.js line 1728
+SOURCE: src/p4.js line 1831
 
 CONTEXT: Dialog title, opened from dlg. The body is the next entry. Shown in both layouts.
 
@@ -61228,9 +63641,9 @@ TEXT
 
 END
 
-ID: ui.dlg.508.body
+ID: ui.dlg.512.body
 
-SOURCE: src/p4.js line 1728
+SOURCE: src/p4.js line 1831
 
 CONTEXT: Dialog body under the title "Leave the game", from dlg. Buttons come after the body. Shown in both layouts.
 
@@ -61246,9 +63659,9 @@ TEXT
 
 END
 
-ID: ui.dlg.508.btn.01
+ID: ui.dlg.512.btn.01
 
-SOURCE: src/p4.js line 1729
+SOURCE: src/p4.js line 1832
 
 CONTEXT: A button on the dialog "Leave the game". Shown in both layouts.
 
@@ -61264,9 +63677,9 @@ TEXT
 
 END
 
-ID: ui.dlg.508.btn.02
+ID: ui.dlg.512.btn.02
 
-SOURCE: src/p4.js line 1729
+SOURCE: src/p4.js line 1832
 
 CONTEXT: A button on the dialog "Leave the game". Shown in both layouts.
 
@@ -61282,9 +63695,9 @@ TEXT
 
 END
 
-ID: ui.dlg.509.title
+ID: ui.dlg.513.title
 
-SOURCE: src/p4.js line 1773
+SOURCE: src/p4.js line 1876
 
 CONTEXT: Dialog title, opened from dlg. The body is the next entry. Shown in both layouts.
 
@@ -61303,9 +63716,9 @@ TEXT
 
 END
 
-ID: ui.dlg.509.body
+ID: ui.dlg.513.body
 
-SOURCE: src/p4.js line 1773
+SOURCE: src/p4.js line 1876
 
 CONTEXT: Dialog body under the title "Replace slot {value}{value_2}?", from dlg. Buttons come after the body. Shown in both layouts.
 
@@ -61325,9 +63738,9 @@ TEXT
 
 END
 
-ID: ui.dlg.509.btn.01
+ID: ui.dlg.513.btn.01
 
-SOURCE: src/p4.js line 1773
+SOURCE: src/p4.js line 1876
 
 CONTEXT: A button on the dialog "Replace slot {value}{value_2}?". Shown in both layouts.
 
@@ -61343,9 +63756,9 @@ TEXT
 
 END
 
-ID: ui.dlg.509.btn.02
+ID: ui.dlg.513.btn.02
 
-SOURCE: src/p4.js line 1773
+SOURCE: src/p4.js line 1876
 
 CONTEXT: A button on the dialog "Replace slot {value}{value_2}?". Shown in both layouts.
 
@@ -61363,9 +63776,9 @@ TEXT
 
 END
 
-ID: ui.dlg.511.title
+ID: ui.dlg.515.title
 
-SOURCE: src/p4.js line 1775
+SOURCE: src/p4.js line 1878
 
 CONTEXT: Dialog title, opened from dlg. The body is the next entry. Shown in both layouts.
 
@@ -61381,9 +63794,9 @@ TEXT
 
 END
 
-ID: ui.dlg.511.body
+ID: ui.dlg.515.body
 
-SOURCE: src/p4.js line 1775
+SOURCE: src/p4.js line 1878
 
 CONTEXT: Dialog body under the title "Test gear", from dlg. Buttons come after the body. Shown in both layouts.
 
@@ -61399,9 +63812,9 @@ TEXT
 
 END
 
-ID: ui.dlg.511.btn.01
+ID: ui.dlg.515.btn.01
 
-SOURCE: src/p4.js line 1775
+SOURCE: src/p4.js line 1878
 
 CONTEXT: A button on the dialog "Test gear". Shown in both layouts.
 
@@ -61417,9 +63830,9 @@ TEXT
 
 END
 
-ID: ui.askwipe.512.title
+ID: ui.askwipe.516.title
 
-SOURCE: src/p4.js line 1798
+SOURCE: src/p4.js line 1901
 
 CONTEXT: Dialog title, opened from askWipe. The body is the next entry. Shown in both layouts.
 
@@ -61435,9 +63848,9 @@ TEXT
 
 END
 
-ID: ui.askwipe.512.body
+ID: ui.askwipe.516.body
 
-SOURCE: src/p4.js line 1798
+SOURCE: src/p4.js line 1901
 
 CONTEXT: Dialog body under the title "Delete this character?", from askWipe. Buttons come after the body. Shown in both layouts.
 
@@ -61458,9 +63871,9 @@ TEXT
 
 END
 
-ID: ui.askwipe.512.btn.01
+ID: ui.askwipe.516.btn.01
 
-SOURCE: src/p4.js line 1798
+SOURCE: src/p4.js line 1901
 
 CONTEXT: A button on the dialog "Delete this character?". Shown in both layouts.
 
@@ -61476,9 +63889,9 @@ TEXT
 
 END
 
-ID: ui.askwipe.512.btn.02
+ID: ui.askwipe.516.btn.02
 
-SOURCE: src/p4.js line 1798
+SOURCE: src/p4.js line 1901
 
 CONTEXT: A button on the dialog "Delete this character?". Shown in both layouts.
 
@@ -61494,7 +63907,7 @@ TEXT
 
 END
 
-ID: ui.maxicheck.514.title
+ID: ui.maxicheck.518.title
 
 SOURCE: src/p12.js line 22
 
@@ -61512,7 +63925,7 @@ TEXT
 
 END
 
-ID: ui.maxicheck.514.body
+ID: ui.maxicheck.518.body
 
 SOURCE: src/p12.js line 23
 
@@ -61536,7 +63949,7 @@ TEXT
 
 END
 
-ID: ui.maxicheck.514.btn.01
+ID: ui.maxicheck.518.btn.01
 
 SOURCE: src/p12.js line 27
 
@@ -61554,9 +63967,9 @@ TEXT
 
 END
 
-ID: ui.arctalk.602.title
+ID: ui.arctalk.606.title
 
-SOURCE: src/p12.js line 387
+SOURCE: src/p12.js line 388
 
 CONTEXT: Dialog title, opened from arcTalk. The body is the next entry. Shown in both layouts.
 
@@ -61572,9 +63985,9 @@ TEXT
 
 END
 
-ID: ui.arcgramps.617.title
+ID: ui.arcgramps.621.title
 
-SOURCE: src/p12.js line 397
+SOURCE: src/p12.js line 398
 
 CONTEXT: Dialog title, opened from arcGramps. The body is the next entry. Shown in both layouts.
 
@@ -61590,9 +64003,9 @@ TEXT
 
 END
 
-ID: ui.arcbrenda.618.title
+ID: ui.arcbrenda.622.title
 
-SOURCE: src/p12.js line 398
+SOURCE: src/p12.js line 399
 
 CONTEXT: Dialog title, opened from arcBrenda. The body is the next entry. Shown in both layouts.
 
@@ -61608,9 +64021,9 @@ TEXT
 
 END
 
-ID: ui.arctierask.619.title
+ID: ui.arctierask.623.title
 
-SOURCE: src/p12.js line 399
+SOURCE: src/p12.js line 400
 
 CONTEXT: Dialog title, opened from arcTierAsk. The body is the next entry. Shown in both layouts.
 
@@ -61626,9 +64039,9 @@ TEXT
 
 END
 
-ID: ui.arcwren.621.title
+ID: ui.arcwren.625.title
 
-SOURCE: src/p12.js line 401
+SOURCE: src/p12.js line 402
 
 CONTEXT: Dialog title, opened from arcWren. The body is the next entry. Shown in both layouts.
 
@@ -61644,9 +64057,9 @@ TEXT
 
 END
 
-ID: ui.bugask.674.title
+ID: ui.bugask.678.title
 
-SOURCE: src/p13.js line 1542
+SOURCE: src/p13.js line 1544
 
 CONTEXT: Dialog title, opened from bugAsk. The body is the next entry. Shown in both layouts.
 
@@ -61662,9 +64075,9 @@ TEXT
 
 END
 
-ID: ui.bugask.674.body
+ID: ui.bugask.678.body
 
-SOURCE: src/p13.js line 1543
+SOURCE: src/p13.js line 1545
 
 CONTEXT: Dialog body under the title "Before you file this", from bugAsk. Buttons come after the body. Shown in both layouts.
 
@@ -61684,9 +64097,9 @@ TEXT
 
 END
 
-ID: ui.bugask.674.btn.01
+ID: ui.bugask.678.btn.01
 
-SOURCE: src/p13.js line 1546
+SOURCE: src/p13.js line 1548
 
 CONTEXT: A button on the dialog "Before you file this". Shown in both layouts.
 
@@ -61702,9 +64115,9 @@ TEXT
 
 END
 
-ID: ui.bugask.674.btn.02
+ID: ui.bugask.678.btn.02
 
-SOURCE: src/p13.js line 1546
+SOURCE: src/p13.js line 1548
 
 CONTEXT: A button on the dialog "Before you file this". Shown in both layouts.
 
@@ -61717,6 +64130,414 @@ LIMIT: none.
 TEXT
 
     Never mind
+
+END
+
+## The Cul-de-Sacs
+
+ID: ui.district.34.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Cul-de-Sacs. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Cul-de-Sacs
+
+END
+
+ID: ui.district.34.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Cul-de-Sacs. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Twelve streets with one name, each ending in a turning circle. Every driveway holds the same car, still wrapped.
+
+END
+
+## The Sorting Depot
+
+ID: ui.district.35.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Sorting Depot. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Sorting Depot
+
+END
+
+ID: ui.district.35.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Sorting Depot. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Conveyor belts run under the streets, carrying parcels from nobody to nobody. The labels are all addressed to you.
+
+END
+
+## The Sorting Depot, Returns
+
+ID: ui.district.36.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Sorting Depot, Returns. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Sorting Depot, Returns
+
+END
+
+ID: ui.district.36.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Sorting Depot, Returns. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Everything ever sent back ends here, unopened, in aisles that go on longer than the building.
+
+END
+
+## The Food Court
+
+ID: ui.district.37.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Food Court. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Food Court
+
+END
+
+ID: ui.district.37.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Food Court. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Forty counters, one menu. The trays are still warm.
+
+END
+
+## The Food Court
+
+### A Greeting Withdrawn
+
+ID: ui.quest.q2.name
+
+SOURCE: src/p1.js line 395
+
+CONTEXT: Quest title. Brenda gives it. The work is in The Food Court. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    A Greeting Withdrawn
+
+END
+
+ID: ui.quest.q2.objective
+
+SOURCE: src/p1.js line 395
+
+CONTEXT: What A Greeting Withdrawn asks you to do. Brenda gives it, and it happens in The Food Court. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Marla the Greeter has welcomed shoppers to the Hollow Galleria’s food court for thirty years. None have left. End her shift.
+
+END
+
+ID: ui.quest.q2.reward
+
+SOURCE: src/p1.js line 395
+
+CONTEXT: The reward for A Greeting Withdrawn, shown when you turn it in to Brenda. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    A rare ring, and Brenda’s prices drop 15%
+
+END
+
+## The Food Court
+
+### Champion
+
+ID: ui.district.37.champion
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The named champion of The Food Court. The name floats over the machine and is the target of the district quest. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Marla the Greeter
+
+END
+
+## The Stacks
+
+ID: ui.district.38.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Stacks. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Stacks
+
+END
+
+ID: ui.district.38.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Stacks. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Under the fields, the racks go down in terraces. Each one hums a slightly different note.
+
+END
+
+## The Stacks, Deep Archive
+
+ID: ui.district.39.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Stacks, Deep Archive. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Stacks, Deep Archive
+
+END
+
+ID: ui.district.39.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Stacks, Deep Archive. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The oldest drives are kept at the bottom, where nobody has looked for thirty years. Something down here still does.
+
+END
+
+## The Stacks, Deep Archive
+
+### The Last Librarian
+
+ID: ui.quest.q3.name
+
+SOURCE: src/p1.js line 396
+
+CONTEXT: Quest title. Gramps gives it. The work is in The Stacks, Deep Archive. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Last Librarian
+
+END
+
+ID: ui.quest.q3.objective
+
+SOURCE: src/p1.js line 396
+
+CONTEXT: What The Last Librarian asks you to do. Gramps gives it, and it happens in The Stacks, Deep Archive. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Marrow, the last librarian, is caged in the Stacks under the Humming Fields, guarded by Defrag. Kill the keeper and open the cage.
+
+END
+
+ID: ui.quest.q3.reward
+
+SOURCE: src/p1.js line 396
+
+CONTEXT: The reward for The Last Librarian, shown when you turn it in to Gramps. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +1 skill point. Marrow identifies items for free.
+
+END
+
+## The Stacks, Deep Archive
+
+### Champion
+
+ID: ui.district.39.champion
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The named champion of The Stacks, Deep Archive. The name floats over the machine and is the target of the district quest. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Defrag, Keeper of the Stacks
+
+END
+
+## The Courthouse
+
+ID: ui.district.40.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Courthouse. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Courthouse
 
 END
 
@@ -61822,7 +64643,7 @@ END
 
 ID: ui.startplay.07
 
-SOURCE: src/p2.js line 292
+SOURCE: src/p2.js line 338
 
 CONTEXT: Toast from startPlay. It appears in the corner and fades. Shown in both layouts.
 
@@ -61840,7 +64661,7 @@ END
 
 ID: ui.simtick.09
 
-SOURCE: src/p2.js line 356
+SOURCE: src/p2.js line 402
 
 CONTEXT: Toast from simTick. It appears in the corner and fades. Shown in both layouts.
 
@@ -61861,7 +64682,7 @@ END
 
 ID: ui.enter.10
 
-SOURCE: src/p2.js line 488
+SOURCE: src/p2.js line 534
 
 CONTEXT: Toast from enter. It appears in the corner and fades. Shown in both layouts.
 
@@ -61879,7 +64700,7 @@ END
 
 ID: ui.enter.11
 
-SOURCE: src/p2.js line 490
+SOURCE: src/p2.js line 536
 
 CONTEXT: Toast from enter. It appears in the corner and fades. Shown in both layouts.
 
@@ -61899,7 +64720,7 @@ END
 
 ID: ui.enter.17_b01
 
-SOURCE: src/p2.js line 500
+SOURCE: src/p2.js line 546
 
 CONTEXT: Toast from enter. It appears in the corner and fades. Branch 1 of 1. Shown in both layouts.
 
@@ -61919,7 +64740,7 @@ END
 
 ID: ui.openportal.18
 
-SOURCE: src/p2.js line 504
+SOURCE: src/p2.js line 550
 
 CONTEXT: Toast from openPortal. It appears in the corner and fades. Shown in both layouts.
 
@@ -61937,7 +64758,7 @@ END
 
 ID: ui.openportal.19
 
-SOURCE: src/p2.js line 505
+SOURCE: src/p2.js line 551
 
 CONTEXT: Toast from openPortal. It appears in the corner and fades. Shown in both layouts.
 
@@ -61955,7 +64776,7 @@ END
 
 ID: ui.tallykill.22
 
-SOURCE: src/p2.js line 606
+SOURCE: src/p2.js line 660
 
 CONTEXT: Toast from tallyKill. It appears in the corner and fades. Shown in both layouts.
 
@@ -61975,7 +64796,7 @@ END
 
 ID: ui.kill.25
 
-SOURCE: src/p2.js line 621
+SOURCE: src/p2.js line 677
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -61993,7 +64814,7 @@ END
 
 ID: ui.kill.26
 
-SOURCE: src/p2.js line 626
+SOURCE: src/p2.js line 682
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62011,7 +64832,7 @@ END
 
 ID: ui.kill.27
 
-SOURCE: src/p2.js line 633
+SOURCE: src/p2.js line 689
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62029,7 +64850,7 @@ END
 
 ID: ui.kill.28
 
-SOURCE: src/p2.js line 633
+SOURCE: src/p2.js line 689
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62047,7 +64868,7 @@ END
 
 ID: ui.kill.29
 
-SOURCE: src/p2.js line 633
+SOURCE: src/p2.js line 689
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62065,7 +64886,7 @@ END
 
 ID: ui.kill.31
 
-SOURCE: src/p2.js line 633
+SOURCE: src/p2.js line 689
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62085,7 +64906,7 @@ END
 
 ID: ui.kill.32
 
-SOURCE: src/p2.js line 643
+SOURCE: src/p2.js line 699
 
 CONTEXT: Toast from kill. It appears in the corner and fades. Shown in both layouts.
 
@@ -62105,7 +64926,7 @@ END
 
 ID: ui.gainxp.33
 
-SOURCE: src/p2.js line 645
+SOURCE: src/p2.js line 701
 
 CONTEXT: Toast from gainXp. It appears in the corner and fades. Shown in both layouts.
 
@@ -62125,7 +64946,7 @@ END
 
 ID: ui.reclaimcorpse.34
 
-SOURCE: src/p2.js line 662
+SOURCE: src/p2.js line 718
 
 CONTEXT: Toast from reclaimCorpse. It appears in the corner and fades. Shown in both layouts.
 
@@ -62143,7 +64964,7 @@ END
 
 ID: ui.buycorpse.35
 
-SOURCE: src/p2.js line 664
+SOURCE: src/p2.js line 720
 
 CONTEXT: Toast from buyCorpse. It appears in the corner and fades. Shown in both layouts.
 
@@ -62161,7 +64982,7 @@ END
 
 ID: ui.repairone.36
 
-SOURCE: src/p2.js line 666
+SOURCE: src/p2.js line 722
 
 CONTEXT: Toast from repairOne. It appears in the corner and fades. Shown in both layouts.
 
@@ -62179,7 +65000,7 @@ END
 
 ID: ui.repairall.37
 
-SOURCE: src/p2.js line 668
+SOURCE: src/p2.js line 724
 
 CONTEXT: Toast from repairAll. It appears in the corner and fades. Shown in both layouts.
 
@@ -62197,7 +65018,7 @@ END
 
 ID: ui.wearslot.38
 
-SOURCE: src/p2.js line 669
+SOURCE: src/p2.js line 725
 
 CONTEXT: Toast from wearSlot. It appears in the corner and fades. Shown in both layouts.
 
@@ -62217,7 +65038,7 @@ END
 
 ID: ui.wearslot.39
 
-SOURCE: src/p2.js line 669
+SOURCE: src/p2.js line 725
 
 CONTEXT: Toast from wearSlot. It appears in the corner and fades. Shown in both layouts.
 
@@ -62237,7 +65058,7 @@ END
 
 ID: ui.hurt.47
 
-SOURCE: src/p2.js line 691
+SOURCE: src/p2.js line 747
 
 CONTEXT: Toast from hurt. It appears in the corner and fades. Shown in both layouts.
 
@@ -62255,7 +65076,7 @@ END
 
 ID: ui.hurt.48
 
-SOURCE: src/p2.js line 693
+SOURCE: src/p2.js line 749
 
 CONTEXT: Toast from hurt. It appears in the corner and fades. Shown in both layouts.
 
@@ -62273,7 +65094,7 @@ END
 
 ID: ui.hurt.50
 
-SOURCE: src/p2.js line 694
+SOURCE: src/p2.js line 750
 
 CONTEXT: Toast from hurt. It appears in the corner and fades. Shown in both layouts.
 
@@ -62291,7 +65112,7 @@ END
 
 ID: ui.hurt.52
 
-SOURCE: src/p2.js line 696
+SOURCE: src/p2.js line 752
 
 CONTEXT: Toast from hurt. It appears in the corner and fades. Shown in both layouts.
 
@@ -62309,7 +65130,7 @@ END
 
 ID: ui.dash.55
 
-SOURCE: src/p2.js line 720
+SOURCE: src/p2.js line 778
 
 CONTEXT: Toast from dash. It appears in the corner and fades. Shown in both layouts.
 
@@ -62327,7 +65148,7 @@ END
 
 ID: ui.boonrefund.56
 
-SOURCE: src/p2.js line 736
+SOURCE: src/p2.js line 794
 
 CONTEXT: Toast from boonRefund. It appears in the corner and fades. Shown in both layouts.
 
@@ -62345,7 +65166,7 @@ END
 
 ID: ui.anondump.59
 
-SOURCE: src/p2.js line 768
+SOURCE: src/p2.js line 832
 
 CONTEXT: Toast from anonDump. It appears in the corner and fades. Shown in both layouts.
 
@@ -62363,7 +65184,7 @@ END
 
 ID: ui.founderliq.61
 
-SOURCE: src/p2.js line 778
+SOURCE: src/p2.js line 842
 
 CONTEXT: Toast from founderLiq. It appears in the corner and fades. Shown in both layouts.
 
@@ -62381,7 +65202,7 @@ END
 
 ID: ui.hsshed.62
 
-SOURCE: src/p2.js line 785
+SOURCE: src/p2.js line 849
 
 CONTEXT: Toast from hsShed. It appears in the corner and fades. Shown in both layouts.
 
@@ -62399,7 +65220,7 @@ END
 
 ID: ui.hshands.63_b01
 
-SOURCE: src/p2.js line 802
+SOURCE: src/p2.js line 866
 
 CONTEXT: Toast from hsHands. It appears in the corner and fades. Branch 1 of 3. Shown in both layouts.
 
@@ -62417,7 +65238,7 @@ END
 
 ID: ui.hshands.63_b02
 
-SOURCE: src/p2.js line 802
+SOURCE: src/p2.js line 866
 
 CONTEXT: Toast from hsHands. It appears in the corner and fades. Branch 2 of 3. Shown in both layouts.
 
@@ -62435,7 +65256,7 @@ END
 
 ID: ui.hshands.63_b03
 
-SOURCE: src/p2.js line 802
+SOURCE: src/p2.js line 866
 
 CONTEXT: Toast from hsHands. It appears in the corner and fades. Branch 3 of 3. Shown in both layouts.
 
@@ -62453,7 +65274,7 @@ END
 
 ID: ui.witblank.64
 
-SOURCE: src/p2.js line 852
+SOURCE: src/p2.js line 916
 
 CONTEXT: Toast from witBlank. It appears in the corner and fades. Shown in both layouts.
 
@@ -62471,7 +65292,7 @@ END
 
 ID: ui.toast.69
 
-SOURCE: src/p2.js line 886
+SOURCE: src/p2.js line 950
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62489,7 +65310,7 @@ END
 
 ID: ui.toast.70
 
-SOURCE: src/p2.js line 888
+SOURCE: src/p2.js line 952
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62507,7 +65328,7 @@ END
 
 ID: ui.toast.71
 
-SOURCE: src/p2.js line 889
+SOURCE: src/p2.js line 953
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62525,7 +65346,7 @@ END
 
 ID: ui.toast.72
 
-SOURCE: src/p2.js line 896
+SOURCE: src/p2.js line 960
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62543,7 +65364,7 @@ END
 
 ID: ui.toast.73
 
-SOURCE: src/p2.js line 898
+SOURCE: src/p2.js line 962
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62561,7 +65382,7 @@ END
 
 ID: ui.toast.75
 
-SOURCE: src/p2.js line 900
+SOURCE: src/p2.js line 964
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62579,7 +65400,7 @@ END
 
 ID: ui.toast.77
 
-SOURCE: src/p2.js line 911
+SOURCE: src/p2.js line 975
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62597,7 +65418,7 @@ END
 
 ID: ui.toast.79
 
-SOURCE: src/p2.js line 925
+SOURCE: src/p2.js line 989
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62615,7 +65436,7 @@ END
 
 ID: ui.toast.80
 
-SOURCE: src/p2.js line 926
+SOURCE: src/p2.js line 990
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62633,7 +65454,7 @@ END
 
 ID: ui.toast.81
 
-SOURCE: src/p2.js line 933
+SOURCE: src/p2.js line 997
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62651,7 +65472,7 @@ END
 
 ID: ui.toast.82
 
-SOURCE: src/p2.js line 938
+SOURCE: src/p2.js line 1002
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62669,7 +65490,7 @@ END
 
 ID: ui.toast.83
 
-SOURCE: src/p2.js line 940
+SOURCE: src/p2.js line 1004
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62687,7 +65508,7 @@ END
 
 ID: ui.toast.84
 
-SOURCE: src/p2.js line 948
+SOURCE: src/p2.js line 1012
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62705,7 +65526,7 @@ END
 
 ID: ui.toast.85
 
-SOURCE: src/p2.js line 950
+SOURCE: src/p2.js line 1014
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62723,7 +65544,7 @@ END
 
 ID: ui.toast.86
 
-SOURCE: src/p2.js line 951
+SOURCE: src/p2.js line 1015
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62735,13 +65556,13 @@ LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fade
 
 TEXT
 
-    You have nobody to put on leave
+    Nobody in reach to put on leave
 
 END
 
 ID: ui.toast.87
 
-SOURCE: src/p2.js line 952
+SOURCE: src/p2.js line 1016
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62759,7 +65580,7 @@ END
 
 ID: ui.toast.88_b01
 
-SOURCE: src/p2.js line 953
+SOURCE: src/p2.js line 1017
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -62777,7 +65598,7 @@ END
 
 ID: ui.toast.88_b02
 
-SOURCE: src/p2.js line 953
+SOURCE: src/p2.js line 1017
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -62795,7 +65616,7 @@ END
 
 ID: ui.toast.89
 
-SOURCE: src/p2.js line 957
+SOURCE: src/p2.js line 1021
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62813,7 +65634,7 @@ END
 
 ID: ui.toast.90
 
-SOURCE: src/p2.js line 959
+SOURCE: src/p2.js line 1023
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62831,7 +65652,7 @@ END
 
 ID: ui.toast.91
 
-SOURCE: src/p2.js line 960
+SOURCE: src/p2.js line 1024
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62849,7 +65670,7 @@ END
 
 ID: ui.toast.92
 
-SOURCE: src/p2.js line 969
+SOURCE: src/p2.js line 1035
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62867,7 +65688,7 @@ END
 
 ID: ui.toast.93
 
-SOURCE: src/p2.js line 969
+SOURCE: src/p2.js line 1035
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62885,7 +65706,7 @@ END
 
 ID: ui.toast.94
 
-SOURCE: src/p2.js line 971
+SOURCE: src/p2.js line 1037
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62903,7 +65724,7 @@ END
 
 ID: ui.toast.95
 
-SOURCE: src/p2.js line 974
+SOURCE: src/p2.js line 1040
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62921,7 +65742,7 @@ END
 
 ID: ui.toast.96
 
-SOURCE: src/p2.js line 974
+SOURCE: src/p2.js line 1040
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62939,7 +65760,7 @@ END
 
 ID: ui.toast.97
 
-SOURCE: src/p2.js line 977
+SOURCE: src/p2.js line 1043
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62957,7 +65778,7 @@ END
 
 ID: ui.toast.99
 
-SOURCE: src/p2.js line 978
+SOURCE: src/p2.js line 1044
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62975,7 +65796,7 @@ END
 
 ID: ui.toast.101
 
-SOURCE: src/p2.js line 979
+SOURCE: src/p2.js line 1045
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -62993,7 +65814,7 @@ END
 
 ID: ui.toast.102
 
-SOURCE: src/p2.js line 979
+SOURCE: src/p2.js line 1045
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63011,7 +65832,7 @@ END
 
 ID: ui.toast.103
 
-SOURCE: src/p2.js line 979
+SOURCE: src/p2.js line 1045
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63029,7 +65850,7 @@ END
 
 ID: ui.toast.104
 
-SOURCE: src/p2.js line 980
+SOURCE: src/p2.js line 1046
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63047,25 +65868,7 @@ END
 
 ID: ui.toast.107
 
-SOURCE: src/p2.js line 981
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Already corrected in this district
-
-END
-
-ID: ui.toast.108
-
-SOURCE: src/p2.js line 981
+SOURCE: src/p2.js line 1047
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63081,9 +65884,9 @@ TEXT
 
 END
 
-ID: ui.toast.111
+ID: ui.toast.110
 
-SOURCE: src/p2.js line 983
+SOURCE: src/p2.js line 1049
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63101,25 +65904,7 @@ END
 
 ID: ui.toast.113
 
-SOURCE: src/p2.js line 984
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Nobody to attribute
-
-END
-
-ID: ui.toast.116
-
-SOURCE: src/p2.js line 985
+SOURCE: src/p2.js line 1051
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -63135,9 +65920,9 @@ TEXT
 
 END
 
-ID: ui.castindex.117
+ID: ui.castindex.114
 
-SOURCE: src/p2.js line 1311
+SOURCE: src/p2.js line 1377
 
 CONTEXT: Toast from castIndex. It appears in the corner and fades. Shown in both layouts.
 
@@ -63153,9 +65938,9 @@ TEXT
 
 END
 
-ID: ui.castindex.118
+ID: ui.castindex.115
 
-SOURCE: src/p2.js line 1311
+SOURCE: src/p2.js line 1377
 
 CONTEXT: Toast from castIndex. It appears in the corner and fades. Shown in both layouts.
 
@@ -63171,9 +65956,9 @@ TEXT
 
 END
 
-ID: ui.castindex.122
+ID: ui.castindex.119
 
-SOURCE: src/p2.js line 1314
+SOURCE: src/p2.js line 1380
 
 CONTEXT: Toast from castIndex. It appears in the corner and fades. Shown in both layouts.
 
@@ -63189,9 +65974,9 @@ TEXT
 
 END
 
-ID: ui.stim.123
+ID: ui.stim.120
 
-SOURCE: src/p2.js line 1316
+SOURCE: src/p2.js line 1382
 
 CONTEXT: Toast from stim. It appears in the corner and fades. Shown in both layouts.
 
@@ -63207,9 +65992,9 @@ TEXT
 
 END
 
-ID: ui.stim.124
+ID: ui.stim.121
 
-SOURCE: src/p2.js line 1316
+SOURCE: src/p2.js line 1382
 
 CONTEXT: Toast from stim. It appears in the corner and fades. Shown in both layouts.
 
@@ -63225,9 +66010,9 @@ TEXT
 
 END
 
-ID: ui.stimtobelt.126
+ID: ui.stimtobelt.123
 
-SOURCE: src/p2.js line 1320
+SOURCE: src/p2.js line 1386
 
 CONTEXT: Toast from stimToBelt. It appears in the corner and fades. Shown in both layouts.
 
@@ -63243,9 +66028,9 @@ TEXT
 
 END
 
-ID: ui.useobj.130
+ID: ui.useobj.127
 
-SOURCE: src/p2.js line 1331
+SOURCE: src/p2.js line 1397
 
 CONTEXT: Toast from useObj. It appears in the corner and fades. Shown in both layouts.
 
@@ -63261,9 +66046,9 @@ TEXT
 
 END
 
-ID: ui.useobj.131
+ID: ui.useobj.128
 
-SOURCE: src/p2.js line 1331
+SOURCE: src/p2.js line 1397
 
 CONTEXT: Toast from useObj. It appears in the corner and fades. Shown in both layouts.
 
@@ -63279,9 +66064,9 @@ TEXT
 
 END
 
-ID: ui.useobj.132
+ID: ui.useobj.129
 
-SOURCE: src/p2.js line 1331
+SOURCE: src/p2.js line 1397
 
 CONTEXT: Toast from useObj. It appears in the corner and fades. Shown in both layouts.
 
@@ -63297,9 +66082,9 @@ TEXT
 
 END
 
-ID: ui.useobj.133
+ID: ui.useobj.130
 
-SOURCE: src/p2.js line 1332
+SOURCE: src/p2.js line 1398
 
 CONTEXT: Toast from useObj. It appears in the corner and fades. Shown in both layouts.
 
@@ -63315,9 +66100,9 @@ TEXT
 
 END
 
-ID: ui.useobj.134
+ID: ui.useobj.131
 
-SOURCE: src/p2.js line 1333
+SOURCE: src/p2.js line 1399
 
 CONTEXT: Toast from useObj. It appears in the corner and fades. Shown in both layouts.
 
@@ -63333,9 +66118,9 @@ TEXT
 
 END
 
-ID: ui.nanwatch.135
+ID: ui.nanwatch.132
 
-SOURCE: src/p2.js line 1699
+SOURCE: src/p2.js line 1768
 
 CONTEXT: Toast from nanWatch. It appears in the corner and fades. Shown in both layouts.
 
@@ -63351,9 +66136,9 @@ TEXT
 
 END
 
-ID: ui.update.136
+ID: ui.update.133
 
-SOURCE: src/p2.js line 1754
+SOURCE: src/p2.js line 1823
 
 CONTEXT: Toast from update. It appears in the corner and fades. Shown in both layouts.
 
@@ -63369,9 +66154,9 @@ TEXT
 
 END
 
-ID: ui.update.139
+ID: ui.update.136
 
-SOURCE: src/p2.js line 1783
+SOURCE: src/p2.js line 1852
 
 CONTEXT: Toast from update. It appears in the corner and fades. Shown in both layouts.
 
@@ -63387,9 +66172,9 @@ TEXT
 
 END
 
-ID: ui.update.140
+ID: ui.update.137
 
-SOURCE: src/p2.js line 1783
+SOURCE: src/p2.js line 1852
 
 CONTEXT: Toast from update. It appears in the corner and fades. Shown in both layouts.
 
@@ -63405,9 +66190,9 @@ TEXT
 
 END
 
-ID: ui.update.147
+ID: ui.update.144
 
-SOURCE: src/p2.js line 1800
+SOURCE: src/p2.js line 1869
 
 CONTEXT: Toast from update. It appears in the corner and fades. Shown in both layouts.
 
@@ -63423,9 +66208,9 @@ TEXT
 
 END
 
-ID: ui.update.151
+ID: ui.update.148
 
-SOURCE: src/p2.js line 1802
+SOURCE: src/p2.js line 1871
 
 CONTEXT: Toast from update. It appears in the corner and fades. Shown in both layouts.
 
@@ -63443,9 +66228,9 @@ TEXT
 
 END
 
-ID: ui.update.152_b01
+ID: ui.update.149_b01
 
-SOURCE: src/p2.js line 1802
+SOURCE: src/p2.js line 1871
 
 CONTEXT: Toast from update. It appears in the corner and fades. Branch 1 of 1. Shown in both layouts.
 
@@ -63463,9 +66248,9 @@ TEXT
 
 END
 
-ID: ui.mandateoffer.157
+ID: ui.mandateoffer.154
 
-SOURCE: src/p2.js line 1830
+SOURCE: src/p2.js line 1899
 
 CONTEXT: Toast from mandateOffer. It appears in the corner and fades. Shown in both layouts.
 
@@ -63481,7 +66266,7 @@ TEXT
 
 END
 
-ID: ui.giveitem.163
+ID: ui.giveitem.158
 
 SOURCE: src/p5.js line 2
 
@@ -63501,7 +66286,7 @@ TEXT
 
 END
 
-ID: ui.toast.164
+ID: ui.toast.159
 
 SOURCE: src/p5.js line 23
 
@@ -63521,7 +66306,7 @@ TEXT
 
 END
 
-ID: ui.rw.165
+ID: ui.rw.160
 
 SOURCE: src/p5.js line 24
 
@@ -63539,7 +66324,7 @@ TEXT
 
 END
 
-ID: ui.sqadvance.166
+ID: ui.sqadvance.161
 
 SOURCE: src/p5.js line 42
 
@@ -63559,7 +66344,7 @@ TEXT
 
 END
 
-ID: ui.sqtalk.171
+ID: ui.sqtalk.166
 
 SOURCE: src/p5.js line 50
 
@@ -63580,7 +66365,7 @@ TEXT
 
 END
 
-ID: ui.squse.172
+ID: ui.squse.167
 
 SOURCE: src/p5.js line 59
 
@@ -63600,7 +66385,7 @@ TEXT
 
 END
 
-ID: ui.sqkill.174
+ID: ui.sqkill.169
 
 SOURCE: src/p5.js line 67
 
@@ -63618,9 +66403,9 @@ TEXT
 
 END
 
-ID: ui.socketword.179
+ID: ui.socketword.174
 
-SOURCE: src/p6.js line 73
+SOURCE: src/p6.js line 106
 
 CONTEXT: Toast from socketWord. It appears in the corner and fades. Shown in both layouts.
 
@@ -63638,9 +66423,9 @@ TEXT
 
 END
 
-ID: ui.addrep.180
+ID: ui.addrep.175
 
-SOURCE: src/p6.js line 82
+SOURCE: src/p6.js line 115
 
 CONTEXT: Toast from addRep. It appears in the corner and fades. Shown in both layouts.
 
@@ -63660,9 +66445,9 @@ TEXT
 
 END
 
-ID: ui.addadopt.181
+ID: ui.addadopt.176
 
-SOURCE: src/p6.js line 85
+SOURCE: src/p6.js line 118
 
 CONTEXT: Toast from addAdopt. It appears in the corner and fades. Shown in both layouts.
 
@@ -63682,9 +66467,9 @@ TEXT
 
 END
 
-ID: ui.addadopt.182
+ID: ui.addadopt.177
 
-SOURCE: src/p6.js line 86
+SOURCE: src/p6.js line 119
 
 CONTEXT: Toast from addAdopt. It appears in the corner and fades. Shown in both layouts.
 
@@ -63700,9 +66485,9 @@ TEXT
 
 END
 
-ID: ui.lightnode.184
+ID: ui.lightnode.179
 
-SOURCE: src/p6.js line 89
+SOURCE: src/p6.js line 122
 
 CONTEXT: Toast from lightNode. It appears in the corner and fades. Shown in both layouts.
 
@@ -63718,9 +66503,9 @@ TEXT
 
 END
 
-ID: ui.evend.185
+ID: ui.evend.180
 
-SOURCE: src/p6.js line 94
+SOURCE: src/p6.js line 127
 
 CONTEXT: Toast from evEnd. It appears in the corner and fades. Shown in both layouts.
 
@@ -63736,9 +66521,9 @@ TEXT
 
 END
 
-ID: ui.achtick.187
+ID: ui.achtick.182
 
-SOURCE: src/p6.js line 122
+SOURCE: src/p6.js line 155
 
 CONTEXT: Toast from achTick. It appears in the corner and fades. Shown in both layouts.
 
@@ -63756,9 +66541,9 @@ TEXT
 
 END
 
-ID: ui.rw.192
+ID: ui.rw.187
 
-SOURCE: src/p6.js line 145
+SOURCE: src/p6.js line 178
 
 CONTEXT: Toast from rw. It appears in the corner and fades. Shown in both layouts.
 
@@ -63774,9 +66559,9 @@ TEXT
 
 END
 
-ID: ui.rw.193
+ID: ui.rw.188
 
-SOURCE: src/p6.js line 151
+SOURCE: src/p6.js line 184
 
 CONTEXT: Toast from rw. It appears in the corner and fades. Shown in both layouts.
 
@@ -63792,9 +66577,9 @@ TEXT
 
 END
 
-ID: ui.actbriefdeny.194
+ID: ui.actbriefdeny.189
 
-SOURCE: src/p6.js line 192
+SOURCE: src/p6.js line 225
 
 CONTEXT: Toast from actBriefDeny. It appears in the corner and fades. Shown in both layouts.
 
@@ -63810,7 +66595,7 @@ TEXT
 
 END
 
-ID: ui.webbind.196_b01
+ID: ui.webbind.191_b01
 
 SOURCE: src/p7.js line 57
 
@@ -63828,7 +66613,7 @@ TEXT
 
 END
 
-ID: ui.webbind.196_b02
+ID: ui.webbind.191_b02
 
 SOURCE: src/p7.js line 57
 
@@ -63846,7 +66631,7 @@ TEXT
 
 END
 
-ID: ui.paraxp.197
+ID: ui.paraxp.192
 
 SOURCE: src/p7.js line 109
 
@@ -63866,7 +66651,7 @@ TEXT
 
 END
 
-ID: ui.powstart.200
+ID: ui.powstart.195
 
 SOURCE: src/p7.js line 128
 
@@ -63884,7 +66669,7 @@ TEXT
 
 END
 
-ID: ui.p7tick.203
+ID: ui.p7tick.198
 
 SOURCE: src/p7.js line 136
 
@@ -63902,7 +66687,7 @@ TEXT
 
 END
 
-ID: ui.p7tick.204
+ID: ui.p7tick.199
 
 SOURCE: src/p7.js line 141
 
@@ -63920,7 +66705,7 @@ TEXT
 
 END
 
-ID: ui.p7tick.205
+ID: ui.p7tick.200
 
 SOURCE: src/p7.js line 143
 
@@ -63938,7 +66723,7 @@ TEXT
 
 END
 
-ID: ui.p7tick.206
+ID: ui.p7tick.201
 
 SOURCE: src/p7.js line 144
 
@@ -63958,7 +66743,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.208
+ID: ui.talkfloat.203
 
 SOURCE: src/p7.js line 149
 
@@ -63976,7 +66761,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.209
+ID: ui.talkfloat.204
 
 SOURCE: src/p7.js line 149
 
@@ -63994,7 +66779,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.210
+ID: ui.talkfloat.205
 
 SOURCE: src/p7.js line 150
 
@@ -64012,7 +66797,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.211
+ID: ui.talkfloat.206
 
 SOURCE: src/p7.js line 150
 
@@ -64030,7 +66815,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.212
+ID: ui.talkfloat.207
 
 SOURCE: src/p7.js line 151
 
@@ -64048,7 +66833,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.213
+ID: ui.talkfloat.208
 
 SOURCE: src/p7.js line 151
 
@@ -64066,7 +66851,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.214
+ID: ui.talkfloat.209
 
 SOURCE: src/p7.js line 151
 
@@ -64084,7 +66869,7 @@ TEXT
 
 END
 
-ID: ui.talkfloat.215
+ID: ui.talkfloat.210
 
 SOURCE: src/p7.js line 151
 
@@ -64105,7 +66890,7 @@ TEXT
 
 END
 
-ID: ui.craft.216
+ID: ui.craft.211
 
 SOURCE: src/p7.js line 153
 
@@ -64123,7 +66908,7 @@ TEXT
 
 END
 
-ID: ui.craft.217
+ID: ui.craft.212
 
 SOURCE: src/p7.js line 154
 
@@ -64144,7 +66929,7 @@ TEXT
 
 END
 
-ID: ui.craft.218
+ID: ui.craft.213
 
 SOURCE: src/p7.js line 155
 
@@ -64162,7 +66947,7 @@ TEXT
 
 END
 
-ID: ui.craft.220
+ID: ui.craft.215
 
 SOURCE: src/p7.js line 156
 
@@ -64182,7 +66967,166 @@ TEXT
 
 END
 
-ID: ui.scsadj.223
+ID: ui.fabrun.216_b01
+
+SOURCE: src/p7.js line 188
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Branch 1 of 1. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    That recipe does not fit this item
+
+END
+
+ID: ui.fabrun.217
+
+SOURCE: src/p7.js line 190
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (n.name).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Three became one: {name}
+
+END
+
+ID: ui.fabrun.218
+
+SOURCE: src/p7.js line 191
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (it.name).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Reforged: {name}
+
+END
+
+ID: ui.fabrun.219
+
+SOURCE: src/p7.js line 199
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (it.name).
+- {value} is filled in when the line is shown (GRADEN[it.gr]).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    {name} is now {value}
+
+END
+
+ID: ui.fabrun.220
+
+SOURCE: src/p7.js line 201
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {name} is a name (it.name).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Crafted: {name}
+
+END
+
+ID: ui.fabrun.221
+
+SOURCE: src/p7.js line 202
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Nothing else fits that line
+
+END
+
+ID: ui.fabrun.223
+
+SOURCE: src/p7.js line 204
+
+CONTEXT: Toast from fabRun. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (it.soc).
+- {value_2} is filled in when the line is shown (…).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    The words are gone. {value} empty socket{value_2}.
+
+END
+
+ID: ui.wordup.224
+
+SOURCE: src/p7.js line 207
+
+CONTEXT: Toast from wordUp. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (w).
+- {value_2} is filled in when the line is shown (n).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Three “{value}” became one “{value_2}”
+
+END
+
+ID: ui.scsadj.227
 
 SOURCE: src/p8.js line 53
 
@@ -64205,7 +67149,7 @@ TEXT
 
 END
 
-ID: ui.scsadj.225
+ID: ui.scsadj.229
 
 SOURCE: src/p8.js line 55
 
@@ -64223,7 +67167,7 @@ TEXT
 
 END
 
-ID: ui.mkttrade.235
+ID: ui.mkttrade.239
 
 SOURCE: src/p8.js line 144
 
@@ -64243,7 +67187,7 @@ TEXT
 
 END
 
-ID: ui.mktpost.236
+ID: ui.mktpost.240
 
 SOURCE: src/p8.js line 154
 
@@ -64261,7 +67205,7 @@ TEXT
 
 END
 
-ID: ui.mktpost.237_b01
+ID: ui.mktpost.241_b01
 
 SOURCE: src/p8.js line 160
 
@@ -64282,7 +67226,7 @@ TEXT
 
 END
 
-ID: ui.mktpost.237_b02
+ID: ui.mktpost.241_b02
 
 SOURCE: src/p8.js line 160
 
@@ -64303,7 +67247,7 @@ TEXT
 
 END
 
-ID: ui.mktcancel.238
+ID: ui.mktcancel.242
 
 SOURCE: src/p8.js line 162
 
@@ -64321,7 +67265,7 @@ TEXT
 
 END
 
-ID: ui.mktfills.239
+ID: ui.mktfills.243
 
 SOURCE: src/p8.js line 171
 
@@ -64343,7 +67287,7 @@ TEXT
 
 END
 
-ID: ui.mktrepay.241
+ID: ui.mktrepay.245
 
 SOURCE: src/p8.js line 180
 
@@ -64364,7 +67308,7 @@ TEXT
 
 END
 
-ID: ui.camphit.245
+ID: ui.camphit.249
 
 SOURCE: src/p9.js line 8
 
@@ -64382,7 +67326,7 @@ TEXT
 
 END
 
-ID: ui.storytick.247
+ID: ui.storytick.251
 
 SOURCE: src/p9.js line 11
 
@@ -64400,7 +67344,7 @@ TEXT
 
 END
 
-ID: ui.talklocal.249
+ID: ui.talklocal.253
 
 SOURCE: src/p10.js line 16
 
@@ -64418,7 +67362,7 @@ TEXT
 
 END
 
-ID: ui.raidcheck.251
+ID: ui.raidcheck.255
 
 SOURCE: src/p10.js line 21
 
@@ -64436,7 +67380,7 @@ TEXT
 
 END
 
-ID: ui.charmtakeoff.253
+ID: ui.charmtakeoff.257
 
 SOURCE: src/p10.js line 184
 
@@ -64454,7 +67398,7 @@ TEXT
 
 END
 
-ID: ui.charmmigrate.254
+ID: ui.charmmigrate.258
 
 SOURCE: src/p10.js line 217
 
@@ -64476,7 +67420,7 @@ TEXT
 
 END
 
-ID: ui.charmmigrate.255
+ID: ui.charmmigrate.259
 
 SOURCE: src/p10.js line 218
 
@@ -64498,9 +67442,9 @@ TEXT
 
 END
 
-ID: ui.legcheck.258
+ID: ui.legcheck.262
 
-SOURCE: src/p10.js line 691
+SOURCE: src/p10.js line 692
 
 CONTEXT: Toast from legCheck. It appears in the corner and fades. Shown in both layouts.
 
@@ -64516,9 +67460,9 @@ TEXT
 
 END
 
-ID: ui.reckill.261
+ID: ui.reckill.265
 
-SOURCE: src/p10.js line 775
+SOURCE: src/p10.js line 776
 
 CONTEXT: Toast from recKill. It appears in the corner and fades. Shown in both layouts.
 
@@ -64534,9 +67478,9 @@ TEXT
 
 END
 
-ID: ui.reckill.262
+ID: ui.reckill.266
 
-SOURCE: src/p10.js line 775
+SOURCE: src/p10.js line 776
 
 CONTEXT: Toast from recKill. It appears in the corner and fades. Shown in both layouts.
 
@@ -64552,9 +67496,9 @@ TEXT
 
 END
 
-ID: ui.tagrender.263_b01
+ID: ui.tagrender.267_b01
 
-SOURCE: src/p10.js line 781
+SOURCE: src/p10.js line 782
 
 CONTEXT: Toast from tagRender. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -64570,9 +67514,9 @@ TEXT
 
 END
 
-ID: ui.tagrender.263_b02
+ID: ui.tagrender.267_b02
 
-SOURCE: src/p10.js line 781
+SOURCE: src/p10.js line 782
 
 CONTEXT: Toast from tagRender. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -64590,9 +67534,9 @@ TEXT
 
 END
 
-ID: ui.tagrender.264
+ID: ui.tagrender.268
 
-SOURCE: src/p10.js line 781
+SOURCE: src/p10.js line 782
 
 CONTEXT: Toast from tagRender. It appears in the corner and fades. Shown in both layouts.
 
@@ -64608,9 +67552,9 @@ TEXT
 
 END
 
-ID: ui.tagdismiss.265
+ID: ui.tagdismiss.269
 
-SOURCE: src/p10.js line 786
+SOURCE: src/p10.js line 787
 
 CONTEXT: Toast from tagDismiss. It appears in the corner and fades. Shown in both layouts.
 
@@ -64628,9 +67572,9 @@ TEXT
 
 END
 
-ID: ui.partykill.268
+ID: ui.partykill.272
 
-SOURCE: src/p10.js line 818
+SOURCE: src/p10.js line 819
 
 CONTEXT: Toast from partyKill. It appears in the corner and fades. Shown in both layouts.
 
@@ -64646,7 +67590,7 @@ TEXT
 
 END
 
-ID: ui.gap.269
+ID: ui.gap.273
 
 SOURCE: src/p11.js line 127
 
@@ -64664,7 +67608,7 @@ TEXT
 
 END
 
-ID: ui.provyield.282
+ID: ui.provyield.286
 
 SOURCE: src/p11.js line 173
 
@@ -64682,7 +67626,7 @@ TEXT
 
 END
 
-ID: ui.provyield.283
+ID: ui.provyield.287
 
 SOURCE: src/p11.js line 174
 
@@ -64700,7 +67644,7 @@ TEXT
 
 END
 
-ID: ui.q18.284
+ID: ui.q18.288
 
 SOURCE: src/p11.js line 198
 
@@ -64718,7 +67662,7 @@ TEXT
 
 END
 
-ID: ui.q24.286
+ID: ui.q24.290
 
 SOURCE: src/p11.js line 211
 
@@ -64736,7 +67680,7 @@ TEXT
 
 END
 
-ID: ui.q24.287
+ID: ui.q24.291
 
 SOURCE: src/p11.js line 212
 
@@ -64754,7 +67698,7 @@ TEXT
 
 END
 
-ID: ui.q16.289
+ID: ui.q16.293
 
 SOURCE: src/p11.js line 219
 
@@ -64772,7 +67716,7 @@ TEXT
 
 END
 
-ID: ui.q21.290
+ID: ui.q21.294
 
 SOURCE: src/p11.js line 239
 
@@ -64790,7 +67734,7 @@ TEXT
 
 END
 
-ID: ui.q21.291
+ID: ui.q21.295
 
 SOURCE: src/p11.js line 241
 
@@ -64808,7 +67752,7 @@ TEXT
 
 END
 
-ID: ui.q23.294
+ID: ui.q23.298
 
 SOURCE: src/p11.js line 256
 
@@ -64826,7 +67770,7 @@ TEXT
 
 END
 
-ID: ui.q11.296
+ID: ui.q11.300
 
 SOURCE: src/p11.js line 281
 
@@ -64844,7 +67788,7 @@ TEXT
 
 END
 
-ID: ui.q11.297
+ID: ui.q11.301
 
 SOURCE: src/p11.js line 282
 
@@ -64862,7 +67806,7 @@ TEXT
 
 END
 
-ID: ui.q13.298
+ID: ui.q13.302
 
 SOURCE: src/p11.js line 287
 
@@ -64880,7 +67824,7 @@ TEXT
 
 END
 
-ID: ui.gapdown.313
+ID: ui.gapdown.317
 
 SOURCE: src/p11.js line 356
 
@@ -64898,7 +67842,7 @@ TEXT
 
 END
 
-ID: ui.sdxnudge.319
+ID: ui.sdxnudge.323
 
 SOURCE: src/p11.js line 369
 
@@ -64916,9 +67860,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.365
+ID: ui.schemaask.369
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: Toast from schemaAsk. It appears in the corner and fades. Shown in both layouts.
 
@@ -64934,9 +67878,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.366
+ID: ui.schemaask.370
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: Toast from schemaAsk. It appears in the corner and fades. Shown in both layouts.
 
@@ -64952,9 +67896,9 @@ TEXT
 
 END
 
-ID: ui.schemaask.367
+ID: ui.schemaask.371
 
-SOURCE: src/p4.js line 232
+SOURCE: src/p4.js line 234
 
 CONTEXT: Toast from schemaAsk. It appears in the corner and fades. Shown in both layouts.
 
@@ -64970,9 +67914,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.373
+ID: ui.talkto0.377
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
 CONTEXT: Toast from talkTo0. It appears in the corner and fades. Shown in both layouts.
 
@@ -64988,9 +67932,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.396
+ID: ui.talkto0.400
 
-SOURCE: src/p4.js line 281
+SOURCE: src/p4.js line 283
 
 CONTEXT: Toast from talkTo0. It appears in the corner and fades. Shown in both layouts.
 
@@ -65006,9 +67950,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.397
+ID: ui.talkto0.401
 
-SOURCE: src/p4.js line 281
+SOURCE: src/p4.js line 283
 
 CONTEXT: Toast from talkTo0. It appears in the corner and fades. Shown in both layouts.
 
@@ -65024,9 +67968,9 @@ TEXT
 
 END
 
-ID: ui.talkto0.406
+ID: ui.talkto0.410
 
-SOURCE: src/p4.js line 290
+SOURCE: src/p4.js line 292
 
 CONTEXT: Toast from talkTo0. It appears in the corner and fades. Shown in both layouts.
 
@@ -65042,9 +67986,9 @@ TEXT
 
 END
 
-ID: ui.equipfrombag.409
+ID: ui.equipfrombag.413
 
-SOURCE: src/p4.js line 371
+SOURCE: src/p4.js line 373
 
 CONTEXT: Toast from equipFromBag. It appears in the corner and fades. Shown in both layouts.
 
@@ -65060,9 +68004,9 @@ TEXT
 
 END
 
-ID: ui.bestask.411
+ID: ui.bestask.415
 
-SOURCE: src/p4.js line 378
+SOURCE: src/p4.js line 380
 
 CONTEXT: Toast from bestAsk. It appears in the corner and fades. Shown in both layouts.
 
@@ -65078,9 +68022,9 @@ TEXT
 
 END
 
-ID: ui.packfullcue.412
+ID: ui.packfullcue.416
 
-SOURCE: src/p4.js line 739
+SOURCE: src/p4.js line 764
 
 CONTEXT: Toast from packFullCue. It appears in the corner and fades. Shown in both layouts.
 
@@ -65096,9 +68040,9 @@ TEXT
 
 END
 
-ID: ui.vendbuy.416
+ID: ui.vendbuy.420
 
-SOURCE: src/p4.js line 941
+SOURCE: src/p4.js line 967
 
 CONTEXT: Toast from vendBuy. It appears in the corner and fades. Shown in both layouts.
 
@@ -65114,9 +68058,9 @@ TEXT
 
 END
 
-ID: ui.vendbuy.417
+ID: ui.vendbuy.421
 
-SOURCE: src/p4.js line 944
+SOURCE: src/p4.js line 970
 
 CONTEXT: Toast from vendBuy. It appears in the corner and fades. Shown in both layouts.
 
@@ -65132,9 +68076,9 @@ TEXT
 
 END
 
-ID: ui.vendbuy.418
+ID: ui.vendbuy.422
 
-SOURCE: src/p4.js line 945
+SOURCE: src/p4.js line 971
 
 CONTEXT: Toast from vendBuy. It appears in the corner and fades. Shown in both layouts.
 
@@ -65150,9 +68094,9 @@ TEXT
 
 END
 
-ID: ui.vendbuy.419
+ID: ui.vendbuy.423
 
-SOURCE: src/p4.js line 956
+SOURCE: src/p4.js line 982
 
 CONTEXT: Toast from vendBuy. It appears in the corner and fades. Shown in both layouts.
 
@@ -65170,27 +68114,9 @@ TEXT
 
 END
 
-ID: ui.vendbuystim.420
+ID: ui.vendbuystim.424
 
-SOURCE: src/p4.js line 961
-
-CONTEXT: Toast from vendBuyStim. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    You cannot carry another
-
-END
-
-ID: ui.vendbuystim.421
-
-SOURCE: src/p4.js line 964
+SOURCE: src/p4.js line 987
 
 CONTEXT: Toast from vendBuyStim. It appears in the corner and fades. Shown in both layouts.
 
@@ -65206,9 +68132,27 @@ TEXT
 
 END
 
-ID: ui.vendbuystim.422
+ID: ui.vendbuystim.425
 
-SOURCE: src/p4.js line 968
+SOURCE: src/p4.js line 990
+
+CONTEXT: Toast from vendBuyStim. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    You cannot carry another
+
+END
+
+ID: ui.vendbuystim.426
+
+SOURCE: src/p4.js line 994
 
 CONTEXT: Toast from vendBuyStim. It appears in the corner and fades. Shown in both layouts.
 
@@ -65227,9 +68171,9 @@ TEXT
 
 END
 
-ID: ui.vendidentify.423
+ID: ui.vendidentify.427
 
-SOURCE: src/p4.js line 979
+SOURCE: src/p4.js line 1005
 
 CONTEXT: Toast from vendIdentify. It appears in the corner and fades. Shown in both layouts.
 
@@ -65245,27 +68189,9 @@ TEXT
 
 END
 
-ID: ui.vendbox.424
+ID: ui.vendbox.428
 
-SOURCE: src/p4.js line 985
-
-CONTEXT: Toast from vendBox. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Your pack is full
-
-END
-
-ID: ui.vendbox.425
-
-SOURCE: src/p4.js line 988
+SOURCE: src/p4.js line 1011
 
 CONTEXT: Toast from vendBox. It appears in the corner and fades. Shown in both layouts.
 
@@ -65281,9 +68207,27 @@ TEXT
 
 END
 
-ID: ui.vendsell.426
+ID: ui.vendbox.429
 
-SOURCE: src/p4.js line 997
+SOURCE: src/p4.js line 1014
+
+CONTEXT: Toast from vendBox. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Your pack is full
+
+END
+
+ID: ui.vendsell.430
+
+SOURCE: src/p4.js line 1022
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Shown in both layouts.
 
@@ -65299,9 +68243,9 @@ TEXT
 
 END
 
-ID: ui.vendsell.427
+ID: ui.vendsell.431
 
-SOURCE: src/p4.js line 1000
+SOURCE: src/p4.js line 1025
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Shown in both layouts.
 
@@ -65317,9 +68261,9 @@ TEXT
 
 END
 
-ID: ui.vendsell.428
+ID: ui.vendsell.432
 
-SOURCE: src/p4.js line 1001
+SOURCE: src/p4.js line 1026
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Shown in both layouts.
 
@@ -65335,9 +68279,9 @@ TEXT
 
 END
 
-ID: ui.vendsell.429_b01
+ID: ui.vendsell.433_b01
 
-SOURCE: src/p4.js line 1003
+SOURCE: src/p4.js line 1028
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -65353,9 +68297,9 @@ TEXT
 
 END
 
-ID: ui.vendsell.429_b02
+ID: ui.vendsell.433_b02
 
-SOURCE: src/p4.js line 1003
+SOURCE: src/p4.js line 1028
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -65371,9 +68315,9 @@ TEXT
 
 END
 
-ID: ui.vendsell.430_b01
+ID: ui.vendsell.434_b01
 
-SOURCE: src/p4.js line 1008
+SOURCE: src/p4.js line 1033
 
 CONTEXT: Toast from vendSell. It appears in the corner and fades. Branch 1 of 1. Shown in both layouts.
 
@@ -65391,9 +68335,9 @@ TEXT
 
 END
 
-ID: ui.vendsellcommit.431
+ID: ui.vendsellcommit.435
 
-SOURCE: src/p4.js line 1029
+SOURCE: src/p4.js line 1054
 
 CONTEXT: Toast from vendSellCommit. It appears in the corner and fades. Shown in both layouts.
 
@@ -65409,9 +68353,9 @@ TEXT
 
 END
 
-ID: ui.vendsellcommit.432
+ID: ui.vendsellcommit.436
 
-SOURCE: src/p4.js line 1033
+SOURCE: src/p4.js line 1058
 
 CONTEXT: Toast from vendSellCommit. It appears in the corner and fades. Shown in both layouts.
 
@@ -65430,9 +68374,9 @@ TEXT
 
 END
 
-ID: ui.vendfliplock.433_b01
+ID: ui.vendfliplock.437_b01
 
-SOURCE: src/p4.js line 1036
+SOURCE: src/p4.js line 1061
 
 CONTEXT: Toast from vendFlipLock. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -65448,9 +68392,9 @@ TEXT
 
 END
 
-ID: ui.vendfliplock.433_b02
+ID: ui.vendfliplock.437_b02
 
-SOURCE: src/p4.js line 1036
+SOURCE: src/p4.js line 1061
 
 CONTEXT: Toast from vendFlipLock. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -65466,9 +68410,9 @@ TEXT
 
 END
 
-ID: ui.vendsellopen.434
+ID: ui.vendsellopen.438
 
-SOURCE: src/p4.js line 1050
+SOURCE: src/p4.js line 1075
 
 CONTEXT: Toast from vendSellOpen. It appears in the corner and fades. Shown in both layouts.
 
@@ -65484,9 +68428,9 @@ TEXT
 
 END
 
-ID: ui.vendbuyback.435
+ID: ui.vendbuyback.439
 
-SOURCE: src/p4.js line 1071
+SOURCE: src/p4.js line 1096
 
 CONTEXT: Toast from vendBuyback. It appears in the corner and fades. Shown in both layouts.
 
@@ -65502,9 +68446,9 @@ TEXT
 
 END
 
-ID: ui.vendbuyback.436
+ID: ui.vendbuyback.440
 
-SOURCE: src/p4.js line 1074
+SOURCE: src/p4.js line 1099
 
 CONTEXT: Toast from vendBuyback. It appears in the corner and fades. Shown in both layouts.
 
@@ -65520,9 +68464,9 @@ TEXT
 
 END
 
-ID: ui.vendbuyback.437
+ID: ui.vendbuyback.441
 
-SOURCE: src/p4.js line 1075
+SOURCE: src/p4.js line 1100
 
 CONTEXT: Toast from vendBuyback. It appears in the corner and fades. Shown in both layouts.
 
@@ -65538,9 +68482,9 @@ TEXT
 
 END
 
-ID: ui.vendbuyback.438
+ID: ui.vendbuyback.442
 
-SOURCE: src/p4.js line 1079
+SOURCE: src/p4.js line 1104
 
 CONTEXT: Toast from vendBuyback. It appears in the corner and fades. Shown in both layouts.
 
@@ -65558,9 +68502,9 @@ TEXT
 
 END
 
-ID: ui.copytext.441
+ID: ui.copytext.445
 
-SOURCE: src/p4.js line 1404
+SOURCE: src/p4.js line 1491
 
 CONTEXT: Toast from copyText. It appears in the corner and fades. Shown in both layouts.
 
@@ -65576,9 +68520,9 @@ TEXT
 
 END
 
-ID: ui.copytext.442
+ID: ui.copytext.446
 
-SOURCE: src/p4.js line 1404
+SOURCE: src/p4.js line 1491
 
 CONTEXT: Toast from copyText. It appears in the corner and fades. Shown in both layouts.
 
@@ -65594,9 +68538,9 @@ TEXT
 
 END
 
-ID: ui.loadcode.443
+ID: ui.loadcode.447
 
-SOURCE: src/p4.js line 1405
+SOURCE: src/p4.js line 1492
 
 CONTEXT: Toast from loadCode. It appears in the corner and fades. Shown in both layouts.
 
@@ -65612,9 +68556,9 @@ TEXT
 
 END
 
-ID: ui.loadcode.444
+ID: ui.loadcode.448
 
-SOURCE: src/p4.js line 1405
+SOURCE: src/p4.js line 1492
 
 CONTEXT: Toast from loadCode. It appears in the corner and fades. Shown in both layouts.
 
@@ -65630,9 +68574,9 @@ TEXT
 
 END
 
-ID: ui.longpress.445
+ID: ui.longpress.449
 
-SOURCE: src/p4.js line 1408
+SOURCE: src/p4.js line 1495
 
 CONTEXT: Toast from longPress. It appears in the corner and fades. Shown in both layouts.
 
@@ -65651,9 +68595,9 @@ TEXT
 
 END
 
-ID: ui.longpress.446_b01
+ID: ui.longpress.450_b01
 
-SOURCE: src/p4.js line 1408
+SOURCE: src/p4.js line 1495
 
 CONTEXT: Toast from longPress. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -65669,9 +68613,9 @@ TEXT
 
 END
 
-ID: ui.longpress.446_b02
+ID: ui.longpress.450_b02
 
-SOURCE: src/p4.js line 1408
+SOURCE: src/p4.js line 1495
 
 CONTEXT: Toast from longPress. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -65687,9 +68631,9 @@ TEXT
 
 END
 
-ID: ui.stashtopack.447
+ID: ui.stashtopack.451
 
-SOURCE: src/p4.js line 1414
+SOURCE: src/p4.js line 1501
 
 CONTEXT: Toast from stashToPack. It appears in the corner and fades. Shown in both layouts.
 
@@ -65705,9 +68649,9 @@ TEXT
 
 END
 
-ID: ui.packtostash.448
+ID: ui.packtostash.452
 
-SOURCE: src/p4.js line 1415
+SOURCE: src/p4.js line 1502
 
 CONTEXT: Toast from packToStash. It appears in the corner and fades. Shown in both layouts.
 
@@ -65723,9 +68667,9 @@ TEXT
 
 END
 
-ID: ui.packtostash.449
+ID: ui.packtostash.453
 
-SOURCE: src/p4.js line 1415
+SOURCE: src/p4.js line 1502
 
 CONTEXT: Toast from packToStash. It appears in the corner and fades. Shown in both layouts.
 
@@ -65741,27 +68685,9 @@ TEXT
 
 END
 
-ID: ui.toast.450
+ID: ui.toast.454
 
-SOURCE: src/p4.js line 1427
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    On the belt
-
-END
-
-ID: ui.toast.451
-
-SOURCE: src/p4.js line 1427
+SOURCE: src/p4.js line 1514
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65777,9 +68703,27 @@ TEXT
 
 END
 
-ID: ui.toast.452
+ID: ui.toast.455
 
-SOURCE: src/p4.js line 1429
+SOURCE: src/p4.js line 1514
+
+CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    On the belt
+
+END
+
+ID: ui.toast.456
+
+SOURCE: src/p4.js line 1519
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65795,9 +68739,9 @@ TEXT
 
 END
 
-ID: ui.toast.453
+ID: ui.toast.457
 
-SOURCE: src/p4.js line 1434
+SOURCE: src/p4.js line 1524
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65816,30 +68760,9 @@ TEXT
 
 END
 
-ID: ui.toast.454
+ID: ui.toast.458
 
-SOURCE: src/p4.js line 1438
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS:
-
-- {value} is filled in when the line is shown (n).
-- {value_2} is filled in when the line is shown (…).
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    Repaired for {value} sat{value_2}
-
-END
-
-ID: ui.toast.455
-
-SOURCE: src/p4.js line 1438
+SOURCE: src/p4.js line 1529
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65855,48 +68778,69 @@ LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fade
 TEXT
 
     Repaired for {value} sat{value_2}
-
-END
-
-ID: ui.toast.456
-
-SOURCE: src/p4.js line 1440
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    On the belt
-
-END
-
-ID: ui.toast.457
-
-SOURCE: src/p4.js line 1440
-
-CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    On the belt
 
 END
 
 ID: ui.toast.459
 
-SOURCE: src/p4.js line 1440
+SOURCE: src/p4.js line 1529
+
+CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS:
+
+- {value} is filled in when the line is shown (n).
+- {value_2} is filled in when the line is shown (…).
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    Repaired for {value} sat{value_2}
+
+END
+
+ID: ui.toast.460
+
+SOURCE: src/p4.js line 1531
+
+CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    On the belt
+
+END
+
+ID: ui.toast.461
+
+SOURCE: src/p4.js line 1531
+
+CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    On the belt
+
+END
+
+ID: ui.toast.463
+
+SOURCE: src/p4.js line 1531
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65912,9 +68856,9 @@ TEXT
 
 END
 
-ID: ui.toast.460
+ID: ui.toast.464
 
-SOURCE: src/p4.js line 1442
+SOURCE: src/p4.js line 1533
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -65930,9 +68874,9 @@ TEXT
 
 END
 
-ID: ui.toast.461_b01
+ID: ui.toast.465_b01
 
-SOURCE: src/p4.js line 1444
+SOURCE: src/p4.js line 1535
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -65948,9 +68892,9 @@ TEXT
 
 END
 
-ID: ui.toast.461_b02
+ID: ui.toast.465_b02
 
-SOURCE: src/p4.js line 1444
+SOURCE: src/p4.js line 1535
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -65966,9 +68910,9 @@ TEXT
 
 END
 
-ID: ui.toast.462_b01
+ID: ui.toast.466_b01
 
-SOURCE: src/p4.js line 1446
+SOURCE: src/p4.js line 1537
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -65987,9 +68931,9 @@ TEXT
 
 END
 
-ID: ui.toast.462_b02
+ID: ui.toast.466_b02
 
-SOURCE: src/p4.js line 1446
+SOURCE: src/p4.js line 1537
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66005,9 +68949,9 @@ TEXT
 
 END
 
-ID: ui.toast.463
+ID: ui.toast.467
 
-SOURCE: src/p4.js line 1447
+SOURCE: src/p4.js line 1538
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66026,9 +68970,9 @@ TEXT
 
 END
 
-ID: ui.toast.464
+ID: ui.toast.468
 
-SOURCE: src/p4.js line 1448
+SOURCE: src/p4.js line 1539
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66044,9 +68988,9 @@ TEXT
 
 END
 
-ID: ui.toast.465
+ID: ui.toast.469
 
-SOURCE: src/p4.js line 1450
+SOURCE: src/p4.js line 1541
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66062,9 +69006,9 @@ TEXT
 
 END
 
-ID: ui.toast.466_b01
+ID: ui.toast.470_b01
 
-SOURCE: src/p4.js line 1452
+SOURCE: src/p4.js line 1543
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66080,9 +69024,9 @@ TEXT
 
 END
 
-ID: ui.toast.466_b02
+ID: ui.toast.470_b02
 
-SOURCE: src/p4.js line 1452
+SOURCE: src/p4.js line 1543
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66098,9 +69042,9 @@ TEXT
 
 END
 
-ID: ui.toast.467
+ID: ui.toast.471
 
-SOURCE: src/p4.js line 1455
+SOURCE: src/p4.js line 1548
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66119,9 +69063,9 @@ TEXT
 
 END
 
-ID: ui.toast.468
+ID: ui.toast.472
 
-SOURCE: src/p4.js line 1456
+SOURCE: src/p4.js line 1549
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66137,9 +69081,9 @@ TEXT
 
 END
 
-ID: ui.toast.470
+ID: ui.toast.474
 
-SOURCE: src/p4.js line 1457
+SOURCE: src/p4.js line 1550
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66155,9 +69099,9 @@ TEXT
 
 END
 
-ID: ui.toast.471
+ID: ui.toast.475
 
-SOURCE: src/p4.js line 1457
+SOURCE: src/p4.js line 1550
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66173,9 +69117,9 @@ TEXT
 
 END
 
-ID: ui.toast.472
+ID: ui.toast.476
 
-SOURCE: src/p4.js line 1457
+SOURCE: src/p4.js line 1550
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66191,9 +69135,9 @@ TEXT
 
 END
 
-ID: ui.toast.473
+ID: ui.toast.477
 
-SOURCE: src/p4.js line 1462
+SOURCE: src/p4.js line 1557
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66209,9 +69153,9 @@ TEXT
 
 END
 
-ID: ui.toast.474_b01
+ID: ui.toast.478_b01
 
-SOURCE: src/p4.js line 1464
+SOURCE: src/p4.js line 1559
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66231,9 +69175,9 @@ TEXT
 
 END
 
-ID: ui.toast.474_b02
+ID: ui.toast.478_b02
 
-SOURCE: src/p4.js line 1464
+SOURCE: src/p4.js line 1559
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66249,9 +69193,9 @@ TEXT
 
 END
 
-ID: ui.toast.475
+ID: ui.toast.479
 
-SOURCE: src/p4.js line 1465
+SOURCE: src/p4.js line 1560
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66269,9 +69213,9 @@ TEXT
 
 END
 
-ID: ui.toast.476
+ID: ui.toast.480
 
-SOURCE: src/p4.js line 1465
+SOURCE: src/p4.js line 1560
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66290,9 +69234,9 @@ TEXT
 
 END
 
-ID: ui.toast.477
+ID: ui.toast.481
 
-SOURCE: src/p4.js line 1478
+SOURCE: src/p4.js line 1574
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66310,9 +69254,9 @@ TEXT
 
 END
 
-ID: ui.toast.478
+ID: ui.toast.482
 
-SOURCE: src/p4.js line 1479
+SOURCE: src/p4.js line 1575
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66328,9 +69272,9 @@ TEXT
 
 END
 
-ID: ui.toast.479
+ID: ui.toast.483
 
-SOURCE: src/p4.js line 1479
+SOURCE: src/p4.js line 1575
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66349,9 +69293,9 @@ TEXT
 
 END
 
-ID: ui.toast.481
+ID: ui.toast.485
 
-SOURCE: src/p4.js line 1480
+SOURCE: src/p4.js line 1576
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66367,9 +69311,9 @@ TEXT
 
 END
 
-ID: ui.toast.482
+ID: ui.toast.486
 
-SOURCE: src/p4.js line 1480
+SOURCE: src/p4.js line 1576
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66387,9 +69331,9 @@ TEXT
 
 END
 
-ID: ui.toast.483_b01
+ID: ui.toast.487_b01
 
-SOURCE: src/p4.js line 1486
+SOURCE: src/p4.js line 1582
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66408,9 +69352,9 @@ TEXT
 
 END
 
-ID: ui.toast.483_b02
+ID: ui.toast.487_b02
 
-SOURCE: src/p4.js line 1486
+SOURCE: src/p4.js line 1582
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66429,9 +69373,9 @@ TEXT
 
 END
 
-ID: ui.toast.484_b01
+ID: ui.toast.488_b01
 
-SOURCE: src/p4.js line 1486
+SOURCE: src/p4.js line 1582
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66447,9 +69391,9 @@ TEXT
 
 END
 
-ID: ui.toast.484_b02
+ID: ui.toast.488_b02
 
-SOURCE: src/p4.js line 1486
+SOURCE: src/p4.js line 1582
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66465,9 +69409,9 @@ TEXT
 
 END
 
-ID: ui.toast.485
+ID: ui.toast.489
 
-SOURCE: src/p4.js line 1487
+SOURCE: src/p4.js line 1583
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66483,9 +69427,9 @@ TEXT
 
 END
 
-ID: ui.toast.486
+ID: ui.toast.490
 
-SOURCE: src/p4.js line 1487
+SOURCE: src/p4.js line 1583
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66504,9 +69448,9 @@ TEXT
 
 END
 
-ID: ui.toast.487_b01
+ID: ui.toast.491_b01
 
-SOURCE: src/p4.js line 1488
+SOURCE: src/p4.js line 1584
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66522,9 +69466,9 @@ TEXT
 
 END
 
-ID: ui.toast.487_b02
+ID: ui.toast.491_b02
 
-SOURCE: src/p4.js line 1488
+SOURCE: src/p4.js line 1584
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66540,9 +69484,9 @@ TEXT
 
 END
 
-ID: ui.toast.488
+ID: ui.toast.492
 
-SOURCE: src/p4.js line 1488
+SOURCE: src/p4.js line 1584
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66562,9 +69506,9 @@ TEXT
 
 END
 
-ID: ui.toast.489_b01
+ID: ui.toast.493_b01
 
-SOURCE: src/p4.js line 1490
+SOURCE: src/p4.js line 1586
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66580,9 +69524,9 @@ TEXT
 
 END
 
-ID: ui.toast.489_b02
+ID: ui.toast.493_b02
 
-SOURCE: src/p4.js line 1490
+SOURCE: src/p4.js line 1586
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66598,9 +69542,9 @@ TEXT
 
 END
 
-ID: ui.toast.490
+ID: ui.toast.494
 
-SOURCE: src/p4.js line 1493
+SOURCE: src/p4.js line 1589
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66616,9 +69560,9 @@ TEXT
 
 END
 
-ID: ui.toast.491_b01
+ID: ui.toast.495_b01
 
-SOURCE: src/p4.js line 1495
+SOURCE: src/p4.js line 1591
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66634,9 +69578,9 @@ TEXT
 
 END
 
-ID: ui.toast.491_b02
+ID: ui.toast.495_b02
 
-SOURCE: src/p4.js line 1495
+SOURCE: src/p4.js line 1591
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66652,9 +69596,9 @@ TEXT
 
 END
 
-ID: ui.toast.492
+ID: ui.toast.496
 
-SOURCE: src/p4.js line 1497
+SOURCE: src/p4.js line 1593
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66673,9 +69617,9 @@ TEXT
 
 END
 
-ID: ui.toast.493_b01
+ID: ui.toast.497_b01
 
-SOURCE: src/p4.js line 1508
+SOURCE: src/p4.js line 1604
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 1. Shown in both layouts.
 
@@ -66691,9 +69635,9 @@ TEXT
 
 END
 
-ID: ui.toast.495_b01
+ID: ui.toast.499_b01
 
-SOURCE: src/p4.js line 1510
+SOURCE: src/p4.js line 1606
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -66709,9 +69653,9 @@ TEXT
 
 END
 
-ID: ui.toast.495_b02
+ID: ui.toast.499_b02
 
-SOURCE: src/p4.js line 1510
+SOURCE: src/p4.js line 1606
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -66727,9 +69671,9 @@ TEXT
 
 END
 
-ID: ui.toast.496
+ID: ui.toast.500
 
-SOURCE: src/p4.js line 1520
+SOURCE: src/p4.js line 1616
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66745,9 +69689,9 @@ TEXT
 
 END
 
-ID: ui.toast.497_b01
+ID: ui.toast.501_b01
 
-SOURCE: src/p4.js line 1530
+SOURCE: src/p4.js line 1626
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 1 of 3. Shown in both layouts.
 
@@ -66763,9 +69707,9 @@ TEXT
 
 END
 
-ID: ui.toast.497_b02
+ID: ui.toast.501_b02
 
-SOURCE: src/p4.js line 1530
+SOURCE: src/p4.js line 1626
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 2 of 3. Shown in both layouts.
 
@@ -66781,9 +69725,9 @@ TEXT
 
 END
 
-ID: ui.toast.497_b03
+ID: ui.toast.501_b03
 
-SOURCE: src/p4.js line 1530
+SOURCE: src/p4.js line 1626
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Branch 3 of 3. Shown in both layouts.
 
@@ -66799,9 +69743,9 @@ TEXT
 
 END
 
-ID: ui.toast.498
+ID: ui.toast.502
 
-SOURCE: src/p4.js line 1533
+SOURCE: src/p4.js line 1629
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66817,9 +69761,9 @@ TEXT
 
 END
 
-ID: ui.toast.499
+ID: ui.toast.503
 
-SOURCE: src/p4.js line 1537
+SOURCE: src/p4.js line 1633
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66835,9 +69779,9 @@ TEXT
 
 END
 
-ID: ui.toast.500
+ID: ui.toast.504
 
-SOURCE: src/p4.js line 1538
+SOURCE: src/p4.js line 1634
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66853,9 +69797,9 @@ TEXT
 
 END
 
-ID: ui.toast.501
+ID: ui.toast.505
 
-SOURCE: src/p4.js line 1560
+SOURCE: src/p4.js line 1656
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66871,9 +69815,9 @@ TEXT
 
 END
 
-ID: ui.toast.502
+ID: ui.toast.506
 
-SOURCE: src/p4.js line 1616
+SOURCE: src/p4.js line 1719
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66889,9 +69833,9 @@ TEXT
 
 END
 
-ID: ui.assignmouse.506
+ID: ui.assignmouse.510
 
-SOURCE: src/p4.js line 1671
+SOURCE: src/p4.js line 1774
 
 CONTEXT: Toast from assignMouse. It appears in the corner and fades. Shown in both layouts.
 
@@ -66907,9 +69851,9 @@ TEXT
 
 END
 
-ID: ui.toast.507
+ID: ui.toast.511
 
-SOURCE: src/p4.js line 1726
+SOURCE: src/p4.js line 1829
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66927,9 +69871,9 @@ TEXT
 
 END
 
-ID: ui.toast.513
+ID: ui.toast.517
 
-SOURCE: src/p4.js line 1840
+SOURCE: src/p4.js line 1943
 
 CONTEXT: Toast from toast. It appears in the corner and fades. Shown in both layouts.
 
@@ -66945,7 +69889,7 @@ TEXT
 
 END
 
-ID: ui.blinkcast.515
+ID: ui.blinkcast.519
 
 SOURCE: src/p12.js line 210
 
@@ -66963,7 +69907,7 @@ TEXT
 
 END
 
-ID: ui.blinkcast.516
+ID: ui.blinkcast.520
 
 SOURCE: src/p12.js line 214
 
@@ -66981,7 +69925,7 @@ TEXT
 
 END
 
-ID: ui.castitem.523
+ID: ui.castitem.527
 
 SOURCE: src/p12.js line 230
 
@@ -66999,7 +69943,7 @@ TEXT
 
 END
 
-ID: ui.castitem.524
+ID: ui.castitem.528
 
 SOURCE: src/p12.js line 231
 
@@ -67017,7 +69961,7 @@ TEXT
 
 END
 
-ID: ui.castitem.525
+ID: ui.castitem.529
 
 SOURCE: src/p12.js line 233
 
@@ -67035,7 +69979,7 @@ TEXT
 
 END
 
-ID: ui.castitem.526
+ID: ui.castitem.530
 
 SOURCE: src/p12.js line 235
 
@@ -67053,7 +69997,7 @@ TEXT
 
 END
 
-ID: ui.castitem.527
+ID: ui.castitem.531
 
 SOURCE: src/p12.js line 237
 
@@ -67068,6 +70012,46 @@ LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fade
 TEXT
 
     Not enough energy
+
+END
+
+## The Courthouse
+
+ID: ui.district.40.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Courthouse. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Hallways of numbered doors. Behind every one, a hearing that has already ended.
+
+END
+
+## The Education Department
+
+ID: ui.district.41.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Education Department. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Education Department
 
 END
 
@@ -67093,7 +70077,7 @@ END
 
 ID: ui.kill.24
 
-SOURCE: src/p2.js line 615
+SOURCE: src/p2.js line 671
 
 CONTEXT: Floating combat text from kill. Shown in both layouts.
 
@@ -67111,7 +70095,7 @@ END
 
 ID: ui.hurt.40
 
-SOURCE: src/p2.js line 679
+SOURCE: src/p2.js line 735
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67129,7 +70113,7 @@ END
 
 ID: ui.hurt.41
 
-SOURCE: src/p2.js line 679
+SOURCE: src/p2.js line 735
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67147,7 +70131,7 @@ END
 
 ID: ui.hurt.42
 
-SOURCE: src/p2.js line 680
+SOURCE: src/p2.js line 736
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67165,7 +70149,7 @@ END
 
 ID: ui.hurt.43
 
-SOURCE: src/p2.js line 681
+SOURCE: src/p2.js line 737
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67183,7 +70167,7 @@ END
 
 ID: ui.hurt.44
 
-SOURCE: src/p2.js line 683
+SOURCE: src/p2.js line 739
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67201,7 +70185,7 @@ END
 
 ID: ui.hurt.49
 
-SOURCE: src/p2.js line 694
+SOURCE: src/p2.js line 750
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67219,7 +70203,7 @@ END
 
 ID: ui.hurt.51
 
-SOURCE: src/p2.js line 695
+SOURCE: src/p2.js line 751
 
 CONTEXT: Floating combat text from hurt. Shown in both layouts.
 
@@ -67237,7 +70221,7 @@ END
 
 ID: ui.remotestep.57
 
-SOURCE: src/p2.js line 743
+SOURCE: src/p2.js line 801
 
 CONTEXT: Floating combat text from remoteStep. Shown in both layouts.
 
@@ -67255,7 +70239,7 @@ END
 
 ID: ui.anondump.58
 
-SOURCE: src/p2.js line 767
+SOURCE: src/p2.js line 831
 
 CONTEXT: Floating combat text from anonDump. Shown in both layouts.
 
@@ -67273,7 +70257,7 @@ END
 
 ID: ui.maxitick.60
 
-SOURCE: src/p2.js line 776
+SOURCE: src/p2.js line 840
 
 CONTEXT: Floating combat text from maxiTick. Shown in both layouts.
 
@@ -67291,7 +70275,7 @@ END
 
 ID: ui.witblank.65
 
-SOURCE: src/p2.js line 852
+SOURCE: src/p2.js line 916
 
 CONTEXT: Floating combat text from witBlank. Shown in both layouts.
 
@@ -67309,7 +70293,7 @@ END
 
 ID: ui.float.66
 
-SOURCE: src/p2.js line 877
+SOURCE: src/p2.js line 941
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67327,7 +70311,7 @@ END
 
 ID: ui.float.67
 
-SOURCE: src/p2.js line 878
+SOURCE: src/p2.js line 942
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67345,7 +70329,7 @@ END
 
 ID: ui.float.68
 
-SOURCE: src/p2.js line 880
+SOURCE: src/p2.js line 944
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67363,7 +70347,7 @@ END
 
 ID: ui.float.74
 
-SOURCE: src/p2.js line 898
+SOURCE: src/p2.js line 962
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67381,7 +70365,7 @@ END
 
 ID: ui.float.76
 
-SOURCE: src/p2.js line 900
+SOURCE: src/p2.js line 964
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67399,7 +70383,7 @@ END
 
 ID: ui.float.98
 
-SOURCE: src/p2.js line 977
+SOURCE: src/p2.js line 1043
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67417,7 +70401,7 @@ END
 
 ID: ui.float.100
 
-SOURCE: src/p2.js line 978
+SOURCE: src/p2.js line 1044
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67435,7 +70419,7 @@ END
 
 ID: ui.float.105
 
-SOURCE: src/p2.js line 980
+SOURCE: src/p2.js line 1046
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67453,7 +70437,7 @@ END
 
 ID: ui.float.106
 
-SOURCE: src/p2.js line 980
+SOURCE: src/p2.js line 1046
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67469,9 +70453,9 @@ TEXT
 
 END
 
-ID: ui.float.109
+ID: ui.float.108
 
-SOURCE: src/p2.js line 981
+SOURCE: src/p2.js line 1047
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67487,9 +70471,9 @@ TEXT
 
 END
 
-ID: ui.float.110
+ID: ui.float.109
 
-SOURCE: src/p2.js line 982
+SOURCE: src/p2.js line 1048
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67505,9 +70489,9 @@ TEXT
 
 END
 
-ID: ui.float.112
+ID: ui.float.111
 
-SOURCE: src/p2.js line 983
+SOURCE: src/p2.js line 1049
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67523,27 +70507,9 @@ TEXT
 
 END
 
-ID: ui.float.114
+ID: ui.float.112
 
-SOURCE: src/p2.js line 984
-
-CONTEXT: Floating combat text from float. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Unnamed
-
-END
-
-ID: ui.float.115
-
-SOURCE: src/p2.js line 984
+SOURCE: src/p2.js line 1050
 
 CONTEXT: Floating combat text from float. Shown in both layouts.
 
@@ -67555,13 +70521,13 @@ LIMIT: none.
 
 TEXT
 
-    Unnamed
+    Unnamed source
 
 END
 
-ID: ui.castindex.121
+ID: ui.castindex.118
 
-SOURCE: src/p2.js line 1313
+SOURCE: src/p2.js line 1379
 
 CONTEXT: Floating combat text from castIndex. Shown in both layouts.
 
@@ -67577,9 +70543,9 @@ TEXT
 
 END
 
-ID: ui.stim.125
+ID: ui.stim.122
 
-SOURCE: src/p2.js line 1316
+SOURCE: src/p2.js line 1382
 
 CONTEXT: Floating combat text from stim. Shown in both layouts.
 
@@ -67595,9 +70561,9 @@ TEXT
 
 END
 
-ID: ui.update.138
+ID: ui.update.135
 
-SOURCE: src/p2.js line 1783
+SOURCE: src/p2.js line 1852
 
 CONTEXT: Floating combat text from update. Shown in both layouts.
 
@@ -67613,9 +70579,9 @@ TEXT
 
 END
 
-ID: ui.update.141
+ID: ui.update.138
 
-SOURCE: src/p2.js line 1787
+SOURCE: src/p2.js line 1856
 
 CONTEXT: Floating combat text from update. Shown in both layouts.
 
@@ -67631,9 +70597,9 @@ TEXT
 
 END
 
-ID: ui.update.144
+ID: ui.update.141
 
-SOURCE: src/p2.js line 1797
+SOURCE: src/p2.js line 1866
 
 CONTEXT: Floating combat text from update. Shown in both layouts.
 
@@ -67651,9 +70617,9 @@ TEXT
 
 END
 
-ID: ui.update.146
+ID: ui.update.143
 
-SOURCE: src/p2.js line 1800
+SOURCE: src/p2.js line 1869
 
 CONTEXT: Floating combat text from update. Shown in both layouts.
 
@@ -67669,9 +70635,9 @@ TEXT
 
 END
 
-ID: ui.rushtick.189
+ID: ui.rushtick.184
 
-SOURCE: src/p6.js line 128
+SOURCE: src/p6.js line 161
 
 CONTEXT: Floating combat text from rushTick. Shown in both layouts.
 
@@ -67687,7 +70653,7 @@ TEXT
 
 END
 
-ID: ui.forkafter.195
+ID: ui.forkafter.190
 
 SOURCE: src/p7.js line 6
 
@@ -67705,7 +70671,7 @@ TEXT
 
 END
 
-ID: ui.typed.257_b01
+ID: ui.typed.261_b01
 
 SOURCE: src/p10.js line 483
 
@@ -67723,7 +70689,7 @@ TEXT
 
 END
 
-ID: ui.typed.257_b02
+ID: ui.typed.261_b02
 
 SOURCE: src/p10.js line 483
 
@@ -67741,7 +70707,7 @@ TEXT
 
 END
 
-ID: ui.typed.257_b03
+ID: ui.typed.261_b03
 
 SOURCE: src/p10.js line 483
 
@@ -67759,7 +70725,7 @@ TEXT
 
 END
 
-ID: ui.q24.285
+ID: ui.q24.289
 
 SOURCE: src/p11.js line 209
 
@@ -67779,7 +70745,7 @@ TEXT
 
 END
 
-ID: ui.q23.292
+ID: ui.q23.296
 
 SOURCE: src/p11.js line 255
 
@@ -67797,7 +70763,7 @@ TEXT
 
 END
 
-ID: ui.q4.295
+ID: ui.q4.299
 
 SOURCE: src/p11.js line 269
 
@@ -67815,7 +70781,7 @@ TEXT
 
 END
 
-ID: ui.callcast.517
+ID: ui.callcast.521
 
 SOURCE: src/p12.js line 222
 
@@ -67833,7 +70799,7 @@ TEXT
 
 END
 
-ID: ui.bookcast.518
+ID: ui.bookcast.522
 
 SOURCE: src/p12.js line 223
 
@@ -67851,7 +70817,7 @@ TEXT
 
 END
 
-ID: ui.ledgercast.519
+ID: ui.ledgercast.523
 
 SOURCE: src/p12.js line 224
 
@@ -67869,7 +70835,7 @@ TEXT
 
 END
 
-ID: ui.bearcast.520
+ID: ui.bearcast.524
 
 SOURCE: src/p12.js line 225
 
@@ -67887,7 +70853,7 @@ TEXT
 
 END
 
-ID: ui.bearcast.521
+ID: ui.bearcast.525
 
 SOURCE: src/p12.js line 225
 
@@ -67905,7 +70871,7 @@ TEXT
 
 END
 
-ID: ui.chaircast.522
+ID: ui.chaircast.526
 
 SOURCE: src/p12.js line 226
 
@@ -67923,9 +70889,129 @@ TEXT
 
 END
 
+## The Education Department
+
+ID: ui.district.41.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Education Department. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The holding block under the courts. Down here credits are paper. The money is soup.
+
+END
+
+## The Education Department
+
+### The Audit
+
+ID: ui.quest.q4.name
+
+SOURCE: src/p1.js line 397
+
+CONTEXT: Quest title. Sister Null gives it. The work is in The Education Department. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Audit
+
+END
+
+ID: ui.quest.q4.objective
+
+SOURCE: src/p1.js line 397
+
+CONTEXT: What The Audit asks you to do. Sister Null gives it, and it happens in The Education Department. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Sister Null knows which accounts close tonight. Speak to her, then close the books Auditor Prime keeps under Tribunal Row, in the Courthouse.
+
+END
+
+ID: ui.quest.q4.reward
+
+SOURCE: src/p1.js line 397
+
+CONTEXT: The reward for The Audit, shown when you turn it in to Sister Null. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    +5 attribute points
+
+END
+
+## The Education Department
+
+### Champion
+
+ID: ui.district.41.champion
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The named champion of The Education Department. The name floats over the machine and is the target of the district quest. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Auditor Prime
+
+END
+
+## The Atrium
+
+ID: ui.district.42.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Atrium. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Atrium
+
+END
+
 ## On the canvas
 
-ID: ui.q1.299
+ID: ui.q1.303
 
 SOURCE: src/p11.js line 294
 
@@ -67943,7 +71029,7 @@ TEXT
 
 END
 
-ID: ui.q4.300
+ID: ui.q4.304
 
 SOURCE: src/p11.js line 295
 
@@ -67963,7 +71049,7 @@ TEXT
 
 END
 
-ID: ui.q6.301_b01
+ID: ui.q6.305_b01
 
 SOURCE: src/p11.js line 296
 
@@ -67981,7 +71067,7 @@ TEXT
 
 END
 
-ID: ui.q6.301_b02
+ID: ui.q6.305_b02
 
 SOURCE: src/p11.js line 296
 
@@ -67999,7 +71085,7 @@ TEXT
 
 END
 
-ID: ui.q17.302
+ID: ui.q17.306
 
 SOURCE: src/p11.js line 300
 
@@ -68019,7 +71105,7 @@ TEXT
 
 END
 
-ID: ui.q21.304
+ID: ui.q21.308
 
 SOURCE: src/p11.js line 305
 
@@ -68037,7 +71123,7 @@ TEXT
 
 END
 
-ID: ui.q23.306
+ID: ui.q23.310
 
 SOURCE: src/p11.js line 308
 
@@ -68057,7 +71143,7 @@ TEXT
 
 END
 
-ID: ui.q18.307
+ID: ui.q18.311
 
 SOURCE: src/p11.js line 313
 
@@ -68075,7 +71161,7 @@ TEXT
 
 END
 
-ID: ui.q18.308
+ID: ui.q18.312
 
 SOURCE: src/p11.js line 320
 
@@ -68093,7 +71179,7 @@ TEXT
 
 END
 
-ID: ui.q24.309
+ID: ui.q24.313
 
 SOURCE: src/p11.js line 326
 
@@ -68113,7 +71199,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.325_b01
+ID: ui.drawenemy.329_b01
 
 SOURCE: src/p3.js line 1988
 
@@ -68131,7 +71217,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.325_b03
+ID: ui.drawenemy.329_b03
 
 SOURCE: src/p3.js line 1988
 
@@ -68149,7 +71235,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.325_b04
+ID: ui.drawenemy.329_b04
 
 SOURCE: src/p3.js line 1988
 
@@ -68167,7 +71253,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.326_b05
+ID: ui.drawenemy.330_b05
 
 SOURCE: src/p3.js line 2025
 
@@ -68185,7 +71271,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.326_b07
+ID: ui.drawenemy.330_b07
 
 SOURCE: src/p3.js line 2025
 
@@ -68203,7 +71289,7 @@ TEXT
 
 END
 
-ID: ui.drawenemy.327
+ID: ui.drawenemy.331
 
 SOURCE: src/p3.js line 2030
 
@@ -68221,7 +71307,7 @@ TEXT
 
 END
 
-ID: ui.ticker.350
+ID: ui.ticker.354
 
 SOURCE: src/p4.js line 10
 
@@ -68239,7 +71325,7 @@ TEXT
 
 END
 
-ID: ui.harrow.351
+ID: ui.harrow.355
 
 SOURCE: src/p4.js line 31
 
@@ -68257,7 +71343,7 @@ TEXT
 
 END
 
-ID: ui.lift.352
+ID: ui.lift.356
 
 SOURCE: src/p4.js line 34
 
@@ -68275,9 +71361,49 @@ TEXT
 
 END
 
+## The Atrium
+
+ID: ui.district.42.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Atrium. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Forty floors of glass around an empty middle. The lifts only go up.
+
+END
+
+## The Regional Office
+
+ID: ui.district.43.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Regional Office. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Regional Office
+
+END
+
 ## Speech bubbles
 
-ID: ui.q19.303
+ID: ui.q19.307
 
 SOURCE: src/p11.js line 302
 
@@ -68295,9 +71421,487 @@ TEXT
 
 END
 
+## The Regional Office
+
+ID: ui.district.43.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Regional Office. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The Regional Office. Forty floors of atrium and one occupied desk. He has cleared his afternoon, and prepared an offer.
+
+END
+
+## The Regional Office
+
+### Exit Interview
+
+ID: ui.quest.q5.name
+
+SOURCE: src/p1.js line 398
+
+CONTEXT: Quest title. Gramps gives it. The work is in The Regional Office. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Exit Interview
+
+END
+
+ID: ui.quest.q5.objective
+
+SOURCE: src/p1.js line 398
+
+CONTEXT: What Exit Interview asks you to do. Gramps gives it, and it happens in The Regional Office. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Pryce, the Regional Vice-President, has never met a person he could not buy. He will make you an offer at the top of the Glass Cathedral. Decline it.
+
+END
+
+ID: ui.quest.q5.reward
+
+SOURCE: src/p1.js line 398
+
+CONTEXT: The reward for Exit Interview, shown when you turn it in to Gramps. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The end of Act I
+
+END
+
+## The Updraft, Upper Shaft
+
+ID: ui.district.44.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Updraft, Upper Shaft. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Updraft, Upper Shaft
+
+END
+
+ID: ui.district.44.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Updraft, Upper Shaft. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Gantries over nothing. The lift cables sing when the wind turns, and the wind always turns.
+
+END
+
+## The Dry Coolers
+
+ID: ui.district.45.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Dry Coolers. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Dry Coolers
+
+END
+
 ## Messages
 
-ID: ui.line.skills_js.62.159
+ID: ui.line.items_js.7.167
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +20% Enhanced Damage (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.228
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +1 to All Skills, and kills restore 3% life (3 pieces)
+
+END
+
+ID: ui.line.items_js.7.898
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +1 Energy per Second (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.960
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +1 to Technomancer Skills and +8% to all resistances (3 pieces)
+
+END
+
+ID: ui.line.items_js.7.1426
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Day one. The vest is the wrong size. The badge works.
+
+END
+
+ID: ui.line.items_js.7.1671
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +6% Chance of Deadly Strike and +8% Increased Attack Speed (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.1996
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Two signatures. After that, nobody asks.
+
+END
+
+ID: ui.line.items_js.7.2236
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Replenish Life +4 (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.2296
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    40% Better Chance of Finding Magic Items (3 pieces)
+
+END
+
+ID: ui.line.items_js.7.2376
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +1 to All Skills and +15% to all resistances (5 pieces, Technomancer only)
+
+END
+
+ID: ui.line.items_js.7.2744
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Three pieces and the room starts paying you to be in it.
+
+END
+
+ID: ui.line.items_js.7.3467
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +10% Faster Run (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.3524
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +15% Increased Attack Speed and +30% Enhanced Damage (3 pieces)
+
+END
+
+ID: ui.line.items_js.7.3627
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +1 to Runner Skills, +6% Chance of Deadly Strike, damage reduced by 6% (4 pieces, Runner only)
+
+END
+
+ID: ui.line.items_js.7.4164
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    The last mile was always the expensive one.
+
+END
+
+ID: ui.line.items_js.7.4533
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +3% Chance of Deadly Strike (2 pieces)
+
+END
+
+ID: ui.line.items_js.7.4601
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +40 to Life (3 pieces)
+
+END
+
+ID: ui.line.items_js.7.4652
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    +2 to All Skills, 4% Life Stolen per Hit, damage reduced by 10% (5 pieces, Scrapper only)
+
+END
+
+ID: ui.line.items_js.7.5480
+
+SOURCE: src/items.js line 7
+
+CONTEXT: Player-facing line in items.js at line 7. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Months. He never found it. Someone else had, and the work was real.
+
+END
+
+ID: ui.line.skills_js.62.171
 
 SOURCE: src/skills.js line 62
 
@@ -68315,7 +71919,7 @@ TEXT
 
 END
 
-ID: ui.line.skills_js.62.172
+ID: ui.line.skills_js.62.184
 
 SOURCE: src/skills.js line 62
 
@@ -68333,7 +71937,7 @@ TEXT
 
 END
 
-ID: ui.line.skills_js.62.287
+ID: ui.line.skills_js.62.299
 
 SOURCE: src/skills.js line 62
 
@@ -68351,7 +71955,7 @@ TEXT
 
 END
 
-ID: ui.line.skills_js.62.300
+ID: ui.line.skills_js.62.312
 
 SOURCE: src/skills.js line 62
 
@@ -68621,11 +72225,29 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.313.7
+ID: ui.line.p1_js.240.83
 
-SOURCE: src/p1.js line 313
+SOURCE: src/p1.js line 240
 
-CONTEXT: Player-facing line in p1.js at line 313. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 240. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     Skills
+
+END
+
+ID: ui.line.p1_js.314.7
+
+SOURCE: src/p1.js line 314
+
+CONTEXT: Player-facing line in p1.js at line 314. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -68639,29 +72261,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.326.9
+ID: ui.line.p1_js.327.9
 
-SOURCE: src/p1.js line 326
+SOURCE: src/p1.js line 327
 
-CONTEXT: Player-facing line in p1.js at line 326. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.line.p1_js.393.33
-
-SOURCE: src/p1.js line 393
-
-CONTEXT: Player-facing line in p1.js at line 393. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 327. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -68675,25 +72279,7 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.393.169
-
-SOURCE: src/p1.js line 393
-
-CONTEXT: Player-facing line in p1.js at line 393. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.line.p1_js.394.34
+ID: ui.line.p1_js.394.33
 
 SOURCE: src/p1.js line 394
 
@@ -68707,11 +72293,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Brenda
+    Gramps
 
 END
 
-ID: ui.line.p1_js.394.216
+ID: ui.line.p1_js.394.169
 
 SOURCE: src/p1.js line 394
 
@@ -68725,11 +72311,29 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Gramps
+
+END
+
+ID: ui.line.p1_js.395.34
+
+SOURCE: src/p1.js line 395
+
+CONTEXT: Player-facing line in p1.js at line 395. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Brenda
 
 END
 
-ID: ui.line.p1_js.395.32
+ID: ui.line.p1_js.395.230
 
 SOURCE: src/p1.js line 395
 
@@ -68743,29 +72347,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Gramps
+    Brenda
 
 END
 
-ID: ui.line.p1_js.395.231
-
-SOURCE: src/p1.js line 395
-
-CONTEXT: Player-facing line in p1.js at line 395. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.line.p1_js.396.23
+ID: ui.line.p1_js.396.32
 
 SOURCE: src/p1.js line 396
 
@@ -68779,11 +72365,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Sister Null
+    Gramps
 
 END
 
-ID: ui.line.p1_js.396.196
+ID: ui.line.p1_js.396.242
 
 SOURCE: src/p1.js line 396
 
@@ -68797,11 +72383,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Sister Null
+    Gramps
 
 END
 
-ID: ui.line.p1_js.397.28
+ID: ui.line.p1_js.397.23
 
 SOURCE: src/p1.js line 397
 
@@ -68815,11 +72401,29 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Gramps
+    Sister Null
 
 END
 
-ID: ui.line.p1_js.398.22
+ID: ui.line.p1_js.397.219
+
+SOURCE: src/p1.js line 397
+
+CONTEXT: Player-facing line in p1.js at line 397. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Sister Null
+
+END
+
+ID: ui.line.p1_js.398.28
 
 SOURCE: src/p1.js line 398
 
@@ -68837,11 +72441,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.398.172
+ID: ui.line.p1_js.399.22
 
-SOURCE: src/p1.js line 398
+SOURCE: src/p1.js line 399
 
-CONTEXT: Player-facing line in p1.js at line 398. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 399. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -68855,7 +72459,7 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.399.35
+ID: ui.line.p1_js.399.172
 
 SOURCE: src/p1.js line 399
 
@@ -68869,29 +72473,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Sister Null
+    Gramps
 
 END
 
-ID: ui.line.p1_js.399.201
-
-SOURCE: src/p1.js line 399
-
-CONTEXT: Player-facing line in p1.js at line 399. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Sister Null
-
-END
-
-ID: ui.line.p1_js.400.37
+ID: ui.line.p1_js.400.35
 
 SOURCE: src/p1.js line 400
 
@@ -68905,11 +72491,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Marrow
+    Sister Null
 
 END
 
-ID: ui.line.p1_js.400.186
+ID: ui.line.p1_js.400.201
 
 SOURCE: src/p1.js line 400
 
@@ -68923,11 +72509,29 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Sister Null
+
+END
+
+ID: ui.line.p1_js.401.37
+
+SOURCE: src/p1.js line 401
+
+CONTEXT: Player-facing line in p1.js at line 401. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Marrow
 
 END
 
-ID: ui.line.p1_js.401.30
+ID: ui.line.p1_js.401.186
 
 SOURCE: src/p1.js line 401
 
@@ -68941,29 +72545,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Nonce
+    Marrow
 
 END
 
-ID: ui.line.p1_js.401.182
-
-SOURCE: src/p1.js line 401
-
-CONTEXT: Player-facing line in p1.js at line 401. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Nonce
-
-END
-
-ID: ui.line.p1_js.402.24
+ID: ui.line.p1_js.402.30
 
 SOURCE: src/p1.js line 402
 
@@ -68977,11 +72563,29 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Gramps
+    Nonce
 
 END
 
-ID: ui.line.p1_js.403.33
+ID: ui.line.p1_js.402.182
+
+SOURCE: src/p1.js line 402
+
+CONTEXT: Player-facing line in p1.js at line 402. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Nonce
+
+END
+
+ID: ui.line.p1_js.403.24
 
 SOURCE: src/p1.js line 403
 
@@ -68999,11 +72603,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.403.193
+ID: ui.line.p1_js.404.33
 
-SOURCE: src/p1.js line 403
+SOURCE: src/p1.js line 404
 
-CONTEXT: Player-facing line in p1.js at line 403. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 404. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69017,7 +72621,7 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.404.40
+ID: ui.line.p1_js.404.193
 
 SOURCE: src/p1.js line 404
 
@@ -69031,15 +72635,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Marrow
+    Gramps
 
 END
 
-ID: ui.line.p1_js.404.213
+ID: ui.line.p1_js.405.40
 
-SOURCE: src/p1.js line 404
+SOURCE: src/p1.js line 405
 
-CONTEXT: Player-facing line in p1.js at line 404. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 405. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69053,11 +72657,29 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.405.29
+ID: ui.line.p1_js.405.213
 
 SOURCE: src/p1.js line 405
 
 CONTEXT: Player-facing line in p1.js at line 405. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Marrow
+
+END
+
+ID: ui.line.p1_js.406.29
+
+SOURCE: src/p1.js line 406
+
+CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69071,11 +72693,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.405.193
+ID: ui.line.p1_js.406.256
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
-CONTEXT: Player-facing line in p1.js at line 405. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69089,11 +72711,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.405.257
+ID: ui.line.p1_js.406.320
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
-CONTEXT: Player-facing line in p1.js at line 405. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69107,11 +72729,11 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.405.333
+ID: ui.line.p1_js.406.396
 
-SOURCE: src/p1.js line 405
+SOURCE: src/p1.js line 406
 
-CONTEXT: Player-facing line in p1.js at line 405. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69125,43 +72747,7 @@ TEXT
 
 END
 
-ID: ui.line.p1_js.406.24
-
-SOURCE: src/p1.js line 406
-
-CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Sister Null
-
-END
-
-ID: ui.line.p1_js.406.149
-
-SOURCE: src/p1.js line 406
-
-CONTEXT: Player-facing line in p1.js at line 406. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Sister Null
-
-END
-
-ID: ui.line.p1_js.407.26
+ID: ui.line.p1_js.407.24
 
 SOURCE: src/p1.js line 407
 
@@ -69175,213 +72761,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Gramps
+    Sister Null
 
 END
 
-ID: ui.line.p2_js.167.137
+ID: ui.line.p1_js.407.149
 
-SOURCE: src/p2.js line 167
+SOURCE: src/p1.js line 407
 
-CONTEXT: Player-facing line in p2.js at line 167. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    of the Patch
-
-END
-
-ID: ui.line.p2_js.325.60
-
-SOURCE: src/p2.js line 325
-
-CONTEXT: Player-facing line in p2.js at line 325. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Mr. Float
-
-END
-
-ID: ui.line.p2_js.327.59
-
-SOURCE: src/p2.js line 327
-
-CONTEXT: Player-facing line in p2.js at line 327. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Ines
-
-END
-
-ID: ui.line.p2_js.328.45
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Bounty Board
-
-END
-
-ID: ui.line.p2_js.328.91
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Your Lockbox
-
-END
-
-ID: ui.line.p2_js.328.135
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    VR Simulator
-
-END
-
-ID: ui.line.p2_js.328.183
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Kestrel
-
-END
-
-ID: ui.line.p2_js.328.239
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Nonce
-
-END
-
-ID: ui.line.p2_js.328.292
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Brenda
-
-END
-
-ID: ui.line.p2_js.328.348
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.line.p2_js.328.402
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Wren
-
-END
-
-ID: ui.line.p2_js.328.453
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 407. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69395,29 +72783,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.328.511
+ID: ui.line.p1_js.408.26
 
-SOURCE: src/p2.js line 328
+SOURCE: src/p1.js line 408
 
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Transit Gate
-
-END
-
-ID: ui.line.p2_js.328.555
-
-SOURCE: src/p2.js line 328
-
-CONTEXT: Player-facing line in p2.js at line 328. Shown in both layouts.
+CONTEXT: Player-facing line in p1.js at line 408. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69427,285 +72797,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Stipend Terminal
+    Gramps
 
 END
 
-ID: ui.line.p2_js.330.46
+ID: ui.line.p2_js.180.137
 
-SOURCE: src/p2.js line 330
+SOURCE: src/p2.js line 180
 
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    The Tymes
-
-END
-
-ID: ui.line.p2_js.330.62
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Read the paper
-
-END
-
-ID: ui.line.p2_js.330.111
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    A flyer
-
-END
-
-ID: ui.line.p2_js.330.125
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Read the flyer
-
-END
-
-ID: ui.line.p2_js.330.172
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Obituaries
-
-END
-
-ID: ui.line.p2_js.330.189
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Read the obituaries
-
-END
-
-ID: ui.line.p2_js.330.254
-
-SOURCE: src/p2.js line 330
-
-CONTEXT: Player-facing line in p2.js at line 330. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Look at the frame
-
-END
-
-ID: ui.line.p2_js.332.59
-
-SOURCE: src/p2.js line 332
-
-CONTEXT: Player-facing line in p2.js at line 332. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Marrow
-
-END
-
-ID: ui.line.p2_js.354.51
-
-SOURCE: src/p2.js line 354
-
-CONTEXT: Player-facing line in p2.js at line 354. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Simulated 
-
-END
-
-ID: ui.line.p2_js.492.37
-
-SOURCE: src/p2.js line 492
-
-CONTEXT: Player-facing line in p2.js at line 492. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-     · Tier 
-
-END
-
-ID: ui.line.p2_js.606.360
-
-SOURCE: src/p2.js line 606
-
-CONTEXT: Player-facing line in p2.js at line 606. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Down
-
-END
-
-ID: ui.line.p2_js.633.531
-
-SOURCE: src/p2.js line 633
-
-CONTEXT: Player-facing line in p2.js at line 633. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Down
-
-END
-
-ID: ui.line.p2_js.637.188
-
-SOURCE: src/p2.js line 637
-
-CONTEXT: Player-facing line in p2.js at line 637. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    MANDATE is silent
-
-END
-
-ID: ui.line.p2_js.638.127
-
-SOURCE: src/p2.js line 638
-
-CONTEXT: Player-facing line in p2.js at line 638. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    the Cloud is quiet
-
-END
-
-ID: ui.line.p2_js.639.144
-
-SOURCE: src/p2.js line 639
-
-CONTEXT: Player-facing line in p2.js at line 639. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    the Regional Office falls
-
-END
-
-ID: ui.line.p2_js.651.221
-
-SOURCE: src/p2.js line 651
-
-CONTEXT: Player-facing line in p2.js at line 651. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 180. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69719,11 +72819,569 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.657.345
+ID: ui.line.p2_js.199.180
 
-SOURCE: src/p2.js line 657
+SOURCE: src/p2.js line 199
 
-CONTEXT: Player-facing line in p2.js at line 657. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 199. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Superior 
+
+END
+
+ID: ui.line.p2_js.200.195
+
+SOURCE: src/p2.js line 200
+
+CONTEXT: Player-facing line in p2.js at line 200. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Cracked 
+
+END
+
+ID: ui.line.p2_js.371.60
+
+SOURCE: src/p2.js line 371
+
+CONTEXT: Player-facing line in p2.js at line 371. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Mr. Float
+
+END
+
+ID: ui.line.p2_js.373.59
+
+SOURCE: src/p2.js line 373
+
+CONTEXT: Player-facing line in p2.js at line 373. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Ines
+
+END
+
+ID: ui.line.p2_js.374.45
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Bounty Board
+
+END
+
+ID: ui.line.p2_js.374.91
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Your Lockbox
+
+END
+
+ID: ui.line.p2_js.374.135
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    VR Simulator
+
+END
+
+ID: ui.line.p2_js.374.183
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Kestrel
+
+END
+
+ID: ui.line.p2_js.374.239
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Nonce
+
+END
+
+ID: ui.line.p2_js.374.292
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Brenda
+
+END
+
+ID: ui.line.p2_js.374.348
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Gramps
+
+END
+
+ID: ui.line.p2_js.374.402
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Wren
+
+END
+
+ID: ui.line.p2_js.374.453
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Sister Null
+
+END
+
+ID: ui.line.p2_js.374.511
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Transit Gate
+
+END
+
+ID: ui.line.p2_js.374.555
+
+SOURCE: src/p2.js line 374
+
+CONTEXT: Player-facing line in p2.js at line 374. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Stipend Terminal
+
+END
+
+ID: ui.line.p2_js.376.46
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    The Tymes
+
+END
+
+ID: ui.line.p2_js.376.62
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Read the paper
+
+END
+
+ID: ui.line.p2_js.376.111
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    A flyer
+
+END
+
+ID: ui.line.p2_js.376.125
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Read the flyer
+
+END
+
+ID: ui.line.p2_js.376.172
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Obituaries
+
+END
+
+ID: ui.line.p2_js.376.189
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Read the obituaries
+
+END
+
+ID: ui.line.p2_js.376.254
+
+SOURCE: src/p2.js line 376
+
+CONTEXT: Player-facing line in p2.js at line 376. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Look at the frame
+
+END
+
+ID: ui.line.p2_js.378.59
+
+SOURCE: src/p2.js line 378
+
+CONTEXT: Player-facing line in p2.js at line 378. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Marrow
+
+END
+
+ID: ui.line.p2_js.400.51
+
+SOURCE: src/p2.js line 400
+
+CONTEXT: Player-facing line in p2.js at line 400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Simulated 
+
+END
+
+ID: ui.line.p2_js.538.37
+
+SOURCE: src/p2.js line 538
+
+CONTEXT: Player-facing line in p2.js at line 538. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     · Tier 
+
+END
+
+ID: ui.line.p2_js.660.360
+
+SOURCE: src/p2.js line 660
+
+CONTEXT: Player-facing line in p2.js at line 660. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Down
+
+END
+
+ID: ui.line.p2_js.689.531
+
+SOURCE: src/p2.js line 689
+
+CONTEXT: Player-facing line in p2.js at line 689. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Down
+
+END
+
+ID: ui.line.p2_js.693.188
+
+SOURCE: src/p2.js line 693
+
+CONTEXT: Player-facing line in p2.js at line 693. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    MANDATE is silent
+
+END
+
+ID: ui.line.p2_js.694.127
+
+SOURCE: src/p2.js line 694
+
+CONTEXT: Player-facing line in p2.js at line 694. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    the Cloud is quiet
+
+END
+
+ID: ui.line.p2_js.695.144
+
+SOURCE: src/p2.js line 695
+
+CONTEXT: Player-facing line in p2.js at line 695. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    the Regional Office falls
+
+END
+
+ID: ui.line.p2_js.707.221
+
+SOURCE: src/p2.js line 707
+
+CONTEXT: Player-facing line in p2.js at line 707. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    of the Patch
+
+END
+
+ID: ui.line.p2_js.713.345
+
+SOURCE: src/p2.js line 713
+
+CONTEXT: Player-facing line in p2.js at line 713. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69737,11 +73395,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.664.212
+ID: ui.line.p2_js.720.212
 
-SOURCE: src/p2.js line 664
+SOURCE: src/p2.js line 720
 
-CONTEXT: Player-facing line in p2.js at line 664. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 720. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69755,11 +73413,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.798.23
+ID: ui.line.p2_js.862.23
 
-SOURCE: src/p2.js line 798
+SOURCE: src/p2.js line 862
 
-CONTEXT: Player-facing line in p2.js at line 798. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 862. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69773,11 +73431,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.799.31
+ID: ui.line.p2_js.863.31
 
-SOURCE: src/p2.js line 799
+SOURCE: src/p2.js line 863
 
-CONTEXT: Player-facing line in p2.js at line 799. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 863. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69791,11 +73449,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.800.47
+ID: ui.line.p2_js.864.47
 
-SOURCE: src/p2.js line 800
+SOURCE: src/p2.js line 864
 
-CONTEXT: Player-facing line in p2.js at line 800. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 864. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69809,11 +73467,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.800.92
+ID: ui.line.p2_js.864.92
 
-SOURCE: src/p2.js line 800
+SOURCE: src/p2.js line 864
 
-CONTEXT: Player-facing line in p2.js at line 800. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 864. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69827,11 +73485,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.800.125
+ID: ui.line.p2_js.864.125
 
-SOURCE: src/p2.js line 800
+SOURCE: src/p2.js line 864
 
-CONTEXT: Player-facing line in p2.js at line 800. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 864. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69845,11 +73503,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.853.149
+ID: ui.line.p2_js.917.149
 
-SOURCE: src/p2.js line 853
+SOURCE: src/p2.js line 917
 
-CONTEXT: Player-facing line in p2.js at line 853. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 917. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69863,11 +73521,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.853.215
+ID: ui.line.p2_js.917.215
 
-SOURCE: src/p2.js line 853
+SOURCE: src/p2.js line 917
 
-CONTEXT: Player-facing line in p2.js at line 853. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 917. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69881,11 +73539,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.853.285
+ID: ui.line.p2_js.917.285
 
-SOURCE: src/p2.js line 853
+SOURCE: src/p2.js line 917
 
-CONTEXT: Player-facing line in p2.js at line 853. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 917. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69899,11 +73557,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1173.48
+ID: ui.line.p2_js.1239.48
 
-SOURCE: src/p2.js line 1173
+SOURCE: src/p2.js line 1239
 
-CONTEXT: Player-facing line in p2.js at line 1173. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1239. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69917,11 +73575,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1193.31
+ID: ui.line.p2_js.1259.31
 
-SOURCE: src/p2.js line 1193
+SOURCE: src/p2.js line 1259
 
-CONTEXT: Player-facing line in p2.js at line 1193. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1259. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69935,11 +73593,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1193.62
+ID: ui.line.p2_js.1259.62
 
-SOURCE: src/p2.js line 1193
+SOURCE: src/p2.js line 1259
 
-CONTEXT: Player-facing line in p2.js at line 1193. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1259. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69953,11 +73611,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1193.93
+ID: ui.line.p2_js.1259.93
 
-SOURCE: src/p2.js line 1193
+SOURCE: src/p2.js line 1259
 
-CONTEXT: Player-facing line in p2.js at line 1193. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1259. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69971,11 +73629,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1193.124
+ID: ui.line.p2_js.1259.124
 
-SOURCE: src/p2.js line 1193
+SOURCE: src/p2.js line 1259
 
-CONTEXT: Player-facing line in p2.js at line 1193. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1259. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -69989,11 +73647,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1193.154
+ID: ui.line.p2_js.1259.154
 
-SOURCE: src/p2.js line 1193
+SOURCE: src/p2.js line 1259
 
-CONTEXT: Player-facing line in p2.js at line 1193. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1259. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70007,11 +73665,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1288.117
+ID: ui.line.p2_js.1354.117
 
-SOURCE: src/p2.js line 1288
+SOURCE: src/p2.js line 1354
 
-CONTEXT: Player-facing line in p2.js at line 1288. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1354. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70025,11 +73683,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1313.88
+ID: ui.line.p2_js.1379.88
 
-SOURCE: src/p2.js line 1313
+SOURCE: src/p2.js line 1379
 
-CONTEXT: Player-facing line in p2.js at line 1313. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1379. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70043,29 +73701,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1317.40
+ID: ui.line.p2_js.1383.40
 
-SOURCE: src/p2.js line 1317
+SOURCE: src/p2.js line 1383
 
-CONTEXT: Player-facing line in p2.js at line 1317. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Stim
-
-END
-
-ID: ui.line.p2_js.1317.52
-
-SOURCE: src/p2.js line 1317
-
-CONTEXT: Player-facing line in p2.js at line 1317. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1383. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70079,29 +73719,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1334.62
+ID: ui.line.p2_js.1383.52
 
-SOURCE: src/p2.js line 1334
+SOURCE: src/p2.js line 1383
 
-CONTEXT: Player-facing line in p2.js at line 1334. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Return to 
-
-END
-
-ID: ui.line.p2_js.1334.105
-
-SOURCE: src/p2.js line 1334
-
-CONTEXT: Player-facing line in p2.js at line 1334. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1383. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70111,15 +73733,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Walk out to 
+    Stim
 
 END
 
-ID: ui.line.p2_js.1334.180
+ID: ui.line.p2_js.1400.94
 
-SOURCE: src/p2.js line 1334
+SOURCE: src/p2.js line 1400
 
-CONTEXT: Player-facing line in p2.js at line 1334. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70133,11 +73755,29 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1334.259
+ID: ui.line.p2_js.1400.124
 
-SOURCE: src/p2.js line 1334
+SOURCE: src/p2.js line 1400
 
-CONTEXT: Player-facing line in p2.js at line 1334. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Walk on to 
+
+END
+
+ID: ui.line.p2_js.1400.138
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70151,11 +73791,101 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1334.285
+ID: ui.line.p2_js.1400.151
 
-SOURCE: src/p2.js line 1334
+SOURCE: src/p2.js line 1400
 
-CONTEXT: Player-facing line in p2.js at line 1334. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Back to 
+
+END
+
+ID: ui.line.p2_js.1400.190
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Return to 
+
+END
+
+ID: ui.line.p2_js.1400.233
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Walk out to 
+
+END
+
+ID: ui.line.p2_js.1400.308
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Walk back to 
+
+END
+
+ID: ui.line.p2_js.1400.387
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Go on to 
+
+END
+
+ID: ui.line.p2_js.1400.413
+
+SOURCE: src/p2.js line 1400
+
+CONTEXT: Player-facing line in p2.js at line 1400. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70169,11 +73899,29 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1351.62
+ID: ui.line.p2_js.1416.52
 
-SOURCE: src/p2.js line 1351
+SOURCE: src/p2.js line 1416
 
-CONTEXT: Player-facing line in p2.js at line 1351. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1416. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Waypoint
+
+END
+
+ID: ui.line.p2_js.1420.62
+
+SOURCE: src/p2.js line 1420
+
+CONTEXT: Player-facing line in p2.js at line 1420. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70187,11 +73935,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.69
+ID: ui.line.p2_js.1421.69
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70205,11 +73953,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.104
+ID: ui.line.p2_js.1421.104
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70223,11 +73971,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.136
+ID: ui.line.p2_js.1421.136
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70241,11 +73989,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.175
+ID: ui.line.p2_js.1421.175
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70259,11 +74007,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.208
+ID: ui.line.p2_js.1421.208
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70277,11 +74025,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1352.237
+ID: ui.line.p2_js.1421.237
 
-SOURCE: src/p2.js line 1352
+SOURCE: src/p2.js line 1421
 
-CONTEXT: Player-facing line in p2.js at line 1352. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1421. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70295,11 +74043,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.74
+ID: ui.line.p2_js.1422.74
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70313,11 +74061,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.200
+ID: ui.line.p2_js.1422.200
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70331,11 +74079,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.264
+ID: ui.line.p2_js.1422.264
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70349,11 +74097,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.328
+ID: ui.line.p2_js.1422.328
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70367,11 +74115,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.396
+ID: ui.line.p2_js.1422.396
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70385,11 +74133,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.466
+ID: ui.line.p2_js.1422.466
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70403,11 +74151,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.643
+ID: ui.line.p2_js.1422.643
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70421,11 +74169,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.675
+ID: ui.line.p2_js.1422.675
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70439,11 +74187,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.759
+ID: ui.line.p2_js.1422.759
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70457,11 +74205,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.839
+ID: ui.line.p2_js.1422.839
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70475,11 +74223,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1353.931
+ID: ui.line.p2_js.1422.931
 
-SOURCE: src/p2.js line 1353
+SOURCE: src/p2.js line 1422
 
-CONTEXT: Player-facing line in p2.js at line 1353. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1422. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70493,11 +74241,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1461.51
+ID: ui.line.p2_js.1530.51
 
-SOURCE: src/p2.js line 1461
+SOURCE: src/p2.js line 1530
 
-CONTEXT: Player-facing line in p2.js at line 1461. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1530. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70511,11 +74259,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1463.50
+ID: ui.line.p2_js.1532.50
 
-SOURCE: src/p2.js line 1463
+SOURCE: src/p2.js line 1532
 
-CONTEXT: Player-facing line in p2.js at line 1463. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1532. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70529,11 +74277,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1467.28
+ID: ui.line.p2_js.1536.28
 
-SOURCE: src/p2.js line 1467
+SOURCE: src/p2.js line 1536
 
-CONTEXT: Player-facing line in p2.js at line 1467. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1536. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70547,11 +74295,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1469.32
+ID: ui.line.p2_js.1538.32
 
-SOURCE: src/p2.js line 1469
+SOURCE: src/p2.js line 1538
 
-CONTEXT: Player-facing line in p2.js at line 1469. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1538. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70565,11 +74313,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1470.32
+ID: ui.line.p2_js.1539.32
 
-SOURCE: src/p2.js line 1470
+SOURCE: src/p2.js line 1539
 
-CONTEXT: Player-facing line in p2.js at line 1470. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1539. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70583,11 +74331,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1471.33
+ID: ui.line.p2_js.1540.33
 
-SOURCE: src/p2.js line 1471
+SOURCE: src/p2.js line 1540
 
-CONTEXT: Player-facing line in p2.js at line 1471. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1540. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70601,11 +74349,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1472.32
+ID: ui.line.p2_js.1541.32
 
-SOURCE: src/p2.js line 1472
+SOURCE: src/p2.js line 1541
 
-CONTEXT: Player-facing line in p2.js at line 1472. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1541. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70619,11 +74367,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1473.34
+ID: ui.line.p2_js.1542.34
 
-SOURCE: src/p2.js line 1473
+SOURCE: src/p2.js line 1542
 
-CONTEXT: Player-facing line in p2.js at line 1473. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1542. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70637,11 +74385,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1475.31
+ID: ui.line.p2_js.1544.31
 
-SOURCE: src/p2.js line 1475
+SOURCE: src/p2.js line 1544
 
-CONTEXT: Player-facing line in p2.js at line 1475. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1544. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70655,11 +74403,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1487.51
+ID: ui.line.p2_js.1556.51
 
-SOURCE: src/p2.js line 1487
+SOURCE: src/p2.js line 1556
 
-CONTEXT: Player-facing line in p2.js at line 1487. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1556. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70673,11 +74421,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1489.50
+ID: ui.line.p2_js.1558.50
 
-SOURCE: src/p2.js line 1489
+SOURCE: src/p2.js line 1558
 
-CONTEXT: Player-facing line in p2.js at line 1489. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1558. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70691,11 +74439,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1493.28
+ID: ui.line.p2_js.1562.28
 
-SOURCE: src/p2.js line 1493
+SOURCE: src/p2.js line 1562
 
-CONTEXT: Player-facing line in p2.js at line 1493. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1562. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70709,11 +74457,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1495.32
+ID: ui.line.p2_js.1564.32
 
-SOURCE: src/p2.js line 1495
+SOURCE: src/p2.js line 1564
 
-CONTEXT: Player-facing line in p2.js at line 1495. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1564. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70727,11 +74475,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1496.32
+ID: ui.line.p2_js.1565.32
 
-SOURCE: src/p2.js line 1496
+SOURCE: src/p2.js line 1565
 
-CONTEXT: Player-facing line in p2.js at line 1496. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1565. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70745,11 +74493,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1497.33
+ID: ui.line.p2_js.1566.33
 
-SOURCE: src/p2.js line 1497
+SOURCE: src/p2.js line 1566
 
-CONTEXT: Player-facing line in p2.js at line 1497. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1566. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70763,11 +74511,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1498.32
+ID: ui.line.p2_js.1567.32
 
-SOURCE: src/p2.js line 1498
+SOURCE: src/p2.js line 1567
 
-CONTEXT: Player-facing line in p2.js at line 1498. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1567. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70781,11 +74529,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1499.34
+ID: ui.line.p2_js.1568.34
 
-SOURCE: src/p2.js line 1499
+SOURCE: src/p2.js line 1568
 
-CONTEXT: Player-facing line in p2.js at line 1499. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1568. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70799,11 +74547,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1501.31
+ID: ui.line.p2_js.1570.31
 
-SOURCE: src/p2.js line 1501
+SOURCE: src/p2.js line 1570
 
-CONTEXT: Player-facing line in p2.js at line 1501. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1570. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70817,11 +74565,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1691.19
+ID: ui.line.p2_js.1760.19
 
-SOURCE: src/p2.js line 1691
+SOURCE: src/p2.js line 1760
 
-CONTEXT: Player-facing line in p2.js at line 1691. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1760. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70835,11 +74583,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1692.27
+ID: ui.line.p2_js.1761.27
 
-SOURCE: src/p2.js line 1692
+SOURCE: src/p2.js line 1761
 
-CONTEXT: Player-facing line in p2.js at line 1692. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1761. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70853,11 +74601,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1693.38
+ID: ui.line.p2_js.1762.38
 
-SOURCE: src/p2.js line 1693
+SOURCE: src/p2.js line 1762
 
-CONTEXT: Player-facing line in p2.js at line 1693. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1762. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70871,11 +74619,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1830.65
+ID: ui.line.p2_js.1899.65
 
-SOURCE: src/p2.js line 1830
+SOURCE: src/p2.js line 1899
 
-CONTEXT: Player-facing line in p2.js at line 1830. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1899. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -70889,11 +74637,11 @@ TEXT
 
 END
 
-ID: ui.line.p2_js.1831.43
+ID: ui.line.p2_js.1900.43
 
-SOURCE: src/p2.js line 1831
+SOURCE: src/p2.js line 1900
 
-CONTEXT: Player-facing line in p2.js at line 1831. Shown in both layouts.
+CONTEXT: Player-facing line in p2.js at line 1900. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71159,11 +74907,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.5.106
+ID: ui.line.p6_js.24.106
 
-SOURCE: src/p6.js line 5
+SOURCE: src/p6.js line 24
 
-CONTEXT: Player-facing line in p6.js at line 5. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 24. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71177,11 +74925,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.6.106
+ID: ui.line.p6_js.25.106
 
-SOURCE: src/p6.js line 6
+SOURCE: src/p6.js line 25
 
-CONTEXT: Player-facing line in p6.js at line 6. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 25. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71195,11 +74943,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.7.112
+ID: ui.line.p6_js.26.112
 
-SOURCE: src/p6.js line 7
+SOURCE: src/p6.js line 26
 
-CONTEXT: Player-facing line in p6.js at line 7. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 26. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71213,11 +74961,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.8.113
+ID: ui.line.p6_js.27.113
 
-SOURCE: src/p6.js line 8
+SOURCE: src/p6.js line 27
 
-CONTEXT: Player-facing line in p6.js at line 8. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 27. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71231,11 +74979,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.9.97
+ID: ui.line.p6_js.28.97
 
-SOURCE: src/p6.js line 9
+SOURCE: src/p6.js line 28
 
-CONTEXT: Player-facing line in p6.js at line 9. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 28. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71249,11 +74997,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.10.102
+ID: ui.line.p6_js.29.102
 
-SOURCE: src/p6.js line 10
+SOURCE: src/p6.js line 29
 
-CONTEXT: Player-facing line in p6.js at line 10. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 29. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71267,11 +75015,173 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.73.196
+ID: ui.line.p6_js.32.111
 
-SOURCE: src/p6.js line 73
+SOURCE: src/p6.js line 32
 
-CONTEXT: Player-facing line in p6.js at line 73. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 32. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Nobody schedules anything after six. Nobody checks.
+
+END
+
+ID: ui.line.p6_js.33.117
+
+SOURCE: src/p6.js line 33
+
+CONTEXT: Player-facing line in p6.js at line 33. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Small things, lit in order.
+
+END
+
+ID: ui.line.p6_js.34.101
+
+SOURCE: src/p6.js line 34
+
+CONTEXT: Player-facing line in p6.js at line 34. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Pay it every week, whatever the price says.
+
+END
+
+ID: ui.line.p6_js.35.122
+
+SOURCE: src/p6.js line 35
+
+CONTEXT: Player-facing line in p6.js at line 35. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    There will only ever be so many. That is the point.
+
+END
+
+ID: ui.line.p6_js.36.118
+
+SOURCE: src/p6.js line 36
+
+CONTEXT: Player-facing line in p6.js at line 36. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Built for the tide everyone said would not come.
+
+END
+
+ID: ui.line.p6_js.37.117
+
+SOURCE: src/p6.js line 37
+
+CONTEXT: Player-facing line in p6.js at line 37. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Pay a little more and you go first.
+
+END
+
+ID: ui.line.p6_js.38.119
+
+SOURCE: src/p6.js line 38
+
+CONTEXT: Player-facing line in p6.js at line 38. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Two of three. Nobody holds it alone.
+
+END
+
+ID: ui.line.p6_js.39.135
+
+SOURCE: src/p6.js line 39
+
+CONTEXT: Player-facing line in p6.js at line 39. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Every two thousand and sixteen blocks, the world checks its own work.
+
+END
+
+ID: ui.line.p6_js.40.146
+
+SOURCE: src/p6.js line 40
+
+CONTEXT: Player-facing line in p6.js at line 40. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Six deep. Nobody is taking it back now.
+
+END
+
+ID: ui.line.p6_js.106.196
+
+SOURCE: src/p6.js line 106
+
+CONTEXT: Player-facing line in p6.js at line 106. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71285,11 +75195,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.89.122
+ID: ui.line.p6_js.122.122
 
-SOURCE: src/p6.js line 89
+SOURCE: src/p6.js line 122
 
-CONTEXT: Player-facing line in p6.js at line 89. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 122. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71303,11 +75213,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.89.273
+ID: ui.line.p6_js.122.273
 
-SOURCE: src/p6.js line 89
+SOURCE: src/p6.js line 122
 
-CONTEXT: Player-facing line in p6.js at line 89. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 122. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71321,11 +75231,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.89.316
+ID: ui.line.p6_js.122.316
 
-SOURCE: src/p6.js line 89
+SOURCE: src/p6.js line 122
 
-CONTEXT: Player-facing line in p6.js at line 89. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 122. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71339,11 +75249,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.137.106
+ID: ui.line.p6_js.170.106
 
-SOURCE: src/p6.js line 137
+SOURCE: src/p6.js line 170
 
-CONTEXT: Player-facing line in p6.js at line 137. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 170. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71357,11 +75267,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.137.127
+ID: ui.line.p6_js.170.127
 
-SOURCE: src/p6.js line 137
+SOURCE: src/p6.js line 170
 
-CONTEXT: Player-facing line in p6.js at line 137. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 170. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71375,11 +75285,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.137.163
+ID: ui.line.p6_js.170.163
 
-SOURCE: src/p6.js line 137
+SOURCE: src/p6.js line 170
 
-CONTEXT: Player-facing line in p6.js at line 137. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 170. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71393,11 +75303,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.137.193
+ID: ui.line.p6_js.170.193
 
-SOURCE: src/p6.js line 137
+SOURCE: src/p6.js line 170
 
-CONTEXT: Player-facing line in p6.js at line 137. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 170. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71411,11 +75321,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.140.42
+ID: ui.line.p6_js.173.42
 
-SOURCE: src/p6.js line 140
+SOURCE: src/p6.js line 173
 
-CONTEXT: Player-facing line in p6.js at line 140. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 173. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71429,11 +75339,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.146.47
+ID: ui.line.p6_js.179.47
 
-SOURCE: src/p6.js line 146
+SOURCE: src/p6.js line 179
 
-CONTEXT: Player-facing line in p6.js at line 146. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 179. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71447,11 +75357,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.149.83
+ID: ui.line.p6_js.182.83
 
-SOURCE: src/p6.js line 149
+SOURCE: src/p6.js line 182
 
-CONTEXT: Player-facing line in p6.js at line 149. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 182. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71465,11 +75375,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.197.35
+ID: ui.line.p6_js.230.35
 
-SOURCE: src/p6.js line 197
+SOURCE: src/p6.js line 230
 
-CONTEXT: Player-facing line in p6.js at line 197. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 230. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71483,11 +75393,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.197.54
+ID: ui.line.p6_js.230.54
 
-SOURCE: src/p6.js line 197
+SOURCE: src/p6.js line 230
 
-CONTEXT: Player-facing line in p6.js at line 197. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 230. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71501,11 +75411,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.197.90
+ID: ui.line.p6_js.230.90
 
-SOURCE: src/p6.js line 197
+SOURCE: src/p6.js line 230
 
-CONTEXT: Player-facing line in p6.js at line 197. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 230. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71519,11 +75429,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.198.35
+ID: ui.line.p6_js.231.35
 
-SOURCE: src/p6.js line 198
+SOURCE: src/p6.js line 231
 
-CONTEXT: Player-facing line in p6.js at line 198. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 231. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71537,11 +75447,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.198.54
+ID: ui.line.p6_js.231.54
 
-SOURCE: src/p6.js line 198
+SOURCE: src/p6.js line 231
 
-CONTEXT: Player-facing line in p6.js at line 198. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 231. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71555,11 +75465,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.199.37
+ID: ui.line.p6_js.232.37
 
-SOURCE: src/p6.js line 199
+SOURCE: src/p6.js line 232
 
-CONTEXT: Player-facing line in p6.js at line 199. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 232. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71573,11 +75483,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.199.57
+ID: ui.line.p6_js.232.57
 
-SOURCE: src/p6.js line 199
+SOURCE: src/p6.js line 232
 
-CONTEXT: Player-facing line in p6.js at line 199. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 232. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71591,11 +75501,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.199.93
+ID: ui.line.p6_js.232.93
 
-SOURCE: src/p6.js line 199
+SOURCE: src/p6.js line 232
 
-CONTEXT: Player-facing line in p6.js at line 199. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 232. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71609,11 +75519,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.200.36
+ID: ui.line.p6_js.233.36
 
-SOURCE: src/p6.js line 200
+SOURCE: src/p6.js line 233
 
-CONTEXT: Player-facing line in p6.js at line 200. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 233. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71627,11 +75537,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.200.56
+ID: ui.line.p6_js.233.56
 
-SOURCE: src/p6.js line 200
+SOURCE: src/p6.js line 233
 
-CONTEXT: Player-facing line in p6.js at line 200. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 233. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71641,15 +75551,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Take the Transit Gate to The Antechamber to begin Act III
+    Take the Transit Gate to Constitution Avenue to begin Act III
 
 END
 
-ID: ui.line.p6_js.202.30
+ID: ui.line.p6_js.235.30
 
-SOURCE: src/p6.js line 202
+SOURCE: src/p6.js line 235
 
-CONTEXT: Player-facing line in p6.js at line 202. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 235. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71663,11 +75573,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.202.52
+ID: ui.line.p6_js.235.52
 
-SOURCE: src/p6.js line 202
+SOURCE: src/p6.js line 235
 
-CONTEXT: Player-facing line in p6.js at line 202. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 235. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71681,11 +75591,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.203.37
+ID: ui.line.p6_js.236.37
 
-SOURCE: src/p6.js line 203
+SOURCE: src/p6.js line 236
 
-CONTEXT: Player-facing line in p6.js at line 203. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 236. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71699,11 +75609,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.204.36
+ID: ui.line.p6_js.237.36
 
-SOURCE: src/p6.js line 204
+SOURCE: src/p6.js line 237
 
-CONTEXT: Player-facing line in p6.js at line 204. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 237. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71717,11 +75627,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.204.57
+ID: ui.line.p6_js.237.57
 
-SOURCE: src/p6.js line 204
+SOURCE: src/p6.js line 237
 
-CONTEXT: Player-facing line in p6.js at line 204. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 237. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71735,11 +75645,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.205.38
+ID: ui.line.p6_js.238.38
 
-SOURCE: src/p6.js line 205
+SOURCE: src/p6.js line 238
 
-CONTEXT: Player-facing line in p6.js at line 205. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 238. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71753,11 +75663,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.206.38
+ID: ui.line.p6_js.239.38
 
-SOURCE: src/p6.js line 206
+SOURCE: src/p6.js line 239
 
-CONTEXT: Player-facing line in p6.js at line 206. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 239. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71771,11 +75681,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.207.64
+ID: ui.line.p6_js.240.84
 
-SOURCE: src/p6.js line 207
+SOURCE: src/p6.js line 240
 
-CONTEXT: Player-facing line in p6.js at line 207. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 240. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71789,11 +75699,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.207.109
+ID: ui.line.p6_js.240.129
 
-SOURCE: src/p6.js line 207
+SOURCE: src/p6.js line 240
 
-CONTEXT: Player-facing line in p6.js at line 207. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 240. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71807,11 +75717,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.208.60
+ID: ui.line.p6_js.241.60
 
-SOURCE: src/p6.js line 208
+SOURCE: src/p6.js line 241
 
-CONTEXT: Player-facing line in p6.js at line 208. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 241. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71825,11 +75735,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.208.130
+ID: ui.line.p6_js.241.130
 
-SOURCE: src/p6.js line 208
+SOURCE: src/p6.js line 241
 
-CONTEXT: Player-facing line in p6.js at line 208. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 241. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71843,11 +75753,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.208.203
+ID: ui.line.p6_js.241.203
 
-SOURCE: src/p6.js line 208
+SOURCE: src/p6.js line 241
 
-CONTEXT: Player-facing line in p6.js at line 208. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 241. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71861,11 +75771,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.209.67
+ID: ui.line.p6_js.242.67
 
-SOURCE: src/p6.js line 209
+SOURCE: src/p6.js line 242
 
-CONTEXT: Player-facing line in p6.js at line 209. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 242. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71879,11 +75789,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.209.107
+ID: ui.line.p6_js.242.107
 
-SOURCE: src/p6.js line 209
+SOURCE: src/p6.js line 242
 
-CONTEXT: Player-facing line in p6.js at line 209. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 242. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71897,11 +75807,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.210.112
+ID: ui.line.p6_js.243.112
 
-SOURCE: src/p6.js line 210
+SOURCE: src/p6.js line 243
 
-CONTEXT: Player-facing line in p6.js at line 210. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 243. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71915,11 +75825,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.211.32
+ID: ui.line.p6_js.244.32
 
-SOURCE: src/p6.js line 211
+SOURCE: src/p6.js line 244
 
-CONTEXT: Player-facing line in p6.js at line 211. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 244. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71933,11 +75843,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.211.47
+ID: ui.line.p6_js.244.47
 
-SOURCE: src/p6.js line 211
+SOURCE: src/p6.js line 244
 
-CONTEXT: Player-facing line in p6.js at line 211. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 244. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71951,11 +75861,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.211.126
+ID: ui.line.p6_js.244.126
 
-SOURCE: src/p6.js line 211
+SOURCE: src/p6.js line 244
 
-CONTEXT: Player-facing line in p6.js at line 211. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 244. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71969,11 +75879,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.211.182
+ID: ui.line.p6_js.244.182
 
-SOURCE: src/p6.js line 211
+SOURCE: src/p6.js line 244
 
-CONTEXT: Player-facing line in p6.js at line 211. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 244. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -71987,11 +75897,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.212.12
+ID: ui.line.p6_js.245.12
 
-SOURCE: src/p6.js line 212
+SOURCE: src/p6.js line 245
 
-CONTEXT: Player-facing line in p6.js at line 212. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 245. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -72005,11 +75915,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.212.53
+ID: ui.line.p6_js.245.53
 
-SOURCE: src/p6.js line 212
+SOURCE: src/p6.js line 245
 
-CONTEXT: Player-facing line in p6.js at line 212. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 245. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -72023,11 +75933,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.212.123
+ID: ui.line.p6_js.245.123
 
-SOURCE: src/p6.js line 212
+SOURCE: src/p6.js line 245
 
-CONTEXT: Player-facing line in p6.js at line 212. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 245. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -72041,11 +75951,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.212.173
+ID: ui.line.p6_js.245.173
 
-SOURCE: src/p6.js line 212
+SOURCE: src/p6.js line 245
 
-CONTEXT: Player-facing line in p6.js at line 212. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 245. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -72059,11 +75969,11 @@ TEXT
 
 END
 
-ID: ui.line.p6_js.212.221
+ID: ui.line.p6_js.245.221
 
-SOURCE: src/p6.js line 212
+SOURCE: src/p6.js line 245
 
-CONTEXT: Player-facing line in p6.js at line 212. Shown in both layouts.
+CONTEXT: Player-facing line in p6.js at line 245. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -72614,6 +76524,420 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     you borrowed credits
+
+END
+
+ID: ui.line.p7_js.164.46
+
+SOURCE: src/p7.js line 164
+
+CONTEXT: Player-facing line in p7.js at line 164. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Bloodletter
+
+END
+
+ID: ui.line.p7_js.165.38
+
+SOURCE: src/p7.js line 165
+
+CONTEXT: Player-facing line in p7.js at line 165. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Conduit
+
+END
+
+ID: ui.line.p7_js.166.38
+
+SOURCE: src/p7.js line 166
+
+CONTEXT: Player-facing line in p7.js at line 166. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Breaker
+
+END
+
+ID: ui.line.p7_js.167.38
+
+SOURCE: src/p7.js line 167
+
+CONTEXT: Player-facing line in p7.js at line 167. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Bulwark
+
+END
+
+ID: ui.line.p7_js.178.56
+
+SOURCE: src/p7.js line 178
+
+CONTEXT: Player-facing line in p7.js at line 178. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Combine with two other magic pieces of this slot into a new one
+
+END
+
+ID: ui.line.p7_js.178.148
+
+SOURCE: src/p7.js line 178
+
+CONTEXT: Player-facing line in p7.js at line 178. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Needs two more identified magic pieces of this slot in the pack
+
+END
+
+ID: ui.line.p7_js.178.241
+
+SOURCE: src/p7.js line 178
+
+CONTEXT: Player-facing line in p7.js at line 178. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Not enough parts
+
+END
+
+ID: ui.line.p7_js.179.47
+
+SOURCE: src/p7.js line 179
+
+CONTEXT: Player-facing line in p7.js at line 179. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Reforge every line, keeping the base and item level
+
+END
+
+ID: ui.line.p7_js.179.154
+
+SOURCE: src/p7.js line 179
+
+CONTEXT: Player-facing line in p7.js at line 179. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Not enough parts
+
+END
+
+ID: ui.line.p7_js.181.24
+
+SOURCE: src/p7.js line 181
+
+CONTEXT: Player-facing line in p7.js at line 181. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Raise to 
+
+END
+
+ID: ui.line.p7_js.181.56
+
+SOURCE: src/p7.js line 181
+
+CONTEXT: Player-facing line in p7.js at line 181. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     (+15 item level)
+
+END
+
+ID: ui.line.p7_js.181.79
+
+SOURCE: src/p7.js line 181
+
+CONTEXT: Player-facing line in p7.js at line 181. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Upgrade to 
+
+END
+
+ID: ui.line.p7_js.182.32
+
+SOURCE: src/p7.js line 182
+
+CONTEXT: Player-facing line in p7.js at line 182. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    , keeping every line · a seed word
+
+END
+
+ID: ui.line.p7_js.182.90
+
+SOURCE: src/p7.js line 182
+
+CONTEXT: Player-facing line in p7.js at line 182. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Needs a seed word
+
+END
+
+ID: ui.line.p7_js.182.139
+
+SOURCE: src/p7.js line 182
+
+CONTEXT: Player-facing line in p7.js at line 182. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Not enough parts
+
+END
+
+ID: ui.line.p7_js.183.72
+
+SOURCE: src/p7.js line 183
+
+CONTEXT: Player-facing line in p7.js at line 183. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Craft 
+
+END
+
+ID: ui.line.p7_js.183.94
+
+SOURCE: src/p7.js line 183
+
+CONTEXT: Player-facing line in p7.js at line 183. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    , plus 1-3 random lines · “
+
+END
+
+ID: ui.line.p7_js.183.173
+
+SOURCE: src/p7.js line 183
+
+CONTEXT: Player-facing line in p7.js at line 183. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Needs the word “
+
+END
+
+ID: ui.line.p7_js.183.227
+
+SOURCE: src/p7.js line 183
+
+CONTEXT: Player-facing line in p7.js at line 183. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Not enough parts
+
+END
+
+ID: ui.line.p7_js.184.128
+
+SOURCE: src/p7.js line 184
+
+CONTEXT: Player-facing line in p7.js at line 184. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Reroll only: 
+
+END
+
+ID: ui.line.p7_js.184.206
+
+SOURCE: src/p7.js line 184
+
+CONTEXT: Player-facing line in p7.js at line 184. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Not enough parts
+
+END
+
+ID: ui.line.p7_js.185.49
+
+SOURCE: src/p7.js line 185
+
+CONTEXT: Player-facing line in p7.js at line 185. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Pull the words out. They are destroyed; the sockets are free again
+
+END
+
+ID: ui.line.p7_js.201.135
+
+SOURCE: src/p7.js line 201
+
+CONTEXT: Player-facing line in p7.js at line 201. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Piece
 
 END
 
@@ -75767,11 +80091,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.601.16
+ID: ui.line.p10_js.602.16
 
-SOURCE: src/p10.js line 601
+SOURCE: src/p10.js line 602
 
-CONTEXT: Player-facing line in p10.js at line 601. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 602. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75785,11 +80109,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.601.41
+ID: ui.line.p10_js.602.41
 
-SOURCE: src/p10.js line 601
+SOURCE: src/p10.js line 602
 
-CONTEXT: Player-facing line in p10.js at line 601. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 602. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75803,11 +80127,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.601.67
+ID: ui.line.p10_js.602.67
 
-SOURCE: src/p10.js line 601
+SOURCE: src/p10.js line 602
 
-CONTEXT: Player-facing line in p10.js at line 601. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 602. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75821,25 +80145,7 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.606.29
-
-SOURCE: src/p10.js line 606
-
-CONTEXT: Player-facing line in p10.js at line 606. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Needs level 
-
-END
-
-ID: ui.line.p10_js.607.34
+ID: ui.line.p10_js.607.29
 
 SOURCE: src/p10.js line 607
 
@@ -75857,7 +80163,7 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.608.31
+ID: ui.line.p10_js.608.34
 
 SOURCE: src/p10.js line 608
 
@@ -75871,15 +80177,33 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Need +
+    Needs level 
 
 END
 
-ID: ui.line.p10_js.609.22
+ID: ui.line.p10_js.609.31
 
 SOURCE: src/p10.js line 609
 
 CONTEXT: Player-facing line in p10.js at line 609. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Need +
+
+END
+
+ID: ui.line.p10_js.610.22
+
+SOURCE: src/p10.js line 610
+
+CONTEXT: Player-facing line in p10.js at line 610. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75893,11 +80217,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.609.58
+ID: ui.line.p10_js.610.58
 
-SOURCE: src/p10.js line 609
+SOURCE: src/p10.js line 610
 
-CONTEXT: Player-facing line in p10.js at line 609. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 610. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75911,11 +80235,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.613.16
+ID: ui.line.p10_js.614.16
 
-SOURCE: src/p10.js line 613
+SOURCE: src/p10.js line 614
 
-CONTEXT: Player-facing line in p10.js at line 613. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 614. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75929,11 +80253,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.613.35
+ID: ui.line.p10_js.614.35
 
-SOURCE: src/p10.js line 613
+SOURCE: src/p10.js line 614
 
-CONTEXT: Player-facing line in p10.js at line 613. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 614. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75947,11 +80271,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.613.55
+ID: ui.line.p10_js.614.55
 
-SOURCE: src/p10.js line 613
+SOURCE: src/p10.js line 614
 
-CONTEXT: Player-facing line in p10.js at line 613. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 614. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75965,11 +80289,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.693.56
+ID: ui.line.p10_js.694.56
 
-SOURCE: src/p10.js line 693
+SOURCE: src/p10.js line 694
 
-CONTEXT: Player-facing line in p10.js at line 693. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 694. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -75983,11 +80307,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.695.58
+ID: ui.line.p10_js.696.58
 
-SOURCE: src/p10.js line 695
+SOURCE: src/p10.js line 696
 
-CONTEXT: Player-facing line in p10.js at line 695. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 696. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76001,11 +80325,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.58
+ID: ui.line.p10_js.742.58
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76019,11 +80343,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.72
+ID: ui.line.p10_js.742.72
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76037,11 +80361,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.149
+ID: ui.line.p10_js.742.149
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76055,11 +80379,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.214
+ID: ui.line.p10_js.742.214
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76073,11 +80397,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.252
+ID: ui.line.p10_js.742.252
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76091,11 +80415,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.334
+ID: ui.line.p10_js.742.334
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76109,11 +80433,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.741.386
+ID: ui.line.p10_js.742.386
 
-SOURCE: src/p10.js line 741
+SOURCE: src/p10.js line 742
 
-CONTEXT: Player-facing line in p10.js at line 741. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 742. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76127,11 +80451,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.745.10
+ID: ui.line.p10_js.746.10
 
-SOURCE: src/p10.js line 745
+SOURCE: src/p10.js line 746
 
-CONTEXT: Player-facing line in p10.js at line 745. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 746. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76145,11 +80469,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.745.48
+ID: ui.line.p10_js.746.48
 
-SOURCE: src/p10.js line 745
+SOURCE: src/p10.js line 746
 
-CONTEXT: Player-facing line in p10.js at line 745. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 746. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76160,42 +80484,6 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     Forty floors of atrium and one occupied desk. He does not look up. He finishes the line he is writing, caps the pen, and squares the page against the edge of the blotter.
-
-END
-
-ID: ui.line.p10_js.746.9
-
-SOURCE: src/p10.js line 746
-
-CONTEXT: Player-facing line in p10.js at line 746. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    “A 
-
-END
-
-ID: ui.line.p10_js.746.17
-
-SOURCE: src/p10.js line 746
-
-CONTEXT: Player-facing line in p10.js at line 746. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    . They told me to expect a mob. Do you know what it costs to run this region? No. You have never had to know what anything costs. That was the gift. We priced the whole world for you, and you came up here to hand it back.”
 
 END
 
@@ -76213,15 +80501,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    “A 
+
+END
+
+ID: ui.line.p10_js.747.17
+
+SOURCE: src/p10.js line 747
+
+CONTEXT: Player-facing line in p10.js at line 747. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    . They told me to expect a mob. Do you know what it costs to run this region? No. You have never had to know what anything costs. That was the gift. We priced the whole world for you, and you came up here to hand it back.”
+
+END
+
+ID: ui.line.p10_js.748.9
+
+SOURCE: src/p10.js line 748
+
+CONTEXT: Player-facing line in p10.js at line 748. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     He stands, and the desk stands with him: plating, pistons, a quarter-century of deferred maintenance. “I have cleared my afternoon. Let us see what you are worth unsubsidised.”
 
 END
 
-ID: ui.line.p10_js.750.10
+ID: ui.line.p10_js.751.10
 
-SOURCE: src/p10.js line 750
+SOURCE: src/p10.js line 751
 
-CONTEXT: Player-facing line in p10.js at line 750. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 751. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76235,11 +80559,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.750.45
+ID: ui.line.p10_js.751.45
 
-SOURCE: src/p10.js line 750
+SOURCE: src/p10.js line 751
 
-CONTEXT: Player-facing line in p10.js at line 750. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 751. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76250,42 +80574,6 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     One desk. One chair, turned to face the door before you opened it. She has been watching you climb for some time, and she has had tea brought for two.
-
-END
-
-ID: ui.line.p10_js.751.9
-
-SOURCE: src/p10.js line 751
-
-CONTEXT: Player-facing line in p10.js at line 751. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    “Pryce thought you were a cost. I think you are a forecast. Everything you have broken on the way up was already written down, 
-
-END
-
-ID: ui.line.p10_js.751.141
-
-SOURCE: src/p10.js line 751
-
-CONTEXT: Player-facing line in p10.js at line 751. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    . I wrote it. I have your next eleven minutes in a drawer.”
 
 END
 
@@ -76303,15 +80591,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    “Pryce thought you were a cost. I think you are a forecast. Everything you have broken on the way up was already written down, 
+
+END
+
+ID: ui.line.p10_js.752.141
+
+SOURCE: src/p10.js line 752
+
+CONTEXT: Player-facing line in p10.js at line 752. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    . I wrote it. I have your next eleven minutes in a drawer.”
+
+END
+
+ID: ui.line.p10_js.753.9
+
+SOURCE: src/p10.js line 753
+
+CONTEXT: Player-facing line in p10.js at line 753. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     She sets the cup down without a sound. Behind her the glass goes dark, pane by pane. “The Cloud is held up by people who never asked why. You are about to learn how heavy that is.”
 
 END
 
-ID: ui.line.p10_js.758.25
+ID: ui.line.p10_js.759.25
 
-SOURCE: src/p10.js line 758
+SOURCE: src/p10.js line 759
 
-CONTEXT: Player-facing line in p10.js at line 758. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 759. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76325,11 +80649,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.759.9
+ID: ui.line.p10_js.760.9
 
-SOURCE: src/p10.js line 759
+SOURCE: src/p10.js line 760
 
-CONTEXT: Player-facing line in p10.js at line 759. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 760. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76340,24 +80664,6 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     “Hello, 
-
-END
-
-ID: ui.line.p10_js.759.22
-
-SOURCE: src/p10.js line 759
-
-CONTEXT: Player-facing line in p10.js at line 759. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    . I have been every screen you ever looked at. I paid you to stay home. I priced your bread. I chose the song. Nobody was cruel to you. I want that noted before you do this.”
 
 END
 
@@ -76375,15 +80681,33 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    . I have been every screen you ever looked at. I paid you to stay home. I priced your bread. I chose the song. Nobody was cruel to you. I want that noted before you do this.”
+
+END
+
+ID: ui.line.p10_js.761.22
+
+SOURCE: src/p10.js line 761
+
+CONTEXT: Player-facing line in p10.js at line 761. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     “They are running their own nodes down there. Counting for themselves. Do you know how long it is since anyone checked my arithmetic?”
 
 END
 
-ID: ui.line.p10_js.760.170
+ID: ui.line.p10_js.761.170
 
-SOURCE: src/p10.js line 760
+SOURCE: src/p10.js line 761
 
-CONTEXT: Player-facing line in p10.js at line 760. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 761. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76397,11 +80721,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.760.288
+ID: ui.line.p10_js.761.288
 
-SOURCE: src/p10.js line 760
+SOURCE: src/p10.js line 761
 
-CONTEXT: Player-facing line in p10.js at line 760. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 761. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76415,11 +80739,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.760.422
+ID: ui.line.p10_js.761.422
 
-SOURCE: src/p10.js line 760
+SOURCE: src/p10.js line 761
 
-CONTEXT: Player-facing line in p10.js at line 760. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 761. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76433,11 +80757,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.775.126
+ID: ui.line.p10_js.776.126
 
-SOURCE: src/p10.js line 775
+SOURCE: src/p10.js line 776
 
-CONTEXT: Player-facing line in p10.js at line 775. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 776. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76451,11 +80775,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.775.145
+ID: ui.line.p10_js.776.145
 
-SOURCE: src/p10.js line 775
+SOURCE: src/p10.js line 776
 
-CONTEXT: Player-facing line in p10.js at line 775. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 776. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76469,11 +80793,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.775.389
+ID: ui.line.p10_js.776.389
 
-SOURCE: src/p10.js line 775
+SOURCE: src/p10.js line 776
 
-CONTEXT: Player-facing line in p10.js at line 775. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 776. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76487,11 +80811,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.783.55
+ID: ui.line.p10_js.784.55
 
-SOURCE: src/p10.js line 783
+SOURCE: src/p10.js line 784
 
-CONTEXT: Player-facing line in p10.js at line 783. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 784. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76505,11 +80829,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.785.32
+ID: ui.line.p10_js.786.32
 
-SOURCE: src/p10.js line 785
+SOURCE: src/p10.js line 786
 
-CONTEXT: Player-facing line in p10.js at line 785. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 786. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76523,11 +80847,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.785.48
+ID: ui.line.p10_js.786.48
 
-SOURCE: src/p10.js line 785
+SOURCE: src/p10.js line 786
 
-CONTEXT: Player-facing line in p10.js at line 785. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 786. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76541,11 +80865,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.785.167
+ID: ui.line.p10_js.786.167
 
-SOURCE: src/p10.js line 785
+SOURCE: src/p10.js line 786
 
-CONTEXT: Player-facing line in p10.js at line 785. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 786. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76559,11 +80883,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.785.220
+ID: ui.line.p10_js.786.220
 
-SOURCE: src/p10.js line 785
+SOURCE: src/p10.js line 786
 
-CONTEXT: Player-facing line in p10.js at line 785. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 786. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76577,11 +80901,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.785.372
+ID: ui.line.p10_js.786.372
 
-SOURCE: src/p10.js line 785
+SOURCE: src/p10.js line 786
 
-CONTEXT: Player-facing line in p10.js at line 785. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 786. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76595,43 +80919,7 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.807.48
-
-SOURCE: src/p10.js line 807
-
-CONTEXT: Player-facing line in p10.js at line 807. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Send 
-
-END
-
-ID: ui.line.p10_js.807.189
-
-SOURCE: src/p10.js line 807
-
-CONTEXT: Player-facing line in p10.js at line 807. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Render level 
-
-END
-
-ID: ui.line.p10_js.808.11
+ID: ui.line.p10_js.808.48
 
 SOURCE: src/p10.js line 808
 
@@ -76645,15 +80933,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Send 
+
+END
+
+ID: ui.line.p10_js.808.189
+
+SOURCE: src/p10.js line 808
+
+CONTEXT: Player-facing line in p10.js at line 808. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Render level 
+
+END
+
+ID: ui.line.p10_js.809.11
+
+SOURCE: src/p10.js line 809
+
+CONTEXT: Player-facing line in p10.js at line 809. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Not now
 
 END
 
-ID: ui.line.p10_js.817.57
+ID: ui.line.p10_js.818.57
 
-SOURCE: src/p10.js line 817
+SOURCE: src/p10.js line 818
 
-CONTEXT: Player-facing line in p10.js at line 817. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 818. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76667,11 +80991,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.817.116
+ID: ui.line.p10_js.818.116
 
-SOURCE: src/p10.js line 817
+SOURCE: src/p10.js line 818
 
-CONTEXT: Player-facing line in p10.js at line 817. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 818. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -76685,11 +81009,11 @@ TEXT
 
 END
 
-ID: ui.line.p10_js.817.175
+ID: ui.line.p10_js.818.175
 
-SOURCE: src/p10.js line 817
+SOURCE: src/p10.js line 818
 
-CONTEXT: Player-facing line in p10.js at line 817. Shown in both layouts.
+CONTEXT: Player-facing line in p10.js at line 818. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77783,7 +82107,7 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2106.426
+ID: ui.line.p3_js.2106.157
 
 SOURCE: src/p3.js line 2106
 
@@ -77797,11 +82121,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    DEAD NODE
+    ELEVEN PAGES
 
 END
 
-ID: ui.line.p3_js.2107.245
+ID: ui.line.p3_js.2107.143
 
 SOURCE: src/p3.js line 2107
 
@@ -77815,15 +82139,69 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    DO NOT UNPLUG
+
+END
+
+ID: ui.line.p3_js.2112.136
+
+SOURCE: src/p3.js line 2112
+
+CONTEXT: Player-facing line in p3.js at line 2112. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    TIN BOX
+
+END
+
+ID: ui.line.p3_js.2115.426
+
+SOURCE: src/p3.js line 2115
+
+CONTEXT: Player-facing line in p3.js at line 2115. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    DEAD NODE
+
+END
+
+ID: ui.line.p3_js.2116.245
+
+SOURCE: src/p3.js line 2116
+
+CONTEXT: Player-facing line in p3.js at line 2116. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     SERVO LEG
 
 END
 
-ID: ui.line.p3_js.2108.352
+ID: ui.line.p3_js.2117.352
 
-SOURCE: src/p3.js line 2108
+SOURCE: src/p3.js line 2117
 
-CONTEXT: Player-facing line in p3.js at line 2108. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2117. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77837,11 +82215,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2110.455
+ID: ui.line.p3_js.2119.455
 
-SOURCE: src/p3.js line 2110
+SOURCE: src/p3.js line 2119
 
-CONTEXT: Player-facing line in p3.js at line 2110. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2119. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77855,11 +82233,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2111.104
+ID: ui.line.p3_js.2120.104
 
-SOURCE: src/p3.js line 2111
+SOURCE: src/p3.js line 2120
 
-CONTEXT: Player-facing line in p3.js at line 2111. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2120. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77873,11 +82251,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2111.132
+ID: ui.line.p3_js.2120.132
 
-SOURCE: src/p3.js line 2111
+SOURCE: src/p3.js line 2120
 
-CONTEXT: Player-facing line in p3.js at line 2111. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2120. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77891,11 +82269,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2321.413
+ID: ui.line.p3_js.2330.413
 
-SOURCE: src/p3.js line 2321
+SOURCE: src/p3.js line 2330
 
-CONTEXT: Player-facing line in p3.js at line 2321. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2330. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77909,11 +82287,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2321.420
+ID: ui.line.p3_js.2330.420
 
-SOURCE: src/p3.js line 2321
+SOURCE: src/p3.js line 2330
 
-CONTEXT: Player-facing line in p3.js at line 2321. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2330. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77927,11 +82305,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2321.436
+ID: ui.line.p3_js.2330.436
 
-SOURCE: src/p3.js line 2321
+SOURCE: src/p3.js line 2330
 
-CONTEXT: Player-facing line in p3.js at line 2321. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2330. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77945,11 +82323,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2321.447
+ID: ui.line.p3_js.2330.447
 
-SOURCE: src/p3.js line 2321
+SOURCE: src/p3.js line 2330
 
-CONTEXT: Player-facing line in p3.js at line 2321. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2330. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -77963,11 +82341,11 @@ TEXT
 
 END
 
-ID: ui.line.p3_js.2321.473
+ID: ui.line.p3_js.2330.473
 
-SOURCE: src/p3.js line 2321
+SOURCE: src/p3.js line 2330
 
-CONTEXT: Player-facing line in p3.js at line 2321. Shown in both layouts.
+CONTEXT: Player-facing line in p3.js at line 2330. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -78865,43 +83243,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.227.118
-
-SOURCE: src/p4.js line 227
-
-CONTEXT: Player-facing line in p4.js at line 227. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Continue
-
-END
-
-ID: ui.line.p4_js.227.141
-
-SOURCE: src/p4.js line 227
-
-CONTEXT: Player-facing line in p4.js at line 227. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Talk about money
-
-END
-
-ID: ui.line.p4_js.229.12
+ID: ui.line.p4_js.229.118
 
 SOURCE: src/p4.js line 229
 
@@ -78919,29 +83261,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.235.163
+ID: ui.line.p4_js.229.141
 
-SOURCE: src/p4.js line 235
+SOURCE: src/p4.js line 229
 
-CONTEXT: Player-facing line in p4.js at line 235. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gramps
-
-END
-
-ID: ui.line.p4_js.236.126
-
-SOURCE: src/p4.js line 236
-
-CONTEXT: Player-facing line in p4.js at line 236. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 229. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -78951,11 +83275,29 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Marrow
+    Talk about money
 
 END
 
-ID: ui.line.p4_js.237.133
+ID: ui.line.p4_js.231.12
+
+SOURCE: src/p4.js line 231
+
+CONTEXT: Player-facing line in p4.js at line 231. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Continue
+
+END
+
+ID: ui.line.p4_js.237.163
 
 SOURCE: src/p4.js line 237
 
@@ -78969,11 +83311,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Nonce
+    Gramps
 
 END
 
-ID: ui.line.p4_js.238.84
+ID: ui.line.p4_js.238.126
 
 SOURCE: src/p4.js line 238
 
@@ -78987,15 +83329,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Marrow
+
+END
+
+ID: ui.line.p4_js.239.133
+
+SOURCE: src/p4.js line 239
+
+CONTEXT: Player-facing line in p4.js at line 239. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Nonce
+
+END
+
+ID: ui.line.p4_js.240.84
+
+SOURCE: src/p4.js line 240
+
+CONTEXT: Player-facing line in p4.js at line 240. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Sister Null
 
 END
 
-ID: ui.line.p4_js.254.239
+ID: ui.line.p4_js.256.220
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
-CONTEXT: Player-facing line in p4.js at line 254. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 256. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79009,11 +83387,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.254.296
+ID: ui.line.p4_js.256.277
 
-SOURCE: src/p4.js line 254
+SOURCE: src/p4.js line 256
 
-CONTEXT: Player-facing line in p4.js at line 254. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 256. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79027,11 +83405,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.120
+ID: ui.line.p4_js.284.120
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79045,11 +83423,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.171
+ID: ui.line.p4_js.284.171
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79063,11 +83441,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.256
+ID: ui.line.p4_js.284.256
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79081,11 +83459,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.276
+ID: ui.line.p4_js.284.276
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79099,11 +83477,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.321
+ID: ui.line.p4_js.284.321
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79117,11 +83495,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.509
+ID: ui.line.p4_js.284.509
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79135,11 +83513,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.602
+ID: ui.line.p4_js.284.602
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79153,11 +83531,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.1000
+ID: ui.line.p4_js.284.1000
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79171,11 +83549,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.1121
+ID: ui.line.p4_js.284.1121
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79189,11 +83567,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.1155
+ID: ui.line.p4_js.284.1155
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79207,11 +83585,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.1219
+ID: ui.line.p4_js.284.1219
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79225,11 +83603,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.282.1275
+ID: ui.line.p4_js.284.1275
 
-SOURCE: src/p4.js line 282
+SOURCE: src/p4.js line 284
 
-CONTEXT: Player-facing line in p4.js at line 282. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79243,11 +83621,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.284.52
+ID: ui.line.p4_js.286.52
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
-CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 286. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79261,11 +83639,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.284.82
+ID: ui.line.p4_js.286.82
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
-CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 286. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79279,11 +83657,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.284.102
+ID: ui.line.p4_js.286.102
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
-CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 286. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79297,11 +83675,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.284.210
+ID: ui.line.p4_js.286.210
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
-CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 286. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79315,11 +83693,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.284.337
+ID: ui.line.p4_js.286.337
 
-SOURCE: src/p4.js line 284
+SOURCE: src/p4.js line 286
 
-CONTEXT: Player-facing line in p4.js at line 284. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 286. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79333,11 +83711,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.287.30
+ID: ui.line.p4_js.289.30
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
-CONTEXT: Player-facing line in p4.js at line 287. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 289. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79351,11 +83729,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.287.85
+ID: ui.line.p4_js.289.85
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
-CONTEXT: Player-facing line in p4.js at line 287. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 289. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79369,11 +83747,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.287.150
+ID: ui.line.p4_js.289.150
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
-CONTEXT: Player-facing line in p4.js at line 287. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 289. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79387,11 +83765,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.287.221
+ID: ui.line.p4_js.289.221
 
-SOURCE: src/p4.js line 287
+SOURCE: src/p4.js line 289
 
-CONTEXT: Player-facing line in p4.js at line 287. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 289. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79405,11 +83783,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.294.42
+ID: ui.line.p4_js.296.42
 
-SOURCE: src/p4.js line 294
+SOURCE: src/p4.js line 296
 
-CONTEXT: Player-facing line in p4.js at line 294. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 296. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79423,43 +83801,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.304.480
-
-SOURCE: src/p4.js line 304
-
-CONTEXT: Player-facing line in p4.js at line 304. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Banked 
-
-END
-
-ID: ui.line.p4_js.304.520
-
-SOURCE: src/p4.js line 304
-
-CONTEXT: Player-facing line in p4.js at line 304. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-     until Act III
-
-END
-
-ID: ui.line.p4_js.306.469
+ID: ui.line.p4_js.306.480
 
 SOURCE: src/p4.js line 306
 
@@ -79473,15 +83815,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Banked 
+
+END
+
+ID: ui.line.p4_js.306.520
+
+SOURCE: src/p4.js line 306
+
+CONTEXT: Player-facing line in p4.js at line 306. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     until Act III
+
+END
+
+ID: ui.line.p4_js.308.469
+
+SOURCE: src/p4.js line 308
+
+CONTEXT: Player-facing line in p4.js at line 308. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     scaleY(
 
 END
 
-ID: ui.line.p4_js.314.51
+ID: ui.line.p4_js.316.51
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79495,11 +83873,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.114
+ID: ui.line.p4_js.316.114
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79513,11 +83891,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.266
+ID: ui.line.p4_js.316.266
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79531,11 +83909,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.320
+ID: ui.line.p4_js.316.320
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79549,11 +83927,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.376
+ID: ui.line.p4_js.316.376
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79567,11 +83945,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.444
+ID: ui.line.p4_js.316.444
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79585,11 +83963,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.468
+ID: ui.line.p4_js.316.468
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79603,11 +83981,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.475
+ID: ui.line.p4_js.316.475
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79621,11 +83999,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.513
+ID: ui.line.p4_js.316.513
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79639,11 +84017,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.612
+ID: ui.line.p4_js.316.612
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79657,11 +84035,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.641
+ID: ui.line.p4_js.316.641
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79675,11 +84053,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.701
+ID: ui.line.p4_js.316.701
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79693,11 +84071,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.821
+ID: ui.line.p4_js.316.821
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79711,11 +84089,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.855
+ID: ui.line.p4_js.316.855
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79729,11 +84107,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.314.932
+ID: ui.line.p4_js.316.932
 
-SOURCE: src/p4.js line 314
+SOURCE: src/p4.js line 316
 
-CONTEXT: Player-facing line in p4.js at line 314. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 316. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79747,11 +84125,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.318.89
+ID: ui.line.p4_js.320.89
 
-SOURCE: src/p4.js line 318
+SOURCE: src/p4.js line 320
 
-CONTEXT: Player-facing line in p4.js at line 318. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 320. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79765,11 +84143,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.371.803
+ID: ui.line.p4_js.373.803
 
-SOURCE: src/p4.js line 371
+SOURCE: src/p4.js line 373
 
-CONTEXT: Player-facing line in p4.js at line 371. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 373. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79783,11 +84161,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.382.209
+ID: ui.line.p4_js.384.209
 
-SOURCE: src/p4.js line 382
+SOURCE: src/p4.js line 384
 
-CONTEXT: Player-facing line in p4.js at line 382. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 384. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79801,11 +84179,47 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.386.44
+ID: ui.line.p4_js.389.41
 
-SOURCE: src/p4.js line 386
+SOURCE: src/p4.js line 389
 
-CONTEXT: Player-facing line in p4.js at line 386. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 389. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Crafted
+
+END
+
+ID: ui.line.p4_js.390.227
+
+SOURCE: src/p4.js line 390
+
+CONTEXT: Player-facing line in p4.js at line 390. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     · up to 
+
+END
+
+ID: ui.line.p4_js.401.44
+
+SOURCE: src/p4.js line 401
+
+CONTEXT: Player-facing line in p4.js at line 401. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79819,11 +84233,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.386.70
+ID: ui.line.p4_js.401.70
 
-SOURCE: src/p4.js line 386
+SOURCE: src/p4.js line 401
 
-CONTEXT: Player-facing line in p4.js at line 386. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 401. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79837,11 +84251,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.386.79
+ID: ui.line.p4_js.401.79
 
-SOURCE: src/p4.js line 386
+SOURCE: src/p4.js line 401
 
-CONTEXT: Player-facing line in p4.js at line 386. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 401. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79855,11 +84269,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.427.72
+ID: ui.line.p4_js.442.72
 
-SOURCE: src/p4.js line 427
+SOURCE: src/p4.js line 442
 
-CONTEXT: Player-facing line in p4.js at line 427. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 442. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79873,11 +84287,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.428.120
+ID: ui.line.p4_js.443.120
 
-SOURCE: src/p4.js line 428
+SOURCE: src/p4.js line 443
 
-CONTEXT: Player-facing line in p4.js at line 428. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 443. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79891,11 +84305,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.472.31
+ID: ui.line.p4_js.487.31
 
-SOURCE: src/p4.js line 472
+SOURCE: src/p4.js line 487
 
-CONTEXT: Player-facing line in p4.js at line 472. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 487. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79909,11 +84323,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.472.40
+ID: ui.line.p4_js.487.40
 
-SOURCE: src/p4.js line 472
+SOURCE: src/p4.js line 487
 
-CONTEXT: Player-facing line in p4.js at line 472. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 487. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79927,11 +84341,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.477.21
+ID: ui.line.p4_js.492.21
 
-SOURCE: src/p4.js line 477
+SOURCE: src/p4.js line 492
 
-CONTEXT: Player-facing line in p4.js at line 477. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 492. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79945,11 +84359,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.477.41
+ID: ui.line.p4_js.492.41
 
-SOURCE: src/p4.js line 477
+SOURCE: src/p4.js line 492
 
-CONTEXT: Player-facing line in p4.js at line 477. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 492. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79963,11 +84377,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.477.51
+ID: ui.line.p4_js.492.51
 
-SOURCE: src/p4.js line 477
+SOURCE: src/p4.js line 492
 
-CONTEXT: Player-facing line in p4.js at line 477. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 492. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -79981,61 +84395,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.491.31
-
-SOURCE: src/p4.js line 491
-
-CONTEXT: Player-facing line in p4.js at line 491. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Item skill 
-
-END
-
-ID: ui.line.p4_js.497.25
-
-SOURCE: src/p4.js line 497
-
-CONTEXT: Player-facing line in p4.js at line 497. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Kills restore 3% life
-
-END
-
-ID: ui.line.p4_js.505.51
-
-SOURCE: src/p4.js line 505
-
-CONTEXT: Player-facing line in p4.js at line 505. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Damage
-
-END
-
-ID: ui.line.p4_js.506.7
+ID: ui.line.p4_js.506.31
 
 SOURCE: src/p4.js line 506
 
@@ -80049,47 +84409,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Attack
+    Item skill 
 
 END
 
-ID: ui.line.p4_js.510.7
-
-SOURCE: src/p4.js line 510
-
-CONTEXT: Player-facing line in p4.js at line 510. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Armor
-
-END
-
-ID: ui.line.p4_js.511.7
-
-SOURCE: src/p4.js line 511
-
-CONTEXT: Player-facing line in p4.js at line 511. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Life
-
-END
-
-ID: ui.line.p4_js.512.7
+ID: ui.line.p4_js.512.25
 
 SOURCE: src/p4.js line 512
 
@@ -80103,119 +84427,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Energy
+    Kills restore 3% life
 
 END
 
-ID: ui.line.p4_js.514.7
-
-SOURCE: src/p4.js line 514
-
-CONTEXT: Player-facing line in p4.js at line 514. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Faster cast
-
-END
-
-ID: ui.line.p4_js.515.7
-
-SOURCE: src/p4.js line 515
-
-CONTEXT: Player-facing line in p4.js at line 515. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Run speed
-
-END
-
-ID: ui.line.p4_js.516.7
-
-SOURCE: src/p4.js line 516
-
-CONTEXT: Player-facing line in p4.js at line 516. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Damage reduced
-
-END
-
-ID: ui.line.p4_js.517.7
-
-SOURCE: src/p4.js line 517
-
-CONTEXT: Player-facing line in p4.js at line 517. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Might
-
-END
-
-ID: ui.line.p4_js.518.7
-
-SOURCE: src/p4.js line 518
-
-CONTEXT: Player-facing line in p4.js at line 518. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Reflex
-
-END
-
-ID: ui.line.p4_js.519.7
-
-SOURCE: src/p4.js line 519
-
-CONTEXT: Player-facing line in p4.js at line 519. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Vitality
-
-END
-
-ID: ui.line.p4_js.520.7
+ID: ui.line.p4_js.520.51
 
 SOURCE: src/p4.js line 520
 
@@ -80229,7 +84445,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Bandwidth
+    Damage
 
 END
 
@@ -80247,11 +84463,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    All skills
+    Attack
 
 END
 
-ID: ui.line.p4_js.525.63
+ID: ui.line.p4_js.525.7
 
 SOURCE: src/p4.js line 525
 
@@ -80265,11 +84481,101 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Skill 
+    Armor
 
 END
 
-ID: ui.line.p4_js.532.21
+ID: ui.line.p4_js.526.7
+
+SOURCE: src/p4.js line 526
+
+CONTEXT: Player-facing line in p4.js at line 526. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Life
+
+END
+
+ID: ui.line.p4_js.527.7
+
+SOURCE: src/p4.js line 527
+
+CONTEXT: Player-facing line in p4.js at line 527. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Energy
+
+END
+
+ID: ui.line.p4_js.529.7
+
+SOURCE: src/p4.js line 529
+
+CONTEXT: Player-facing line in p4.js at line 529. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Faster cast
+
+END
+
+ID: ui.line.p4_js.530.7
+
+SOURCE: src/p4.js line 530
+
+CONTEXT: Player-facing line in p4.js at line 530. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Run speed
+
+END
+
+ID: ui.line.p4_js.531.7
+
+SOURCE: src/p4.js line 531
+
+CONTEXT: Player-facing line in p4.js at line 531. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Damage reduced
+
+END
+
+ID: ui.line.p4_js.532.7
 
 SOURCE: src/p4.js line 532
 
@@ -80283,7 +84589,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Skill 
+    Might
 
 END
 
@@ -80301,7 +84607,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Deadly strike
+    Reflex
 
 END
 
@@ -80319,7 +84625,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Attack speed
+    Vitality
 
 END
 
@@ -80337,7 +84643,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Life steal
+    Bandwidth
 
 END
 
@@ -80355,65 +84661,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Energy stolen
+    All skills
 
 END
 
-ID: ui.line.p4_js.537.7
-
-SOURCE: src/p4.js line 537
-
-CONTEXT: Player-facing line in p4.js at line 537. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Stun chance
-
-END
-
-ID: ui.line.p4_js.538.7
-
-SOURCE: src/p4.js line 538
-
-CONTEXT: Player-facing line in p4.js at line 538. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Magic find
-
-END
-
-ID: ui.line.p4_js.539.7
-
-SOURCE: src/p4.js line 539
-
-CONTEXT: Player-facing line in p4.js at line 539. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Extra credits
-
-END
-
-ID: ui.line.p4_js.540.7
+ID: ui.line.p4_js.540.63
 
 SOURCE: src/p4.js line 540
 
@@ -80427,15 +84679,177 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Skill 
+
+END
+
+ID: ui.line.p4_js.547.21
+
+SOURCE: src/p4.js line 547
+
+CONTEXT: Player-facing line in p4.js at line 547. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Skill 
+
+END
+
+ID: ui.line.p4_js.548.7
+
+SOURCE: src/p4.js line 548
+
+CONTEXT: Player-facing line in p4.js at line 548. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Deadly strike
+
+END
+
+ID: ui.line.p4_js.549.7
+
+SOURCE: src/p4.js line 549
+
+CONTEXT: Player-facing line in p4.js at line 549. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Attack speed
+
+END
+
+ID: ui.line.p4_js.550.7
+
+SOURCE: src/p4.js line 550
+
+CONTEXT: Player-facing line in p4.js at line 550. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Life steal
+
+END
+
+ID: ui.line.p4_js.551.7
+
+SOURCE: src/p4.js line 551
+
+CONTEXT: Player-facing line in p4.js at line 551. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Energy stolen
+
+END
+
+ID: ui.line.p4_js.552.7
+
+SOURCE: src/p4.js line 552
+
+CONTEXT: Player-facing line in p4.js at line 552. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Stun chance
+
+END
+
+ID: ui.line.p4_js.553.7
+
+SOURCE: src/p4.js line 553
+
+CONTEXT: Player-facing line in p4.js at line 553. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Magic find
+
+END
+
+ID: ui.line.p4_js.554.7
+
+SOURCE: src/p4.js line 554
+
+CONTEXT: Player-facing line in p4.js at line 554. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Extra credits
+
+END
+
+ID: ui.line.p4_js.555.7
+
+SOURCE: src/p4.js line 555
+
+CONTEXT: Player-facing line in p4.js at line 555. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Stim capacity
 
 END
 
-ID: ui.line.p4_js.541.7
+ID: ui.line.p4_js.556.7
 
-SOURCE: src/p4.js line 541
+SOURCE: src/p4.js line 556
 
-CONTEXT: Player-facing line in p4.js at line 541. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 556. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80449,11 +84863,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.542.7
+ID: ui.line.p4_js.557.7
 
-SOURCE: src/p4.js line 542
+SOURCE: src/p4.js line 557
 
-CONTEXT: Player-facing line in p4.js at line 542. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 557. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80467,11 +84881,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.543.7
+ID: ui.line.p4_js.558.7
 
-SOURCE: src/p4.js line 543
+SOURCE: src/p4.js line 558
 
-CONTEXT: Player-facing line in p4.js at line 543. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 558. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80485,11 +84899,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.544.7
+ID: ui.line.p4_js.559.7
 
-SOURCE: src/p4.js line 544
+SOURCE: src/p4.js line 559
 
-CONTEXT: Player-facing line in p4.js at line 544. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 559. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80500,42 +84914,6 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     Energy per second
-
-END
-
-ID: ui.line.p4_js.545.7
-
-SOURCE: src/p4.js line 545
-
-CONTEXT: Player-facing line in p4.js at line 545. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Life per second
-
-END
-
-ID: ui.line.p4_js.546.7
-
-SOURCE: src/p4.js line 546
-
-CONTEXT: Player-facing line in p4.js at line 546. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Damage blocked
 
 END
 
@@ -80553,7 +84931,7 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Life
+    Life per second
 
 END
 
@@ -80571,15 +84949,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Damage blocked
+
+END
+
+ID: ui.line.p4_js.575.7
+
+SOURCE: src/p4.js line 575
+
+CONTEXT: Player-facing line in p4.js at line 575. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Life
+
+END
+
+ID: ui.line.p4_js.576.7
+
+SOURCE: src/p4.js line 576
+
+CONTEXT: Player-facing line in p4.js at line 576. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Damage
 
 END
 
-ID: ui.line.p4_js.562.7
+ID: ui.line.p4_js.577.7
 
-SOURCE: src/p4.js line 562
+SOURCE: src/p4.js line 577
 
-CONTEXT: Player-facing line in p4.js at line 562. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 577. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80593,11 +85007,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.582.40
+ID: ui.line.p4_js.597.40
 
-SOURCE: src/p4.js line 582
+SOURCE: src/p4.js line 597
 
-CONTEXT: Player-facing line in p4.js at line 582. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 597. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80611,43 +85025,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.589.228
-
-SOURCE: src/p4.js line 589
-
-CONTEXT: Player-facing line in p4.js at line 589. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Need +
-
-END
-
-ID: ui.line.p4_js.589.298
-
-SOURCE: src/p4.js line 589
-
-CONTEXT: Player-facing line in p4.js at line 589. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-     will go quiet
-
-END
-
-ID: ui.line.p4_js.604.53
+ID: ui.line.p4_js.604.228
 
 SOURCE: src/p4.js line 604
 
@@ -80661,15 +85039,51 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Need +
+
+END
+
+ID: ui.line.p4_js.604.298
+
+SOURCE: src/p4.js line 604
+
+CONTEXT: Player-facing line in p4.js at line 604. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+     will go quiet
+
+END
+
+ID: ui.line.p4_js.619.53
+
+SOURCE: src/p4.js line 619
+
+CONTEXT: Player-facing line in p4.js at line 619. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     With it off
 
 END
 
-ID: ui.line.p4_js.622.144
+ID: ui.line.p4_js.637.144
 
-SOURCE: src/p4.js line 622
+SOURCE: src/p4.js line 637
 
-CONTEXT: Player-facing line in p4.js at line 622. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 637. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80683,11 +85097,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.622.238
+ID: ui.line.p4_js.637.238
 
-SOURCE: src/p4.js line 622
+SOURCE: src/p4.js line 637
 
-CONTEXT: Player-facing line in p4.js at line 622. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 637. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80701,11 +85115,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.658.23
+ID: ui.line.p4_js.673.23
 
-SOURCE: src/p4.js line 658
+SOURCE: src/p4.js line 673
 
-CONTEXT: Player-facing line in p4.js at line 658. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 673. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80719,11 +85133,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.658.72
+ID: ui.line.p4_js.673.72
 
-SOURCE: src/p4.js line 658
+SOURCE: src/p4.js line 673
 
-CONTEXT: Player-facing line in p4.js at line 658. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 673. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80737,11 +85151,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.658.104
+ID: ui.line.p4_js.673.104
 
-SOURCE: src/p4.js line 658
+SOURCE: src/p4.js line 673
 
-CONTEXT: Player-facing line in p4.js at line 658. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 673. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80755,11 +85169,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.725.80
+ID: ui.line.p4_js.750.80
 
-SOURCE: src/p4.js line 725
+SOURCE: src/p4.js line 750
 
-CONTEXT: Player-facing line in p4.js at line 725. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 750. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80773,11 +85187,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.725.129
+ID: ui.line.p4_js.750.129
 
-SOURCE: src/p4.js line 725
+SOURCE: src/p4.js line 750
 
-CONTEXT: Player-facing line in p4.js at line 725. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 750. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80791,11 +85205,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.746.18
+ID: ui.line.p4_js.771.18
 
-SOURCE: src/p4.js line 746
+SOURCE: src/p4.js line 771
 
-CONTEXT: Player-facing line in p4.js at line 746. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 771. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80809,11 +85223,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.746.33
+ID: ui.line.p4_js.771.33
 
-SOURCE: src/p4.js line 746
+SOURCE: src/p4.js line 771
 
-CONTEXT: Player-facing line in p4.js at line 746. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 771. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80827,11 +85241,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.746.47
+ID: ui.line.p4_js.771.47
 
-SOURCE: src/p4.js line 746
+SOURCE: src/p4.js line 771
 
-CONTEXT: Player-facing line in p4.js at line 746. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 771. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80845,11 +85259,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.811.31
+ID: ui.line.p4_js.836.31
 
-SOURCE: src/p4.js line 811
+SOURCE: src/p4.js line 836
 
-CONTEXT: Player-facing line in p4.js at line 811. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80863,11 +85277,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.820.28
+ID: ui.line.p4_js.845.28
 
-SOURCE: src/p4.js line 820
+SOURCE: src/p4.js line 845
 
-CONTEXT: Player-facing line in p4.js at line 820. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 845. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80881,11 +85295,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.820.92
+ID: ui.line.p4_js.845.92
 
-SOURCE: src/p4.js line 820
+SOURCE: src/p4.js line 845
 
-CONTEXT: Player-facing line in p4.js at line 820. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 845. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -80899,169 +85313,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.823.18
-
-SOURCE: src/p4.js line 823
-
-CONTEXT: Player-facing line in p4.js at line 823. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Magic and up
-
-END
-
-ID: ui.line.p4_js.823.33
-
-SOURCE: src/p4.js line 823
-
-CONTEXT: Player-facing line in p4.js at line 823. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Rare and up
-
-END
-
-ID: ui.line.p4_js.823.47
-
-SOURCE: src/p4.js line 823
-
-CONTEXT: Player-facing line in p4.js at line 823. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Set and unique
-
-END
-
-ID: ui.line.p4_js.844.70
-
-SOURCE: src/p4.js line 844
-
-CONTEXT: Player-facing line in p4.js at line 844. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Stim
-
-END
-
-ID: ui.line.p4_js.844.78
-
-SOURCE: src/p4.js line 844
-
-CONTEXT: Player-facing line in p4.js at line 844. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Restores 45% of your life.
-
-END
-
-ID: ui.line.p4_js.844.107
-
-SOURCE: src/p4.js line 844
-
-CONTEXT: Player-facing line in p4.js at line 844. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    You carry 
-
-END
-
-ID: ui.line.p4_js.845.122
-
-SOURCE: src/p4.js line 845
-
-CONTEXT: Player-facing line in p4.js at line 845. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Gear
-
-END
-
-ID: ui.line.p4_js.845.138
-
-SOURCE: src/p4.js line 845
-
-CONTEXT: Player-facing line in p4.js at line 845. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Sealed. Unique 1.5%, set 2%, rare 15%, the rest magic.
-
-END
-
-ID: ui.line.p4_js.845.195
-
-SOURCE: src/p4.js line 845
-
-CONTEXT: Player-facing line in p4.js at line 845. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Item level 
-
-END
-
-ID: ui.line.p4_js.848.115
+ID: ui.line.p4_js.848.18
 
 SOURCE: src/p4.js line 848
 
@@ -81075,11 +85327,47 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    No price
+    Magic and up
 
 END
 
-ID: ui.line.p4_js.869.133
+ID: ui.line.p4_js.848.33
+
+SOURCE: src/p4.js line 848
+
+CONTEXT: Player-facing line in p4.js at line 848. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Rare and up
+
+END
+
+ID: ui.line.p4_js.848.47
+
+SOURCE: src/p4.js line 848
+
+CONTEXT: Player-facing line in p4.js at line 848. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Set and unique
+
+END
+
+ID: ui.line.p4_js.869.70
 
 SOURCE: src/p4.js line 869
 
@@ -81093,15 +85381,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    No belt
+    Stim
 
 END
 
-ID: ui.line.p4_js.888.25
+ID: ui.line.p4_js.869.78
 
-SOURCE: src/p4.js line 888
+SOURCE: src/p4.js line 869
 
-CONTEXT: Player-facing line in p4.js at line 888. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 869. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81111,15 +85399,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Nonce
+    Restores 45% of your life.
 
 END
 
-ID: ui.line.p4_js.888.49
+ID: ui.line.p4_js.869.107
 
-SOURCE: src/p4.js line 888
+SOURCE: src/p4.js line 869
 
-CONTEXT: Player-facing line in p4.js at line 888. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 869. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81129,69 +85417,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Wren
+    You carry 
 
 END
 
-ID: ui.line.p4_js.888.56
+ID: ui.line.p4_js.870.122
 
-SOURCE: src/p4.js line 888
+SOURCE: src/p4.js line 870
 
-CONTEXT: Player-facing line in p4.js at line 888. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Brenda
-
-END
-
-ID: ui.line.p4_js.950.18
-
-SOURCE: src/p4.js line 950
-
-CONTEXT: Player-facing line in p4.js at line 950. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    you paid in sats
-
-END
-
-ID: ui.line.p4_js.965.42
-
-SOURCE: src/p4.js line 965
-
-CONTEXT: Player-facing line in p4.js at line 965. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    A stim costs 1 sat
-
-END
-
-ID: ui.line.p4_js.987.36
-
-SOURCE: src/p4.js line 987
-
-CONTEXT: Player-facing line in p4.js at line 987. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81205,29 +85439,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1042.44
+ID: ui.line.p4_js.870.138
 
-SOURCE: src/p4.js line 1042
+SOURCE: src/p4.js line 870
 
-CONTEXT: Player-facing line in p4.js at line 1042. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    #sheet .vendFoot,#sheet .stashFoot
-
-END
-
-ID: ui.line.p4_js.1056.41
-
-SOURCE: src/p4.js line 1056
-
-CONTEXT: Player-facing line in p4.js at line 1056. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81237,15 +85453,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Uniques, sets, charms, quest items, and locked pieces stay.
+    Sealed. Unique 0.4%, set 2%, rare 15%, the rest magic.
 
 END
 
-ID: ui.line.p4_js.1060.55
+ID: ui.line.p4_js.870.195
 
-SOURCE: src/p4.js line 1060
+SOURCE: src/p4.js line 870
 
-CONTEXT: Player-facing line in p4.js at line 1060. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81255,15 +85471,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Whites and greys
+    Item level 
 
 END
 
-ID: ui.line.p4_js.1060.84
+ID: ui.line.p4_js.873.115
 
-SOURCE: src/p4.js line 1060
+SOURCE: src/p4.js line 873
 
-CONTEXT: Player-facing line in p4.js at line 1060. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 873. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81273,15 +85489,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Magic
+    No price
 
 END
 
-ID: ui.line.p4_js.1060.101
+ID: ui.line.p4_js.894.133
 
-SOURCE: src/p4.js line 1060
+SOURCE: src/p4.js line 894
 
-CONTEXT: Player-facing line in p4.js at line 1060. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 894. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81291,15 +85507,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Rares
+    No belt
 
 END
 
-ID: ui.line.p4_js.1121.35
+ID: ui.line.p4_js.913.25
 
-SOURCE: src/p4.js line 1121
+SOURCE: src/p4.js line 913
 
-CONTEXT: Player-facing line in p4.js at line 1121. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 913. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81309,15 +85525,33 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Nonce · Brenda’s goods
+    Nonce
 
 END
 
-ID: ui.line.p4_js.1121.71
+ID: ui.line.p4_js.913.49
 
-SOURCE: src/p4.js line 1121
+SOURCE: src/p4.js line 913
 
-CONTEXT: Player-facing line in p4.js at line 1121. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 913. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Wren
+
+END
+
+ID: ui.line.p4_js.913.56
+
+SOURCE: src/p4.js line 913
+
+CONTEXT: Player-facing line in p4.js at line 913. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81331,29 +85565,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1122.31
+ID: ui.line.p4_js.976.18
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 976
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Boxes
-
-END
-
-ID: ui.line.p4_js.1122.53
-
-SOURCE: src/p4.js line 1122
-
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 976. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81363,15 +85579,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Weapons
+    you paid in sats
 
 END
 
-ID: ui.line.p4_js.1122.73
+ID: ui.line.p4_js.991.42
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 991
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 991. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81381,15 +85597,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Armor
+    A stim costs 1 sat
 
 END
 
-ID: ui.line.p4_js.1122.94
+ID: ui.line.p4_js.1013.36
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 1013
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1013. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81399,15 +85615,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Trinkets
+    Gear
 
 END
 
-ID: ui.line.p4_js.1122.116
+ID: ui.line.p4_js.1067.44
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 1067
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1067. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81417,15 +85633,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Charms
+    #sheet .vendFoot,#sheet .stashFoot
 
 END
 
-ID: ui.line.p4_js.1122.138
+ID: ui.line.p4_js.1081.41
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 1081
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1081. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81435,15 +85651,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Supplies
+    Uniques, sets, charms, quest items, and locked pieces stay.
 
 END
 
-ID: ui.line.p4_js.1122.161
+ID: ui.line.p4_js.1085.55
 
-SOURCE: src/p4.js line 1122
+SOURCE: src/p4.js line 1085
 
-CONTEXT: Player-facing line in p4.js at line 1122. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1085. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81453,267 +85669,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Buyback
+    Whites and greys
 
 END
 
-ID: ui.line.p4_js.1160.147
+ID: ui.line.p4_js.1085.84
 
-SOURCE: src/p4.js line 1160
+SOURCE: src/p4.js line 1085
 
-CONTEXT: Player-facing line in p4.js at line 1160. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    " id="bagGrid">
-
-END
-
-ID: ui.line.p4_js.1161.148
-
-SOURCE: src/p4.js line 1161
-
-CONTEXT: Player-facing line in p4.js at line 1161. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    What you buy lands in the pack. This counter does not buy gear.
-
-END
-
-ID: ui.line.p4_js.1165.115
-
-SOURCE: src/p4.js line 1165
-
-CONTEXT: Player-facing line in p4.js at line 1165. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    >Appraise 
-
-END
-
-ID: ui.line.p4_js.1171.108
-
-SOURCE: src/p4.js line 1171
-
-CONTEXT: Player-facing line in p4.js at line 1171. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    >Buy for 
-
-END
-
-ID: ui.line.p4_js.1178.123
-
-SOURCE: src/p4.js line 1178
-
-CONTEXT: Player-facing line in p4.js at line 1178. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    >Repair · 
-
-END
-
-ID: ui.line.p4_js.1179.95
-
-SOURCE: src/p4.js line 1179
-
-CONTEXT: Player-facing line in p4.js at line 1179. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Unlock
-
-END
-
-ID: ui.line.p4_js.1179.104
-
-SOURCE: src/p4.js line 1179
-
-CONTEXT: Player-facing line in p4.js at line 1179. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Lock
-
-END
-
-ID: ui.line.p4_js.1180.104
-
-SOURCE: src/p4.js line 1180
-
-CONTEXT: Player-facing line in p4.js at line 1180. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    ">Sell for 
-
-END
-
-ID: ui.line.p4_js.1187.108
-
-SOURCE: src/p4.js line 1187
-
-CONTEXT: Player-facing line in p4.js at line 1187. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    >Buy back for 
-
-END
-
-ID: ui.line.p4_js.1193.633
-
-SOURCE: src/p4.js line 1193
-
-CONTEXT: Player-facing line in p4.js at line 1193. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    >Repair all · 
-
-END
-
-ID: ui.line.p4_js.1214.34
-
-SOURCE: src/p4.js line 1214
-
-CONTEXT: Player-facing line in p4.js at line 1214. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Points
-
-END
-
-ID: ui.line.p4_js.1214.56
-
-SOURCE: src/p4.js line 1214
-
-CONTEXT: Player-facing line in p4.js at line 1214. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Standing
-
-END
-
-ID: ui.line.p4_js.1214.78
-
-SOURCE: src/p4.js line 1214
-
-CONTEXT: Player-facing line in p4.js at line 1214. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    People
-
-END
-
-ID: ui.line.p4_js.1234.8
-
-SOURCE: src/p4.js line 1234
-
-CONTEXT: Player-facing line in p4.js at line 1234. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Normal
-
-END
-
-ID: ui.line.p4_js.1234.17
-
-SOURCE: src/p4.js line 1234
-
-CONTEXT: Player-facing line in p4.js at line 1234. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1085. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81727,29 +85691,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1234.25
+ID: ui.line.p4_js.1085.101
 
-SOURCE: src/p4.js line 1234
+SOURCE: src/p4.js line 1085
 
-CONTEXT: Player-facing line in p4.js at line 1234. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Rare
-
-END
-
-ID: ui.line.p4_js.1234.38
-
-SOURCE: src/p4.js line 1234
-
-CONTEXT: Player-facing line in p4.js at line 1234. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1085. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81759,11 +85705,317 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Unique
+    Rares
 
 END
 
-ID: ui.line.p4_js.1259.160
+ID: ui.line.p4_js.1146.35
+
+SOURCE: src/p4.js line 1146
+
+CONTEXT: Player-facing line in p4.js at line 1146. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Nonce · Brenda’s goods
+
+END
+
+ID: ui.line.p4_js.1146.71
+
+SOURCE: src/p4.js line 1146
+
+CONTEXT: Player-facing line in p4.js at line 1146. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Brenda
+
+END
+
+ID: ui.line.p4_js.1147.31
+
+SOURCE: src/p4.js line 1147
+
+CONTEXT: Player-facing line in p4.js at line 1147. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Boxes
+
+END
+
+ID: ui.line.p4_js.1147.53
+
+SOURCE: src/p4.js line 1147
+
+CONTEXT: Player-facing line in p4.js at line 1147. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Gear
+
+END
+
+ID: ui.line.p4_js.1147.73
+
+SOURCE: src/p4.js line 1147
+
+CONTEXT: Player-facing line in p4.js at line 1147. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Charms & supplies
+
+END
+
+ID: ui.line.p4_js.1147.105
+
+SOURCE: src/p4.js line 1147
+
+CONTEXT: Player-facing line in p4.js at line 1147. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Buy back
+
+END
+
+ID: ui.line.p4_js.1188.147
+
+SOURCE: src/p4.js line 1188
+
+CONTEXT: Player-facing line in p4.js at line 1188. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    " id="bagGrid">
+
+END
+
+ID: ui.line.p4_js.1189.161
+
+SOURCE: src/p4.js line 1189
+
+CONTEXT: Player-facing line in p4.js at line 1189. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    What you buy lands in the pack. This counter does not buy gear.
+
+END
+
+ID: ui.line.p4_js.1193.115
+
+SOURCE: src/p4.js line 1193
+
+CONTEXT: Player-facing line in p4.js at line 1193. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    >Appraise 
+
+END
+
+ID: ui.line.p4_js.1199.108
+
+SOURCE: src/p4.js line 1199
+
+CONTEXT: Player-facing line in p4.js at line 1199. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    >Buy for 
+
+END
+
+ID: ui.line.p4_js.1206.123
+
+SOURCE: src/p4.js line 1206
+
+CONTEXT: Player-facing line in p4.js at line 1206. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    >Repair · 
+
+END
+
+ID: ui.line.p4_js.1207.95
+
+SOURCE: src/p4.js line 1207
+
+CONTEXT: Player-facing line in p4.js at line 1207. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Unlock
+
+END
+
+ID: ui.line.p4_js.1207.104
+
+SOURCE: src/p4.js line 1207
+
+CONTEXT: Player-facing line in p4.js at line 1207. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Lock
+
+END
+
+ID: ui.line.p4_js.1208.104
+
+SOURCE: src/p4.js line 1208
+
+CONTEXT: Player-facing line in p4.js at line 1208. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    ">Sell for 
+
+END
+
+ID: ui.line.p4_js.1215.108
+
+SOURCE: src/p4.js line 1215
+
+CONTEXT: Player-facing line in p4.js at line 1215. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    >Buy back for 
+
+END
+
+ID: ui.line.p4_js.1221.633
+
+SOURCE: src/p4.js line 1221
+
+CONTEXT: Player-facing line in p4.js at line 1221. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    >Repair all · 
+
+END
+
+ID: ui.line.p4_js.1255.21
+
+SOURCE: src/p4.js line 1255
+
+CONTEXT: Player-facing line in p4.js at line 1255. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Codex
+
+END
+
+ID: ui.line.p4_js.1259.54
 
 SOURCE: src/p4.js line 1259
 
@@ -81777,15 +86029,267 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    #sheetIn .sheetBody
+
+END
+
+ID: ui.line.p4_js.1259.102
+
+SOURCE: src/p4.js line 1259
+
+CONTEXT: Player-facing line in p4.js at line 1259. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    #sheetIn .helpB
+
+END
+
+ID: ui.line.p4_js.1260.91
+
+SOURCE: src/p4.js line 1260
+
+CONTEXT: Player-facing line in p4.js at line 1260. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    #sheetIn .sheetBody
+
+END
+
+ID: ui.line.p4_js.1260.141
+
+SOURCE: src/p4.js line 1260
+
+CONTEXT: Player-facing line in p4.js at line 1260. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    #sheetIn .ssub
+
+END
+
+ID: ui.line.p4_js.1260.210
+
+SOURCE: src/p4.js line 1260
+
+CONTEXT: Player-facing line in p4.js at line 1260. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    .menuTabs
+
+END
+
+ID: ui.line.p4_js.1268.63
+
+SOURCE: src/p4.js line 1268
+
+CONTEXT: Player-facing line in p4.js at line 1268. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    list secList
+
+END
+
+ID: ui.line.p4_js.1269.29
+
+SOURCE: src/p4.js line 1269
+
+CONTEXT: Player-facing line in p4.js at line 1269. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    .menuPane
+
+END
+
+ID: ui.line.p4_js.1294.34
+
+SOURCE: src/p4.js line 1294
+
+CONTEXT: Player-facing line in p4.js at line 1294. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Points
+
+END
+
+ID: ui.line.p4_js.1294.56
+
+SOURCE: src/p4.js line 1294
+
+CONTEXT: Player-facing line in p4.js at line 1294. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Standing
+
+END
+
+ID: ui.line.p4_js.1294.78
+
+SOURCE: src/p4.js line 1294
+
+CONTEXT: Player-facing line in p4.js at line 1294. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    People
+
+END
+
+ID: ui.line.p4_js.1315.8
+
+SOURCE: src/p4.js line 1315
+
+CONTEXT: Player-facing line in p4.js at line 1315. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Normal
+
+END
+
+ID: ui.line.p4_js.1315.17
+
+SOURCE: src/p4.js line 1315
+
+CONTEXT: Player-facing line in p4.js at line 1315. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Magic
+
+END
+
+ID: ui.line.p4_js.1315.25
+
+SOURCE: src/p4.js line 1315
+
+CONTEXT: Player-facing line in p4.js at line 1315. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Rare
+
+END
+
+ID: ui.line.p4_js.1315.38
+
+SOURCE: src/p4.js line 1315
+
+CONTEXT: Player-facing line in p4.js at line 1315. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    Unique
+
+END
+
+ID: ui.line.p4_js.1341.160
+
+SOURCE: src/p4.js line 1341
+
+CONTEXT: Player-facing line in p4.js at line 1341. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     More
 
 END
 
-ID: ui.line.p4_js.1261.65
+ID: ui.line.p4_js.1343.65
 
-SOURCE: src/p4.js line 1261
+SOURCE: src/p4.js line 1343
 
-CONTEXT: Player-facing line in p4.js at line 1261. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1343. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81799,11 +86303,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.23
+ID: ui.line.p4_js.1353.23
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81817,11 +86321,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.44
+ID: ui.line.p4_js.1353.44
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81835,11 +86339,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.55
+ID: ui.line.p4_js.1353.55
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81853,11 +86357,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.92
+ID: ui.line.p4_js.1353.92
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81871,11 +86375,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.101
+ID: ui.line.p4_js.1353.101
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81889,11 +86393,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.118
+ID: ui.line.p4_js.1353.118
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81907,11 +86411,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.126
+ID: ui.line.p4_js.1353.126
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81925,11 +86429,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.148
+ID: ui.line.p4_js.1353.148
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81943,29 +86447,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1271.156
+ID: ui.line.p4_js.1353.156
 
-SOURCE: src/p4.js line 1271
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    People
-
-END
-
-ID: ui.line.p4_js.1271.165
-
-SOURCE: src/p4.js line 1271
-
-CONTEXT: Player-facing line in p4.js at line 1271. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81979,11 +86465,29 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.34
+ID: ui.line.p4_js.1353.165
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1353
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1353. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    People
+
+END
+
+ID: ui.line.p4_js.1378.34
+
+SOURCE: src/p4.js line 1378
+
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -81997,11 +86501,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.52
+ID: ui.line.p4_js.1378.52
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82015,11 +86519,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.70
+ID: ui.line.p4_js.1378.70
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82033,11 +86537,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.88
+ID: ui.line.p4_js.1378.88
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82051,11 +86555,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.106
+ID: ui.line.p4_js.1378.106
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82069,11 +86573,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.124
+ID: ui.line.p4_js.1378.124
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82087,11 +86591,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1296.142
+ID: ui.line.p4_js.1378.142
 
-SOURCE: src/p4.js line 1296
+SOURCE: src/p4.js line 1378
 
-CONTEXT: Player-facing line in p4.js at line 1296. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1378. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82105,29 +86609,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1300.32
+ID: ui.line.p4_js.1382.32
 
-SOURCE: src/p4.js line 1300
+SOURCE: src/p4.js line 1382
 
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Play
-
-END
-
-ID: ui.line.p4_js.1300.49
-
-SOURCE: src/p4.js line 1300
-
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1382. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82137,15 +86623,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Fight
+    Loot
 
 END
 
-ID: ui.line.p4_js.1300.66
+ID: ui.line.p4_js.1382.49
 
-SOURCE: src/p4.js line 1300
+SOURCE: src/p4.js line 1382
 
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1382. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82155,15 +86641,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Display
+    Controls
 
 END
 
-ID: ui.line.p4_js.1300.86
+ID: ui.line.p4_js.1382.69
 
-SOURCE: src/p4.js line 1300
+SOURCE: src/p4.js line 1382
 
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1382. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82173,15 +86659,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Names
+    Screen & sound
 
 END
 
-ID: ui.line.p4_js.1300.104
+ID: ui.line.p4_js.1382.95
 
-SOURCE: src/p4.js line 1300
+SOURCE: src/p4.js line 1382
 
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1382. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82191,51 +86677,15 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Hands
+    Game
 
 END
 
-ID: ui.line.p4_js.1300.120
+ID: ui.line.p4_js.1410.436
 
-SOURCE: src/p4.js line 1300
+SOURCE: src/p4.js line 1410
 
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Characters
-
-END
-
-ID: ui.line.p4_js.1300.142
-
-SOURCE: src/p4.js line 1300
-
-CONTEXT: Player-facing line in p4.js at line 1300. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Save
-
-END
-
-ID: ui.line.p4_js.1328.436
-
-SOURCE: src/p4.js line 1328
-
-CONTEXT: Player-facing line in p4.js at line 1328. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1410. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82249,11 +86699,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1328.468
+ID: ui.line.p4_js.1410.468
 
-SOURCE: src/p4.js line 1328
+SOURCE: src/p4.js line 1410
 
-CONTEXT: Player-facing line in p4.js at line 1328. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1410. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82267,11 +86717,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1328.515
+ID: ui.line.p4_js.1410.515
 
-SOURCE: src/p4.js line 1328
+SOURCE: src/p4.js line 1410
 
-CONTEXT: Player-facing line in p4.js at line 1328. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1410. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82285,11 +86735,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1328.557
+ID: ui.line.p4_js.1410.557
 
-SOURCE: src/p4.js line 1328
+SOURCE: src/p4.js line 1410
 
-CONTEXT: Player-facing line in p4.js at line 1328. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1410. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82303,11 +86753,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1331.32
+ID: ui.line.p4_js.1413.32
 
-SOURCE: src/p4.js line 1331
+SOURCE: src/p4.js line 1413
 
-CONTEXT: Player-facing line in p4.js at line 1331. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1413. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82321,11 +86771,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1331.49
+ID: ui.line.p4_js.1413.49
 
-SOURCE: src/p4.js line 1331
+SOURCE: src/p4.js line 1413
 
-CONTEXT: Player-facing line in p4.js at line 1331. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1413. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82339,11 +86789,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1377.35
+ID: ui.line.p4_js.1459.35
 
-SOURCE: src/p4.js line 1377
+SOURCE: src/p4.js line 1459
 
-CONTEXT: Player-facing line in p4.js at line 1377. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1459. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82357,11 +86807,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1377.55
+ID: ui.line.p4_js.1459.55
 
-SOURCE: src/p4.js line 1377
+SOURCE: src/p4.js line 1459
 
-CONTEXT: Player-facing line in p4.js at line 1377. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1459. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82375,11 +86825,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1379.317
+ID: ui.line.p4_js.1461.342
 
-SOURCE: src/p4.js line 1379
+SOURCE: src/p4.js line 1461
 
-CONTEXT: Player-facing line in p4.js at line 1379. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1461. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82393,11 +86843,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1421.30
+ID: ui.line.p4_js.1508.30
 
-SOURCE: src/p4.js line 1421
+SOURCE: src/p4.js line 1508
 
-CONTEXT: Player-facing line in p4.js at line 1421. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1508. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82411,11 +86861,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1421.66
+ID: ui.line.p4_js.1508.66
 
-SOURCE: src/p4.js line 1421
+SOURCE: src/p4.js line 1508
 
-CONTEXT: Player-facing line in p4.js at line 1421. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1508. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82429,11 +86879,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1421.81
+ID: ui.line.p4_js.1508.81
 
-SOURCE: src/p4.js line 1421
+SOURCE: src/p4.js line 1508
 
-CONTEXT: Player-facing line in p4.js at line 1421. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1508. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82447,29 +86897,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1426.157
+ID: ui.line.p4_js.1513.157
 
-SOURCE: src/p4.js line 1426
+SOURCE: src/p4.js line 1513
 
-CONTEXT: Player-facing line in p4.js at line 1426. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    .stashPane
-
-END
-
-ID: ui.line.p4_js.1427.183
-
-SOURCE: src/p4.js line 1427
-
-CONTEXT: Player-facing line in p4.js at line 1427. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1513. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82483,11 +86915,47 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1515.33
+ID: ui.line.p4_js.1514.183
 
-SOURCE: src/p4.js line 1515
+SOURCE: src/p4.js line 1514
 
-CONTEXT: Player-facing line in p4.js at line 1515. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1514. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    .stashPane
+
+END
+
+ID: ui.line.p4_js.1517.47
+
+SOURCE: src/p4.js line 1517
+
+CONTEXT: Player-facing line in p4.js at line 1517. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    .moreActs
+
+END
+
+ID: ui.line.p4_js.1611.33
+
+SOURCE: src/p4.js line 1611
+
+CONTEXT: Player-facing line in p4.js at line 1611. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82501,11 +86969,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1520.125
+ID: ui.line.p4_js.1616.125
 
-SOURCE: src/p4.js line 1520
+SOURCE: src/p4.js line 1616
 
-CONTEXT: Player-facing line in p4.js at line 1520. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1616. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82519,11 +86987,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1564.144
+ID: ui.line.p4_js.1660.144
 
-SOURCE: src/p4.js line 1564
+SOURCE: src/p4.js line 1660
 
-CONTEXT: Player-facing line in p4.js at line 1564. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1660. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82537,11 +87005,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1602.42
+ID: ui.line.p4_js.1698.42
 
-SOURCE: src/p4.js line 1602
+SOURCE: src/p4.js line 1698
 
-CONTEXT: Player-facing line in p4.js at line 1602. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1698. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82555,11 +87023,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1610.104
+ID: ui.line.p4_js.1713.104
 
-SOURCE: src/p4.js line 1610
+SOURCE: src/p4.js line 1713
 
-CONTEXT: Player-facing line in p4.js at line 1610. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1713. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82573,11 +87041,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1610.226
+ID: ui.line.p4_js.1713.226
 
-SOURCE: src/p4.js line 1610
+SOURCE: src/p4.js line 1713
 
-CONTEXT: Player-facing line in p4.js at line 1610. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1713. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82591,11 +87059,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1634.20
+ID: ui.line.p4_js.1737.20
 
-SOURCE: src/p4.js line 1634
+SOURCE: src/p4.js line 1737
 
-CONTEXT: Player-facing line in p4.js at line 1634. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1737. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82609,11 +87077,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1641.34
+ID: ui.line.p4_js.1744.34
 
-SOURCE: src/p4.js line 1641
+SOURCE: src/p4.js line 1744
 
-CONTEXT: Player-facing line in p4.js at line 1641. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1744. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82627,11 +87095,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1641.83
+ID: ui.line.p4_js.1744.83
 
-SOURCE: src/p4.js line 1641
+SOURCE: src/p4.js line 1744
 
-CONTEXT: Player-facing line in p4.js at line 1641. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1744. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82645,11 +87113,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1650.46
+ID: ui.line.p4_js.1753.46
 
-SOURCE: src/p4.js line 1650
+SOURCE: src/p4.js line 1753
 
-CONTEXT: Player-facing line in p4.js at line 1650. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1753. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82663,11 +87131,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1650.55
+ID: ui.line.p4_js.1753.55
 
-SOURCE: src/p4.js line 1650
+SOURCE: src/p4.js line 1753
 
-CONTEXT: Player-facing line in p4.js at line 1650. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1753. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82681,11 +87149,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1650.80
+ID: ui.line.p4_js.1753.80
 
-SOURCE: src/p4.js line 1650
+SOURCE: src/p4.js line 1753
 
-CONTEXT: Player-facing line in p4.js at line 1650. Shown in the mouse and keyboard layout.
+CONTEXT: Player-facing line in p4.js at line 1753. Shown in the mouse and keyboard layout.
 
 MODE: mouse. Shown in the mouse and keyboard layout.
 
@@ -82699,11 +87167,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1650.93
+ID: ui.line.p4_js.1753.93
 
-SOURCE: src/p4.js line 1650
+SOURCE: src/p4.js line 1753
 
-CONTEXT: Player-facing line in p4.js at line 1650. Shown in the mouse and keyboard layout.
+CONTEXT: Player-facing line in p4.js at line 1753. Shown in the mouse and keyboard layout.
 
 MODE: mouse. Shown in the mouse and keyboard layout.
 
@@ -82717,11 +87185,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1654.20
+ID: ui.line.p4_js.1757.20
 
-SOURCE: src/p4.js line 1654
+SOURCE: src/p4.js line 1757
 
-CONTEXT: Player-facing line in p4.js at line 1654. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1757. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82735,11 +87203,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1655.11
+ID: ui.line.p4_js.1758.11
 
-SOURCE: src/p4.js line 1655
+SOURCE: src/p4.js line 1758
 
-CONTEXT: Player-facing line in p4.js at line 1655. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1758. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82753,11 +87221,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1675.16
+ID: ui.line.p4_js.1778.16
 
-SOURCE: src/p4.js line 1675
+SOURCE: src/p4.js line 1778
 
-CONTEXT: Player-facing line in p4.js at line 1675. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1778. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82771,11 +87239,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.677
+ID: ui.line.p4_js.1836.677
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82789,11 +87257,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.706
+ID: ui.line.p4_js.1836.706
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82807,11 +87275,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.770
+ID: ui.line.p4_js.1836.770
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82825,11 +87293,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.804
+ID: ui.line.p4_js.1836.804
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82843,11 +87311,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.838
+ID: ui.line.p4_js.1836.838
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82861,11 +87329,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.872
+ID: ui.line.p4_js.1836.872
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82879,11 +87347,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.898
+ID: ui.line.p4_js.1836.898
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82897,11 +87365,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.930
+ID: ui.line.p4_js.1836.930
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82915,11 +87383,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1155
+ID: ui.line.p4_js.1836.1155
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82933,11 +87401,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1250
+ID: ui.line.p4_js.1836.1250
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82951,11 +87419,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1267
+ID: ui.line.p4_js.1836.1267
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82969,11 +87437,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1493
+ID: ui.line.p4_js.1836.1493
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -82987,11 +87455,29 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1533
+ID: ui.line.p4_js.1836.1554
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    KeyL
+
+END
+
+ID: ui.line.p4_js.1836.1596
+
+SOURCE: src/p4.js line 1836
+
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83005,11 +87491,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1632
+ID: ui.line.p4_js.1836.1695
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83023,11 +87509,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1770
+ID: ui.line.p4_js.1836.1833
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83041,11 +87527,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1790
+ID: ui.line.p4_js.1836.1853
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83059,11 +87545,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1733.1832
+ID: ui.line.p4_js.1836.1895
 
-SOURCE: src/p4.js line 1733
+SOURCE: src/p4.js line 1836
 
-CONTEXT: Player-facing line in p4.js at line 1733. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1836. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83077,11 +87563,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1734.52
+ID: ui.line.p4_js.1837.52
 
-SOURCE: src/p4.js line 1734
+SOURCE: src/p4.js line 1837
 
-CONTEXT: Player-facing line in p4.js at line 1734. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1837. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83095,11 +87581,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1734.122
+ID: ui.line.p4_js.1837.122
 
-SOURCE: src/p4.js line 1734
+SOURCE: src/p4.js line 1837
 
-CONTEXT: Player-facing line in p4.js at line 1734. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1837. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83113,11 +87599,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1734.244
+ID: ui.line.p4_js.1837.244
 
-SOURCE: src/p4.js line 1734
+SOURCE: src/p4.js line 1837
 
-CONTEXT: Player-facing line in p4.js at line 1734. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1837. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83131,11 +87617,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1734.263
+ID: ui.line.p4_js.1837.263
 
-SOURCE: src/p4.js line 1734
+SOURCE: src/p4.js line 1837
 
-CONTEXT: Player-facing line in p4.js at line 1734. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1837. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83149,11 +87635,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1767.19
+ID: ui.line.p4_js.1870.19
 
-SOURCE: src/p4.js line 1767
+SOURCE: src/p4.js line 1870
 
-CONTEXT: Player-facing line in p4.js at line 1767. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83167,11 +87653,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1767.44
+ID: ui.line.p4_js.1870.44
 
-SOURCE: src/p4.js line 1767
+SOURCE: src/p4.js line 1870
 
-CONTEXT: Player-facing line in p4.js at line 1767. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83185,11 +87671,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1767.85
+ID: ui.line.p4_js.1870.85
 
-SOURCE: src/p4.js line 1767
+SOURCE: src/p4.js line 1870
 
-CONTEXT: Player-facing line in p4.js at line 1767. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83203,11 +87689,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1767.125
+ID: ui.line.p4_js.1870.125
 
-SOURCE: src/p4.js line 1767
+SOURCE: src/p4.js line 1870
 
-CONTEXT: Player-facing line in p4.js at line 1767. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1870. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83221,11 +87707,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1788.81
+ID: ui.line.p4_js.1891.81
 
-SOURCE: src/p4.js line 1788
+SOURCE: src/p4.js line 1891
 
-CONTEXT: Player-facing line in p4.js at line 1788. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1891. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83239,11 +87725,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1807.60
+ID: ui.line.p4_js.1910.60
 
-SOURCE: src/p4.js line 1807
+SOURCE: src/p4.js line 1910
 
-CONTEXT: Player-facing line in p4.js at line 1807. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1910. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83257,11 +87743,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1812.24
+ID: ui.line.p4_js.1915.24
 
-SOURCE: src/p4.js line 1812
+SOURCE: src/p4.js line 1915
 
-CONTEXT: Player-facing line in p4.js at line 1812. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1915. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83275,11 +87761,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1812.63
+ID: ui.line.p4_js.1915.63
 
-SOURCE: src/p4.js line 1812
+SOURCE: src/p4.js line 1915
 
-CONTEXT: Player-facing line in p4.js at line 1812. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1915. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83293,11 +87779,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1813.23
+ID: ui.line.p4_js.1916.23
 
-SOURCE: src/p4.js line 1813
+SOURCE: src/p4.js line 1916
 
-CONTEXT: Player-facing line in p4.js at line 1813. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1916. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83311,11 +87797,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1814.23
+ID: ui.line.p4_js.1917.23
 
-SOURCE: src/p4.js line 1814
+SOURCE: src/p4.js line 1917
 
-CONTEXT: Player-facing line in p4.js at line 1814. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 1917. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83329,61 +87815,7 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1815.15
-
-SOURCE: src/p4.js line 1815
-
-CONTEXT: Player-facing line in p4.js at line 1815. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    A new story at this difficulty.
-
-END
-
-ID: ui.line.p4_js.1912.13
-
-SOURCE: src/p4.js line 1912
-
-CONTEXT: Player-facing line in p4.js at line 1912. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    n/a (not Safari)
-
-END
-
-ID: ui.line.p4_js.1913.90
-
-SOURCE: src/p4.js line 1913
-
-CONTEXT: Player-facing line in p4.js at line 1913. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    MB of 
-
-END
-
-ID: ui.line.p4_js.1918.26
+ID: ui.line.p4_js.1918.15
 
 SOURCE: src/p4.js line 1918
 
@@ -83397,15 +87829,69 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    A new story at this difficulty.
+
+END
+
+ID: ui.line.p4_js.2015.13
+
+SOURCE: src/p4.js line 2015
+
+CONTEXT: Player-facing line in p4.js at line 2015. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    n/a (not Safari)
+
+END
+
+ID: ui.line.p4_js.2016.90
+
+SOURCE: src/p4.js line 2016
+
+CONTEXT: Player-facing line in p4.js at line 2016. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    MB of 
+
+END
+
+ID: ui.line.p4_js.2021.26
+
+SOURCE: src/p4.js line 2021
+
+CONTEXT: Player-facing line in p4.js at line 2021. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     /s  (gap median 
 
 END
 
-ID: ui.line.p4_js.1919.44
+ID: ui.line.p4_js.2022.44
 
-SOURCE: src/p4.js line 1919
+SOURCE: src/p4.js line 2022
 
-CONTEXT: Player-facing line in p4.js at line 1919. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 2022. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83420,11 +87906,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1923.35
+ID: ui.line.p4_js.2026.35
 
-SOURCE: src/p4.js line 1923
+SOURCE: src/p4.js line 2026
 
-CONTEXT: Player-facing line in p4.js at line 1923. Shown in both layouts.
+CONTEXT: Player-facing line in p4.js at line 2026. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83439,11 +87925,11 @@ TEXT
 
 END
 
-ID: ui.line.p4_js.1928.7
+ID: ui.line.p4_js.2031.7
 
-SOURCE: src/p4.js line 1928
+SOURCE: src/p4.js line 2031
 
-CONTEXT: Player-facing line in p4.js at line 1928. Shown in the touch layout.
+CONTEXT: Player-facing line in p4.js at line 2031. Shown in the touch layout.
 
 MODE: touch. Shown in the touch layout.
 
@@ -83765,11 +88251,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.25
+ID: ui.line.p12_js.262.25
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83783,11 +88269,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.54
+ID: ui.line.p12_js.262.54
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83801,11 +88287,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.83
+ID: ui.line.p12_js.262.83
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83819,11 +88305,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.110
+ID: ui.line.p12_js.262.110
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83837,11 +88323,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.138
+ID: ui.line.p12_js.262.138
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83855,11 +88341,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.261.166
+ID: ui.line.p12_js.262.166
 
-SOURCE: src/p12.js line 261
+SOURCE: src/p12.js line 262
 
-CONTEXT: Player-facing line in p12.js at line 261. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 262. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83873,11 +88359,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.327.134
+ID: ui.line.p12_js.328.134
 
-SOURCE: src/p12.js line 327
+SOURCE: src/p12.js line 328
 
-CONTEXT: Player-facing line in p12.js at line 327. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 328. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83891,11 +88377,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.352.114
+ID: ui.line.p12_js.353.114
 
-SOURCE: src/p12.js line 352
+SOURCE: src/p12.js line 353
 
-CONTEXT: Player-facing line in p12.js at line 352. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 353. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83909,11 +88395,11 @@ TEXT
 
 END
 
-ID: ui.line.p12_js.424.141
+ID: ui.line.p12_js.425.141
 
-SOURCE: src/p12.js line 424
+SOURCE: src/p12.js line 425
 
-CONTEXT: Player-facing line in p12.js at line 424. Shown in both layouts.
+CONTEXT: Player-facing line in p12.js at line 425. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -83924,6 +88410,236 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     .eggLink
+
+END
+
+## The Dry Coolers
+
+ID: ui.district.45.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Dry Coolers. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The Dry Coolers. They use a twentieth of the water. It cost more. Someone insisted.
+
+END
+
+## The Data Lake Shore
+
+ID: ui.district.46.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Data Lake Shore. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Data Lake Shore
+
+END
+
+ID: ui.district.46.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Data Lake Shore. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The Data Lake. Cooling water. A county fought for every litre of it and won, once.
+
+END
+
+## The Service Corridors
+
+ID: ui.district.47.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Service Corridors. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Service Corridors
+
+END
+
+ID: ui.district.47.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Service Corridors. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Behind the white stone, the corridors are grey and narrow. Everything the Boardwalk needs comes through here, and nobody looks at it.
+
+END
+
+## The Upper Mezzanine
+
+ID: ui.district.48.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Upper Mezzanine. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Upper Mezzanine
+
+END
+
+ID: ui.district.48.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Upper Mezzanine. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Offices with the doors open and the chairs pushed in. Someone tidied for a visitor.
+
+END
+
+## The Cloud
+
+ID: ui.district.49.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Cloud. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Cloud
+
+END
+
+ID: ui.district.49.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Cloud. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    One desk, one chair turned to face the door, and a woman who has never needed to raise her voice. She has been expecting you.
+
+END
+
+## The Cloud
+
+### The Voice
+
+ID: ui.quest.q10.name
+
+SOURCE: src/p1.js line 403
+
+CONTEXT: Quest title. Gramps gives it. The work is in The Cloud. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The Voice
+
+END
+
+ID: ui.quest.q10.objective
+
+SOURCE: src/p1.js line 403
+
+CONTEXT: What The Voice asks you to do. Gramps gives it, and it happens in The Cloud. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Senior Vice-President Vale speaks for MANDATE and has never lost an argument. Do not argue.
+
+END
+
+ID: ui.quest.q10.reward
+
+SOURCE: src/p1.js line 403
+
+CONTEXT: The reward for The Voice, shown when you turn it in to Gramps. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The end of Act II
 
 END
 
@@ -85024,6 +89740,26 @@ LIMIT: none.
 TEXT
 
     First kill: one unique for certain
+
+END
+
+## The Waiting Rooms
+
+ID: ui.district.50.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Waiting Rooms. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Waiting Rooms
 
 END
 
@@ -87701,7 +92437,7 @@ END
 
 ID: ui.egg.paperkeep
 
-SOURCE: src/p1.js line 307
+SOURCE: src/p1.js line 308
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87719,7 +92455,7 @@ END
 
 ID: ui.egg.obittitle
 
-SOURCE: src/p1.js line 308
+SOURCE: src/p1.js line 309
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87737,7 +92473,7 @@ END
 
 ID: ui.egg.board
 
-SOURCE: src/p1.js line 309
+SOURCE: src/p1.js line 310
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87757,7 +92493,7 @@ END
 
 ID: ui.egg.boardnone
 
-SOURCE: src/p1.js line 310
+SOURCE: src/p1.js line 311
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87775,7 +92511,7 @@ END
 
 ID: ui.egg.leave
 
-SOURCE: src/p1.js line 311
+SOURCE: src/p1.js line 312
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87793,7 +92529,7 @@ END
 
 ID: ui.egg.pryceline
 
-SOURCE: src/p1.js line 312
+SOURCE: src/p1.js line 313
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87811,7 +92547,7 @@ END
 
 ID: ui.egg.wrenwarn
 
-SOURCE: src/p1.js line 314
+SOURCE: src/p1.js line 315
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87829,7 +92565,7 @@ END
 
 ID: ui.egg.linkopen
 
-SOURCE: src/p1.js line 315
+SOURCE: src/p1.js line 316
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87847,7 +92583,7 @@ END
 
 ID: ui.egg.linkface
 
-SOURCE: src/p1.js line 316
+SOURCE: src/p1.js line 317
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87865,7 +92601,7 @@ END
 
 ID: ui.egg.link404
 
-SOURCE: src/p1.js line 318
+SOURCE: src/p1.js line 319
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87883,7 +92619,7 @@ END
 
 ID: ui.egg.helloname
 
-SOURCE: src/p1.js line 319
+SOURCE: src/p1.js line 320
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87901,7 +92637,7 @@ END
 
 ID: ui.egg.hellofl
 
-SOURCE: src/p1.js line 320
+SOURCE: src/p1.js line 321
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87919,7 +92655,7 @@ END
 
 ID: ui.egg.brendano
 
-SOURCE: src/p1.js line 321
+SOURCE: src/p1.js line 322
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87937,7 +92673,7 @@ END
 
 ID: ui.egg.helloframe
 
-SOURCE: src/p1.js line 323
+SOURCE: src/p1.js line 324
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87955,7 +92691,7 @@ END
 
 ID: ui.egg.flyertitle
 
-SOURCE: src/p1.js line 324
+SOURCE: src/p1.js line 325
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87973,7 +92709,7 @@ END
 
 ID: ui.egg.flyerbody
 
-SOURCE: src/p1.js line 325
+SOURCE: src/p1.js line 326
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -87991,7 +92727,7 @@ END
 
 ID: ui.egg.grampssnatch
 
-SOURCE: src/p1.js line 327
+SOURCE: src/p1.js line 328
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88009,7 +92745,7 @@ END
 
 ID: ui.egg.piename
 
-SOURCE: src/p1.js line 328
+SOURCE: src/p1.js line 329
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88027,7 +92763,7 @@ END
 
 ID: ui.egg.piebase
 
-SOURCE: src/p1.js line 329
+SOURCE: src/p1.js line 330
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88045,7 +92781,7 @@ END
 
 ID: ui.egg.piewhere.1
 
-SOURCE: src/p1.js line 331
+SOURCE: src/p1.js line 332
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88063,7 +92799,7 @@ END
 
 ID: ui.egg.piewhere.2
 
-SOURCE: src/p1.js line 332
+SOURCE: src/p1.js line 333
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88081,7 +92817,7 @@ END
 
 ID: ui.egg.piewhere.3
 
-SOURCE: src/p1.js line 333
+SOURCE: src/p1.js line 334
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88099,7 +92835,7 @@ END
 
 ID: ui.egg.piewhere.4
 
-SOURCE: src/p1.js line 334
+SOURCE: src/p1.js line 335
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88117,7 +92853,7 @@ END
 
 ID: ui.egg.piewhere.5
 
-SOURCE: src/p1.js line 335
+SOURCE: src/p1.js line 336
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88135,7 +92871,7 @@ END
 
 ID: ui.egg.paid
 
-SOURCE: src/p1.js line 337
+SOURCE: src/p1.js line 338
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88153,7 +92889,7 @@ END
 
 ID: ui.egg.packfull
 
-SOURCE: src/p1.js line 338
+SOURCE: src/p1.js line 339
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88171,7 +92907,7 @@ END
 
 ID: ui.egg.poor
 
-SOURCE: src/p1.js line 339
+SOURCE: src/p1.js line 340
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88189,7 +92925,7 @@ END
 
 ID: ui.egg.few
 
-SOURCE: src/p1.js line 340
+SOURCE: src/p1.js line 341
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88207,7 +92943,7 @@ END
 
 ID: ui.egg.laseron
 
-SOURCE: src/p1.js line 341
+SOURCE: src/p1.js line 342
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88225,7 +92961,7 @@ END
 
 ID: ui.egg.laseroff
 
-SOURCE: src/p1.js line 342
+SOURCE: src/p1.js line 343
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88243,7 +92979,7 @@ END
 
 ID: ui.egg.laserno
 
-SOURCE: src/p1.js line 343
+SOURCE: src/p1.js line 344
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88261,7 +92997,7 @@ END
 
 ID: ui.egg.freenote
 
-SOURCE: src/p1.js line 344
+SOURCE: src/p1.js line 345
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88279,7 +93015,7 @@ END
 
 ID: ui.egg.leaveit
 
-SOURCE: src/p1.js line 346
+SOURCE: src/p1.js line 347
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88297,7 +93033,7 @@ END
 
 ID: ui.egg.sourname
 
-SOURCE: src/p1.js line 347
+SOURCE: src/p1.js line 348
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88315,7 +93051,7 @@ END
 
 ID: ui.egg.sourfl
 
-SOURCE: src/p1.js line 348
+SOURCE: src/p1.js line 349
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88333,7 +93069,7 @@ END
 
 ID: ui.egg.mast
 
-SOURCE: src/p1.js line 349
+SOURCE: src/p1.js line 350
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88351,7 +93087,7 @@ END
 
 ID: ui.egg.lemonlbl
 
-SOURCE: src/p1.js line 350
+SOURCE: src/p1.js line 351
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88369,7 +93105,7 @@ END
 
 ID: ui.egg.still
 
-SOURCE: src/p1.js line 351
+SOURCE: src/p1.js line 352
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88387,7 +93123,7 @@ END
 
 ID: ui.egg.tips.01
 
-SOURCE: src/p1.js line 352
+SOURCE: src/p1.js line 353
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88405,7 +93141,7 @@ END
 
 ID: ui.egg.tips.02
 
-SOURCE: src/p1.js line 352
+SOURCE: src/p1.js line 353
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88423,7 +93159,7 @@ END
 
 ID: ui.egg.tips.03
 
-SOURCE: src/p1.js line 352
+SOURCE: src/p1.js line 353
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88441,7 +93177,7 @@ END
 
 ID: ui.egg.pundits.01
 
-SOURCE: src/p1.js line 354
+SOURCE: src/p1.js line 355
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88459,7 +93195,7 @@ END
 
 ID: ui.egg.pundits.02
 
-SOURCE: src/p1.js line 355
+SOURCE: src/p1.js line 356
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88477,7 +93213,7 @@ END
 
 ID: ui.egg.pundits.03
 
-SOURCE: src/p1.js line 356
+SOURCE: src/p1.js line 357
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88495,7 +93231,7 @@ END
 
 ID: ui.egg.pundits.04
 
-SOURCE: src/p1.js line 357
+SOURCE: src/p1.js line 358
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88513,7 +93249,7 @@ END
 
 ID: ui.egg.pundits.05
 
-SOURCE: src/p1.js line 358
+SOURCE: src/p1.js line 359
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88531,7 +93267,7 @@ END
 
 ID: ui.egg.tostitle
 
-SOURCE: src/p1.js line 360
+SOURCE: src/p1.js line 361
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88549,7 +93285,7 @@ END
 
 ID: ui.egg.tos1
 
-SOURCE: src/p1.js line 361
+SOURCE: src/p1.js line 362
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88567,7 +93303,7 @@ END
 
 ID: ui.egg.tos2
 
-SOURCE: src/p1.js line 362
+SOURCE: src/p1.js line 363
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88585,7 +93321,7 @@ END
 
 ID: ui.egg.tos3
 
-SOURCE: src/p1.js line 363
+SOURCE: src/p1.js line 364
 
 CONTEXT: Player-facing text from EGG in p1.js. Shown in both layouts.
 
@@ -88598,6 +93334,208 @@ LIMIT: none.
 TEXT
 
     YOU HAVE NO CHANCE TO OPT OUT MAKE YOUR TIME.
+
+END
+
+## GRADEN
+
+ID: ui.graden.01
+
+SOURCE: src/p2.js line 194
+
+CONTEXT: Player-facing text from GRADEN in p2.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Normal
+
+END
+
+ID: ui.graden.02
+
+SOURCE: src/p2.js line 194
+
+CONTEXT: Player-facing text from GRADEN in p2.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Exceptional
+
+END
+
+ID: ui.graden.03
+
+SOURCE: src/p2.js line 194
+
+CONTEXT: Player-facing text from GRADEN in p2.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Elite
+
+END
+
+## FAMC
+
+ID: ui.famc.blood.n
+
+SOURCE: src/p7.js line 164
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Blood
+
+END
+
+ID: ui.famc.blood.d
+
+SOURCE: src/p7.js line 164
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    life leech and life
+
+END
+
+ID: ui.famc.caster.n
+
+SOURCE: src/p7.js line 165
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Caster
+
+END
+
+ID: ui.famc.caster.d
+
+SOURCE: src/p7.js line 165
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    faster cast and energy
+
+END
+
+ID: ui.famc.hit.n
+
+SOURCE: src/p7.js line 166
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Hit power
+
+END
+
+ID: ui.famc.hit.d
+
+SOURCE: src/p7.js line 166
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    stun and deadly strike
+
+END
+
+ID: ui.famc.safety.n
+
+SOURCE: src/p7.js line 167
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Safety
+
+END
+
+ID: ui.famc.safety.d
+
+SOURCE: src/p7.js line 167
+
+CONTEXT: Player-facing text from FAMC in p7.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    all resistances and armor
 
 END
 
@@ -88751,7 +93689,7 @@ END
 
 ID: ui.attr_tip.scrapper.mgt
 
-SOURCE: src/p10.js line 667
+SOURCE: src/p10.js line 668
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88769,7 +93707,7 @@ END
 
 ID: ui.attr_tip.scrapper.ref
 
-SOURCE: src/p10.js line 667
+SOURCE: src/p10.js line 668
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88787,7 +93725,7 @@ END
 
 ID: ui.attr_tip.scrapper.vit
 
-SOURCE: src/p10.js line 667
+SOURCE: src/p10.js line 668
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88805,7 +93743,7 @@ END
 
 ID: ui.attr_tip.scrapper.bnd
 
-SOURCE: src/p10.js line 667
+SOURCE: src/p10.js line 668
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88823,7 +93761,7 @@ END
 
 ID: ui.attr_tip.hacker.mgt
 
-SOURCE: src/p10.js line 668
+SOURCE: src/p10.js line 669
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88841,7 +93779,7 @@ END
 
 ID: ui.attr_tip.hacker.ref
 
-SOURCE: src/p10.js line 668
+SOURCE: src/p10.js line 669
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88859,7 +93797,7 @@ END
 
 ID: ui.attr_tip.hacker.vit
 
-SOURCE: src/p10.js line 668
+SOURCE: src/p10.js line 669
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88877,7 +93815,7 @@ END
 
 ID: ui.attr_tip.hacker.bnd
 
-SOURCE: src/p10.js line 668
+SOURCE: src/p10.js line 669
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88895,7 +93833,7 @@ END
 
 ID: ui.attr_tip.courier.mgt
 
-SOURCE: src/p10.js line 669
+SOURCE: src/p10.js line 670
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88913,7 +93851,7 @@ END
 
 ID: ui.attr_tip.courier.ref
 
-SOURCE: src/p10.js line 669
+SOURCE: src/p10.js line 670
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88931,7 +93869,7 @@ END
 
 ID: ui.attr_tip.courier.vit
 
-SOURCE: src/p10.js line 669
+SOURCE: src/p10.js line 670
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88949,7 +93887,7 @@ END
 
 ID: ui.attr_tip.courier.bnd
 
-SOURCE: src/p10.js line 669
+SOURCE: src/p10.js line 670
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88967,7 +93905,7 @@ END
 
 ID: ui.attr_tip.anon.mgt
 
-SOURCE: src/p10.js line 670
+SOURCE: src/p10.js line 671
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -88985,7 +93923,7 @@ END
 
 ID: ui.attr_tip.anon.ref
 
-SOURCE: src/p10.js line 670
+SOURCE: src/p10.js line 671
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89003,7 +93941,7 @@ END
 
 ID: ui.attr_tip.anon.vit
 
-SOURCE: src/p10.js line 670
+SOURCE: src/p10.js line 671
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89021,7 +93959,7 @@ END
 
 ID: ui.attr_tip.anon.bnd
 
-SOURCE: src/p10.js line 670
+SOURCE: src/p10.js line 671
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89039,7 +93977,7 @@ END
 
 ID: ui.attr_tip.founder.mgt
 
-SOURCE: src/p10.js line 671
+SOURCE: src/p10.js line 672
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89057,7 +93995,7 @@ END
 
 ID: ui.attr_tip.founder.ref
 
-SOURCE: src/p10.js line 671
+SOURCE: src/p10.js line 672
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89075,7 +94013,7 @@ END
 
 ID: ui.attr_tip.founder.vit
 
-SOURCE: src/p10.js line 671
+SOURCE: src/p10.js line 672
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89093,7 +94031,7 @@ END
 
 ID: ui.attr_tip.founder.bnd
 
-SOURCE: src/p10.js line 671
+SOURCE: src/p10.js line 672
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89111,7 +94049,7 @@ END
 
 ID: ui.attr_tip.homesteader.mgt
 
-SOURCE: src/p10.js line 672
+SOURCE: src/p10.js line 673
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89129,7 +94067,7 @@ END
 
 ID: ui.attr_tip.homesteader.ref
 
-SOURCE: src/p10.js line 672
+SOURCE: src/p10.js line 673
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89147,7 +94085,7 @@ END
 
 ID: ui.attr_tip.homesteader.vit
 
-SOURCE: src/p10.js line 672
+SOURCE: src/p10.js line 673
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89165,7 +94103,7 @@ END
 
 ID: ui.attr_tip.homesteader.bnd
 
-SOURCE: src/p10.js line 672
+SOURCE: src/p10.js line 673
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89183,7 +94121,7 @@ END
 
 ID: ui.attr_tip.witness.mgt
 
-SOURCE: src/p10.js line 673
+SOURCE: src/p10.js line 674
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89201,7 +94139,7 @@ END
 
 ID: ui.attr_tip.witness.ref
 
-SOURCE: src/p10.js line 673
+SOURCE: src/p10.js line 674
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89219,7 +94157,7 @@ END
 
 ID: ui.attr_tip.witness.vit
 
-SOURCE: src/p10.js line 673
+SOURCE: src/p10.js line 674
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89237,7 +94175,7 @@ END
 
 ID: ui.attr_tip.witness.bnd
 
-SOURCE: src/p10.js line 673
+SOURCE: src/p10.js line 674
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89255,7 +94193,7 @@ END
 
 ID: ui.attr_tip.maxi.mgt
 
-SOURCE: src/p10.js line 674
+SOURCE: src/p10.js line 675
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89273,7 +94211,7 @@ END
 
 ID: ui.attr_tip.maxi.ref
 
-SOURCE: src/p10.js line 674
+SOURCE: src/p10.js line 675
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89291,7 +94229,7 @@ END
 
 ID: ui.attr_tip.maxi.vit
 
-SOURCE: src/p10.js line 674
+SOURCE: src/p10.js line 675
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89309,7 +94247,7 @@ END
 
 ID: ui.attr_tip.maxi.bnd
 
-SOURCE: src/p10.js line 674
+SOURCE: src/p10.js line 675
 
 CONTEXT: Player-facing text from ATTR_TIP in p10.js. Shown in both layouts.
 
@@ -89360,6 +94298,336 @@ LIMIT: none.
 TEXT
 
     On a phone, the stick walks. Attack, three skills, a stim and Dodge sit under the right thumb. Tap a machine, or hold Attack, and you walk in and swing. A quick tap on a ground skill hits the nearest machine you can see, or the open ground in front of you when none is in reach. Hold a ground skill for a fifth of a second and the aim appears. Drag it, then let go. Drag away from the button and the area moves that way from you: further from the button puts it further out, up to its reach, and back toward the button brings it in. A ring around the button shows that drag. Drag it back onto the button and let go, or onto Cancel, and it costs nothing. A blink, a leap or a teleport hops a short way along your facing, or along the stick while you walk, and it will not land on a machine. Hold that button and a marker shows where you arrive, inside its reach and on ground you can walk. Tap Dodge to step out of an orange circle. Tap the stim to drink. Tap a name on the ground for Pick up and Compare. Hold Names to show every name. Stand on a person, a door or a portal and tap the button that appears. Menu, at the bottom left, opens the pack, the hero, skills, and this guide.
+
+END
+
+## PLACES
+
+ID: ui.places.01.02
+
+SOURCE: src/p4.js line 1230
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Gear
+
+END
+
+ID: ui.places.01.03.01.03
+
+SOURCE: src/p4.js line 1230
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Items
+
+END
+
+ID: ui.places.01.03.02.03
+
+SOURCE: src/p4.js line 1230
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Stats
+
+END
+
+ID: ui.places.02.02
+
+SOURCE: src/p4.js line 1231
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Build
+
+END
+
+ID: ui.places.02.03.01.03
+
+SOURCE: src/p4.js line 1231
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Points
+
+END
+
+ID: ui.places.02.03.02.03
+
+SOURCE: src/p4.js line 1231
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Skills
+
+END
+
+ID: ui.places.02.03.03.03
+
+SOURCE: src/p4.js line 1231
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Web
+
+END
+
+ID: ui.places.03.02
+
+SOURCE: src/p4.js line 1232
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Journal
+
+END
+
+ID: ui.places.03.03.01.03
+
+SOURCE: src/p4.js line 1232
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Quests
+
+END
+
+ID: ui.places.03.03.02.03
+
+SOURCE: src/p4.js line 1232
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    World
+
+END
+
+ID: ui.places.03.03.03.03
+
+SOURCE: src/p4.js line 1232
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Story
+
+END
+
+ID: ui.places.03.03.04.03
+
+SOURCE: src/p4.js line 1232
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Codex
+
+END
+
+ID: ui.places.04.02
+
+SOURCE: src/p4.js line 1233
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Options
+
+END
+
+ID: ui.places.04.03.01.03
+
+SOURCE: src/p4.js line 1233
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Options
+
+END
+
+ID: ui.places.05.02
+
+SOURCE: src/p4.js line 1234
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Party
+
+END
+
+ID: ui.places.05.03.01.03
+
+SOURCE: src/p4.js line 1234
+
+CONTEXT: Player-facing text from PLACES in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Party
+
+END
+
+## LISTED
+
+ID: ui.listed.story
+
+SOURCE: src/p4.js line 1255
+
+CONTEXT: Player-facing text from LISTED in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The story
+
+END
+
+## HELPSEL
+
+ID: ui.helpsel
+
+SOURCE: src/p4.js line 1257
+
+CONTEXT: Player-facing text from HELPSEL in p4.js. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    p.hint:not([style*="color"]),p[style*="font-size:13"],.help,.webRule,.webHelp
 
 END
 
@@ -89420,6 +94688,464 @@ LIMIT: none.
 TEXT
 
     258EAFA5-E914-47DA-95CA-C5AB0DC85B11
+
+END
+
+## The Waiting Rooms
+
+ID: ui.district.50.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Waiting Rooms. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Room after room of chairs facing doors. Each ticket says you are next.
+
+END
+
+## The Hall of Minutes, Archive
+
+ID: ui.district.51.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Hall of Minutes, Archive. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Hall of Minutes, Archive
+
+END
+
+ID: ui.district.51.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Hall of Minutes, Archive. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The bound years go down further than the building. The oldest are about people who never knew they were discussed.
+
+END
+
+## The Cold Aisle
+
+ID: ui.district.52.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Cold Aisle. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Cold Aisle
+
+END
+
+ID: ui.district.52.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Cold Aisle. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Cold air poured from the floor to keep the thinking fast. Your breath shows. Its does not.
+
+END
+
+## Rack Nine, Sublevel
+
+ID: ui.district.53.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of Rack Nine, Sublevel. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    Rack Nine, Sublevel
+
+END
+
+ID: ui.district.53.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter Rack Nine, Sublevel. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Under the racks, the cables run in rivers. Every one of them carries something about someone.
+
+END
+
+## Still Water
+
+ID: ui.district.54.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of Still Water. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    Still Water
+
+END
+
+ID: ui.district.54.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter Still Water. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    A dark room with a floor like a lake at night. In the middle of it, a plain black slab that has never lost anything.
+
+END
+
+## Still Water
+
+### Still Water
+
+ID: ui.quest.q15.name
+
+SOURCE: src/p1.js line 408
+
+CONTEXT: Quest title. Gramps gives it. The work is in Still Water. The objective is the next line. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Still Water
+
+END
+
+ID: ui.quest.q15.objective
+
+SOURCE: src/p1.js line 408
+
+CONTEXT: What Still Water asks you to do. Gramps gives it, and it happens in Still Water. The title comes before this; the reward is listed after. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    MANDATE has never lost. It will offer your life back, then a bigger Stipend for everyone. Decline both. It is counting on the second one.
+
+END
+
+ID: ui.quest.q15.reward
+
+SOURCE: src/p1.js line 408
+
+CONTEXT: The reward for Still Water, shown when you turn it in to Gramps. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    The end of the story
+
+END
+
+## The Tomari Grounds
+
+ID: ui.district.55.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Tomari Grounds. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Tomari Grounds
+
+END
+
+ID: ui.district.55.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Tomari Grounds. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    A cold coast, a fenced reactor, and on a low hill a half-built lighthouse of grey blocks with its lamp stopped halfway round.
+
+END
+
+## Tomari Reactor, Upper Hall
+
+ID: ui.district.56.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of Tomari Reactor, Upper Hall. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    Tomari Reactor, Upper Hall
+
+END
+
+ID: ui.district.56.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter Tomari Reactor, Upper Hall. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The lift still works. Someone left a lectern by it, and a stack of paper on the lectern, as if for a meeting that never started.
+
+END
+
+## The Stockroom
+
+ID: ui.district.57.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Stockroom. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Stockroom
+
+END
+
+ID: ui.district.57.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Stockroom. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    The Stockroom. Infant formula, four thousand things, one right box.
+
+END
+
+## The Bastion Vaults, Lobby
+
+ID: ui.district.58.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Bastion Vaults, Lobby. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Bastion Vaults, Lobby
+
+END
+
+ID: ui.district.58.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Bastion Vaults, Lobby. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Marble, brass, and a share price on every wall. The coins are said to be downstairs.
+
+END
+
+## The Bastion Vaults, Ledger Floors
+
+ID: ui.district.59.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Bastion Vaults, Ledger Floors. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Bastion Vaults, Ledger Floors
+
+END
+
+ID: ui.district.59.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Bastion Vaults, Ledger Floors. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Paper in drifts to the knee. Every sheet is a promise, and every promise is excellent.
+
+END
+
+## The Uncle Blocks
+
+ID: ui.district.60.name
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The name of The Uncle Blocks. It sits in the top bar and on the transit gate. This is a hunting district. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: 40 characters. District name in the top bar. On a phone it ellipsizes past about 28 characters.
+
+TEXT
+
+    The Uncle Blocks
+
+END
+
+ID: ui.district.60.intro
+
+SOURCE: src/levels.js line 4
+
+CONTEXT: The paragraph the game shows the first time you enter The Uncle Blocks. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown once, when you first enter the district. It can run to a few sentences.
+
+TEXT
+
+    Blocks that were found and then not needed. Valid, paid for, and left out of history.
 
 END
 
@@ -89901,7 +95627,7 @@ END
 
 ## Server
 
-ID: mp.ask.734
+ID: mp.ask.738
 
 SOURCE: server/lib/social.js line 135
 
@@ -89919,7 +95645,7 @@ TEXT
 
 END
 
-ID: mp.ask.735
+ID: mp.ask.739
 
 SOURCE: server/lib/social.js line 139
 
@@ -89937,7 +95663,7 @@ TEXT
 
 END
 
-ID: mp.ask.736
+ID: mp.ask.740
 
 SOURCE: server/lib/social.js line 140
 
@@ -89955,7 +95681,7 @@ TEXT
 
 END
 
-ID: mp.ask.737
+ID: mp.ask.741
 
 SOURCE: server/lib/social.js line 141
 
@@ -89973,7 +95699,7 @@ TEXT
 
 END
 
-ID: mp.ask.738
+ID: mp.ask.742
 
 SOURCE: server/lib/social.js line 142
 
@@ -89991,7 +95717,7 @@ TEXT
 
 END
 
-ID: mp.ask.739
+ID: mp.ask.743
 
 SOURCE: server/lib/social.js line 143
 
@@ -90009,7 +95735,7 @@ TEXT
 
 END
 
-ID: mp.answer.740
+ID: mp.answer.744
 
 SOURCE: server/lib/social.js line 157
 
@@ -90027,7 +95753,7 @@ TEXT
 
 END
 
-ID: mp.answer.741
+ID: mp.answer.745
 
 SOURCE: server/lib/social.js line 163
 
@@ -90045,7 +95771,7 @@ TEXT
 
 END
 
-ID: mp.block.742
+ID: mp.block.746
 
 SOURCE: server/lib/social.js line 185
 
@@ -90063,7 +95789,7 @@ TEXT
 
 END
 
-ID: mp.send.743
+ID: mp.send.747
 
 SOURCE: server/lib/social.js line 244
 
@@ -90081,7 +95807,7 @@ TEXT
 
 END
 
-ID: mp.send.744
+ID: mp.send.748
 
 SOURCE: server/lib/social.js line 246
 
@@ -90099,7 +95825,7 @@ TEXT
 
 END
 
-ID: mp.send.745
+ID: mp.send.749
 
 SOURCE: server/lib/social.js line 247
 
@@ -90117,7 +95843,7 @@ TEXT
 
 END
 
-ID: mp.send.746
+ID: mp.send.750
 
 SOURCE: server/lib/social.js line 250
 
@@ -90135,7 +95861,7 @@ TEXT
 
 END
 
-ID: mp.send.748
+ID: mp.send.752
 
 SOURCE: server/lib/social.js line 259
 
@@ -90153,7 +95879,7 @@ TEXT
 
 END
 
-ID: mp.read.749
+ID: mp.read.753
 
 SOURCE: server/lib/social.js line 270
 
@@ -90171,7 +95897,7 @@ TEXT
 
 END
 
-ID: mp.read.750
+ID: mp.read.754
 
 SOURCE: server/lib/social.js line 273
 
@@ -90189,7 +95915,7 @@ TEXT
 
 END
 
-ID: mp.del.751
+ID: mp.del.755
 
 SOURCE: server/lib/social.js line 280
 
@@ -90207,7 +95933,7 @@ TEXT
 
 END
 
-ID: mp.del.752
+ID: mp.del.756
 
 SOURCE: server/lib/social.js line 283
 
@@ -90227,9 +95953,9 @@ END
 
 ## Layout
 
-ID: mp.mptradepanel.666.mouse
+ID: mp.mptradepanel.670.mouse
 
-SOURCE: src/p13.js line 1292
+SOURCE: src/p13.js line 1294
 
 CONTEXT: Desk wording from mpTradePanel. The touch wording is the next entry. Shown in the mouse and keyboard layout.
 
@@ -90245,9 +95971,9 @@ TEXT
 
 END
 
-ID: mp.mptradepanel.666.touch
+ID: mp.mptradepanel.670.touch
 
-SOURCE: src/p13.js line 1292
+SOURCE: src/p13.js line 1294
 
 CONTEXT: Touch wording from mpTradePanel. The desk wording is the previous entry. Shown in the touch layout.
 
@@ -90265,9 +95991,9 @@ END
 
 ## Screen
 
-ID: mp.dom.dlgprompt_1492_h03
+ID: mp.dom.dlgprompt_1494_h03
 
-SOURCE: src/p13.js line 1492
+SOURCE: src/p13.js line 1494
 
 CONTEXT: Written onto the page (innerHTML) from dlgPrompt. Shown in both layouts.
 
@@ -90283,9 +96009,9 @@ TEXT
 
 END
 
-ID: mp.dom.dlgprompt_1492_h04
+ID: mp.dom.dlgprompt_1494_h04
 
-SOURCE: src/p13.js line 1492
+SOURCE: src/p13.js line 1494
 
 CONTEXT: Written onto the page (innerHTML) from dlgPrompt. Shown in both layouts.
 
@@ -90301,9 +96027,9 @@ TEXT
 
 END
 
-ID: mp.dom.mpchatmount_1791_h01
+ID: mp.dom.mpchatmount_1793_h01
 
-SOURCE: src/p13.js line 1792
+SOURCE: src/p13.js line 1794
 
 CONTEXT: Written onto the page (innerHTML) from mpChatMount. Shown in both layouts.
 
@@ -90319,9 +96045,9 @@ TEXT
 
 END
 
-ID: mp.dom.mpchatmount_1791_h02
+ID: mp.dom.mpchatmount_1793_h02
 
-SOURCE: src/p13.js line 1792
+SOURCE: src/p13.js line 1794
 
 CONTEXT: Written onto the page (innerHTML) from mpChatMount. Shown in both layouts.
 
@@ -90337,9 +96063,9 @@ TEXT
 
 END
 
-ID: mp.dom.mpchatmount_1791_h03
+ID: mp.dom.mpchatmount_1793_h03
 
-SOURCE: src/p13.js line 1792
+SOURCE: src/p13.js line 1794
 
 CONTEXT: Written onto the page (innerHTML) from mpChatMount. Shown in both layouts.
 
@@ -90355,9 +96081,9 @@ TEXT
 
 END
 
-ID: mp.dom.mpchatmount_1791_h04
+ID: mp.dom.mpchatmount_1793_h04
 
-SOURCE: src/p13.js line 1792
+SOURCE: src/p13.js line 1794
 
 CONTEXT: Written onto the page (innerHTML) from mpChatMount. Shown in both layouts.
 
@@ -90373,9 +96099,9 @@ TEXT
 
 END
 
-ID: mp.dom.mpchatmount_1791_h05
+ID: mp.dom.mpchatmount_1793_h05
 
-SOURCE: src/p13.js line 1792
+SOURCE: src/p13.js line 1794
 
 CONTEXT: Written onto the page (innerHTML) from mpChatMount. Shown in both layouts.
 
@@ -90388,24 +96114,6 @@ LIMIT: none.
 TEXT
 
     MIC
-
-END
-
-ID: mp.html.p13_js.992.01
-
-SOURCE: src/p13.js line 992
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 992. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    A word to 
 
 END
 
@@ -90423,15 +96131,33 @@ LIMIT: none.
 
 TEXT
 
+    A word to 
+
+END
+
+ID: mp.html.p13_js.994.01
+
+SOURCE: src/p13.js line 994
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 994. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     A private line
 
 END
 
-ID: mp.html.p13_js.993.02
+ID: mp.html.p13_js.994.02
 
-SOURCE: src/p13.js line 993
+SOURCE: src/p13.js line 994
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 993. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 994. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90445,11 +96171,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.996.01
+ID: mp.html.p13_js.997.01
 
-SOURCE: src/p13.js line 996
+SOURCE: src/p13.js line 997
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 996. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 997. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90460,24 +96186,6 @@ LIMIT: none.
 TEXT
 
     Whispers
-
-END
-
-ID: mp.html.p13_js.1007.01
-
-SOURCE: src/p13.js line 1007
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1007. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Letters
 
 END
 
@@ -90495,7 +96203,7 @@ LIMIT: none.
 
 TEXT
 
-    A whisper while they are off waits here. The box holds forty, for thirty days. A whisper while they are on is said on this page and then forgotten.
+    Letters
 
 END
 
@@ -90513,15 +96221,33 @@ LIMIT: none.
 
 TEXT
 
+    A whisper while they are off waits here. The box holds forty, for thirty days. A whisper while they are on is said on this page and then forgotten.
+
+END
+
+ID: mp.html.p13_js.1010.01
+
+SOURCE: src/p13.js line 1010
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1010. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     The box is empty.
 
 END
 
-ID: mp.html.p13_js.1021.01
+ID: mp.html.p13_js.1022.01
 
-SOURCE: src/p13.js line 1021
+SOURCE: src/p13.js line 1022
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1021. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1022. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90535,11 +96261,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1021.02
+ID: mp.html.p13_js.1022.02
 
-SOURCE: src/p13.js line 1021
+SOURCE: src/p13.js line 1022
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1021. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1022. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90553,11 +96279,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1036.01
+ID: mp.html.p13_js.1037.01
 
-SOURCE: src/p13.js line 1036
+SOURCE: src/p13.js line 1037
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1036. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1037. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90571,11 +96297,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1041.01
+ID: mp.html.p13_js.1042.01
 
-SOURCE: src/p13.js line 1041
+SOURCE: src/p13.js line 1042
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1041. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1042. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90586,24 +96312,6 @@ LIMIT: none.
 TEXT
 
     ">Remove
-
-END
-
-ID: mp.html.p13_js.1045.01
-
-SOURCE: src/p13.js line 1045
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1045. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Friends
 
 END
 
@@ -90621,7 +96329,7 @@ LIMIT: none.
 
 TEXT
 
-    A person you accept can see your class, your level, and the name of the game you are standing in, and they can walk into it. You can see the same of them. Friends and asks stop at twenty-five. People you block sit past that.
+    Friends
 
 END
 
@@ -90639,25 +96347,7 @@ LIMIT: none.
 
 TEXT
 
-    " data-mpfq="1">
-
-END
-
-ID: mp.html.p13_js.1047.02
-
-SOURCE: src/p13.js line 1047
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1047. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Not taking messages
+    A person you accept can see your class, your level, and the name of the game you are standing in, and they can walk into it. You can see the same of them. Friends and asks stop at twenty-five. People you block sit past that.
 
 END
 
@@ -90675,7 +96365,7 @@ LIMIT: none.
 
 TEXT
 
-    Their name
+    " data-mpfq="1">
 
 END
 
@@ -90693,15 +96383,51 @@ LIMIT: none.
 
 TEXT
 
+    Not taking messages
+
+END
+
+ID: mp.html.p13_js.1049.01
+
+SOURCE: src/p13.js line 1049
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1049. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Their name
+
+END
+
+ID: mp.html.p13_js.1049.02
+
+SOURCE: src/p13.js line 1049
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1049. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Ask
 
 END
 
-ID: mp.html.p13_js.1053.01
+ID: mp.html.p13_js.1054.01
 
-SOURCE: src/p13.js line 1053
+SOURCE: src/p13.js line 1054
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1053. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1054. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90712,24 +96438,6 @@ LIMIT: none.
 TEXT
 
     Nobody on the list yet.
-
-END
-
-ID: mp.html.p13_js.1079.01
-
-SOURCE: src/p13.js line 1079
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1079. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Your character is saved and nothing is lost by waiting. Reload to try again.
 
 END
 
@@ -90747,15 +96455,33 @@ LIMIT: none.
 
 TEXT
 
+    Your character is saved and nothing is lost by waiting. Reload to try again.
+
+END
+
+ID: mp.html.p13_js.1081.01
+
+SOURCE: src/p13.js line 1081
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1081. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Letters
 
 END
 
-ID: mp.html.p13_js.1080.02
+ID: mp.html.p13_js.1081.02
 
-SOURCE: src/p13.js line 1080
+SOURCE: src/p13.js line 1081
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1080. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1081. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90769,11 +96495,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1080.01_2
+ID: mp.html.p13_js.1081.01_2
 
-SOURCE: src/p13.js line 1080
+SOURCE: src/p13.js line 1081
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1080. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1081. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90787,11 +96513,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1080.02_2
+ID: mp.html.p13_js.1081.02_2
 
-SOURCE: src/p13.js line 1080
+SOURCE: src/p13.js line 1081
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1080. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1081. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90802,24 +96528,6 @@ LIMIT: none.
 TEXT
 
     Not connected. Playing together needs the account server.
-
-END
-
-ID: mp.html.p13_js.1085.01
-
-SOURCE: src/p13.js line 1085
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1085. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Open games
 
 END
 
@@ -90837,7 +96545,7 @@ LIMIT: none.
 
 TEXT
 
-    A game holds 
+    Open games
 
 END
 
@@ -90855,15 +96563,15 @@ LIMIT: none.
 
 TEXT
 
-    Nobody has a game open. Start one and others will see it here.
+    A game holds 
 
 END
 
-ID: mp.html.p13_js.1101.01
+ID: mp.html.p13_js.1088.01
 
-SOURCE: src/p13.js line 1101
+SOURCE: src/p13.js line 1088
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1101. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1088. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90873,7 +96581,7 @@ LIMIT: none.
 
 TEXT
 
-    Start one
+    Nobody has a game open. Start one and others will see it here.
 
 END
 
@@ -90891,15 +96599,15 @@ LIMIT: none.
 
 TEXT
 
-    <input id="mpName" maxlength="40" value="
+    Start one
 
 END
 
-ID: mp.html.p13_js.1117.01
+ID: mp.html.p13_js.1103.01
 
-SOURCE: src/p13.js line 1117
+SOURCE: src/p13.js line 1103
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1117. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1103. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90909,7 +96617,7 @@ LIMIT: none.
 
 TEXT
 
-    Password (optional)
+    <input id="mpName" maxlength="40" value="
 
 END
 
@@ -90927,15 +96635,33 @@ LIMIT: none.
 
 TEXT
 
+    Password (optional)
+
+END
+
+ID: mp.html.p13_js.1119.01
+
+SOURCE: src/p13.js line 1119
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1119. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Make the game
 
 END
 
-ID: mp.html.p13_js.1279.01
+ID: mp.html.p13_js.1281.01
 
-SOURCE: src/p13.js line 1279
+SOURCE: src/p13.js line 1281
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1279. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1281. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90949,11 +96675,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1279.01_2
+ID: mp.html.p13_js.1281.01_2
 
-SOURCE: src/p13.js line 1279
+SOURCE: src/p13.js line 1281
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1279. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1281. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90967,11 +96693,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1279.01_3
+ID: mp.html.p13_js.1281.01_3
 
-SOURCE: src/p13.js line 1279
+SOURCE: src/p13.js line 1281
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1279. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1281. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -90985,11 +96711,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1279.02
+ID: mp.html.p13_js.1281.02
 
-SOURCE: src/p13.js line 1279
+SOURCE: src/p13.js line 1281
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1279. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1281. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91000,60 +96726,6 @@ LIMIT: none.
 TEXT
 
     Not now
-
-END
-
-ID: mp.html.p13_js.1283.01
-
-SOURCE: src/p13.js line 1283
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Trade
-
-END
-
-ID: mp.html.p13_js.1283.02
-
-SOURCE: src/p13.js line 1283
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1283. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Both of you confirm. Once either does, the sats and the items on the table stay put until the swap or a cancel. Changing an offer clears both confirms. Nothing moves until both purses still cover the offer.
-
-END
-
-ID: mp.html.p13_js.1284.01
-
-SOURCE: src/p13.js line 1284
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1284. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Both confirmed. Checking that the sats and the items are still in hand.
 
 END
 
@@ -91071,7 +96743,25 @@ LIMIT: none.
 
 TEXT
 
-    The table is locked. Change the offer if you need to unlock it. That clears both confirms.
+    Trade
+
+END
+
+ID: mp.html.p13_js.1285.02
+
+SOURCE: src/p13.js line 1285
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1285. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Both of you confirm. Once either does, the sats and the items on the table stay put until the swap or a cancel. Changing an offer clears both confirms. Nothing moves until both purses still cover the offer.
 
 END
 
@@ -91089,7 +96779,7 @@ LIMIT: none.
 
 TEXT
 
-    You offer 
+    Both confirmed. Checking that the sats and the items are still in hand.
 
 END
 
@@ -91107,7 +96797,7 @@ LIMIT: none.
 
 TEXT
 
-    Theirs
+    The table is locked. Change the offer if you need to unlock it. That clears both confirms.
 
 END
 
@@ -91125,15 +96815,51 @@ LIMIT: none.
 
 TEXT
 
+    You offer 
+
+END
+
+ID: mp.html.p13_js.1289.01
+
+SOURCE: src/p13.js line 1289
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1289. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Theirs
+
+END
+
+ID: mp.html.p13_js.1290.01
+
+SOURCE: src/p13.js line 1290
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1290. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Nothing yet.
 
 END
 
-ID: mp.html.p13_js.1293.01
+ID: mp.html.p13_js.1295.01
 
-SOURCE: src/p13.js line 1293
+SOURCE: src/p13.js line 1295
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1293. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1295. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91147,11 +96873,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1303.01
+ID: mp.html.p13_js.1305.01
 
-SOURCE: src/p13.js line 1303
+SOURCE: src/p13.js line 1305
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1303. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1305. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91165,11 +96891,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1306.01
+ID: mp.html.p13_js.1308.01
 
-SOURCE: src/p13.js line 1306
+SOURCE: src/p13.js line 1308
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1306. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1308. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91183,11 +96909,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1306.02
+ID: mp.html.p13_js.1308.02
 
-SOURCE: src/p13.js line 1306
+SOURCE: src/p13.js line 1308
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1306. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1308. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91198,60 +96924,6 @@ LIMIT: none.
 TEXT
 
     Cancel
-
-END
-
-ID: mp.html.p13_js.1324.01
-
-SOURCE: src/p13.js line 1324
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1324. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Difficulty
-
-END
-
-ID: mp.html.p13_js.1324.01_2
-
-SOURCE: src/p13.js line 1324
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1324. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    In the game
-
-END
-
-ID: mp.html.p13_js.1325.01
-
-SOURCE: src/p13.js line 1325
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1325. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Monster health
 
 END
 
@@ -91269,15 +96941,69 @@ LIMIT: none.
 
 TEXT
 
+    Difficulty
+
+END
+
+ID: mp.html.p13_js.1326.01_2
+
+SOURCE: src/p13.js line 1326
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1326. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    In the game
+
+END
+
+ID: mp.html.p13_js.1327.01
+
+SOURCE: src/p13.js line 1327
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1327. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
+    Monster health
+
+END
+
+ID: mp.html.p13_js.1328.01
+
+SOURCE: src/p13.js line 1328
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1328. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Leave the game
 
 END
 
-ID: mp.html.p13_js.1332.01
+ID: mp.html.p13_js.1334.01
 
-SOURCE: src/p13.js line 1332
+SOURCE: src/p13.js line 1334
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1332. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1334. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91291,11 +97017,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1338.01
+ID: mp.html.p13_js.1340.01
 
-SOURCE: src/p13.js line 1338
+SOURCE: src/p13.js line 1340
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1338. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1340. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91309,11 +97035,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1342.01
+ID: mp.html.p13_js.1344.01
 
-SOURCE: src/p13.js line 1342
+SOURCE: src/p13.js line 1344
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1342. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1344. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91327,11 +97053,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1345.01
+ID: mp.html.p13_js.1347.01
 
-SOURCE: src/p13.js line 1345
+SOURCE: src/p13.js line 1347
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1345. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1347. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91345,11 +97071,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1345.02
+ID: mp.html.p13_js.1347.02
 
-SOURCE: src/p13.js line 1345
+SOURCE: src/p13.js line 1347
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1345. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1347. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91360,24 +97086,6 @@ LIMIT: none.
 TEXT
 
     Duel in the rig
-
-END
-
-ID: mp.html.p13_js.1346.01
-
-SOURCE: src/p13.js line 1346
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1346. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    Close the rig
 
 END
 
@@ -91395,15 +97103,33 @@ LIMIT: none.
 
 TEXT
 
+    Close the rig
+
+END
+
+ID: mp.html.p13_js.1350.01
+
+SOURCE: src/p13.js line 1350
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1350. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Go to the rig
 
 END
 
-ID: mp.html.p13_js.1353.01
+ID: mp.html.p13_js.1355.01
 
-SOURCE: src/p13.js line 1353
+SOURCE: src/p13.js line 1355
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1353. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1355. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91417,11 +97143,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1354.01
+ID: mp.html.p13_js.1356.01
 
-SOURCE: src/p13.js line 1354
+SOURCE: src/p13.js line 1356
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1354. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1356. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91432,24 +97158,6 @@ LIMIT: none.
 TEXT
 
     Just you so far. The game stays open; others will see it in the lobby.
-
-END
-
-ID: mp.html.p13_js.1363.01
-
-SOURCE: src/p13.js line 1363
-
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1363. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none.
-
-TEXT
-
-    <b
 
 END
 
@@ -91467,15 +97175,33 @@ LIMIT: none.
 
 TEXT
 
+    <b
+
+END
+
+ID: mp.html.p13_js.1367.01
+
+SOURCE: src/p13.js line 1367
+
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1367. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none.
+
+TEXT
+
     Level 
 
 END
 
-ID: mp.html.p13_js.1375.01
+ID: mp.html.p13_js.1377.01
 
-SOURCE: src/p13.js line 1375
+SOURCE: src/p13.js line 1377
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1375. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1377. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91489,11 +97215,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1378.01
+ID: mp.html.p13_js.1380.01
 
-SOURCE: src/p13.js line 1378
+SOURCE: src/p13.js line 1380
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1378. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1380. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91507,11 +97233,11 @@ TEXT
 
 END
 
-ID: mp.html.p13_js.1383.01
+ID: mp.html.p13_js.1385.01
 
-SOURCE: src/p13.js line 1383
+SOURCE: src/p13.js line 1385
 
-CONTEXT: Words inside a screen built by multiplayer, p13.js line 1383. Shown in both layouts.
+CONTEXT: Words inside a screen built by multiplayer, p13.js line 1385. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -91581,7 +97307,7 @@ END
 
 ## Dialogs
 
-ID: mp.mprecv.638.title
+ID: mp.mprecv.642.title
 
 SOURCE: src/p13.js line 240
 
@@ -91599,7 +97325,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.638.body
+ID: mp.mprecv.642.body
 
 SOURCE: src/p13.js line 240
 
@@ -91617,7 +97343,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.638.btn.01
+ID: mp.mprecv.642.btn.01
 
 SOURCE: src/p13.js line 240
 
@@ -91635,7 +97361,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.638.btn.02
+ID: mp.mprecv.642.btn.02
 
 SOURCE: src/p13.js line 240
 
@@ -91653,7 +97379,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.642.title
+ID: mp.mprecv.646.title
 
 SOURCE: src/p13.js line 300
 
@@ -91673,7 +97399,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.642.body
+ID: mp.mprecv.646.body
 
 SOURCE: src/p13.js line 300
 
@@ -91694,7 +97420,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.642.btn.01
+ID: mp.mprecv.646.btn.01
 
 SOURCE: src/p13.js line 302
 
@@ -91712,7 +97438,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.642.btn.02
+ID: mp.mprecv.646.btn.02
 
 SOURCE: src/p13.js line 302
 
@@ -91730,7 +97456,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.643.title
+ID: mp.mprecv.647.title
 
 SOURCE: src/p13.js line 327
 
@@ -91748,7 +97474,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.643.body
+ID: mp.mprecv.647.body
 
 SOURCE: src/p13.js line 327
 
@@ -91770,7 +97496,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.643.btn.01
+ID: mp.mprecv.647.btn.01
 
 SOURCE: src/p13.js line 327
 
@@ -91788,7 +97514,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.644.title
+ID: mp.mprecv.648.title
 
 SOURCE: src/p13.js line 335
 
@@ -91806,7 +97532,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.644.body
+ID: mp.mprecv.648.body
 
 SOURCE: src/p13.js line 335
 
@@ -91824,7 +97550,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.644.btn.01
+ID: mp.mprecv.648.btn.01
 
 SOURCE: src/p13.js line 335
 
@@ -91842,7 +97568,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.645.title
+ID: mp.mprecv.649.title
 
 SOURCE: src/p13.js line 339
 
@@ -91860,7 +97586,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.645.btn.01
+ID: mp.mprecv.649.btn.01
 
 SOURCE: src/p13.js line 339
 
@@ -91878,9 +97604,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.653.title
+ID: mp.mpsimmsg.657.title
 
-SOURCE: src/p13.js line 866
+SOURCE: src/p13.js line 867
 
 CONTEXT: Dialog title, opened from mpSimMsg. The body is the next entry. Shown in both layouts.
 
@@ -91896,9 +97622,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.653.body_b01
+ID: mp.mpsimmsg.657.body_b01
 
-SOURCE: src/p13.js line 867
+SOURCE: src/p13.js line 868
 
 CONTEXT: Dialog body under the title "The rig is booked", from mpSimMsg. Buttons come after the body. Branch 1 of 2. Shown in both layouts.
 
@@ -91916,9 +97642,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.653.body_b02
+ID: mp.mpsimmsg.657.body_b02
 
-SOURCE: src/p13.js line 868
+SOURCE: src/p13.js line 869
 
 CONTEXT: Dialog body under the title "The rig is booked", from mpSimMsg. Buttons come after the body. Branch 2 of 2. Shown in both layouts.
 
@@ -91936,9 +97662,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.653.btn.01
+ID: mp.mpsimmsg.657.btn.01
 
-SOURCE: src/p13.js line 869
+SOURCE: src/p13.js line 870
 
 CONTEXT: A button on the dialog "The rig is booked". Shown in both layouts.
 
@@ -91954,9 +97680,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.653.btn.02
+ID: mp.mpsimmsg.657.btn.02
 
-SOURCE: src/p13.js line 869
+SOURCE: src/p13.js line 870
 
 CONTEXT: A button on the dialog "The rig is booked". Shown in both layouts.
 
@@ -91972,9 +97698,9 @@ TEXT
 
 END
 
-ID: mp.mpgameinvite.656.title
+ID: mp.mpgameinvite.660.title
 
-SOURCE: src/p13.js line 971
+SOURCE: src/p13.js line 972
 
 CONTEXT: Dialog title, opened from mpGameInvite. The body is the next entry. Shown in both layouts.
 
@@ -91993,9 +97719,9 @@ TEXT
 
 END
 
-ID: mp.mpgameinvite.656.body
+ID: mp.mpgameinvite.660.body
 
-SOURCE: src/p13.js line 972
+SOURCE: src/p13.js line 973
 
 CONTEXT: Dialog body under the title "{value} asks you into {value_2}", from mpGameInvite. Buttons come after the body. Shown in both layouts.
 
@@ -92014,9 +97740,9 @@ TEXT
 
 END
 
-ID: mp.mpgameinvite.656.btn.01
+ID: mp.mpgameinvite.660.btn.01
 
-SOURCE: src/p13.js line 973
+SOURCE: src/p13.js line 974
 
 CONTEXT: A button on the dialog "{value} asks you into {value_2}". Shown in both layouts.
 
@@ -92032,9 +97758,9 @@ TEXT
 
 END
 
-ID: mp.mpgameinvite.656.btn.02
+ID: mp.mpgameinvite.660.btn.02
 
-SOURCE: src/p13.js line 976
+SOURCE: src/p13.js line 977
 
 CONTEXT: A button on the dialog "{value} asks you into {value_2}". Shown in both layouts.
 
@@ -92050,9 +97776,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.670.title
+ID: mp.mpclick.674.title
 
-SOURCE: src/p13.js line 1439
+SOURCE: src/p13.js line 1441
 
 CONTEXT: Dialog title, opened from mpClick. The body is the next entry. Shown in both layouts.
 
@@ -92068,9 +97794,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.670.body
+ID: mp.mpclick.674.body
 
-SOURCE: src/p13.js line 1439
+SOURCE: src/p13.js line 1441
 
 CONTEXT: Dialog body under the title "Leave this game?", from mpClick. Buttons come after the body. Shown in both layouts.
 
@@ -92086,9 +97812,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.670.btn.01
+ID: mp.mpclick.674.btn.01
 
-SOURCE: src/p13.js line 1440
+SOURCE: src/p13.js line 1442
 
 CONTEXT: A button on the dialog "Leave this game?". Shown in both layouts.
 
@@ -92104,9 +97830,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.670.btn.02
+ID: mp.mpclick.674.btn.02
 
-SOURCE: src/p13.js line 1440
+SOURCE: src/p13.js line 1442
 
 CONTEXT: A button on the dialog "Leave this game?". Shown in both layouts.
 
@@ -92122,9 +97848,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.673.title
+ID: mp.mpclick.677.title
 
-SOURCE: src/p13.js line 1471
+SOURCE: src/p13.js line 1473
 
 CONTEXT: Dialog title, opened from mpClick. The body is the next entry. Shown in both layouts.
 
@@ -92140,9 +97866,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.673.body
+ID: mp.mpclick.677.body
 
-SOURCE: src/p13.js line 1472
+SOURCE: src/p13.js line 1474
 
 CONTEXT: Dialog body under the title "Declare against them?", from mpClick. Buttons come after the body. Shown in both layouts.
 
@@ -92160,9 +97886,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.673.btn.01
+ID: mp.mpclick.677.btn.01
 
-SOURCE: src/p13.js line 1474
+SOURCE: src/p13.js line 1476
 
 CONTEXT: A button on the dialog "Declare against them?". Shown in both layouts.
 
@@ -92178,9 +97904,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.673.btn.02
+ID: mp.mpclick.677.btn.02
 
-SOURCE: src/p13.js line 1474
+SOURCE: src/p13.js line 1476
 
 CONTEXT: A button on the dialog "Declare against them?". Shown in both layouts.
 
@@ -92198,7 +97924,7 @@ END
 
 ## Messages
 
-ID: mp.mprecv.639
+ID: mp.mprecv.643
 
 SOURCE: src/p13.js line 272
 
@@ -92216,7 +97942,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.640
+ID: mp.mprecv.644
 
 SOURCE: src/p13.js line 276
 
@@ -92240,7 +97966,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.647
+ID: mp.mprecv.651
 
 SOURCE: src/p13.js line 346
 
@@ -92261,9 +97987,9 @@ TEXT
 
 END
 
-ID: mp.mpportalblocked.652
+ID: mp.mpportalblocked.656
 
-SOURCE: src/p13.js line 825
+SOURCE: src/p13.js line 826
 
 CONTEXT: Toast from mpPortalBlocked. It appears in the corner and fades. Shown in both layouts.
 
@@ -92279,9 +98005,9 @@ TEXT
 
 END
 
-ID: mp.mpsimmsg.654
+ID: mp.mpsimmsg.658
 
-SOURCE: src/p13.js line 871
+SOURCE: src/p13.js line 872
 
 CONTEXT: Toast from mpSimMsg. It appears in the corner and fades. Shown in both layouts.
 
@@ -92299,9 +98025,9 @@ TEXT
 
 END
 
-ID: mp.mpfriendact.655
+ID: mp.mpfriendact.659
 
-SOURCE: src/p13.js line 947
+SOURCE: src/p13.js line 948
 
 CONTEXT: Toast from mpFriendAct. It appears in the corner and fades. Shown in both layouts.
 
@@ -92317,9 +98043,9 @@ TEXT
 
 END
 
-ID: mp.mpwhisperlog.657
+ID: mp.mpwhisperlog.661
 
-SOURCE: src/p13.js line 984
+SOURCE: src/p13.js line 985
 
 CONTEXT: Toast from mpWhisperLog. It appears in the corner and fades. Shown in both layouts.
 
@@ -92335,9 +98061,9 @@ TEXT
 
 END
 
-ID: mp.tradelocked.659
+ID: mp.tradelocked.663
 
-SOURCE: src/p13.js line 1153
+SOURCE: src/p13.js line 1155
 
 CONTEXT: Toast from tradeLocked. It appears in the corner and fades. Shown in both layouts.
 
@@ -92353,9 +98079,9 @@ TEXT
 
 END
 
-ID: mp.spendsats.660
+ID: mp.spendsats.664
 
-SOURCE: src/p13.js line 1173
+SOURCE: src/p13.js line 1175
 
 CONTEXT: Toast from spendSats. It appears in the corner and fades. Shown in both layouts.
 
@@ -92371,9 +98097,9 @@ TEXT
 
 END
 
-ID: mp.mptradeapply.661
+ID: mp.mptradeapply.665
 
-SOURCE: src/p13.js line 1223
+SOURCE: src/p13.js line 1225
 
 CONTEXT: Toast from mpTradeApply. It appears in the corner and fades. Shown in both layouts.
 
@@ -92389,9 +98115,9 @@ TEXT
 
 END
 
-ID: mp.mptradeapply.662
+ID: mp.mptradeapply.666
 
-SOURCE: src/p13.js line 1238
+SOURCE: src/p13.js line 1240
 
 CONTEXT: Toast from mpTradeApply. It appears in the corner and fades. Shown in both layouts.
 
@@ -92407,9 +98133,9 @@ TEXT
 
 END
 
-ID: mp.mptradeapply.663
+ID: mp.mptradeapply.667
 
-SOURCE: src/p13.js line 1248
+SOURCE: src/p13.js line 1250
 
 CONTEXT: Toast from mpTradeApply. It appears in the corner and fades. Shown in both layouts.
 
@@ -92425,9 +98151,9 @@ TEXT
 
 END
 
-ID: mp.mptrademsg.664
+ID: mp.mptrademsg.668
 
-SOURCE: src/p13.js line 1254
+SOURCE: src/p13.js line 1256
 
 CONTEXT: Toast from mpTradeMsg. It appears in the corner and fades. Shown in both layouts.
 
@@ -92443,9 +98169,9 @@ TEXT
 
 END
 
-ID: mp.mptrademsg.665_b01
+ID: mp.mptrademsg.669_b01
 
-SOURCE: src/p13.js line 1260
+SOURCE: src/p13.js line 1262
 
 CONTEXT: Toast from mpTradeMsg. It appears in the corner and fades. Branch 1 of 3. Shown in both layouts.
 
@@ -92461,9 +98187,9 @@ TEXT
 
 END
 
-ID: mp.mptrademsg.665_b02
+ID: mp.mptrademsg.669_b02
 
-SOURCE: src/p13.js line 1260
+SOURCE: src/p13.js line 1262
 
 CONTEXT: Toast from mpTradeMsg. It appears in the corner and fades. Branch 2 of 3. Shown in both layouts.
 
@@ -92479,9 +98205,9 @@ TEXT
 
 END
 
-ID: mp.mptrademsg.665_b03
+ID: mp.mptrademsg.669_b03
 
-SOURCE: src/p13.js line 1260
+SOURCE: src/p13.js line 1262
 
 CONTEXT: Toast from mpTradeMsg. It appears in the corner and fades. Branch 3 of 3. Shown in both layouts.
 
@@ -92497,63 +98223,9 @@ TEXT
 
 END
 
-ID: mp.mpclick.667
-
-SOURCE: src/p13.js line 1400
-
-CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    That did not go through.
-
-END
-
-ID: mp.mpclick.668
-
-SOURCE: src/p13.js line 1409
-
-CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    That did not go through.
-
-END
-
-ID: mp.mpclick.669
-
-SOURCE: src/p13.js line 1420
-
-CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
-
-TEXT
-
-    That did not go through.
-
-END
-
 ID: mp.mpclick.671
 
-SOURCE: src/p13.js line 1454
+SOURCE: src/p13.js line 1402
 
 CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
 
@@ -92565,13 +98237,49 @@ LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fade
 
 TEXT
 
-    The table is locked. Change the offer to unlock it.
+    That did not go through.
 
 END
 
 ID: mp.mpclick.672
 
-SOURCE: src/p13.js line 1460
+SOURCE: src/p13.js line 1411
+
+CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    That did not go through.
+
+END
+
+ID: mp.mpclick.673
+
+SOURCE: src/p13.js line 1422
+
+CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    That did not go through.
+
+END
+
+ID: mp.mpclick.675
+
+SOURCE: src/p13.js line 1456
 
 CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
 
@@ -92587,9 +98295,27 @@ TEXT
 
 END
 
-ID: mp.mpvoicestart.675
+ID: mp.mpclick.676
 
-SOURCE: src/p13.js line 1637
+SOURCE: src/p13.js line 1462
+
+CONTEXT: Toast from mpClick. It appears in the corner and fades. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. A toast in the corner log, about 156 pixels wide. It wraps and fades after a few seconds.
+
+TEXT
+
+    The table is locked. Change the offer to unlock it.
+
+END
+
+ID: mp.mpvoicestart.679
+
+SOURCE: src/p13.js line 1639
 
 CONTEXT: Toast from mpVoiceStart. It appears in the corner and fades. Shown in both layouts.
 
@@ -92605,9 +98331,9 @@ TEXT
 
 END
 
-ID: mp.mpvoicestart.676
+ID: mp.mpvoicestart.680
 
-SOURCE: src/p13.js line 1641
+SOURCE: src/p13.js line 1643
 
 CONTEXT: Toast from mpVoiceStart. It appears in the corner and fades. Shown in both layouts.
 
@@ -92623,9 +98349,9 @@ TEXT
 
 END
 
-ID: mp.mpvoicestart.677_b01
+ID: mp.mpvoicestart.681_b01
 
-SOURCE: src/p13.js line 1649
+SOURCE: src/p13.js line 1651
 
 CONTEXT: Toast from mpVoiceStart. It appears in the corner and fades. Branch 1 of 2. Shown in both layouts.
 
@@ -92641,9 +98367,9 @@ TEXT
 
 END
 
-ID: mp.mpvoicestart.677_b02
+ID: mp.mpvoicestart.681_b02
 
-SOURCE: src/p13.js line 1649
+SOURCE: src/p13.js line 1651
 
 CONTEXT: Toast from mpVoiceStart. It appears in the corner and fades. Branch 2 of 2. Shown in both layouts.
 
@@ -92659,9 +98385,9 @@ TEXT
 
 END
 
-ID: mp.mpvoicestart.678
+ID: mp.mpvoicestart.682
 
-SOURCE: src/p13.js line 1657
+SOURCE: src/p13.js line 1659
 
 CONTEXT: Toast from mpVoiceStart. It appears in the corner and fades. Shown in both layouts.
 
@@ -92677,9 +98403,9 @@ TEXT
 
 END
 
-ID: mp.mpmute.679
+ID: mp.mpmute.683
 
-SOURCE: src/p13.js line 1774
+SOURCE: src/p13.js line 1776
 
 CONTEXT: Toast from mpMute. It appears in the corner and fades. Shown in both layouts.
 
@@ -92697,9 +98423,9 @@ TEXT
 
 END
 
-ID: mp.mpmictoggle.680
+ID: mp.mpmictoggle.684
 
-SOURCE: src/p13.js line 1828
+SOURCE: src/p13.js line 1830
 
 CONTEXT: Toast from mpMicToggle. It appears in the corner and fades. Shown in both layouts.
 
@@ -92717,7 +98443,7 @@ END
 
 ## Floating text
 
-ID: mp.mprecv.646
+ID: mp.mprecv.650
 
 SOURCE: src/p13.js line 344
 
@@ -92737,7 +98463,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.648
+ID: mp.mprecv.652
 
 SOURCE: src/p13.js line 352
 
@@ -92755,7 +98481,7 @@ TEXT
 
 END
 
-ID: mp.mprecv.649
+ID: mp.mprecv.653
 
 SOURCE: src/p13.js line 382
 
@@ -92939,11 +98665,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.880.103
+ID: mp.line.p13_js.881.103
 
-SOURCE: src/p13.js line 880
+SOURCE: src/p13.js line 881
 
-CONTEXT: Player-facing line in p13.js at line 880. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 881. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -92957,11 +98683,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.883.16
+ID: mp.line.p13_js.884.16
 
-SOURCE: src/p13.js line 883
+SOURCE: src/p13.js line 884
 
-CONTEXT: Player-facing line in p13.js at line 883. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 884. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -92975,11 +98701,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.883.52
+ID: mp.line.p13_js.884.52
 
-SOURCE: src/p13.js line 883
+SOURCE: src/p13.js line 884
 
-CONTEXT: Player-facing line in p13.js at line 883. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 884. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -92993,11 +98719,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.887.43
+ID: mp.line.p13_js.888.43
 
-SOURCE: src/p13.js line 887
+SOURCE: src/p13.js line 888
 
-CONTEXT: Player-facing line in p13.js at line 887. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 888. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93011,47 +98737,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.956.54
+ID: mp.line.p13_js.957.54
 
-SOURCE: src/p13.js line 956
+SOURCE: src/p13.js line 957
 
-CONTEXT: Player-facing line in p13.js at line 956. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    ” is locked
-
-END
-
-ID: mp.line.p13_js.956.69
-
-SOURCE: src/p13.js line 956
-
-CONTEXT: Player-facing line in p13.js at line 956. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    It needs a password.
-
-END
-
-ID: mp.line.p13_js.974.46
-
-SOURCE: src/p13.js line 974
-
-CONTEXT: Player-facing line in p13.js at line 974. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 957. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93065,11 +98755,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.974.61
+ID: mp.line.p13_js.957.69
 
-SOURCE: src/p13.js line 974
+SOURCE: src/p13.js line 957
 
-CONTEXT: Player-facing line in p13.js at line 974. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 957. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93083,11 +98773,47 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.998.38
+ID: mp.line.p13_js.975.46
 
-SOURCE: src/p13.js line 998
+SOURCE: src/p13.js line 975
 
-CONTEXT: Player-facing line in p13.js at line 998. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 975. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    ” is locked
+
+END
+
+ID: mp.line.p13_js.975.61
+
+SOURCE: src/p13.js line 975
+
+CONTEXT: Player-facing line in p13.js at line 975. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
+    It needs a password.
+
+END
+
+ID: mp.line.p13_js.999.38
+
+SOURCE: src/p13.js line 999
+
+CONTEXT: Player-facing line in p13.js at line 999. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93101,25 +98827,7 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1024.37
-
-SOURCE: src/p13.js line 1024
-
-CONTEXT: Player-facing line in p13.js at line 1024. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Asked. Waiting on them.
-
-END
-
-ID: mp.line.p13_js.1025.32
+ID: mp.line.p13_js.1025.37
 
 SOURCE: src/p13.js line 1025
 
@@ -93133,11 +98841,11 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
-    Asked to be your friend.
+    Asked. Waiting on them.
 
 END
 
-ID: mp.line.p13_js.1026.37
+ID: mp.line.p13_js.1026.32
 
 SOURCE: src/p13.js line 1026
 
@@ -93151,15 +98859,33 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Asked to be your friend.
+
+END
+
+ID: mp.line.p13_js.1027.37
+
+SOURCE: src/p13.js line 1027
+
+CONTEXT: Player-facing line in p13.js at line 1027. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Blocked. They are not told.
 
 END
 
-ID: mp.line.p13_js.1028.24
+ID: mp.line.p13_js.1029.24
 
-SOURCE: src/p13.js line 1028
+SOURCE: src/p13.js line 1029
 
-CONTEXT: Player-facing line in p13.js at line 1028. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1029. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93173,11 +98899,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1029.38
+ID: mp.line.p13_js.1030.38
 
-SOURCE: src/p13.js line 1029
+SOURCE: src/p13.js line 1030
 
-CONTEXT: Player-facing line in p13.js at line 1029. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1030. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93191,11 +98917,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1029.53
+ID: mp.line.p13_js.1030.53
 
-SOURCE: src/p13.js line 1029
+SOURCE: src/p13.js line 1030
 
-CONTEXT: Player-facing line in p13.js at line 1029. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1030. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93209,11 +98935,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1031.37
+ID: mp.line.p13_js.1032.37
 
-SOURCE: src/p13.js line 1031
+SOURCE: src/p13.js line 1032
 
-CONTEXT: Player-facing line in p13.js at line 1031. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1032. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93227,11 +98953,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1070.26
+ID: mp.line.p13_js.1071.26
 
-SOURCE: src/p13.js line 1070
+SOURCE: src/p13.js line 1071
 
-CONTEXT: Player-facing line in p13.js at line 1070. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1071. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93245,11 +98971,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1070.48
+ID: mp.line.p13_js.1071.48
 
-SOURCE: src/p13.js line 1070
+SOURCE: src/p13.js line 1071
 
-CONTEXT: Player-facing line in p13.js at line 1070. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1071. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93263,11 +98989,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1070.69
+ID: mp.line.p13_js.1071.69
 
-SOURCE: src/p13.js line 1070
+SOURCE: src/p13.js line 1071
 
-CONTEXT: Player-facing line in p13.js at line 1070. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1071. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93281,11 +99007,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1096.44
+ID: mp.line.p13_js.1097.44
 
-SOURCE: src/p13.js line 1096
+SOURCE: src/p13.js line 1097
 
-CONTEXT: Player-facing line in p13.js at line 1096. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1097. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93296,24 +99022,6 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 TEXT
 
     Join
-
-END
-
-ID: mp.line.p13_js.1114.9
-
-SOURCE: src/p13.js line 1114
-
-CONTEXT: Player-facing line in p13.js at line 1114. Shown in both layouts.
-
-MODE: both. Shown in both layouts.
-
-PLACEHOLDERS: none
-
-LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
-
-TEXT
-
-    Monsters as the game was written. Start here.
 
 END
 
@@ -93331,15 +99039,33 @@ LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog,
 
 TEXT
 
+    Monsters as the game was written. Start here.
+
+END
+
+ID: mp.line.p13_js.1116.9
+
+SOURCE: src/p13.js line 1116
+
+CONTEXT: Player-facing line in p13.js at line 1116. Shown in both layouts.
+
+MODE: both. Shown in both layouts.
+
+PLACEHOLDERS: none
+
+LIMIT: none. Shown to the player. If it is a toast, it fades; if it is a dialog, it waits.
+
+TEXT
+
     Monsters with 
 
 END
 
-ID: mp.line.p13_js.1115.35
+ID: mp.line.p13_js.1116.35
 
-SOURCE: src/p13.js line 1115
+SOURCE: src/p13.js line 1116
 
-CONTEXT: Player-facing line in p13.js at line 1115. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1116. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93353,11 +99079,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1115.70
+ID: mp.line.p13_js.1116.70
 
-SOURCE: src/p13.js line 1115
+SOURCE: src/p13.js line 1116
 
-CONTEXT: Player-facing line in p13.js at line 1115. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1116. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93371,11 +99097,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1115.105
+ID: mp.line.p13_js.1116.105
 
-SOURCE: src/p13.js line 1115
+SOURCE: src/p13.js line 1116
 
-CONTEXT: Player-facing line in p13.js at line 1115. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1116. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93389,11 +99115,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1253.50
+ID: mp.line.p13_js.1255.50
 
-SOURCE: src/p13.js line 1253
+SOURCE: src/p13.js line 1255
 
-CONTEXT: Player-facing line in p13.js at line 1253. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1255. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93407,11 +99133,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1286.86
+ID: mp.line.p13_js.1288.86
 
-SOURCE: src/p13.js line 1286
+SOURCE: src/p13.js line 1288
 
-CONTEXT: Player-facing line in p13.js at line 1286. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1288. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93425,11 +99151,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1290.104
+ID: mp.line.p13_js.1292.104
 
-SOURCE: src/p13.js line 1290
+SOURCE: src/p13.js line 1292
 
-CONTEXT: Player-facing line in p13.js at line 1290. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1292. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93443,11 +99169,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1300.138
+ID: mp.line.p13_js.1302.138
 
-SOURCE: src/p13.js line 1300
+SOURCE: src/p13.js line 1302
 
-CONTEXT: Player-facing line in p13.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1302. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93461,11 +99187,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1300.182
+ID: mp.line.p13_js.1302.182
 
-SOURCE: src/p13.js line 1300
+SOURCE: src/p13.js line 1302
 
-CONTEXT: Player-facing line in p13.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1302. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93479,11 +99205,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1300.211
+ID: mp.line.p13_js.1302.211
 
-SOURCE: src/p13.js line 1300
+SOURCE: src/p13.js line 1302
 
-CONTEXT: Player-facing line in p13.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1302. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93497,11 +99223,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1300.234
+ID: mp.line.p13_js.1302.234
 
-SOURCE: src/p13.js line 1300
+SOURCE: src/p13.js line 1302
 
-CONTEXT: Player-facing line in p13.js at line 1300. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1302. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93515,11 +99241,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1304.96
+ID: mp.line.p13_js.1306.96
 
-SOURCE: src/p13.js line 1304
+SOURCE: src/p13.js line 1306
 
-CONTEXT: Player-facing line in p13.js at line 1304. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1306. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93533,11 +99259,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1306.82
+ID: mp.line.p13_js.1308.82
 
-SOURCE: src/p13.js line 1306
+SOURCE: src/p13.js line 1308
 
-CONTEXT: Player-facing line in p13.js at line 1306. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1308. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93551,11 +99277,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1306.103
+ID: mp.line.p13_js.1308.103
 
-SOURCE: src/p13.js line 1306
+SOURCE: src/p13.js line 1308
 
-CONTEXT: Player-facing line in p13.js at line 1306. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1308. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93569,11 +99295,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1327.88
+ID: mp.line.p13_js.1329.88
 
-SOURCE: src/p13.js line 1327
+SOURCE: src/p13.js line 1329
 
-CONTEXT: Player-facing line in p13.js at line 1327. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1329. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93587,11 +99313,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1327.106
+ID: mp.line.p13_js.1329.106
 
-SOURCE: src/p13.js line 1327
+SOURCE: src/p13.js line 1329
 
-CONTEXT: Player-facing line in p13.js at line 1327. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1329. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93605,11 +99331,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1339.147
+ID: mp.line.p13_js.1341.147
 
-SOURCE: src/p13.js line 1339
+SOURCE: src/p13.js line 1341
 
-CONTEXT: Player-facing line in p13.js at line 1339. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1341. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93623,11 +99349,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1339.158
+ID: mp.line.p13_js.1341.158
 
-SOURCE: src/p13.js line 1339
+SOURCE: src/p13.js line 1341
 
-CONTEXT: Player-facing line in p13.js at line 1339. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1341. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93641,11 +99367,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1340.124
+ID: mp.line.p13_js.1342.124
 
-SOURCE: src/p13.js line 1340
+SOURCE: src/p13.js line 1342
 
-CONTEXT: Player-facing line in p13.js at line 1340. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1342. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93659,11 +99385,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1340.139
+ID: mp.line.p13_js.1342.139
 
-SOURCE: src/p13.js line 1340
+SOURCE: src/p13.js line 1342
 
-CONTEXT: Player-facing line in p13.js at line 1340. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1342. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93677,11 +99403,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1363.115
+ID: mp.line.p13_js.1365.115
 
-SOURCE: src/p13.js line 1363
+SOURCE: src/p13.js line 1365
 
-CONTEXT: Player-facing line in p13.js at line 1363. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1365. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93695,11 +99421,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1367.118
+ID: mp.line.p13_js.1369.118
 
-SOURCE: src/p13.js line 1367
+SOURCE: src/p13.js line 1369
 
-CONTEXT: Player-facing line in p13.js at line 1367. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1369. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93713,11 +99439,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1367.129
+ID: mp.line.p13_js.1369.129
 
-SOURCE: src/p13.js line 1367
+SOURCE: src/p13.js line 1369
 
-CONTEXT: Player-facing line in p13.js at line 1367. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1369. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93731,11 +99457,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1426.32
+ID: mp.line.p13_js.1428.32
 
-SOURCE: src/p13.js line 1426
+SOURCE: src/p13.js line 1428
 
-CONTEXT: Player-facing line in p13.js at line 1426. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1428. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93749,11 +99475,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1426.47
+ID: mp.line.p13_js.1428.47
 
-SOURCE: src/p13.js line 1426
+SOURCE: src/p13.js line 1428
 
-CONTEXT: Player-facing line in p13.js at line 1426. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1428. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93767,11 +99493,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1499.89
+ID: mp.line.p13_js.1501.89
 
-SOURCE: src/p13.js line 1499
+SOURCE: src/p13.js line 1501
 
-CONTEXT: Player-facing line in p13.js at line 1499. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1501. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93785,11 +99511,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1588.17
+ID: mp.line.p13_js.1590.17
 
-SOURCE: src/p13.js line 1588
+SOURCE: src/p13.js line 1590
 
-CONTEXT: Player-facing line in p13.js at line 1588. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1590. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93805,11 +99531,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1588.68
+ID: mp.line.p13_js.1590.68
 
-SOURCE: src/p13.js line 1588
+SOURCE: src/p13.js line 1590
 
-CONTEXT: Player-facing line in p13.js at line 1588. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1590. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93824,11 +99550,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1588.96
+ID: mp.line.p13_js.1590.96
 
-SOURCE: src/p13.js line 1588
+SOURCE: src/p13.js line 1590
 
-CONTEXT: Player-facing line in p13.js at line 1588. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1590. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93843,11 +99569,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1589.7
+ID: mp.line.p13_js.1591.7
 
-SOURCE: src/p13.js line 1589
+SOURCE: src/p13.js line 1591
 
-CONTEXT: Player-facing line in p13.js at line 1589. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1591. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93863,11 +99589,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1589.52
+ID: mp.line.p13_js.1591.52
 
-SOURCE: src/p13.js line 1589
+SOURCE: src/p13.js line 1591
 
-CONTEXT: Player-facing line in p13.js at line 1589. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1591. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93882,11 +99608,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1600.50
+ID: mp.line.p13_js.1602.50
 
-SOURCE: src/p13.js line 1600
+SOURCE: src/p13.js line 1602
 
-CONTEXT: Player-facing line in p13.js at line 1600. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1602. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93900,11 +99626,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1649.27
+ID: mp.line.p13_js.1651.27
 
-SOURCE: src/p13.js line 1649
+SOURCE: src/p13.js line 1651
 
-CONTEXT: Player-facing line in p13.js at line 1649. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1651. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93918,11 +99644,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1804.19
+ID: mp.line.p13_js.1806.19
 
-SOURCE: src/p13.js line 1804
+SOURCE: src/p13.js line 1806
 
-CONTEXT: Player-facing line in p13.js at line 1804. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1806. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 
@@ -93936,11 +99662,11 @@ TEXT
 
 END
 
-ID: mp.line.p13_js.1805.19
+ID: mp.line.p13_js.1807.19
 
-SOURCE: src/p13.js line 1805
+SOURCE: src/p13.js line 1807
 
-CONTEXT: Player-facing line in p13.js at line 1805. Shown in both layouts.
+CONTEXT: Player-facing line in p13.js at line 1807. Shown in both layouts.
 
 MODE: both. Shown in both layouts.
 

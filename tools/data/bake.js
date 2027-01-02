@@ -441,6 +441,9 @@ function skills() {
     if (r.kind === 'aura') s.aura = 1;
     for (const k of ['cost', 'cd']) { const v = num(r, k, file); if (v !== undefined) s[k] = v; }
     s.dt = r.desc;
+    /* syn: Diablo-style synergies, "row:pct,row:pct" -- each hard point in that row of the
+       same class adds pct% to this skill. Checked against the sheet once every row is read. */
+    if (r.syn && r.syn.trim()) s.syn = r.syn.split(',').map(x => { const m = /^\s*(\d+)\s*:\s*(\d+(?:\.\d+)?)\s*$/.exec(x); if (!m) throw new Error(`${where}: syn "${x}" should be row:pct`); const k = Number(m[1]) - 1; if (k < 0 || k > 14 || k === Number(r.row) - 1) throw new Error(`${where}: syn row ${m[1]}`); return [k, Number(m[2])]; });
     const names = new Set(), parts = [], rawParts = [];
     for (const piece of r.calc.split(';').map(x => x.trim()).filter(Boolean)) {
       const eq = piece.indexOf('=');
@@ -461,6 +464,7 @@ function skills() {
   const j = JSON.stringify;
   const lines = Object.entries(CLS).map(([id, c]) => {
     if (c.sk.length !== 15) throw new Error(`data/skills.tsv: ${id} has ${c.sk.length} skills, not 15`);
+    for (const s of c.sk) for (const [k] of s.syn || []) if (!c.sk[k]) throw new Error(`data/skills.tsv: ${id} ${s.n} syn names row ${k + 1}, which does not exist`);
     const head = Object.entries(c).filter(([k]) => k !== 'sk').map(([k, v]) => k + ':' + j(v));
     head.splice(5, 0, `hp:FORMULAS.cls.${id}.hp`, `hpL:FORMULAS.cls.${id}.hpL`);
     const sk = c.sk.map(s => ' {' + Object.entries(s).map(([k, v]) => k + ':' + (k === 'dv' || k === 'f' ? v : j(v))).join(',') + '}');
