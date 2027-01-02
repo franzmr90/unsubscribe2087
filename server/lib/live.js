@@ -917,7 +917,7 @@ const HANDLERS = {
     const g = gameOf(p);
     if (!g) return;
     const zi = m.zi | 0;
-    if (zi !== m.zi || zi < 0 || zi > 63) return;
+    if (zi !== m.zi || zi < 0 || zi > 255) return;
     const tier = Math.max(0, Math.min(30, m.tier | 0));
     const fresh = m.fresh ? 1 : 0;
     if (fresh && !rate(p, 'mapfresh', 8, 60000)) return sys(p, 'That district was just redrawn. Give it a moment.');

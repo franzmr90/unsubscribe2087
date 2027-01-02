@@ -172,7 +172,8 @@ await clearUI(p);
 const moor=await p.evaluate(()=>{__g.setMode('play');const s=__g.G.sats,sl=__g.P.slow;const ok=__g.scLine('operation crawl');const ok2=__g.scLine('show me the stipend');return {ok,ok2,sats:__g.G.sats,slow:__g.P.slow,s,sl,boss:!!__g.W.z.boss,town:!!__g.W.z.town}});
 check('a district does not hear the lines',moor.ok===false&&moor.ok2===false&&moor.sats===moor.s&&moor.slow===moor.sl,moor);
 
-await p.evaluate(()=>__g.enter(5));
+/* the Regional Office is its own lair since the connected world */
+await p.evaluate(()=>__g.enter(43));
 await clearUI(p);
 const boss=await p.evaluate(()=>{__g.setMode('play');__g.P.slow=0;const s=__g.G.sats;const ok=__g.scLine('show me the stipend');const ok2=__g.scLine('operation crawl');return {ok,ok2,boss:!!__g.W.z.boss,sats:__g.G.sats,slow:__g.P.slow,s}});
 check('a boss room does not hear the lines',boss.boss&&boss.ok===false&&boss.ok2===false&&boss.sats===boss.s&&!(boss.slow>0),boss);

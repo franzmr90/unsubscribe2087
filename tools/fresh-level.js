@@ -25,12 +25,12 @@ await p.waitForTimeout(150);
 await p.evaluate(()=>{const d=document.getElementById('dlg');if(d&&!d.hidden){const x=d.querySelector('#dBtns button:not([disabled])');x&&x.click()};__g.setMode('play')});
 
 const scaled=await p.evaluate(()=>{
-  __g.G.lvl=8;__g.G.unlocked=5;__g.OPT.dyn=true;
+  __g.G.lvl=8;__g.G.unlocked=5;__g.G.wp=[34,2,3,4,5];/* waypoints since the connected world */__g.OPT.dyn=true;
   __g.openSheet('travel',{only:['travel'],gFresh:1});
   document.querySelector('[data-gact="6"]').click();
   const more=document.getElementById('sheetIn').innerText;
   document.querySelector('[data-gact="1"]').click();
-  const row=n=>[...document.querySelectorAll('[data-go]')].find(e=>e.querySelector('b').textContent===n).innerText;
+  const row=n=>[...document.querySelectorAll('[data-go]')].find(e=>e.querySelector('b').textContent.startsWith(n)).innerText;
   const para=[...document.querySelectorAll('#sheetIn p')].find(e=>/12 to 38/.test(e.textContent));
   if(para)para.scrollIntoView({block:'center'});
   return {more,moors:row('The Parcel Moors'),cathedral:row('The Glass Cathedral')};

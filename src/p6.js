@@ -65,7 +65,7 @@ function beginDifficulty(d){
   G.diff=d;
   G.q={q1:0,q2:0,q3:0,q4:0,q5:0,q6:0,q7:0,q8:0,q9:0,q10:0};
   G.sq={};G.bk={};G.ez={};
-  G.unlocked=1;G.tier=0;G.zone=0;G.portal=null;
+  G.unlocked=1;G.wp=[];G.tier=0;G.zone=0;G.portal=null;
   G.act2=G.act3=G.act4=G.act5=false;
   G.bankXp=0;G.pre=0;G.preS=0;
   delete G.ending;delete G._cur;
@@ -188,7 +188,7 @@ GOSSIP.tam=['Tomatoes. Beans next. Nobody has corrected me yet.','You cannot mak
 /* ================= a town for each act, and open-air districts ================= */
 /* The act towns live in data/levels.tsv, baked to src/levels.js. */
 const FIRST={0:33,1:1,2:7,3:12,4:22,5:28};
-const actOf=zi=>{const z=ZONES[zi];return z.act||(z.sim||z.sub||z.secret||z.pre?0:zi>=28?5:zi>=22?4:zi>=12?3:zi>=7?2:1)};
+const actOf=zi=>{const z=ZONES[zi];if(!z)return 0;if(z.region!=null&&z.region!==zi)return actOf(z.region);return z.act||(z.sim||z.sub||z.secret||z.pre?0:zi>=28?5:zi>=22?4:zi>=12?3:zi>=7?2:1)};
 function heroAct(g){if(!g)return 1;return g.act5?5:g.act4?4:g.act3?3:g.act2?2:1}
 function heroDead(g){return !!(g&&g.hc&&g.hp<=0)}
 function actRoman(n){return ['I','II','III','IV','V'][(n||1)-1]||'I'}
@@ -230,14 +230,14 @@ function storyStep(){const sg=storyGate();if(sg)return sg;
   if(G.q.q5===3&&!G.q.q6)return{n:'Act I complete',d:'Speak to Gramps in '+ZONES[HT()].n+' to begin Act II'};
   if(G.q.q5===3&&!G.act2)return{n:'Act I complete',d:'Take the Transit Gate to The Landing to begin Act II'};
   if(G.q.q10===3&&!G.q.q11)return{n:'Act II complete',d:'Speak to Gramps in '+ZONES[HT()].n+' to begin Act III'};
-  if(G.q.q10===3&&!G.act3)return{n:'Act II complete',d:'Take the Transit Gate to The Antechamber to begin Act III'};
+  if(G.q.q10===3&&!G.act3)return{n:'Act II complete',d:'Take the Transit Gate to Constitution Avenue to begin Act III'};
   for(const k in QUESTS){const st=G.q[k]||0;if(st===3)continue;const q=QUESTS[k],z=ZONES[q.zi],who=z.su&&z.su.q===k?z.su.n:ET[z.bossK||'boss'].n;
     if(st===2)return{n:q.n,d:'Return to '+(q.back||'Gramps')+' in '+ZONES[HT()].n};
     if(k==='q1'&&!st)return{n:q.n,d:'Speak to Gramps in Stillwater Commons'};
     if(!st&&q.brief)return{n:q.n,d:'Speak to '+(q.back||'Gramps')+' in '+ZONES[HT()].n};
     if(!st&&k==='q12')return{n:q.n,d:'Go to the Hall of Minutes. End the Recording Secretary, then strike the page it already filed'};
     if(!st&&k==='q13')return{n:q.n,d:'Go to the Nine Chairs. Break four directors, then close the motion on the Chair'};
-    if(st===1&&k==='q3'&&G.q3open)return{n:q.n,d:(W&&W.zi===3)?'Open Marrow\u2019s cage. Follow the arrow.':'Open Marrow\u2019s cage in the Humming Fields'};
+    if(st===1&&k==='q3'&&G.q3open)return{n:q.n,d:(W&&W.z&&W.z.su&&W.z.su.q==='q3')?'Open Marrow\u2019s cage. Follow the arrow.':'Open Marrow\u2019s cage in the Humming Fields'};
     if(st===1&&k==='q8'&&!G.q8page)return{n:q.n,d:G.q8down?'Lethe is down. Read the letter still above the water.':(W&&W.zi===9)?'Read the letter above the water, then destroy Lethe. Follow the arrow.':'Read the letter above the water in the Data Lake, then destroy Lethe'};
     if(st===1&&k==='q12'&&G.q12down)return{n:q.n,d:(W&&W.zi===13)?'Strike the minutes. Follow the arrow.':'Strike the minutes in the Hall of Minutes'};
     if(st===1&&q.tally){const t=q.tally,got=(G.qt&&G.qt[t.key])||0;if(got<t.n)return{n:q.n,d:(G.qt&&G.qt[t.key+'Down']?t.left:t.d)+' ('+got+'/'+t.n+')'}}

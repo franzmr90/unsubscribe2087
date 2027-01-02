@@ -88,3 +88,6 @@ question	The Open Question	ring	71	Halo Band		late								skills=1/1 en=30/50 re
 century	The Quiet Century	armor	72	Cloud Mantle		late								r_all=25/40 mspd=12/18 skills=1/1		Seventy-nine years of not doing a second thing. The coat learned how to wait.
 blankpage	The Blank Page	weapon	74	Null Sceptre		late								shock=10/18 en=40/60 r_all=15/25 cdr=10/20		Nothing written on it. That is why it still works.
 lamp	The Reading Lamp	helm	76	Halo Circuit		late								skills=1/2 dmg=20/35 shock=8/14		Left on over a desk nobody sits at. The page under it is still lit.
+round	Round	ring	15	Copper Band						1				hp=30/30 mf=15/15 r_all=5/5		Useful to everyone, hard to get, identical to every other one. Nobody voted for it. Everybody just started taking it.
+cround	Copied Round	ring	15	Copper Band						1				hp=30/30 mf=15/15 r_all=5/5		Perfect in every way except that there are now two of it.
+fifty	Fifty Coins, Never Moved	ring	70	Copper Band						1				dmg=30/30 mf=40/40 gold=50/50 r_all=10/10		It fits the first block after the first block. There is no note.
