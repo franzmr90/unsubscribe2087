@@ -26,7 +26,24 @@ const SEEDS = (process.env.BOT_SEEDS || '12648430').split(',').map(Number);
 const STOP_ACT = +(process.env.BOT_STOP_ACT == null ? 1 : process.env.BOT_STOP_ACT);
 const WALL = +(process.env.BOT_WALL_MIN || 40) * 60000;
 const CLIPS = process.env.BOT_CLIPS === '1';
-const html = fs.readFileSync(process.env.BOT_HTML || path.join(root, 'dist/unsubscribe.html'), 'utf8');   /* BOT_HTML: test against another build, e.g. an unmerged branch */
+let html = fs.readFileSync(process.env.BOT_HTML || path.join(root, 'dist/unsubscribe.html'), 'utf8');
+/* BOT_TAG=<class.build>: the hero plays with the game's companion, rebuilt from that build at the hero's level.
+   The page gets two test-only additions: __g.__botTag, and a count of the damage the companion and the hero's side deal (window.__dmg). */
+const TAG = process.env.BOT_TAG || '';
+if (TAG) {
+  const add = `function __botTag(key,snap){const[cls,b]=key.split('.');const g0=G,s0=S;let og=null;if(snap){try{og=JSON.parse(snap)}catch(e){og=null}}else try{og=JSON.parse(JSON.stringify(g0));const cost=n=>Math.min(n,5)+2*Math.max(0,n-5);let sp=(g0.sp||0)-1;for(const n of g0.sk)sp+=cost(n||0);let ap=g0.ap||0;for(const k in g0.at)ap+=g0.at[k];
+  og.cls=cls;og.sk=CLS[cls].sk.map(()=>0);og.sk[0]=1;og.at={mgt:0,ref:0,vit:0,bnd:0};og.web={};og.pas=[];og.fork={};og.form=null;og.page=0;og.tag=null;G=og;buildApply(cls,b,sp,ap)}catch(e){window.__tagErr='build '+e.message;og=null}finally{G=g0;S=s0}if(og&&snap&&og.cls!==cls)og=null;
+  if(!og)return null;const st=tagStats(og);if(!st)return null;const was=W&&W.tag&&W.tag.max?W.tag.hp/W.tag.max:1;
+  G.tag={slot:-1,cls,sex:'f',lvl:og.lvl,name:'Level '+og.lvl+' '+CLS[cls].n,dmg:st.dmg,max:Math.round(st.max),red:100/(100+st.arm),sk:og.slots.filter(i=>i>=0&&og.sk[i]).map(i=>[i,og.sk[i]]),down:false,eq:og.eq||{}};G.tag.hp=Math.max(1,Math.round(G.tag.max*(W.z&&W.z.town?1:was)));spawnMerc();return G.tag}
+function dmgEnemy(e,d,c){const h=e.hp;__dmgEnemy(e,d,c);const l=Math.max(0,h-Math.max(0,e.hp)),k=TAGQ?'tag':'hero',D=window.__dmg=window.__dmg||{};D[k]=(D[k]||0)+l}
+`;
+  /* BOT_TAG_SNAP=<file>: the companion is the character a solo run of that build had at each level (BOT_SNAP=1 writes it), so every party
+     gets the same friend, gear included. Without it the companion is rebuilt on the hero's own gear, which ties it to the hero. */
+  for (const [x, y] of [['function tagStats(', add + 'function tagStats('], ['function dmgEnemy(e,d,crit){', 'function __dmgEnemy(e,d,crit){'], ['window.__g={', 'window.__g={__botTag,']]) {
+    if (html.split(x).length !== 2) throw new Error('BOT_TAG: anchor not found once: ' + x);
+    html = html.replace(x, () => y);
+  }
+}   /* BOT_HTML: test against another build, e.g. an unmerged branch */
 const wait = ms => new Promise(r => setTimeout(r, ms));
 fs.mkdirSync(path.join(OUT, 'clips'), {recursive: true});
 
@@ -97,7 +114,7 @@ async function runOne(browser, build, seed) {
   await page.setContent('<!doctype html><html><head><meta charset="utf-8"></head><body style="margin:0">' + html + '</body></html>');
   await page.waitForTimeout(300);
   await page.evaluate(() => __g.skipDisc());
-  const cfg = {build, seed, rot: ROT[build] || null, adaptive: process.env.BOT_ADAPTIVE === '1', stopAct: STOP_ACT || 0, react: 0.2, dodge: 0.8};
+  const cfg = {build, seed, rot: ROT[build] || null, adaptive: process.env.BOT_ADAPTIVE === '1', stopAct: STOP_ACT || 0, tag: TAG || null, tagSnaps: process.env.BOT_TAG_SNAP ? JSON.parse(fs.readFileSync(process.env.BOT_TAG_SNAP, 'utf8')) : null, snap: process.env.BOT_SNAP === '1', react: 0.2, dodge: 0.8};
   await page.evaluate(`(${brain.toString()})(${JSON.stringify(cfg)})`);
   const clips = [], shot = {};
   let lastSample = -1e9, lastLine = '', talkLoop = 0, end = '';

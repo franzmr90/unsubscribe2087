@@ -549,6 +549,8 @@ function brain(cfg) {
       if (g.mode !== 'play') break;
       const G = g.G, W = g.W; if (!W || !g.P) break;
       if (G.hp > 0 && g.S && G.hp < g.S.maxHp * 0.25 && (i % 10) === 0) bot.danger = {hp: Math.round(G.hp), en: Math.round(G.en), stims: G.stims, around: W.ents.filter(e => e.hp > 0 && !e.ally && !e.mp && Math.hypot(e.x - g.P.x, e.y - g.P.y) < 7).map(e => e.k + (e.su ? '*' : e.champ ? '+' : '')).slice(0, 12)};   /* the last look round before a fall */
+      if (cfg.tag && g.__botTag && (bot.tagLvl !== G.lvl || (W.z.town && !W.tag))) { const sl = cfg.tagSnaps && Object.keys(cfg.tagSnaps).map(Number).filter(l => l <= G.lvl).sort((x, y) => y - x)[0], t = g.__botTag(cfg.tag, sl ? cfg.tagSnaps[sl] : null); bot.tagLvl = G.lvl; if (t) log.tag = {build: cfg.tag, lvl: t.lvl, dmg: Math.round(t.dmg), max: t.max, sk: t.sk}; }   /* a party of two: the companion is rebuilt at the hero's level from a written build */
+      if (cfg.snap && bot.snapLvl !== G.lvl) { bot.snapLvl = G.lvl; const c = JSON.parse(JSON.stringify(G)); c.bag = []; c.stash = []; c.memos = []; c.tag = null; (log.snaps = log.snaps || {})[G.lvl] = JSON.stringify(c); }   /* BOT_SNAP: this character at each level, for another run's companion */
       if (bot.lastZi !== W.zi) {
         if (bot.zoneMax && bot.lastZi != null && !(g.ZONES[bot.lastZi] || {}).town) (log.cleared = log.cleared || []).push({zi: bot.lastZi, share: +Math.min(1, (bot.zoneKills || 0) / bot.zoneMax).toFixed(2), kills: bot.zoneKills || 0}); bot.lastZi = W.zi; bot.acts = {}; bot.zoneMax = 0; bot.zoneKills = 0; bot.kills0 = G.kills | 0; bot.tgt = null; bot.stuckT = 0; bot.zoneT0 = G.time; bot.corpseT0 = G.time; bot.seenGoal = null;
         if (bot.order === 'next' && W.zi !== bot.orderZi) bot.order = null;
@@ -591,6 +593,7 @@ function brain(cfg) {
   };
   bot.order_ = function (o, zi) { bot.order = o; bot.orderZi = zi; if (o === 'farm') bot.farmUntil = g.G.time + 90; };
   bot.sample = function () {
+    if (window.__dmg) log.dmg = Object.fromEntries(Object.entries(window.__dmg).map(([k, v]) => [k, Math.round(v)]));
     const G = g.G, S = g.S;
     const s = {t: +G.time.toFixed(0), lvl: G.lvl, zi: g.W.zi, hp: Math.round(S.maxHp), en: Math.round(S.maxEn), armor: Math.round(S.armor), dmin: S.dmin, dmax: S.dmax,
       sk: G.sk.slice(), at: Object.assign({}, G.at), web: Object.keys(G.web || {}).length, sp: G.sp, ap: G.ap, wp: g.webPts(), skips: bot.skips || 0,
