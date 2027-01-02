@@ -27,8 +27,11 @@ phrases, the new ones naming a base kind and sometimes an elite base (`phraseFit
 **Balance bots (2027-01-01):** plan at https://claude.ai/artifact/9MdsKzWV24SEZxDRrmda9D (Micah approved: all 24 builds,
 full run-throughs, one decent-player setting, adaptive off plus one pass on, solo with hirelings, Normal first).
 `node tools/bot/run.js` plays a fresh level-1 character on one build (`BOT_BUILDS=class.key`, `BOT_SEEDS`,
-`BOT_STOP_ACT`, `BOT_CLIPS=1`); `tools/bot/rotations.js` holds the hand-written rotations (only Wrecking Crew and
-Chain Reaction so far), `tools/bot/grade.js` the play-quality card. Act I pilot report: `notes/bot/REPORT.md`.
+`BOT_STOP_ACT`, `BOT_CLIPS=1`, `BOT_HTML` to test another build such as the connected world); `tools/bot/rotations.js`
+holds a hand-written rotation for every one of the 22 builds (the game has 22, not 24), `tools/bot/grade.js` the
+play-quality card, `tools/bot/merge.js` joins parallel runs and regrades them. The bot follows `__g.nextHop()` through
+the connected world. Act I, all builds, 3 seeds, on PR 146: `notes/bot/SUMMARY.md` and `REPORT.md` (runs.json is kept
+out of git; a copy is in the project files). Full campaigns wait for Micah to OK the clips.
 Runs are not bit-for-bit repeatable (dialog buttons unlock on real time), so read three seeds, not one.
 **Menus (2027-01-01):** plan at https://claude.ai/artifact/AfjoWHFvMQxwcHazbFJyHW. Micah's calls: portrait
 first (landscape still works), right thumb with `OPT.lefty` to mirror, four places, explanations behind a ?,

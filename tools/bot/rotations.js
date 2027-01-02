@@ -183,6 +183,8 @@ module.exports = {
     roles: [
       {role: 'escape', i: 4, when: {hurt: 0.4}},                    // Incognito
       {role: 'big', i: 10, when: {p: ['reh', 3]}},                  // The Dump at three charges
+      {role: 'aoe', i: 5, when: {pack: 2}},                         // Dox the pack: they take more
+      {role: 'aoe', i: 5, when: {big: true}},                       // or the elite
       {role: 'prime', i: 1, when: {far: 3, fresh: true, lone: 2}},  // Proxy Hop behind a target out of reach, not into a crowd
       {role: 'prime', i: 1, when: {big: true, lone: 3}},            // and into the elite, always a deadly strike
       {role: 'main', i: 9, when: {always: true}},                   // Rehearsal

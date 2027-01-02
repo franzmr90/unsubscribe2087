@@ -24,7 +24,9 @@ function grade(L) {
   const idle = Object.entries(L.learnedAt || {}).filter(([n, t]) => (L.rotation || []).includes(n) && !roles.some(r => r.n === n && r.role === 'escape') && (L.simTime || 0) - t > 600 && !(L.casts || {})[n]).map(([n]) => n);
   if (idle.length) why.push('never cast ' + idle.join(', ') + ' though it was learned and in the rotation');
   const basicShare = L.basic / Math.max(1, L.basic + total);
-  if (basicShare > 0.6 && L.held !== null) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
+  const starvedHeld = L.held ? ((L.starved || {})[L.held] || 0) : 0;   /* swinging because the held skill is short of energy is the game's economy, not the pilot's choice: reported, not failed */
+  const heldLearned = L.held != null && (!L.learnedAt || L.held in L.learnedAt || !L.roles);   /* a held skill not yet learned (its row opens later) leaves only the swing */
+  if (basicShare > 0.6 && heldLearned && starvedHeld < L.basic / 3) why.push('basic attack is ' + Math.round(basicShare * 100) + '% of actions');
   const lv = (last.lvl || 1);
   if (lv >= 8 && (L.gear || []).length < Math.floor(lv / 4)) why.push('wore only ' + (L.gear || []).length + ' upgrades by level ' + lv);
   if ((L.swapBacks || 0) > 2) why.push('put gear back on ' + L.swapBacks + ' times after taking it off: the gear score disagrees with itself');
@@ -32,7 +34,7 @@ function grade(L) {
   if (stuck > 4) why.push('stuck ' + stuck + ' times');
   if (!/^done/.test(L.end || '')) why.push('did not finish: ' + L.end);
   if ((L.errors || []).length) why.push((L.errors || []).length + ' page errors');
-  return {pass: !why.length, why, swings: L.held === null, distinct, top: +top.toFixed(2), basicShare: +basicShare.toFixed(2)};
+  return {pass: !why.length, why, swings: L.held === null, energyBound: basicShare > 0.6 && starvedHeld >= L.basic / 3, distinct, top: +top.toFixed(2), basicShare: +basicShare.toFixed(2)};
 }
 
 function report(runs, opt) {
@@ -58,7 +60,7 @@ function report(runs, opt) {
     if (!L.samples) { h.push(L.end); continue; }
     const casts = Object.entries(L.casts || {}).sort((a, b) => b[1] - a[1]);
     const total = casts.reduce((a, c) => a + c[1], 0);
-    h.push('- **Skills cast:** ' + (casts.map(([n, c]) => n + ' ' + Math.round(c / Math.max(1, total) * 100) + '%').join(', ') || 'none') + '. Basic attacks: ' + L.basic + '.');
+    h.push('- **Skills cast:** ' + (casts.map(([n, c]) => n + ' ' + Math.round(c / Math.max(1, total) * 100) + '%').join(', ') || 'none') + '. Basic attacks: ' + L.basic + (L.grade && L.grade.energyBound ? ' (mostly because ' + L.held + ' was short of energy)' : L.held === null ? ' (this build swings by design)' : '') + '.');
     const st = Object.entries(L.starved || {}).sort((a, b) => b[1] - a[1]);
     if (st.length) h.push('- **Wanted but short of energy:** ' + st.map(([n, c]) => n + ' ' + c).join(', ') + '. Gear put back on after being taken off: ' + (L.swapBacks || 0) + '.');
     const cl = {}; for (const c of L.cleared || []) { const z = c.zi; cl[z] = Math.max(cl[z] || 0, c.share); }

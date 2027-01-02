@@ -41,6 +41,7 @@ function brain(cfg) {
     warnSeen: {}, lootT: 0};
 
   g.newGame(cls);
+  (g.G.sk || []).forEach((r, i) => { if (r > 0 && SK[i]) log.learnedAt[SK[i].n] = 0; });   /* the skill a class starts with counts as learned at the start */
 
   /* ---------------- the build, one point at a time ---------------- */
   function rowOk(i) { const row = Math.floor(i / 3), G = g.G; return G.lvl >= g.ROWREQ[row] && (row < 3 || G.act2) && (row < 4 || G.act3); }
@@ -416,8 +417,9 @@ function brain(cfg) {
     const G = g.G, S = g.S;
     if (G.stims < 1 && G.hp < S.maxHp * 0.4 && G.sats >= 3 && G.time - (bot.lastTown || -99) > 60) return 'out of stims';
     const full = G.bag.length >= (g.bagMeta ? (g.bagMeta().cap || 40) : 40) - 2;
-    if (full) return 'bag full';
-    for (const sl in G.eq) { const it = G.eq[sl]; if (it && it.duraMax > 0 && it.dura <= it.duraMax * 0.1) return 'gear breaking'; }
+    const again = G.time - (bot.lastTown || -99) > 90;   /* a trip that could not fix it (too poor to repair, nothing worth selling) is not made again at once */
+    if (full && again) return 'bag full';
+    for (const sl in G.eq) { const it = G.eq[sl]; if (it && it.duraMax > 0 && it.dura <= it.duraMax * 0.1 && again) return 'gear breaking'; }
     return '';
   }
   function bossEnt() { const n = nearest(80, e => bossK(e.k)); return n ? n.e : null; }
@@ -567,7 +569,7 @@ function brain(cfg) {
       g.update(DT); steps++;
       if (bot.clip) bot.clip.frames++;
       if (!W.z.town && stuck()) { log.notes.push('stuck in ' + W.z.n + ' doing ' + JSON.stringify(bot.acts) + ' at ' + g.P.x.toFixed(1) + ',' + g.P.y.toFixed(1) + ' goal ' + JSON.stringify(g.goalPt() && [+g.goalPt().x.toFixed(1), +g.goalPt().y.toFixed(1), g.goalPt().k]) + ' order ' + bot.order); bot.acts = {}; bot.stuckT = 0; bot.home = 'stuck'; }
-      if (!W.z.town && !W.z.pre && G.time - bot.zoneT0 > (cfg.zoneCap || 600)) { log.notes.push('left ' + W.z.n + ' after ' + (cfg.zoneCap || 600) + 's doing ' + JSON.stringify(bot.acts) + ' goal ' + JSON.stringify(g.goalPt() && {x: +g.goalPt().x.toFixed(1), y: +g.goalPt().y.toFixed(1), k: g.goalPt().k}) + ' at ' + g.P.x.toFixed(1) + ',' + g.P.y.toFixed(1)); bot.zoneT0 = G.time; bot.home = 'zone timeout'; }
+      if (!W.z.town && !W.z.pre && G.time - bot.zoneT0 > (cfg.zoneCap || 600)) { log.notes.push('left ' + W.z.n + ' after ' + (cfg.zoneCap || 600) + 's doing ' + JSON.stringify(bot.acts) + ' goal ' + JSON.stringify(g.goalPt() && {x: +g.goalPt().x.toFixed(1), y: +g.goalPt().y.toFixed(1), k: g.goalPt().k}) + ' at ' + g.P.x.toFixed(1) + ',' + g.P.y.toFixed(1)); bot.zoneT0 = G.time; bot.home = 'zone timeout'; bot.zt = bot.zt || {}; bot.zt[W.zi] = (bot.zt[W.zi] || 0) + 1; if (bot.zt[W.zi] >= 4) { bot.giveUp = true; bot.reason = '4 ten-minute visits to ' + W.z.n + ' without getting through'; } }   /* a person stuck in one place for forty minutes stops and asks */
     }
     const G = g.G, W = g.W;
     return {mode: g.mode, steps, zi: W && W.zi, zone: W && W.z && W.z.n, town: !!(W && W.z && W.z.town), pre: !!(W && W.z && W.z.pre),
