@@ -436,6 +436,30 @@ const dx=(dir&&dir.x)||1,dy=(dir&&dir.y)||0;
   if(v.at==='back'){x2=x-dx*(v.r||3);y2=y-dy*(v.r||3)}
   if(v.at==='foe'&&!remote){const t=nearest(8);if(t){x2=t.x;y2=t.y;if(v.k==='mark'||v.k==='patch'||v.k==='ring'||v.k==='strike'){px=t.x;py=t.y}}}
   W.fx.push({k:v.k,x:px,y:py,x2:x2,y2:y2,dx:dx,dy:dy,r:v.r,w:v.w,n:v.n,col:v.col,t:0,life:v.life,tel:v.tel,reach:v.reach||0,remote:remote?1:0})}
+/* Signature effects for the skills the first effects pass left on the plain SKV shapes.
+   One row per skill: s is the drawSig style, at says where it lands (self, foe, spot, dir, dash),
+   r its size, txt the stamp's words. sigCast runs after the skill's own code, so a dash knows where it ends. */
+const SIGT={
+  scrapper:{0:{s:'smear',at:'self',r:2.4,w:1.1},1:{s:'streak',at:'dir',r:6,w:9},4:{s:'ghost',at:'dash'},6:{s:'surge',at:'self',txt:'OVERTIME'},9:{s:'sigil',at:'spot',r:1.3,range:3},12:{s:'quake',at:'self',r:4.2,n:10,life:.9},13:{s:'surge',at:'self',txt:'TWO HANDS'}},
+  hacker:{1:{s:'streak',at:'dir',r:8,w:6},4:{s:'sigil',at:'spot',r:.9,range:2.5},6:{s:'vortex',at:'spot',r:3.5,range:7,foe:1,life:1.2},7:{s:'sigil',at:'self',r:1.4},9:{s:'quake',at:'dir',r:2.4,life:.9},12:{s:'ghost',at:'dash'}},
+  courier:{0:{s:'streak',at:'fan',r:5,w:4},1:{s:'ghost',at:'dash'},3:{s:'sigil',at:'spot',r:1.3,range:6},6:{s:'surge',at:'self',txt:'RUSH'},7:{s:'stamp',at:'foe',txt:'SIGNED FOR',range:7},9:{s:'streak',at:'dir',r:5.5,w:6},11:{s:'sigil',at:'spot',r:.9,range:4.5},12:{s:'streak',at:'dir',r:6,w:11},14:{s:'stamp',at:'foe',txt:'MISSED',range:8}},
+  anon:{0:{s:'sigil',at:'spot',r:1.4,range:6},3:{s:'sigil',at:'spot',r:1.2,range:5},5:{s:'stamp',at:'foe',txt:'DOXXED',range:8},7:{s:'sigil',at:'self',r:1.3},9:{s:'smear',at:'self',r:3,w:.8},10:{s:'redact',at:'self',r:2.6,n:6,life:.9},12:{s:'smoke',at:'self'},14:{s:'redact',at:'self',r:3,n:7,life:1}},
+  founder:{0:{s:'sigil',at:'self',r:1.5},3:{s:'sigil',at:'self',r:1.6},4:{s:'surge',at:'self',txt:'CRUNCH'},5:{s:'surge',at:'self',txt:'MECH SUIT',life:.9},6:{s:'sigil',at:'self',r:1.2},7:{s:'stamp',at:'foe',txt:'ACQUIRED',range:8},9:{s:'stamp',at:'foe',txt:'GARDEN LEAVE',range:8},10:{s:'stamp',at:'foe',txt:'NON-COMPETE',range:8},12:{s:'sigil',at:'self',r:1.8,life:.9}},
+  maxi:{0:{s:'smear',at:'self',r:2.6,w:.9},1:{s:'smear',at:'self',r:2.6,w:1.2},5:{s:'ghost',at:'dash'},11:{s:'surge',at:'self',txt:'CITED'}},
+  homesteader:{1:{s:'surge',at:'self'},2:{s:'sigil',at:'self',r:1.4},3:{s:'vines',at:'self',r:3,col:'#7fcf5a',life:1.1},4:{s:'surge',at:'self'},5:{s:'sigil',at:'self',r:1.8},6:{s:'vines',at:'spot',r:1.8,n:8,range:1.2,col:'#7fcf5a',life:1.1},10:{s:'surge',at:'self'},12:{s:'vines',at:'self',r:2.4,col:'#e8e2d0'},14:{s:'nova',at:'self',r:3}},
+  witness:{1:{s:'stamp',at:'foe',txt:'SENTENCED',range:6},3:{s:'stamp',at:'foe',txt:'CROSS-REF',range:8},6:{s:'stamp',at:'self',txt:'CORRECTION',rot:.08},7:{s:'redact',at:'self',r:1.6,n:4},9:{s:'stamp',at:'foe',txt:'ON THE RECORD',range:8}}
+};
+function sigCast(cls,i,ox,oy,remote){const row=(SIGT[cls]||{})[i];if(!row||!W||!W.fx||typeof sig!=='function')return;if(typeof fxShow==='function'&&OPT.fx==='thin'&&remote)return;
+  const v=skvOf(cls,i)||{},o={r:row.r||2,col:row.col||v.col||'#e6e2d6',life:row.life||.7};if(row.txt)o.txt=row.txt;if(row.w)o.w=row.w;if(row.n)o.n=row.n;if(row.rot!=null)o.rot=row.rot;
+  const dx=P.dir.x,dy=P.dir.y;let x=ox,y=oy;
+  if(row.at==='foe'){const t=remote?null:nearest(row.range||8);if(!t)return;x=t.x;y=t.y}
+  else if(row.at==='spot'){const s=!remote&&P.spot?castSpot(row.range||4):null,t=row.foe&&!s&&!remote?nearest(row.range||6):null;if(s){x=s.x;y=s.y}else if(t){x=t.x;y=t.y}else{x=ox+dx*Math.min(2,row.range||2);y=oy+dy*Math.min(2,row.range||2)}}
+  else if(row.at==='dir'){o.x2=ox+dx*(row.r||5);o.y2=oy+dy*(row.r||5);o.dx=dx;o.dy=dy;if(row.s==='quake'){x=ox+dx*1.5;y=oy+dy*1.5;o.dx=dx;o.dy=dy}}
+  else if(row.at==='fan'){const a0=Math.atan2(dy,dx),n=5;o.pts=[];for(let k=0;k<n;k++){const a=a0+(k-(n-1)/2)*.16;o.pts.push([ox+Math.cos(a)*(row.r||5),oy+Math.sin(a)*(row.r||5)])}}
+  else if(row.at==='dash'){const d=!remote&&P.dash;if(d){o.x2=P.x+dx*d.spd*d.t;o.y2=P.y+dy*d.spd*d.t}else{o.x2=remote?ox+dx*3:P.x;o.y2=remote?oy+dy*3:P.y}if(Math.hypot(o.x2-x,o.y2-y)<.3)return;o.life=.5}
+  else if(row.s==='smear'){o.dx=dx;o.dy=dy}
+  if(row.s==='smear'){o.dx=dx;o.dy=dy}
+  sig(row.s,x,y,o)}
 /* ================= skill motion: the body sells the cast =================
    Each cast gets a pose from its fx kind: a wind-up (w), a release, a recovery.
    Render-only. It never moves P, never delays a hit, and the server never sees it. */

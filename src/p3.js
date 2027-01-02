@@ -1197,11 +1197,55 @@ function drawSig(f,X,Y,u){const g=ctx,R=sigRnd(f.sd),c=f.col,r=f.r||2,RX=r*45,RY
  case 'spiral':{/* hammers wind out on a spiral and leave orange wakes */
    const n=f.n||5;for(let i=0;i<n;i++){const base=i*6.283/n;g.strokeStyle=sigCol(c,.55*fade);g.lineWidth=5;g.beginPath();for(let s=0;s<=14;s++){const t=u*s/14,a=base+t*7,d=t*RX*1.2;const px=X+Math.cos(a)*d,py=Y-16+Math.sin(a)*d*.5;s?g.lineTo(px,py):g.moveTo(px,py)}g.stroke();
      const a=base+u*7,d=u*RX*1.2,px=X+Math.cos(a)*d,py=Y-16+Math.sin(a)*d*.5;g.fillStyle='#ffffff';g.fillRect(px-4,py-4,8,8);glow(px,py,20,c,fade)}break}
+ case 'smear':{/* a heavy swing: a crescent smear sweeps the arc, a white edge leads it, flecks fly off */
+   const a0=Math.atan2(SY(f.x+f.dx,f.y+f.dy)-SY(f.x,f.y),SX(f.x+f.dx,f.y+f.dy)-SX(f.x,f.y)),w=f.w||1.1,v=Math.min(1,u*3.2),rr=RX*.95,cy0=Y-22;
+   const from=a0-w,to=from+2*w*v;for(let k=0;k<6;k++){const t0=from+(to-from)*k/6,t1=from+(to-from)*(k+1)/6,al=(k+1)/6*fade;g.strokeStyle=sigCol(c,al*.8);g.lineWidth=14*(k+1)/6+3;g.beginPath();g.ellipse(X,cy0,rr,rr*.55,0,t0,t1);g.stroke()}
+   g.strokeStyle='rgba(255,255,255,'+fade+')';g.lineWidth=2.5;g.beginPath();g.ellipse(X,cy0,rr*1.04,rr*.57,0,Math.max(from,to-.5),to);g.stroke();
+   for(let i=0;i<7;i++){const a=from+R()*(to-from),d=rr*(1+u*.9*R());g.fillStyle=sigCol(i%2?'#ffffff':c,fade);g.fillRect(X+Math.cos(a)*d-2,cy0+Math.sin(a)*d*.55-2,4,4)}
+   if(u<.3){const ex=X+Math.cos(to)*rr,ey=cy0+Math.sin(to)*rr*.55;glow(ex,ey,40,c,(.3-u)*3);light(ex,ey,80,c,1,1)}break}
+ case 'streak':{/* a throw or a lance: muzzle flash, a tapered streak with speed lines, a flash where it lands */
+   const ends=f.pts||[[f.x2,f.y2]];for(const e of ends){const X2=SX(e[0],e[1]),Y2=SY(e[0],e[1])-20,X1=X,Y1=Y-20,v=Math.min(1,u*2.4),t0=Math.max(0,v-.45);
+     const hx=X1+(X2-X1)*v,hy=Y1+(Y2-Y1)*v,tx=X1+(X2-X1)*t0,ty=Y1+(Y2-Y1)*t0;const gr=g.createLinearGradient(tx,ty,hx,hy);gr.addColorStop(0,sigCol(c,0));gr.addColorStop(1,sigCol(c,fade));
+     g.strokeStyle=gr;g.lineWidth=f.w||7;g.beginPath();g.moveTo(tx,ty);g.lineTo(hx,hy);g.stroke();g.strokeStyle='rgba(255,255,255,'+fade+')';g.lineWidth=2;g.beginPath();g.moveTo(tx+(hx-tx)*.5,ty+(hy-ty)*.5);g.lineTo(hx,hy);g.stroke();
+     const L=Math.hypot(X2-X1,Y2-Y1)||1,nx=-(Y2-Y1)/L,ny=(X2-X1)/L;g.lineWidth=1;g.strokeStyle=sigCol(c,fade*.6);for(let s=0;s<3;s++){const o=(R()-.5)*22,b=t0+(v-t0)*R()*.6;g.beginPath();g.moveTo(X1+(X2-X1)*b+nx*o,Y1+(Y2-Y1)*b+ny*o);g.lineTo(X1+(X2-X1)*(b+.12)+nx*o,Y1+(Y2-Y1)*(b+.12)+ny*o);g.stroke()}
+     if(v<1)glow(hx,hy,18,c,fade);else{const w2=(u-1/2.4)/(1-1/2.4);if(w2<.5){glow(X2,Y2,50*(1-w2),'#ffffff',(.5-w2)*1.6);light(X2,Y2,80,c,1,1);g.strokeStyle=sigCol(c,.9-w2*1.8);g.lineWidth=3;g.beginPath();g.ellipse(X2,Y2+14,10+w2*60,5+w2*30,0,0,6.283);g.stroke()}}}
+   if(u<.15){glow(X,Y-20,34,'#ffffff',(.15-u)*6);light(X,Y-20,70,c,1,1)}break}
+ case 'ghost':{/* a dash: afterimages string out along the path, and wind lines close behind */
+   const X2=SX(f.x2,f.y2),Y2=SY(f.x2,f.y2),n=6;for(let i=0;i<n;i++){const t=i/(n-1),px=X+(X2-X)*t,py=Y+(Y2-Y)*t,al=fade*(.2+.6*t)*(1-Math.max(0,u-t*.5));if(al<=0)continue;
+     g.fillStyle=sigCol(c,al*.55);g.beginPath();g.ellipse(px,py-22,8,20,0,0,6.283);g.fill();g.fillStyle=sigCol('#ffffff',al*.35);g.beginPath();g.arc(px,py-44,5,0,6.283);g.fill()}
+   g.strokeStyle=sigCol(c,fade*.8);g.lineWidth=1.5;for(let s=0;s<6;s++){const o=(R()-.5)*30,b=R()*.7;g.beginPath();g.moveTo(X+(X2-X)*b,Y-20+o+(Y2-Y)*b);g.lineTo(X+(X2-X)*(b+.25),Y-20+o+(Y2-Y)*(b+.25));g.stroke()}
+   if(u<.2){glow(X2,Y2-22,40,c,(.2-u)*4)}break}
+ case 'sigil':{/* a summons: a ring of marks turns on the floor, motes rise, a flash as it arrives */
+   const e=Math.min(1,u*5),rot=tNow*1.2+(f.sd%7);g.strokeStyle=sigCol(c,fade*.9);g.lineWidth=2.5;g.beginPath();g.ellipse(X,Y,RX*e,RY*e,0,0,6.283);g.stroke();g.lineWidth=1.2;g.beginPath();g.ellipse(X,Y,RX*e*.78,RY*e*.78,0,0,6.283);g.stroke();
+   g.beginPath();for(let i=0;i<=5;i++){const a=rot+i*2*2.513;const px=X+Math.cos(a)*RX*e*.76,py=Y+Math.sin(a)*RY*e*.76;i?g.lineTo(px,py):g.moveTo(px,py)}g.stroke();
+   g.fillStyle=sigCol(c,fade);for(let i=0;i<8;i++){const a=rot+i*.785;g.fillRect(X+Math.cos(a)*RX*e*.9-2,Y+Math.sin(a)*RY*e*.9-2,4,4)}
+   for(let i=0;i<10;i++){const a=R()*6.283,d=R()*.8,px=X+Math.cos(a)*RX*d,py=Y+Math.sin(a)*RY*d-((u*1.4+R())%1)*60;g.fillStyle=sigCol(i%3?c:'#ffffff',fade*.9);g.fillRect(px-1.5,py-1.5,3,3)}
+   if(u>.15&&u<.4){glow(X,Y-20,RX*1.2,c,(.4-u)*2.5);light(X,Y-20,RX*2,c,1,1)}break}
+ case 'stamp':{/* a verdict: a stamp drops on the target and bites, the words stay a beat */
+   const drop=u<.14?1-u/.14:0,s=1+drop*1.4,bounce=u>=.14&&u<.24?Math.sin((u-.14)/.1*3.1416)*.08:0,al=u>.7?(1-u)/.3:1,txt=f.txt||'FILED';
+   g.save();g.translate(X,Y-58-drop*40);g.rotate(f.rot!=null?f.rot:-.12);g.scale(s-bounce,s-bounce);g.globalAlpha=al*(drop?.6:1);g.font='900 '+(f.fs||15)+'px Cinzel,serif';const w=g.measureText(txt).width+18;
+   g.strokeStyle=c;g.lineWidth=3;g.strokeRect(-w/2,-14,w,28);g.lineWidth=1;g.strokeRect(-w/2+4,-10,w-8,20);g.fillStyle=sigCol(c,.18);g.fillRect(-w/2,-14,w,28);g.fillStyle=c;g.textAlign='center';g.textBaseline='middle';g.fillText(txt,0,1);g.restore();
+   if(u>=.14&&u<.34){const v=(u-.14)/.2;g.strokeStyle=sigCol(c,1-v);g.lineWidth=2;g.beginPath();g.ellipse(X,Y,14+v*40,7+v*20,0,0,6.283);g.stroke();glow(X,Y-58,60,c,(1-v)*.6);light(X,Y-40,90,c,1,1)}break}
+ case 'surge':{/* a buff on yourself: rings climb the body, light runs up it, a flare at the start */
+   for(let i=0;i<3;i++){const v=(u*1.6-i*.22);if(v<0||v>1)continue;const py=Y-v*60,rw=22+(1-v)*10;g.strokeStyle=sigCol(c,(1-v)*fade);g.lineWidth=3;g.beginPath();g.ellipse(X,py,rw,rw*.4,0,0,6.283);g.stroke()}
+   g.strokeStyle=sigCol(c,fade*.7);g.lineWidth=2;for(let i=0;i<6;i++){const a=R()*6.283,px=X+Math.cos(a)*18,h=(u*2+R())%1;g.beginPath();g.moveTo(px,Y-h*70);g.lineTo(px,Y-h*70-14);g.stroke()}
+   if(u<.2){glow(X,Y-30,60,c,(.2-u)*4);light(X,Y-30,100,c,1,1)}if(f.txt&&u>.1){g.font='900 13px Cinzel,serif';g.textAlign='center';g.fillStyle=sigCol(c,fade);g.fillText(f.txt,X,Y-86-u*10)}break}
+ case 'vines':{/* growth: tendrils curl out across the ground and put out leaves */
+   const n=f.n||9,grow=Math.min(1,u*2.2);for(let i=0;i<n;i++){let a=i*6.283/n+R()*.5,x=X,y=Y;const curl=(R()-.5)*1.4;g.beginPath();g.moveTo(x,y);
+     const pts=[];for(let s=0;s<8;s++){a+=curl*.35;x+=Math.cos(a)*RX*grow/8;y+=Math.sin(a)*RY*grow/8;g.lineTo(x,y);pts.push([x,y,a])}g.strokeStyle='rgba(12,20,8,'+fade*.8+')';g.lineWidth=7;g.stroke();g.strokeStyle=sigCol(c,fade);g.lineWidth=3.5;g.stroke();
+     g.fillStyle=sigCol(i%2?c:'#a8d08d',fade);for(let s=2;s<pts.length;s+=2){const [lx,ly,la]=pts[s];g.save();g.translate(lx,ly);g.rotate(la+(s%4?1:-1));g.beginPath();g.ellipse(6,0,8,3.6,0,0,6.283);g.fill();g.restore()}}
+   if(u<.25)glow(X,Y-6,RX*.8,c,(.25-u)*2);break}
+ case 'vortex':{/* a storm: arms of dark cloud wind round the spot, lit by forks from inside */
+   const e=Math.min(1,u*4),rot=tNow*3;for(let arm=0;arm<3;arm++){g.strokeStyle=arm%2?sigCol(c,fade*.8):'rgba(14,10,28,'+fade*.9+')';g.lineWidth=14;g.beginPath();for(let s=0;s<=16;s++){const t=s/16,a=rot+arm*2.094+t*4,d=RX*e*(1-t*.85);const px=X+Math.cos(a)*d,py=Y-30+Math.sin(a)*d*.5;s?g.lineTo(px,py):g.moveTo(px,py)}g.stroke()}
+   const j=sigRnd(f.sd+(tNow*12|0));if(j()<.6){g.strokeStyle='rgba(255,255,255,'+fade+')';g.lineWidth=2;let px=X+(j()-.5)*RX,py=Y-50;g.beginPath();g.moveTo(px,py);for(let s=0;s<4;s++){px+=(j()-.5)*24;py+=12;g.lineTo(px,py)}g.stroke();glow(px,py,40,c,fade*.8);light(px,py,90,c,1,1)}break}
+ case 'redact':{/* black bars slide across the spot; what is under them is gone from the record */
+   const n=f.n||5;for(let i=0;i<n;i++){const v=Math.min(1,Math.max(0,(u-i*.05)*4)),by=Y-50+(i-(n-1)/2)*14+(R()-.5)*4,bw=RX*1.6*(.6+R()*.4),bx=X-bw/2+(R()-.5)*20;g.fillStyle='rgba(8,8,10,'+(.9*fade)+')';g.fillRect(bx,by,bw*v,10);g.fillStyle=sigCol(c,fade*.5);g.fillRect(bx+bw*v-2,by,2,10)}
+   if(u>.2&&u<.8){g.font='900 11px Cinzel,serif';g.textAlign='center';g.fillStyle=sigCol(c,fade);g.fillText('REDACTED',X,Y-50-n*8)}break}
  case 'halo':{/* a lift on an ally: a ring over the head and a rising column */
    g.strokeStyle=sigCol(c,fade);g.lineWidth=2.5;g.beginPath();g.ellipse(X,Y-52-u*6,11,4,0,0,6.283);g.stroke();g.fillStyle=sigCol(c,fade*.2);g.fillRect(X-9,Y-50,18,48);break}
  }
  g.restore();g.globalAlpha=1}
-const SIG_FLOOR={quake:1,count:1,chains:1,blight:1};
+const SIG_FLOOR={quake:1,count:1,chains:1,blight:1,sigil:1,vines:1};
 function glow(X,Y,r,col,a){const g=ctx.createRadialGradient(X,Y,0,X,Y,r);g.addColorStop(0,col);g.addColorStop(1,'rgba(0,0,0,0)');ctx.globalCompositeOperation='lighter';ctx.globalAlpha=a;ctx.fillStyle=g;ctx.fillRect(X-r,Y-r,r*2,r*2);ctx.globalAlpha=1;ctx.globalCompositeOperation='source-over'}
 function light(X,Y,r,col,s,own){own=own||0;if(OPT.fx==='thin'&&own<2)return;LIGHTS.push({X,Y,r,col,s:s===undefined?1:s,own});
   while(LIGHTS.length>16){let i=-1;for(let j=0;j<LIGHTS.length;j++)if(LIGHTS[j].own<1){i=j;break}
