@@ -73,9 +73,10 @@ button:focus-visible{outline:2px solid var(--volt);outline-offset:2px}
 .sk.off{opacity:.3}.sk.low{border-color:var(--mana)!important;color:#7f9be0!important}
 #bDodge{right:166px;bottom:70px;width:46px;height:46px;border-color:var(--volt)!important;color:var(--volt)!important;font-size:8px!important}
 #bPot{right:154px;bottom:140px;width:52px;height:52px;border-color:var(--blood)!important;color:#ff8d82!important}
-#pad .sk::after,#bAtk::after,#bDodge::after,#bPot::after{position:absolute;left:4px;top:2px;z-index:2;font:700 8px var(--display);color:var(--gold);text-shadow:0 1px 2px #000;pointer-events:none;letter-spacing:0}
+#bCell{right:154px;bottom:198px;width:52px;height:52px;border-color:#3a8fd0!important;color:#6bc8ff!important}
+#pad .sk::after,#bAtk::after,#bDodge::after,#bPot::after,#bCell::after{position:absolute;left:4px;top:2px;z-index:2;font:700 8px var(--display);color:var(--gold);text-shadow:0 1px 2px #000;pointer-events:none;letter-spacing:0}
 .sk[data-i="0"]::after{content:"1"}.sk[data-i="1"]::after{content:"2"}.sk[data-i="2"]::after{content:"3"}
-#bAtk::after{content:"Space"}#bDodge::after{content:"Shift"}#bPot::after{content:"Q"}
+#bAtk::after{content:"Space"}#bDodge::after{content:"Shift"}#bPot::after{content:"Q"}#bCell::after{content:"W"}
 .mslot{pointer-events:auto;width:42px;height:42px;flex:none;margin-top:10px;position:relative;border:2px solid var(--edge);background:radial-gradient(circle at 35% 28%,#3a3044,#120e17 70%);color:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px #000}
 .mslot canvas{width:26px;height:26px;pointer-events:none}
 .mslot b{position:absolute;left:0;right:0;bottom:0;font:700 7px var(--display);line-height:1;text-align:center;pointer-events:none;text-shadow:0 1px 2px #000;white-space:pre-line}
@@ -433,7 +434,7 @@ html[data-ui="touch"] #mR{display:none!important}
 html[data-ui="touch"] #pad .sk::after,
 html[data-ui="touch"] #bAtk::after,
 html[data-ui="touch"] #bDodge::after,
-html[data-ui="touch"] #bPot::after{content:none!important}
+html[data-ui="touch"] #bPot::after,html[data-ui="touch"] #bCell::after{content:none!important}
 html[data-ui="mouse"] #log{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 html[data-ui="mouse"] #bAct{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
 html[data-ui="touch"] #bbs .tb,
@@ -460,6 +461,7 @@ html[data-ui="touch"] .shead .tab{min-height:44px}
   /* the .82 pad scale shrank Dodge to 38 and Stim to 43: grow them so they land at 44+ on screen (kept centred) */
   html[data-ui="touch"] #bDodge{width:54px;height:54px;right:162px;bottom:66px}
   html[data-ui="touch"] #bPot{width:54px;height:54px;right:153px;bottom:139px}
+  html[data-ui="touch"] #bCell{width:54px;height:54px;right:153px;bottom:199px}
   html[data-ui="touch"] #log{bottom:calc(188px + env(safe-area-inset-bottom,0px))}
 }
 
@@ -641,6 +643,7 @@ html[data-ui="touch"] .menuFoot button{min-height:44px}
     <div id="pad">
       <button id="bDodge" title="Shift">DODGE<br><span id="dgn">2</span></button>
       <button id="bPot" title="Q">STIM<br><span id="potn">3</span></button>
+      <button id="bCell" title="W">BATT<br><span id="celln">2</span></button>
       <button class="sk" data-i="2"><em></em><b></b></button>
       <button class="sk" data-i="1"><em></em><b></b></button>
       <button class="sk" data-i="0"><em></em><b></b></button>
@@ -791,7 +794,7 @@ const FORMULAS = {
      (`ladder`), then Hard and Brutal lift that reading. A full clear is aimed at the low
      40s, the mid-60s, and about 80. Pay falls off once you are more than `ahead` levels
      above the machine. */
-  xp: { base: 58, pow: 1.85, ahead: 5, fade: 0.08, floor: 0.2, act1: 1.6, after: 0.41 },
+  xp: { base: 58, pow: 1.85, ahead: 5, fade: 0.08, floor: 0.2, act1: 0.45, after: 0.41 },
   /* Written 1–12 stay. Written 12–72 is read as 12–38. Hard adds `hard`, Brutal adds `brutal`. */
   ladder: { act1: 12, top: 72, end: 38, hard: 22, brutal: 38 },
   /* Experience past the act cap, paid in one write on entering Act III. */
@@ -1230,6 +1233,7 @@ const ICON={
  charm:'M6 2h12v5H6zM4 8h16v13H4zM8 11h8v2H8zM8 15h5v2H8z',
  stim:'M9 2h6v3l2 3v11a3 3 0 01-3 3h-4a3 3 0 01-3-3V8l2-3zm1 2h4v2h-4z'};
 const svgIcon=s=>`<svg viewBox="0 0 24 24"><path fill-rule="evenodd" d="${ICON[s]}"/></svg>`;
+const CELL={en:.4,drop:.4};   /* a battery restores this share of energy; this share of stim drops are batteries */
 const STIM={pack:'A stim. The belt drinks it. The pack only carries the extra.',move:'Move to belt',keep:'A stim stays until the belt has room.',pick:'Choose a stim in the pack.',belt:'A stim in the pack moves here when the belt has room: drag it, double-tap it, or choose Move.'};
 const SCE={
  relay:'You must subscribe additional relays. The free tier covers four.',
@@ -1825,7 +1829,7 @@ function dropWeights(tc,n){const T=TC[tc],rest=T.gold+T.item+T.stim;return{no:pa
 function dropFrom(tc,x,y,ml,minQ,forceU){const T=TC[tc],rest=T.gold+T.item+T.stim,no=partyNoWeight(T.no,rest,partyDropN());
   for(let i=0;i<T.picks;i++){let r=wpick([['no',no],['gold',T.gold],['item',T.item],['stim',T.stim]]);if((minQ||forceU)&&i===0)r='item';
     if(r==='gold')addDrop({cr:(3+ml*2)*rnd(.6,1.4)*Math.pow(G.cpi,.9)*(T.goldMul||1)*(EV&&EV.k==='stipend'?3:1)*GOLDM()},x,y);
-    else if(r==='stim')addDrop({pot:1},x,y);
+    else if(r==='stim')addDrop({pot:Math.random()<CELL.drop?2:1},x,y);
     else if(r==='item'){let q=rollQ(tc,i===0?minQ:0);if(forceU&&i===0)q=4;addDrop({it:makeItem(ml+ri(0,2),q,T.jewel&&Math.random()<.45?pick(JEW):null)},x,y)}}if(tc==='chest')charmFrom('champ',x,y)}
 
 /* ================= character ================= */
@@ -1874,12 +1878,12 @@ function calc(){
   if(s.pdr)s.pdr=Math.min(FORMULAS.brace.pdrCap,s.pdr);
   s.aspd+=s.wspd;if(typeof arcPace==='function')arcPace(s);if(G.st&&G.st.nextTier==='stim')s.cap=(s.cap||4)+1;s.mspd=Math.min(s.mspd,50);
   if(s.r_all)for(const k of RTK)s['r_'+k]=(s['r_'+k]||0)+s.r_all;
-  s.blow=typeof swingBlow==='function'?swingBlow(s):0;S=s;G.hp=Math.min(G.hp,S.maxHp);G.en=Math.min(G.en,S.maxEn);G.stims=Math.min(G.stims,S.cap);scrubItemBinds()}
+  s.blow=typeof swingBlow==='function'?swingBlow(s):0;S=s;G.hp=Math.min(G.hp,S.maxHp);G.en=Math.min(G.en,S.maxEn);G.stims=Math.min(G.stims,S.cap);G.cells=Math.min(G.cells||0,S.cap);scrubItemBinds()}
 function newGame(cls,sex){
-  G={v:2,cls,sex:sex==='f'?'f':'m',lvl:1,xp:0,sp:0,ap:0,sk:[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],slots:[0,-1,-1],at:{mgt:0,ref:0,vit:0,bnd:0},hp:9999,en:9999,credits:120,cpi:1,stims:3,bag:[],
+  G={v:2,cls,sex:sex==='f'?'f':'m',lvl:1,xp:0,sp:0,ap:0,sk:[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],slots:[0,-1,-1],at:{mgt:0,ref:0,vit:0,bnd:0},hp:9999,en:9999,credits:120,cpi:1,stims:3,cells:2,bag:[],
     eq:{weapon:null,helm:null,armor:null,gloves:null,boots:null,belt:null,ring:null,amulet:null},unlocked:1,wp:[],tier:0,maxTier:0,kills:0,deaths:0,ubiT:0,time:0,zone:0,
     sats:0,merc:null,sq:{},stash:[],q:{q1:0,q2:0,q3:0,q4:0,q5:0,q6:0,q7:0,q8:0,q9:0,q10:0},memos:[],marrow:false,disc:false,portal:null,chuteT:0,bossKills:0,seenIntro:false,god:false,statNote:1};ensureMouse();
-  G.eq.weapon=makeItem(1,0,'weapon');ZS={};freshState();calc();G.hp=S.maxHp;G.en=S.maxEn;
+  G.eq.weapon=starterWeapon();ZS={};freshState();calc();G.hp=S.maxHp;G.en=S.maxEn;
   G.walkNew=1;G.pre=1;playScene(PRE_INTRO,()=>startPlay())}
 
 /* ================= save ================= */
@@ -1889,7 +1893,7 @@ function encW(w){return{zi:w.zi,N:w.N,ml:w.ml,tier:w.tier,map:packTiles(w.map),w
 function decW(o){if(!o||typeof o!=='object')return null;try{const w=Object.assign({},o);w.map=unpackTiles(o.map);w.wh=unpackTiles(o.wh);w.seen=unpackTiles(o.seen);return w}catch(e){return null}}
 function keepGround(o){if(!o||!G)return;if(!Array.isArray(G.bag))G.bag=[];if(!Array.isArray(G.stash))G.stash=[];
   for(const d of (Array.isArray(o.drops)?o.drops:[])){if(!d)continue;if(d.it){if(bagCan(d.it))G.bag.push(d.it);else G.stash.push(d.it)}
-    else if(d.sat)G.sats=(G.sats||0)+(d.sat|0);else if(d.cr)G.credits=(G.credits||0)+Math.floor(+d.cr||0);else if(d.pot)G.stims=(G.stims||0)+1;
+    else if(d.sat)G.sats=(G.sats||0)+(d.sat|0);else if(d.cr)G.credits=(G.credits||0)+Math.floor(+d.cr||0);else if(d.pot===2)G.cells=(G.cells||0)+1;else if(d.pot)G.stims=(G.stims||0)+1;
     else if(d.word){G.words=G.words||{};G.words[d.word]=(G.words[d.word]||0)+1}}}
 function packSave(G0,zs,cur){const G2=Object.assign({},G0);G2.eq=Object.assign({},G0.eq||{});for(const sl of SLOTS)if(G2.eq[sl]&&G2.eq[sl].test)G2.eq[sl]=null;G2.bag=(G0.bag||[]).filter(it=>!(it&&it.test));G2.stash=(G0.stash||[]).filter(it=>!(it&&it.test));G2.cslots=(G0.cslots||[]).filter(it=>!(it&&it.test));if(G0.merc){G2.merc=Object.assign({},G0.merc);for(const sl of ['weapon','helm','armor'])if(G2.merc[sl]&&G2.merc[sl].test)G2.merc[sl]=null}delete G2._buyback;return{G:G2,zs,cur,opt:OPT,t:Date.now()}}
 function saveObj(){const zs={};for(const k in ZS)if(String(k).indexOf('g:')!==0)zs[k]=encW(ZS[k]);let cur=null;if(W&&P){if(!W.z.town&&!W.z.sim)zs[W.zi]=encW(W);cur={zi:W.zi,x:P.x,y:P.y};if(W.z.sim&&W.sim)cur.sim=W.sim.rush?{rush:1}:{wave:Math.max(1,W.sim.wave|0)}}const o=packSave(G,zs,cur);const bb=[];for(const r of BUYBACK)if(r&&r.it&&!r.it.test)bb.push({it:r.it,paid:r.paid|0,ask:r.ask|0,kind:r.kind||'brenda'});if(bb.length)o.buyback=bb;return o}
@@ -2967,6 +2971,9 @@ function castIndex(i){castWhy='';if(i>=0&&i<100&&P&&CLS[G.cls].sk[i])P.lastSk=CL
   const fk=forkOf(i);let cost=s.cost*(S.sp.hoodie?.75:1)*(fk.cost||1);if(P.freeThrow&&G.cls==='courier'&&(i===0||i===6||i===9||i===12)){cost=0;P.freeThrow=0}if(G.en<cost){if(leaving)cost=0;else{castWhy='wait';toast('Not enough energy');scRelay();sfx('err');return}}
   if(P.spot){let dx=P.spot.x-P.x,dy=P.spot.y-P.y;const d=Math.hypot(dx,dy)||.001;if(d>.05){const spec=aimSpec(i);if(spec&&spec.back){dx=-dx;dy=-dy}P.dir={x:dx/d,y:dy/d}}}else{const t=nearest(6.5);if(t)face(t)}G.en-=cost;P.cd[i]=s.cd*(1-Math.min(.6,S.cdr))*(fk.cd||1)*(G.sk[i]>=10?.8:1);skvPlay(G.cls,i,P.x,P.y,P.dir);poseStart(G.cls,i);mpNoteCast(i);if(!(G.cls==='anon'&&(i===3||i===1)&&P.stealth>0&&sl(11)&&!boonOn(11)))unstealth();sfx(SKS[G.cls][i]||'cast');if(G.cls==='witness'){P.witHold=1;P.witCast=1}P.fm={m:fk.dm||1,t:(G.fork||{})[i]==='refund'?2:1.2,k:(G.fork||{})[i],dt:skType(G.cls,i)};forkCast((G.fork||{})[i]);const na=W.allies.length;P.hitSk=i;try{SKF[G.cls][i](L,syn(i))}finally{P.hitSk=-1}for(let k=na;k<W.allies.length;k++)if(!W.allies[k].holdDt)W.allies[k].dt=skType(G.cls,i);for(const a of W.allies)if(a.per&&!a.dt)a.dt=skType(G.cls,i);forkAfter(i,L);castWhy='ok'}
 function stim(){if(mode!=='play')return;if(W.sub&&W.sub.mods.includes('dry')){toast('Stims do not work in these proceedings');sfx('err');return}if(G.stims<1){toast('No stims. Brenda sells them.');return}if(G.hp>=S.maxHp&&!(S.sp.repair&&G.en<S.maxEn))return;G.stims--;scStimBark(G.stims<1);heal(S.maxHp*.45);if(S.sp.repair)G.en=S.maxEn;sfx('stim');float(P.x,P.y,'+stim','#7be495');parts(P.x,P.y,10,['#7be495','#fff'],1.5,1.5)}
+/* a battery: the belt's energy draught. 40% of the pool at once, carried beside the stims up to the same belt size */
+function battery(){if(mode!=='play')return;if(W.sub&&W.sub.mods.includes('dry')){toast('Batteries do not work in these proceedings');sfx('err');return}if((G.cells||0)<1){toast('No batteries. Brenda sells them.');return}if(G.en>=S.maxEn)return;if(G.time-(P.cellAt??-9)<.5)return;
+  G.cells--;P.cellAt=G.time;G.en=Math.min(S.maxEn,G.en+S.maxEn*CELL.en);sfx('stim');float(P.x,P.y,'+energy','#6bc8ff');parts(P.x,P.y,10,['#6bc8ff','#fff'],1.5,1.5)}
 function stimPackItem(){const it={name:'Stim',base:'Stim',q:1,il:1,stim:1,free:1,req:1,reqMgt:0,reqRef:0,reqBnd:0,aff:[],id:true,val:0,fl:STIM.pack};if(typeof stampReq==='function')stampReq(it);return it}
 function beltHasRoom(){return (G.stims||0)<((S&&S.cap)||0)}
 function giveStim(){if(beltHasRoom()){G.stims=(G.stims||0)+1;return 'belt'}const it=stimPackItem();if(typeof bagCan==='function'&&bagCan(it)){G.bag.push(it);if(typeof arcBarge==='function')arcBarge();return 'pack'}if(typeof packFullCue==='function')packFullCue();return 'full'}
@@ -3116,7 +3123,7 @@ function pickAt(wx,wy){
   for(const p of W.portals)take('use',p,portalLabel(p),null,null,p.x,p.y,()=>usePortal(p),1.35,1.25);
   if(W.z.town&&G.portal&&!W.z.pre)take('use',null,'Portal home',null,null,12.5,11.5,()=>usePortal({kind:'back'}),1.25,1.15);
   for(const d of W.drops){
-    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot?'stim':d.cr?'credits':null;
+    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
     if(!nm)continue;
     take('item',d,nm,null,null,d.x,d.y,()=>{d.force=1},.95,.9)}
   for(const o of W.objs){if(o.used)continue;let name=null,fn=null;
@@ -3142,7 +3149,7 @@ function pickScreen(vx,vy){
   for(const p of W.portals)cons('use',p,portalLabel(p),null,null,p.x,p.y,()=>usePortal(p),1.35,34);
   if(W.z.town&&G.portal&&!W.z.pre)cons('use',null,'Portal home',null,null,12.5,11.5,()=>usePortal({kind:'back'}),1.25,34);
   for(const d of W.drops){
-    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot?'stim':d.cr?'credits':null;
+    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
     if(!nm)continue;
     cons('item',d,nm,null,null,d.x,d.y,()=>{d.force=1},.95,26)}
   for(const o of W.objs){if(o.used)continue;let name=null,fn=null;
@@ -3303,7 +3310,7 @@ function drawHover(){
   if(keys.AltLeft||keys.AltRight){
     for(const d of W.drops){
       if(!(d.t>.3)||d.it)continue;
-      const nm=d.word?('\u201c'+d.word+'\u201d'):d.sat?(d.sat+' sats'):d.pot?'stim':d.cr?'credits':null;
+      const nm=d.word?('\u201c'+d.word+'\u201d'):d.sat?(d.sat+' sats'):d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
       if(nm)label(SX(d.x,d.y),SY(d.x,d.y)-20,nm,'#ffe36b','700 10px Cinzel,serif')}}
   if(MO&&MO.k==='move'){
     const X=SX(MO.x,MO.y),Y=SY(MO.x,MO.y);
@@ -3453,6 +3460,7 @@ function update(dt){
     if(d.sat){const n=Math.ceil(d.sat*(W.merc&&W.merc.hp>0&&G.merc.k==='node'?1.5:1)*(repRank('btc')>=2?1.25:1)*(S.sp.coldwallet?1.25:1));G.sats+=n;float(P.x,P.y,'+'+n+' sats','#f7931a');sfx('coin');W.drops.splice(W.drops.indexOf(d),1);continue}
     /* The pickup line prints whole credits, so the purse gains that floor. */
     if(d.cr){const v=Math.floor(d.cr*(1+S.gold/100));G.credits+=v;if(v){float(P.x,P.y,'+'+fmt(v),'#ffe36b');sfx('coin')}}
+    else if(d.pot===2){if((G.cells||0)>=S.cap)continue;G.cells=(G.cells||0)+1;float(P.x,P.y,'+battery','#6bc8ff');toast('Battery');sfx('pick')}
     else if(d.pot||(d.it&&d.it.stim)){const where=giveStim();if(where==='full')continue;float(P.x,P.y,'+stim','#7be495');toast('Stim');sfx('pick')}
     else if(d.it.charm){charmNormalize(d.it);if(!bagCan(d.it)){packFullCue();continue}G.bag.push(d.it);sfx('pick');float(P.x,P.y,lootName(d),lootCol(d));toast(lootName(d))}
     else{if(!d.force&&skipPick(d.it))continue;if(!bagCan(d.it)){packFullCue();continue}G.bag.push(d.it);sfx('pick');float(P.x,P.y,lootName(d),lootCol(d));if(typeof canWear==='function'?canWear(d.it):(d.it.id&&G.lvl>=d.it.req&&!d.it.charm)){const dl=itemDelta(d.it),emp=!G.eq[d.it.slot];if(emp||(OPT.autoEq&&dl>.01)){equipFromBag(G.bag.indexOf(d.it));toast('Equipped '+d.it.name);W.drops.splice(W.drops.indexOf(d),1);continue}if(dl>.2&&(!SWAP||dl>SWAP.d))SWAP={it:d.it,d:dl,t:8}}toast(d.it.id?d.it.name:'Unidentified '+d.it.base)}
@@ -4992,6 +5000,10 @@ const FAM={sign:{cls:'scrapper',n:'Sign',bases:['Road Sign','Girder','Wrecking B
 function famify(it){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls),k=Math.random()<.5&&mine?mine:pick(Object.keys(FAM)),F=FAM[k],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];
   if(it.name&&it.base&&it.name.includes(it.base))it.name=it.name.replace(it.base,nb);else if(it.q===0)it.name=nb;it.base=nb;it.fam=k;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp;return it}
 /* Nonce always has one weapon the class can use, three item levels ahead of the character. */
+/* The weapon a new hero starts with: the first base of the class's own family, Normal, no attribute requirement, and a little weaker than a dropped one, so the first upgrade is a real one. The Maximalist has no family and gets a plain base. */
+function starterWeapon(){const it=makeItem(1,0,'weapon');if(!it)return it;const b=BASE.weapon[0][0];it.base=it.bn=b.n;it.dmin=b.lo;it.dmax=b.hi;it.spd=b.s||0;it.crk=0;it.gr=0;it.aff=[];it.fam=null;
+  const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls);if(mine){const F=FAM[mine];it.dmin*=F.dm;it.dmax*=F.dm;it.spd+=F.sp;it.fam=mine;it.base=F.bases[0]}
+  it.dmin=Math.max(1,Math.round(it.dmin*.8));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*.8));it.name=it.base;it.starter=1;it.id=true;stampReq(it);return it}
 function classWeapon(il){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls);if(!mine)return null;const it=makeItem(Math.max(1,il|0),Math.random()<.35?2:1,'weapon');
   if(it.fam&&it.fam!==mine&&FAM[it.fam]){const old=FAM[it.fam];it.dmin=Math.max(1,Math.round(it.dmin/old.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax/old.dm));it.spd=(it.spd||0)-old.sp;it.fam=null}
   if(it.fam!==mine){const F=FAM[mine],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];it.name=nb;it.base=nb;it.fam=mine;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp}
@@ -5026,7 +5038,7 @@ function weaponRole(it){
   return 'neutral'}
 function stampReq(it){
   if(!it||it.charm)return it;
-  if(it.loan||it.free||it.slot==='ring'||it.slot==='amulet'){it.reqMgt=0;it.reqRef=0;it.reqBnd=0;return it}
+  if(it.loan||it.free||it.starter||it.slot==='ring'||it.slot==='amulet'){it.reqMgt=0;it.reqRef=0;it.reqBnd=0;return it}
   /* A base with a drop level sets the requirement from that level, as Diablo's bases do; the rest keep item level. */
   const il=it.ql!=null?it.ql*1.08+1:(+it.il||0),q=it.q||0,bw=typeof baseOf==='function'&&baseOf(it),wt=bw&&bw.wt;let m=0,r=0,b=0;
   if(it.slot==='weapon'){const role=weaponRole(it);
@@ -8142,7 +8154,7 @@ function render(){
       if(d.word){poly([X-7,Y-12,X+6,Y-13,X+7,Y-2,X-6,Y-1],'#e6dcc0');ctx.fillStyle='#f7931a';ctx.fillRect(X-4,Y-9,8,1.6);ctx.fillRect(X-4,Y-6,5,1.6);glow(X,Y-7,18,'#f7931a',.45);light(X,Y-7,45,'#f7931a')}
       else if(d.sat){ctx.beginPath();ctx.arc(X,Y-7,6.5,0,6.283);ctx.fillStyle='#f7931a';ctx.fill();ctx.stroke();ctx.fillStyle='#fff';ctx.font='900 9px Cinzel,serif';ctx.textAlign='center';ctx.fillText('B',X,Y-4);ctx.fillRect(X-1.6,Y-12.5,1,2);ctx.fillRect(X+.8,Y-12.5,1,2);glow(X,Y-7,18,'#f7931a',.5);light(X,Y-7,45,'#f7931a')}
       else if(d.cr){for(let i=0;i<3;i++){ctx.beginPath();ctx.ellipse(X+(i-1)*4,Y-3-i%2*2,5,3.2,0,0,6.283);ctx.fillStyle=i%2?'#ffe9a8':'#e0bd3a';ctx.fill();ctx.stroke()}}
-      else if(d.pot){box(X-4,Y-13,8,12,2,'#b3261e');box(X-2.5,Y-16,5,4,1,'#e6e2d6');glow(X,Y-7,14,'#ff5d4d',.4)}
+      else if(d.pot===2){box(X-5,Y-10,10,7,1.5,'#1d4f7a');box(X-3.5,Y-9,5,5,1,'#6bc8ff');box(X+5,Y-8,2,3,.5,'#e6e2d6');glow(X,Y-7,14,'#6bc8ff',.4)}else if(d.pot){box(X-4,Y-13,8,12,2,'#b3261e');box(X-2.5,Y-16,5,4,1,'#e6e2d6');glow(X,Y-7,14,'#ff5d4d',.4)}
       else{const c=QCOL[d.it.q];box(X-7,Y-11,14,11,2,'#2a2433');ctx.fillStyle=c;ctx.fillRect(X-4,Y-8,8,5);if(d.it.q>0){glow(X,Y-6,20,c,.45);light(X,Y-6,45,c)}}}
     else{const a=q.o,X=SX(a.x,a.y),Y=SY(a.x,a.y);ctx.strokeStyle=OL;ctx.lineWidth=1.4;
       if(a.k==='turret'){shadow(X,Y,11);box(X-9,Y-10,18,10,3,'#3d3a52');box(X-4,Y-18,8,9,2,'#5a5670');eye(X,Y-14,2.5,'#59e0e6');light(X,Y-12,70,'#59e0e6')}
@@ -8479,7 +8491,7 @@ function uiTouch(){const o=OPT&&OPT.ui||'auto';if(o==='touch')return true;if(o==
 function uiSay(mouse,touch){return uiTouch()?touch:mouse}
 function slideLine(s){if(!s)return '';if(s.mouse||s.touch)return uiTouch()?(s.touch||s.mouse||''):(s.mouse||s.touch||'');return s.text||''}
 function slotKeyLabel(k){return uiTouch()?('Button '+(k+1)):`Key ${k+1}`}
-function uiTitles(){const t=uiTouch();const set=(id,touch,mouse)=>{const el=$(id);if(el)el.title=t?touch:mouse};set('bAtk','Attack','Space, or hold left click on a machine');set('bDodge','Dodge','Shift');set('bPot','Stim','Q');set('bMap','Map','Tab');set('bRecall','Portal','T')}
+function uiTitles(){const t=uiTouch();const set=(id,touch,mouse)=>{const el=$(id);if(el)el.title=t?touch:mouse};set('bAtk','Attack','Space, or hold left click on a machine');set('bDodge','Dodge','Shift');set('bPot','Stim','Q');set('bCell','Battery','W');set('bMap','Map','Tab');set('bRecall','Portal','T')}
 function uiApply(redraw){const t=uiTouch();const prev=document.documentElement.dataset.ui;document.documentElement.dataset.ui=t?'touch':'mouse';const ban=$('uiPort');if(ban){const narrow=Math.min(innerWidth,innerHeight)<700,portrait=innerHeight>innerWidth+40;ban.hidden=!(t&&portrait&&narrow)||ban.dataset.gone==='1'}uiTitles();if(typeof mouseKey!=='undefined')mouseKey='';if(redraw&&prev!==document.documentElement.dataset.ui){if($('sheet')&&!$('sheet').hidden&&typeof drawSheet==='function')drawSheet();const pk=$('mPick');if(pk&&!pk.hidden&&typeof paintPick==='function')paintPick();if(mode==='title'&&typeof drawSlots==='function')drawSlots()}}
 function uiBoot(){let stored='';try{stored=localStorage.getItem('u2087-ui')||''}catch(e){}if(stored!=='touch'&&stored!=='mouse'&&OPT&&(OPT.uiSeen==='touch'||OPT.uiSeen==='mouse'))stored=OPT.uiSeen;if(stored==='touch'||stored==='mouse')UI_LAST=stored;lootLoad();uiApply(false)}
 function noteInput(kind){if(kind!=='touch'&&kind!=='mouse')return;if(OPT&&OPT.ui&&OPT.ui!=='auto')return;if(UI_LAST===kind)return;UI_LAST=kind;try{localStorage.setItem('u2087-ui',kind)}catch(e){}if(OPT)OPT.uiSeen=kind;uiApply(true)}
@@ -8615,7 +8627,7 @@ let hudPx={};
 function hudSet(el,prop,val){if(!el)return;const k=el.id+'|'+prop;if(hudPx[k]===val)return;hudPx[k]=val;el.style[prop]=val}
 function hud(){objHud();if(P&&P.dg)setT('dgn',P.dg.n);
   hudSet($('hpF'),'height',clamp(G.hp/S.maxHp*100,0,100)+'%');hudSet($('enF'),'height',clamp(G.en/S.maxEn*100,0,100)+'%');const rec=$('rec');if(rec){if(G.cls==='witness'){rec.hidden=false;hudSet($('recF'),'width',clamp(G.page||0,0,100)+'%')}else rec.hidden=true}const nx=xpNext(G.lvl),banked=!G.act3&&(G.bankXp||0)>0&&G.lvl>=lvlCap();hudSet($('xpb'),'width',(banked?Math.min(100,G.bankXp/nx*100):(G.lvl>=lvlCap()?100:G.xp/nx*100))+'%');const xpw=$('xpw');if(xpw)xpw.title=banked?'Banked '+Math.floor(G.bankXp)+' / '+nx+' until Act III':'';
-  setT('hpT',OPT.orbNums?Math.ceil(G.hp):'');setT('enT',OPT.orbNums?Math.floor(G.en):'');setT('cr',fmt(G.credits)+(G.sats?' · '+G.sats+' sats':''));setT('cpi','prices ×'+(G.cpi<100?G.cpi.toFixed(2):fmt(G.cpi).slice(1)));setT('potn',G.stims);
+  setT('hpT',OPT.orbNums?Math.ceil(G.hp):'');setT('enT',OPT.orbNums?Math.floor(G.en):'');setT('cr',fmt(G.credits)+(G.sats?' · '+G.sats+' sats':''));setT('cpi','prices ×'+(G.cpi<100?G.cpi.toFixed(2):fmt(G.cpi).slice(1)));setT('potn',G.stims);setT('celln',G.cells||0);
   sbtn.forEach((b,i)=>{const k=G.slots[i];if(k<0||k===undefined||(k>=100?!itemSkillOn(k):!G.sk[k])){b.classList.add('off');return}const s=k>=100?ISK[k]:CLS[G.cls].sk[k];const blank=k>=100?false:!!witBlock(k);b.classList.toggle('off',(k<100&&!!hsBlocked(k))||blank);b.classList.toggle('low',!blank&&!(k<100&&G.cls==='homesteader'&&G.form&&(k===7||(k===1&&G.form==='hound')||(k===4&&G.form==='hull')))&&G.en<s.cost*(S.sp.hoodie?.75:1));const em=b.querySelector('em'),sc='scaleY('+clamp((P.cd[k]||0)/(s.cd*(1-Math.min(.6,S.cdr||0))),0,1)+')';if(em&&em._sc!==sc){em._sc=sc;em.style.transform=sc}});
   $('bMenu').classList.toggle('pip',G.sp>0||G.ap>0||(typeof webPts==='function'&&webPts()>0));$('bRecall').hidden=W.z.town;$('bMap').hidden=W.z.town;
   const sw=$('bSwap');if(SWAP&&(SWAP.t-=1/60)>0&&G.bag.includes(SWAP.it)){sw.hidden=false;setT('bSwap',uiSay('Click to equip','Tap to equip')+'\n'+SWAP.it.name)}else{sw.hidden=true;SWAP=null}
@@ -9177,7 +9189,7 @@ $('sheet').addEventListener('pointerover',e=>{
   if(!el)return;
   if(e.clientX!=null)cmpXY={x:e.clientX,y:e.clientY};
   clearTimeout(cmpLeave);
-  if(el.dataset.vstim!==undefined){const ask=vendStimSats();cmpPlain('Stim',['Restores 45% of your life.','You carry '+G.stims+' of '+S.cap+'.',ask+(ask===1?' sat':' sats')]);return}
+  if(el.dataset.vstim!==undefined){const ask=vendStimSats(),b=el.dataset.vstim==='2';cmpPlain(b?'Battery':'Stim',[b?'Restores 40% of your energy.':'Restores 45% of your life.','You carry '+(b?(G.cells||0):G.stims)+' of '+S.cap+'.',ask+(ask===1?' sat':' sats')]);return}
   if(el.dataset.vbox!==undefined){const ask=vendBoxSats(),il=(G.lvl||1)+(G.tier||0)*12;cmpPlain((SNAME[el.dataset.vbox]||'Gear')+' box',['Sealed. Unique 0.4%, set 2%, rare 15%, the rest magic.','Item level '+il+'.',ask+' sats']);return}
   let note='';
   if(el.dataset.vend!==undefined){const row=vendRow(+el.dataset.vend);note=row?row.ask+' sats':''}
@@ -9294,13 +9306,14 @@ function vendBuy(i){
     if(mode==='sheet')drawSheet();
   });
 }
-function vendBuyStim(){
-  if(G.stims>=S.cap){toast('You cannot carry another');sfx('err');return false}
+function vendBuyStim(bat){
+  const have=()=>bat?(G.cells||0):G.stims;
+  if(have()>=S.cap){toast('You cannot carry another');sfx('err');return false}
   const ask=vendStimSats();
-  return vendPay(ask,'a stim',()=>{
-    if(G.stims>=S.cap){toast('You cannot carry another');sfx('err');return}
-    if(!spendSats(ask,vendKind()==='sat'?'A stim costs 1 sat':undefined)){eggPoor();return}
-    G.stims++;
+  return vendPay(ask,bat?'a battery':'a stim',()=>{
+    if(have()>=S.cap){toast('You cannot carry another');sfx('err');return}
+    if(!spendSats(ask,vendKind()==='sat'?(bat?'A battery costs 1 sat':'A stim costs 1 sat'):undefined)){eggPoor();return}
+    if(bat)G.cells=(G.cells||0)+1;else G.stims++;
     if(vendKind()==='sat')addRep('btc',1);
     sfx('coin');if(!scStimBark(false))toast('Paid '+ask+' sat'+(ask===1?'':'s'));
     if(mode==='sheet')drawSheet();
@@ -9482,10 +9495,10 @@ function vendHTML(){
     if(lastBox)h+='<p>Last roll: '+esc(lastBox.name)+'.</p>';
   }else if(VEND.tab==='supplies'){
     const ask=vendStimSats(),off=satsFree()<ask||G.stims>=S.cap;
-    h+='<div class="grid" id="vendGrid"><button type="button" class="cell" data-vstim="1" '+(off?'disabled':'')+'><small>Stim</small><u class="vp">'+ask+' sat'+(ask===1?'':'s')+'</u></button>';
+    const offB=satsFree()<ask||(G.cells||0)>=S.cap;h+='<div class="grid" id="vendGrid"><button type="button" class="cell" data-vstim="1" '+(off?'disabled':'')+'><small>Stim</small><u class="vp">'+ask+' sat'+(ask===1?'':'s')+'</u></button><button type="button" class="cell" data-vstim="2" '+(offB?'disabled':'')+'><small>Battery</small><u class="vp">'+ask+' sat'+(ask===1?'':'s')+'</u></button>';
     if(vendKind()==='brenda'&&W&&W.pie){const pieOff=!bagCan({aff:[]});h+='<button type="button" class="cell" data-vpie="1" '+(pieOff?'disabled':'')+'><small>'+esc(EGG.pieName)+'</small><u class="vp">10000 sats</u></button>'}
     h+='</div>';
-    h+='<p>A stim restores 45% of your life. You carry '+G.stims+' of '+S.cap+'.</p>';
+    h+='<p>A stim restores 45% of your life, a battery 40% of your energy. You carry '+G.stims+' stims and '+(G.cells||0)+' batteries, of '+S.cap+' each.</p>';
     const ch=vendList();if(ch.length)h+='<h3>Charms</h3><div class="grid vendCharms">'+vendOccupy(ch,'vend')+'</div>';
   }else if(VEND.tab==='buyback'){
     const rows=vendBackRows();
@@ -9945,7 +9958,7 @@ const sheetClick=ev=>{if(vendLockFired){vendLockFired=false;return}const b=ev.ta
     if(k==='loot'){for(let q=1;q<=4;q++)for(let i=0;i<2;i++)W.drops.push({x:P.x+rnd(-2,2),y:P.y+rnd(-2,2),it:makeItem(G.lvl+1,q),t:1});toast('Loot scattered at your feet')}}
   if(d.vtab){VEND.tab=d.vtab;sel=null;drawSheet();return}
   if(d.vside){VEND.side=d.vside;drawSheet();return}
-  if(d.vstim){if(vendBuyStim()==='dlg')return}
+  if(d.vstim){if(vendBuyStim(d.vstim==='2')==='dlg')return}
   if(d.vpie){if(eggBuyPie()==='dlg')return}
   if(d.egg){eggClick(d.egg);return}
   if(d.scsay){const el=$('scSay');scLine(el?el.value:'');return}
@@ -9980,7 +9993,7 @@ $('sheet').addEventListener('contextmenu',e=>{
   if(uiTouch())return;
   if(el.dataset.vend!==undefined){vendBuy(+el.dataset.vend);return}
   if(el.dataset.vbag!==undefined){vendLockFired=true;vendFlipLock(+el.dataset.vbag);if(mode==='sheet')drawSheet();return}
-  if(el.dataset.vstim!==undefined){vendBuyStim();return}
+  if(el.dataset.vstim!==undefined){vendBuyStim(el.dataset.vstim==='2');return}
   if(el.dataset.vbox!==undefined){vendBox(el.dataset.vbox);return}
   if(el.dataset.vback!==undefined){vendBuyback(+el.dataset.vback);return}
 });
@@ -10125,7 +10138,7 @@ sbtn.forEach((b,i)=>{
   b.addEventListener('pointerup',e=>{if(AIMING&&AIMING.slot===i&&AIMING.pt!=='key')aimRelease(e.clientX,e.clientY)});
   b.addEventListener('pointercancel',e=>{if(AIMING&&AIMING.slot===i&&AIMING.pt!=='key')aimCancel()})});
 const aimX=$('aimCancel');if(aimX){aimX.addEventListener('pointerdown',e=>{e.preventDefault();e.stopPropagation()});aimX.addEventListener('pointerup',e=>{e.preventDefault();e.stopPropagation();if(AIMING)aimCancel()})}
-$('obj').addEventListener('click',()=>{OPT.objMin=!OPT.objMin;sfx('ui')});$('bPot').addEventListener('pointerdown',stim);$('bDodge').addEventListener('pointerdown',dodge);
+$('obj').addEventListener('click',()=>{OPT.objMin=!OPT.objMin;sfx('ui')});$('bPot').addEventListener('pointerdown',stim);$('bCell').addEventListener('pointerdown',battery);$('bDodge').addEventListener('pointerdown',dodge);
 $('bAct').addEventListener('click',()=>{if(mode==='play'&&actTarget){sfx('ui');actTarget.fn()}});
 const bNames=$('bNames');
 if(bNames){const hold=on=>{LOOT.hold=on?1:0;bNames.classList.toggle('on',!!on)};
@@ -10144,7 +10157,7 @@ $('bMenu').addEventListener('click',()=>openMenu());$('bChars').addEventListener
 $('bMap').addEventListener('click',()=>{OPT.minimap=!OPT.minimap});
 $('bBug').addEventListener('click',bugAsk);
 $('bRecall').addEventListener('click',openPortal);
-addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC'){MENUV.char='points';openSheet('char',{})}if(e.code==='KeyL')openSheet('quests',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
+addEventListener('pointerdown',uiWatch,true);addEventListener('pointermove',uiWatch,true);addEventListener('touchstart',e=>{uiTouchAt=performance.now();noteInput('touch')},{capture:true,passive:true});addEventListener('gesturestart',e=>e.preventDefault(),{passive:false});const cv0=$('cv');if(cv0)cv0.addEventListener('contextmenu',e=>e.preventDefault());addEventListener('resize',()=>uiApply(false));const portX=$('uiPortX');if(portX)portX.addEventListener('click',()=>{const b=$('uiPort');if(b){b.dataset.gone='1';b.hidden=true}});addEventListener('keydown',e=>{uiWatch(e);if(e.target&&e.target.tagName==='TEXTAREA')return;keys[e.code]=true;if(mode==='offsite'){if(e.code==='Space'||e.code.slice(0,5)==='Arrow')e.preventDefault();return}if(mode==='play'){if(e.code==='Digit1')keyCast(0,e);if(e.code==='Digit2')keyCast(1,e);if(e.code==='Digit3')keyCast(2,e);if(e.code==='KeyQ')stim();if(e.code==='KeyW')battery();if(e.code==='ShiftLeft')dodge();if(e.code==='KeyE'){let best=null,bd=1.15;for(const d of (W&&W.drops)||[]){if(!(d.it||d.word||d.pot))continue;const dd=Math.hypot(d.x-P.x,d.y-P.y);if(dd<bd){bd=dd;best=d}}if(best)best.force=1;else if(actTarget)actTarget.fn()}if(e.code==='KeyT')openPortal();if(e.code==='Tab'){OPT.minimap=!OPT.minimap;e.preventDefault()}if(e.code==='KeyB'||e.code==='KeyI')openSheet('items',{});if(/^F[1-8]$/.test(e.code)){e.preventDefault();const n=+e.code.slice(1)-1;const pk=$('mPick');if(pk&&!pk.hidden&&pickHov!==null&&pickHov!==undefined)hotBind(n,pickHov);else keyHot(n,e)}if(e.code==='KeyC'){MENUV.char='points';openSheet('char',{})}if(e.code==='KeyL')openSheet('quests',{});if(e.code==='KeyH'){e.preventDefault();const pk=$('mPick');if(pk)pk.hidden=true;playWalk('basics')}if(e.code==='Escape'){if(AIMING){aimCancel();e.preventDefault()}const pk=$('mPick');if(pk&&!pk.hidden){pk.hidden=true;e.preventDefault()}}if(e.code==='AltLeft'||e.code==='AltRight')e.preventDefault();if(e.code==='Space')e.preventDefault()}
   else if(mode==='scene'&&SC&&SC.back){if(e.code==='ArrowRight'){$('scNext').click();e.preventDefault()}else if(e.code==='ArrowLeft'){$('scBack').click();e.preventDefault()}}else if(mode==='sheet'){if(tab==='web'&&webKey(e)){}else if(e.code==='Escape'||e.code==='KeyB')closeSheet()}});
 addEventListener('keyup',e=>{keys[e.code]=false;keyAimUp(e.code)});
 addEventListener('blur',()=>{for(const k in keys)keys[k]=false;atkHeld=false;MBTN.l=MBTN.r=0;if(MO&&MO.k!=='move')MO=null;aimCancel()});
@@ -10377,7 +10390,7 @@ uiBoot();
 showDisc();
 cloudInit();
 function devOn(){try{if(window.__DEBUG)return true;var h=location.hostname;if(h==='localhost'||h==='127.0.0.1'||h==='::1')return true;if(location.protocol==='file:'||location.protocol==='about:')return true}catch(e){}return false}
-if(devOn())window.__g={postWave,routeHop,routeStep,routeGoalZone,actRoute,regionOf,isArea,wpLit,wpLight,reachFrom,floorNear,openNear,nextHop(){const h=routeHop();return h?{x:h.x,y:h.y,to:h.to,edge:h.edge}:null},get PG(){return PG},perfInit,perfPaint,get PERF(){return PERF},gameOver,creditSlides,toTitle,openCreate,closeCreate,createGame,endGame,beginDifficulty,markCleared,hasCleared,aiDecide,aiDelay,recSet,recGet,get AURACOL(){return AURACOL},itemArt,itemArtFor,itemImg,itemArch,itemTint,itemHead,itemSeed,get ITART(){return ITART},fxSheet,fxBlit,fxPairs,fxWarm,fxLoad,get FXART(){return FXART},get FXC(){return FXC},get MOBMARK(){return MOBMARK},get STY(){return STY},buildTextures,get DEADC(){return DEADC},get DEAD(){return DEAD},get TX(){return TX},get MAT(){return MAT},get BGK(){return BGK},migrateDiff,flushBank,diffUnlocked,heroAct,actRoman,heroDead,startPlay,slotInfo,drawSlots,get CLD(){return CLD},skipDisc,boonRefund,applySave,spawn,schemaAsk,setMode(m){mode=m},maxiCheck,maxiOn,drawCls,maxiAura,maxiBuff,drawSheet,webPts,webNext,DTY,RES,SKF,BUILDS,mktQuote,mktTrade,mktAfford,mktPost,mktCancel,mktTick,mktFair,mktMid,mktBid,mktAsk,mktSpread,mktDepth,mktNews,mktBorrow,mktRepay,mktInit,scenes(){const o={INTRO,RESCUE,ENDING1:endingSlides(),INTRO2,ENDING2,INTRO3,ENDING3,END_LEAVE,END_WAKE,RESERVE,STALE,FAIL};for(const k in SQ)SQ[k].steps.forEach((st,i)=>{if(st.scene)o['sq_'+k+i]=st.scene});return o},get G(){return G},get W(){return W},get P(){return P},get S(){return S},get mode(){return mode},get shake(){return shake},set shake(v){shake=v},get hitStop(){return hitStop},get flashT(){return flashT},juice,get fck(){return FCK},JT,poseNow,hitSpark,ZONES,QUESTS,storyStep,actBriefHold,actBriefMigrate,quest,actOf,townOf,finalChoice,PREZ,tagRender,tagMenu,tagDismiss,SQ,sqOpen,recOk,ltEnd,BUILDS,get ACC(){return ACC},bullStart,legTake,mkFixed,UNI,sl,hit,setDT(v){DT=v},RES,fateOf,campStart,sway,setShill(v){shillT=v},update,attack,stim,stimPackItem,giveStim,stimToBelt,CLS,ET,ZONES,subStart,powStart,mkCharm,dodge,talkFloat,simChoice,craft,get SB(){return SB},repop,usePortal,closeSheet,dmgEnemy,kill,evStart,socketWord,addAdopt,get EV(){return EV},SQ,sqUse,useObj,shapeShift,bounties,SKF,tanks,get satShop(){return satShop},set satShop(v){satShop=v},get shop(){return shop},set shop(v){shop=v},itemDelta,equipBest,get SWAP(){return SWAP},hurt,hurtAlly,sfx,music,get AC(){return AC},get MU(){return MU},enter,cast,newGame,keys,openSheet,makeItem,calc,gainXp,save,openPortal,talkTo,playScene,ENDING,endingSlides,goalPt,INTRO2,ENDING2,ZS:()=>ZS,get OPT(){return OPT},mouseClick,hotBind,hotUse,cycleRight,assignMouse,openPick,pathFind,pickAt,pickScreen,get MO(){return MO},get HOVER(){return HOVER},ensureMouse,LEFTSK,learnedAct,leftOk,fxPatch,fxTrail,fxMark,fxOrbit,fxTrim,fxBind,parts,light,render,hud,buildApply,fxShow,get LIGHTS(){return LIGHTS},get LBOX(){return LBOX},adaptGearless,adaptSpawn,adaptDeath,nanReport,get LOOT_BOX(){return LOOT_BOX},lootShowAll,lootPrefs,SKV,skvOf,skvPlay,glyph,setSkillButtons,stateMarks,maxiSet,anonDump,auraVisR,get MP(){return MP},mpZone,mpMovePkt,mpNoteCast,mpNoteSwing,toxicSwing,nearbyAllies,auraFoes,nodeMul,actDone,mpRecv,dropWeights,partyDropN,WALK,walkChoose,walkOffer,walkState,resOf,resPen,resEff,resClamp,mercResOf,affText,itemLines,migrateItem,RTK,MERCS,fillSlide,tryGear,itemSkillOn,saveObj,castIndex,blinkCast,itemSkillTick,uniqEligible,uniqBand,remoteStep,dropFrom,get ISK(){return ISK},mapPrint,withMapRng,debugHits,worldAt,screenAt,aimSpec,aimDefault,walk,castSpot,aimClamp,beginAim,aimMove,aimSet,aimRelease,aimCancel,wantDrag,aimStickMetrics,aimThumbWorld,aimThumb,aimCommit,aimAcquire,aimTapPoint,aimHopPoint,aimPlace,blinkEnd,hedgePts,faultPts,get AIMING(){return AIMING},get J(){return J},AIM_TAP_MS,AIM,uiTouch,noteInput,uiApply,uiBoot,slideLine,uiProbe,slotKeyLabel,uiSay,beltBudget,charmMigrate,charmOnKill,charmFrom,bagCan,gridCan,gridPlace,charmNormalize,charmRanks,charmBonus,charmSocket,charmTakeOff,charmRefit,mkLetter,mkChurn,charmOdds,pvpLifeMul,gridCells,charmParts,cmpEval,cmpTargets,cmpHTML,sheetSwap,strictUp,strikeInfo,itemHands,statsWith,openVend,vendAsk,vendBid,vendBuy,vendSell,vendBuyback,vendBuyStim,vendIdentify,vendBox,vendTabOf,buyPrice,sellValue,satCost,satPrice,boxPrice,get VEND(){return VEND},get BUYBACK(){return BUYBACK},get shopVia(){return shopVia},setShopVia(v){shopVia=+v||0},vendFlipLock,vendSellPlan,vendSellCommit,vendSellOpen,sellFilters,vendQuest,lootPasses,lootAuto,lootMigrate,lootLayout,lootName,lootPickup,lootOpen,lootCompare,lootPrefs,lootSave,lootLoad,layCorpse,reclaimCorpse,buyCorpse,corpseFee,repairQuote,repairOne,repairAll,repairList,wearWeapon,wearArmor,wearSlot,itemBroken,stampDura,migrateDurability,placeCorpses,deathCreditPct,encW,loanerWeapon,calmNearCorpse,resetZones,stampReq,canWear,blowPct,blowSpec,swingBlow,gearLive,gearQuiet,reqShortfall,cantEquipText,attrTip,driveStat,witImpact,pdmg,classWeapon,weaponRole,AFX,AFX2,SETS,BASE,cmpCol,gradeTag,fabList:typeof fabList==='function'?fabList:null,WORDS,WK,PHRASES,rollWord,wordMod,phraseFits,baseKind,socketWord,setTiers,seedTwelve,uniqEligible,AFK,fabRun:typeof fabRun==='function'?fabRun:null,wordUp:typeof wordUp==='function'?wordUp:null,nextBase:typeof nextBase==='function'?nextBase:null,baseOf:typeof baseOf==='function'?baseOf:null,pickBase:typeof pickBase==='function'?pickBase:null,socMax:typeof socMax==='function'?socMax:null,satStock:typeof satStock==='function'?satStock:null,boxRoll:typeof boxRoll==='function'?boxRoll:null};
+if(devOn())window.__g={postWave,routeHop,routeStep,routeGoalZone,actRoute,regionOf,isArea,wpLit,wpLight,reachFrom,floorNear,openNear,nextHop(){const h=routeHop();return h?{x:h.x,y:h.y,to:h.to,edge:h.edge}:null},get PG(){return PG},perfInit,perfPaint,get PERF(){return PERF},gameOver,creditSlides,toTitle,openCreate,closeCreate,createGame,endGame,beginDifficulty,markCleared,hasCleared,aiDecide,aiDelay,recSet,recGet,get AURACOL(){return AURACOL},itemArt,itemArtFor,itemImg,itemArch,itemTint,itemHead,itemSeed,get ITART(){return ITART},fxSheet,fxBlit,fxPairs,fxWarm,fxLoad,get FXART(){return FXART},get FXC(){return FXC},get MOBMARK(){return MOBMARK},get STY(){return STY},buildTextures,get DEADC(){return DEADC},get DEAD(){return DEAD},get TX(){return TX},get MAT(){return MAT},get BGK(){return BGK},migrateDiff,flushBank,diffUnlocked,heroAct,actRoman,heroDead,startPlay,slotInfo,drawSlots,get CLD(){return CLD},skipDisc,boonRefund,applySave,spawn,schemaAsk,setMode(m){mode=m},maxiCheck,maxiOn,drawCls,maxiAura,maxiBuff,drawSheet,webPts,webNext,DTY,RES,SKF,BUILDS,mktQuote,mktTrade,mktAfford,mktPost,mktCancel,mktTick,mktFair,mktMid,mktBid,mktAsk,mktSpread,mktDepth,mktNews,mktBorrow,mktRepay,mktInit,scenes(){const o={INTRO,RESCUE,ENDING1:endingSlides(),INTRO2,ENDING2,INTRO3,ENDING3,END_LEAVE,END_WAKE,RESERVE,STALE,FAIL};for(const k in SQ)SQ[k].steps.forEach((st,i)=>{if(st.scene)o['sq_'+k+i]=st.scene});return o},get G(){return G},get W(){return W},get P(){return P},get S(){return S},get mode(){return mode},get shake(){return shake},set shake(v){shake=v},get hitStop(){return hitStop},get flashT(){return flashT},juice,get fck(){return FCK},JT,poseNow,hitSpark,ZONES,QUESTS,storyStep,actBriefHold,actBriefMigrate,quest,actOf,townOf,finalChoice,PREZ,tagRender,tagMenu,tagDismiss,SQ,sqOpen,recOk,ltEnd,BUILDS,get ACC(){return ACC},bullStart,legTake,mkFixed,UNI,sl,hit,setDT(v){DT=v},RES,fateOf,campStart,sway,setShill(v){shillT=v},update,attack,stim,battery,stimPackItem,giveStim,stimToBelt,CLS,ET,ZONES,subStart,powStart,mkCharm,dodge,talkFloat,simChoice,craft,get SB(){return SB},repop,usePortal,closeSheet,dmgEnemy,kill,evStart,socketWord,addAdopt,get EV(){return EV},SQ,sqUse,useObj,shapeShift,bounties,SKF,tanks,get satShop(){return satShop},set satShop(v){satShop=v},get shop(){return shop},set shop(v){shop=v},itemDelta,equipBest,get SWAP(){return SWAP},hurt,hurtAlly,sfx,music,get AC(){return AC},get MU(){return MU},enter,cast,newGame,keys,openSheet,makeItem,calc,gainXp,save,openPortal,talkTo,playScene,ENDING,endingSlides,goalPt,INTRO2,ENDING2,ZS:()=>ZS,get OPT(){return OPT},mouseClick,hotBind,hotUse,cycleRight,assignMouse,openPick,pathFind,pickAt,pickScreen,get MO(){return MO},get HOVER(){return HOVER},ensureMouse,LEFTSK,learnedAct,leftOk,fxPatch,fxTrail,fxMark,fxOrbit,fxTrim,fxBind,parts,light,render,hud,buildApply,fxShow,get LIGHTS(){return LIGHTS},get LBOX(){return LBOX},adaptGearless,adaptSpawn,adaptDeath,nanReport,get LOOT_BOX(){return LOOT_BOX},lootShowAll,lootPrefs,SKV,skvOf,skvPlay,glyph,setSkillButtons,stateMarks,maxiSet,anonDump,auraVisR,get MP(){return MP},mpZone,mpMovePkt,mpNoteCast,mpNoteSwing,toxicSwing,nearbyAllies,auraFoes,nodeMul,actDone,mpRecv,dropWeights,partyDropN,WALK,walkChoose,walkOffer,walkState,resOf,resPen,resEff,resClamp,mercResOf,affText,itemLines,migrateItem,RTK,MERCS,fillSlide,tryGear,itemSkillOn,saveObj,castIndex,blinkCast,itemSkillTick,uniqEligible,uniqBand,remoteStep,dropFrom,get ISK(){return ISK},mapPrint,withMapRng,debugHits,worldAt,screenAt,aimSpec,aimDefault,walk,castSpot,aimClamp,beginAim,aimMove,aimSet,aimRelease,aimCancel,wantDrag,aimStickMetrics,aimThumbWorld,aimThumb,aimCommit,aimAcquire,aimTapPoint,aimHopPoint,aimPlace,blinkEnd,hedgePts,faultPts,get AIMING(){return AIMING},get J(){return J},AIM_TAP_MS,AIM,uiTouch,noteInput,uiApply,uiBoot,slideLine,uiProbe,slotKeyLabel,uiSay,beltBudget,charmMigrate,charmOnKill,charmFrom,bagCan,gridCan,gridPlace,charmNormalize,charmRanks,charmBonus,charmSocket,charmTakeOff,charmRefit,mkLetter,mkChurn,charmOdds,pvpLifeMul,gridCells,charmParts,cmpEval,cmpTargets,cmpHTML,sheetSwap,strictUp,strikeInfo,itemHands,statsWith,openVend,vendAsk,vendBid,vendBuy,vendSell,vendBuyback,vendBuyStim,vendIdentify,vendBox,vendTabOf,buyPrice,sellValue,satCost,satPrice,boxPrice,get VEND(){return VEND},get BUYBACK(){return BUYBACK},get shopVia(){return shopVia},setShopVia(v){shopVia=+v||0},vendFlipLock,vendSellPlan,vendSellCommit,vendSellOpen,sellFilters,vendQuest,lootPasses,lootAuto,lootMigrate,lootLayout,lootName,lootPickup,lootOpen,lootCompare,lootPrefs,lootSave,lootLoad,layCorpse,reclaimCorpse,buyCorpse,corpseFee,repairQuote,repairOne,repairAll,repairList,wearWeapon,wearArmor,wearSlot,itemBroken,stampDura,migrateDurability,placeCorpses,deathCreditPct,encW,loanerWeapon,calmNearCorpse,resetZones,stampReq,canWear,blowPct,blowSpec,swingBlow,gearLive,gearQuiet,reqShortfall,cantEquipText,attrTip,driveStat,witImpact,pdmg,classWeapon,weaponRole,AFX,AFX2,SETS,BASE,cmpCol,gradeTag,fabList:typeof fabList==='function'?fabList:null,WORDS,WK,PHRASES,rollWord,wordMod,phraseFits,baseKind,socketWord,setTiers,seedTwelve,uniqEligible,AFK,fabRun:typeof fabRun==='function'?fabRun:null,wordUp:typeof wordUp==='function'?wordUp:null,nextBase:typeof nextBase==='function'?nextBase:null,baseOf:typeof baseOf==='function'?baseOf:null,pickBase:typeof pickBase==='function'?pickBase:null,socMax:typeof socMax==='function'?socMax:null,satStock:typeof satStock==='function'?satStock:null,boxRoll:typeof boxRoll==='function'?boxRoll:null};
 /* late additions that need the dialogue tables */
 QRW.push(
  ['q16','gramps','“I do not remember the nine years after I clicked.” You gain 1 skill point.',()=>G.sp++,'Gramps'],
