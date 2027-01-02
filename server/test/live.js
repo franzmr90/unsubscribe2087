@@ -279,7 +279,10 @@ async function until(page, fn, arg, ms) {
     return { zi: __g.W.zi, tier: __g.G.tier | 0 };
   });
   const aHost = await A.evaluate(() => !!(__mp.mobHost && __mp.me && __mp.mobHost === __mp.me.uid));
+  /* The host's own snapshots list what is in its W.ents; a mob missing from three of them is dropped.
+     So the host holds the boss too, still, or a B-hosted run loses it before the pulses are sent. */
   await (aHost ? A : B).evaluate(w => {
+    if (!__g.W.ents.some(x => x && x.mid === 77)) __g.W.ents.push({ mid: 77, k: 'boss5', x: 10, y: 10, hp: 400000, max: 400000, r: .3, mods: {}, sz: 1, ph: 0, stun: 999 });
     __mp.send('mobs', { zi: w.zi, tier: w.tier, list: [{ id: 77, k: 'boss5', x: 10, y: 10, hp: 400000, max: 400000, ml: 20 }] });
   }, where);
   await wait(250);
