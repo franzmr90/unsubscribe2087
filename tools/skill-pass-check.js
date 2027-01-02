@@ -59,7 +59,7 @@ r=await p.evaluate(()=>{__stage('scrapper',13);__g.cast(0);return __g.P.two&&__g
 ok(r>1.5,'Two-Handed carries a damage multiplier ('+r+')');
 
 /* 4. Step Back leaves a Surge pop */
-r=await p.evaluate(()=>{const e=__stage('hacker',12);const P=__g.P;P.dir={x:-1,y:0};for(const m of e){m.x=P.x+.6;m.y=P.y}const h0=__hp();__g.cast(0);return {h0,moved:Math.abs(__g.P.x-__g.W.N/2)}});
+r=await p.evaluate(()=>{const e=__stage('hacker',12);const P=__g.P,W=__g.W,N=W.N,M=W.map,fl=(x,y)=>M[y*N+x]===1;let sx=0,sy=0;for(let y=2;y<N-2&&!sx;y++)for(let x=8;x<N-2;x++){let ok=1;for(let d=-6;d<=1&&ok;d++)for(let dy=-1;dy<=1;dy++)if(!fl(x+d,y+dy))ok=0;if(ok){sx=x+.5;sy=y+.5;break}}if(sx){P.x=sx;P.y=sy}const x0=P.x;P.dir={x:-1,y:0};for(const m of e){m.x=P.x+.6;m.y=P.y}const h0=__hp();__g.cast(0);return {h0,moved:Math.abs(__g.P.x-x0)}});
 await wait(300);
 r2=await p.evaluate(()=>__g.W.ents.filter(e=>e&&e.hp>0&&e.max>=5000).reduce((a,e)=>a+e.hp,0));
 ok(r.moved>.4,'Step Back still moves ('+r.moved.toFixed(2)+' paces)');
@@ -85,6 +85,13 @@ ok(r>5,'Unnamed Source starts a party buff ('+r+'s)');
 /* 9. Shed bursts */
 r=await p.evaluate(()=>{const e=__stage('homesteader',7);const G=__g.G,P=__g.P;G.sk[4]=3;G.slots[1]=4;__g.cast(1);P.cd={};P.castWait=0;G.formT=10;for(const m of e){m.x=P.x+.8;m.y=P.y}const h0=__hp();__g.cast(0);return {h0,h1:__hp(),form:G.form}});
 ok(!r.form&&r.h1<r.h0,'Shed leaves the hull and bursts ('+Math.round(r.h0-r.h1)+' damage)');
+
+/* 9b. The synergy column reaches the skills that keep their own maths (the Witness's page, Mech Suit, Incognito) */
+r=await p.evaluate(()=>{const thread=look=>{const e=__stage('witness',4);const G=__g.G,P=__g.P;G.sk[0]=look;__g.calc();const t=e[0];for(const m of e)if(m!==t)m.hp=0;t.x=P.x+1;t.y=P.y;t.hp=t.max=1e9;t.tes=5;__g.recSet(100);P.cd={};__g.cast(0);return 1e9-t.hp};
+  const amb=look=>{__stage('anon',4);__g.G.sk[1]=look;__g.calc();__g.P.stealth=1;__g.unstealth();return __g.P.ambM};
+  return {t0:thread(0),t9:thread(9),a0:amb(0),a9:amb(9)}});
+ok(r.t9>r.t0*1.5,'Look points raise Pull the Thread ('+Math.round(r.t0)+' -> '+Math.round(r.t9)+')');
+ok(r.a9>r.a0*1.5,'Proxy Hop points raise the Incognito ambush ('+r.a0+' -> '+r.a9+')');
 
 /* 10. Every active skill of every class casts without a page error */
 const classes=await p.evaluate(()=>Object.keys(__g.CLS));
