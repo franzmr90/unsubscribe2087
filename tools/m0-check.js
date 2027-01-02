@@ -131,7 +131,7 @@ const combat=await p.evaluate(()=>{
     check('two-handed reaches farther',wide.hp<hp,'hp '+wide.hp+'/'+hp);
     check('two-handed spends a swing',!P.two||P.two.n===2);
     W.ents.length=0}
-  arm(14);__g.cast(0);check('last shift is up',P.lastShift>3,P.lastShift);
+  arm(14);__g.cast(0);check('last shift winds up',P.lastShift>.5&&!!P.slam,P.lastShift);
   P.inv=0;G.god=false;G.hp=1;P.guard=0;__g.setMode('play');__g.hurt(1e6);
   check('last shift does not save you',__g.mode==='dying'&&G.hp<=0,'mode '+__g.mode+' hp '+G.hp);
   check('guardian toast stayed quiet',!document.getElementById('log').textContent.includes('saves you'));

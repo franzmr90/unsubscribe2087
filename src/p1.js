@@ -14,10 +14,10 @@ function withMapRng(seed,fn){if(seed==null)return fn();const prev=Math.random,wa
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 
 /* ================= classes and skill trees =================
-   Three columns. Rows open at levels 1, 4, 9, 26 and 51.
-   Each skill needs one point in the skill above it. Where a skill scales, it gains +6% per point in that skill.
+   Three columns. Rows open at levels 1, 4, 8, 14 and 20, all inside Act I (its cap is 25).
+   Each skill needs one point in the skill above it. Synergies come from the sheet's syn column instead: see syn() in p2.
    Rows 4 and 5 are that class's own skills. */
-const ROWREQ=[1,4,9,26,51];
+const ROWREQ=[1,4,8,14,20];
 /* CLS, the classes and their trees, is baked from data/classes.tsv and data/skills.tsv
    into src/skills.js. Edit the sheets. */
 /* Hireling damage types, and the resist they bring before the difficulty cut.

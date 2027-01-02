@@ -190,11 +190,11 @@ function loc(p) {
 function cleanBf(v) {
   if (!v || typeof v !== 'object' || Array.isArray(v)) return null;
   const out = {};
-  for (const k of ['call', 'book', 'ledger']) {
+  for (const k of ['call', 'book', 'ledger', 'src']) {
     const n = +v[k];
     if (n > 0 && n <= 30) out[k] = Math.round(n * 10) / 10;
   }
-  return (out.call || out.book || out.ledger) ? out : null;
+  return (out.call || out.book || out.ledger || out.src) ? out : null;
 }
 function cleanTes(v) {
   if (!v || typeof v !== 'object' || Array.isArray(v)) return null;
@@ -307,7 +307,7 @@ function bfLiveMap(p) {
     if (!(p.bfUntil && p.bfUntil[k] > now)) continue;
     out[k] = Math.max(0.1, Math.round((p.bfUntil[k] - now) / 100) / 10);
   }
-  return (out.call || out.book || out.ledger) ? out : null;
+  return (out.call || out.book || out.ledger || out.src) ? out : null;
 }
 function sameRoom(a, b) {
   if (!a || !b || !a.game || a.game !== b.game) return false;

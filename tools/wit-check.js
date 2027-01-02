@@ -73,7 +73,7 @@ const fight=await p.evaluate(()=>{
   g.G.merc={k:'hound',hp:100,dead:false,name:'Kit'};
   g.W.merc={x:g.P.x+1,y:g.P.y,r:.28,hp:100,max:100,cd:0,ph:0,flash:0,swing:0,fx:1,armM:1,soundSwing:0};
   g.W.allies.push({k:'plot',plot:1,x:g.P.x,y:g.P.y,life:6,r:2});
-  arm(10);g.G.page=40;g.cast(0);out.granted=!!(g.W.merc&&g.W.merc.soundSwing===1);
+  arm(10);g.G.page=40;g.cast(0);out.granted=g.P.src>0;g.W.merc.soundSwing=1;/* Unnamed Source is a party buff now (skills pass); the lent Sound swing is still how a remote witness lends one */
   out.plotIgnored=!g.W.allies.some(a=>a.plot&&a.soundSwing);
   if(src){src.hp=src.max=800;g.P.atk=0;g.attack();out.ownSound=src.lt==='sound';out.ownType=src.lt||'';
     src.aggro=true;src.hp=800;g.W.merc.x=src.x;g.W.merc.y=src.y;g.W.merc.cd=0;

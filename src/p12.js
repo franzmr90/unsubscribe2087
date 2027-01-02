@@ -246,6 +246,7 @@ function itemSkillTick(dt){
   if(P.blinkChain>0)P.blinkChain=Math.max(0,P.blinkChain-dt);
   if(P.orders>0){P.orders-=dt;if(P.orders<=0){P.orders=0;if(G)calc()}}
   if(P.book>0)P.book=Math.max(0,P.book-dt);
+  if(P.src>0)P.src=Math.max(0,P.src-dt);
   if(P.bear>0){P.bear-=dt;if(P.bear<=0){P.bear=0;if(G)calc()}}
   if(P.rLedger>0&&G&&S)heal(3*dt);
   if(P.ledger>0){P.ledger=Math.max(0,P.ledger-dt);if(G&&S)G.en=Math.min(S.maxEn,G.en+8*dt);

@@ -401,6 +401,7 @@ function mpFxSnap() {
   const bf = {};
   if (P.orders > 0.05) bf.call = Math.round(P.orders * 10) / 10;
   if (P.book > 0.05) bf.book = Math.round(P.book * 10) / 10;
+  if (P.src > 0.05) bf.src = Math.round(P.src * 10) / 10;
   if (P.ledger > 0.05) bf.ledger = Math.round(P.ledger * 10) / 10;
   const node = (au && G.cls === 'maxi' && typeof sl === 'function' && sl(10) > 0) ? Math.min(20, sl(10) | 0) : 0;
   const nm = (G.cls === 'witness' && typeof sl === 'function' && sl(13) > 0) ? Math.min(20, sl(13) | 0) : 0;
@@ -1123,7 +1124,7 @@ function mpLobbyPanel() {
    whole district, which is what that card says. Founder effects stay on the founder. */
 function mpApplyParty() {
   if (!P || !G) return;
-  let call = 0, book = 0, ledger = 0, named = 0, node = 0;
+  let call = 0, book = 0, ledger = 0, src = 0, named = 0, node = 0;
   const marks = {};
   if (typeof MP !== 'undefined' && MP.others && typeof mpInParty === 'function') {
     for (const o of MP.others) {
@@ -1134,13 +1135,14 @@ function mpApplyParty() {
       if (bf.call > 0 && d < FORMULAS.aura.call.r) call = Math.max(call, bf.call);
       if (bf.book > 0 && d < FORMULAS.aura.book.r) book = Math.max(book, bf.book);
       if (bf.ledger > 0 && d < FORMULAS.aura.ledger.r) ledger = Math.max(ledger, bf.ledger);
+      if (bf.src > 0 && d < FORMULAS.aura.src.r) src = Math.max(src, bf.src);
       if (o.nm > 0) named = Math.max(named, o.nm | 0);
       if (o.tes) for (const id in o.tes) marks[id] = Math.max(marks[id] || 0, o.tes[id] | 0);
       if (o.node > 0 && (o.au === 3 || o.au === 4 || o.au === 7) && d < auraVisR(o.au, o.aL || 1)) node = Math.max(node, o.node | 0);
     }
   }
   const was = P.rCall > 0;
-  P.rCall = call; P.rBook = book; P.rLedger = ledger; P.allyNamed = named;
+  P.rCall = call; P.rBook = book; P.rLedger = ledger; P.rSrc = src; P.allyNamed = named;
   if (node > 0) P.nodeM = Math.max(P.nodeM || 0, 1 + 0.06 + 0.02 * node);
   if ((was ? 1 : 0) !== (call > 0 ? 1 : 0) && typeof calc === 'function') calc();
   if (W && W.ents) for (const e of W.ents) if (e && e.mid) e.partyTes = marks[e.mid] || 0;
