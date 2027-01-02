@@ -73,9 +73,10 @@ button:focus-visible{outline:2px solid var(--volt);outline-offset:2px}
 .sk.off{opacity:.3}.sk.low{border-color:var(--mana)!important;color:#7f9be0!important}
 #bDodge{right:166px;bottom:70px;width:46px;height:46px;border-color:var(--volt)!important;color:var(--volt)!important;font-size:8px!important}
 #bPot{right:154px;bottom:140px;width:52px;height:52px;border-color:var(--blood)!important;color:#ff8d82!important}
-#pad .sk::after,#bAtk::after,#bDodge::after,#bPot::after{position:absolute;left:4px;top:2px;z-index:2;font:700 8px var(--display);color:var(--gold);text-shadow:0 1px 2px #000;pointer-events:none;letter-spacing:0}
+#bCell{right:154px;bottom:198px;width:52px;height:52px;border-color:#3a8fd0!important;color:#6bc8ff!important}
+#pad .sk::after,#bAtk::after,#bDodge::after,#bPot::after,#bCell::after{position:absolute;left:4px;top:2px;z-index:2;font:700 8px var(--display);color:var(--gold);text-shadow:0 1px 2px #000;pointer-events:none;letter-spacing:0}
 .sk[data-i="0"]::after{content:"1"}.sk[data-i="1"]::after{content:"2"}.sk[data-i="2"]::after{content:"3"}
-#bAtk::after{content:"Space"}#bDodge::after{content:"Shift"}#bPot::after{content:"Q"}
+#bAtk::after{content:"Space"}#bDodge::after{content:"Shift"}#bPot::after{content:"Q"}#bCell::after{content:"W"}
 .mslot{pointer-events:auto;width:42px;height:42px;flex:none;margin-top:10px;position:relative;border:2px solid var(--edge);background:radial-gradient(circle at 35% 28%,#3a3044,#120e17 70%);color:var(--gold);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 1px #000}
 .mslot canvas{width:26px;height:26px;pointer-events:none}
 .mslot b{position:absolute;left:0;right:0;bottom:0;font:700 7px var(--display);line-height:1;text-align:center;pointer-events:none;text-shadow:0 1px 2px #000;white-space:pre-line}
@@ -433,7 +434,7 @@ html[data-ui="touch"] #mR{display:none!important}
 html[data-ui="touch"] #pad .sk::after,
 html[data-ui="touch"] #bAtk::after,
 html[data-ui="touch"] #bDodge::after,
-html[data-ui="touch"] #bPot::after{content:none!important}
+html[data-ui="touch"] #bPot::after,html[data-ui="touch"] #bCell::after{content:none!important}
 html[data-ui="mouse"] #log{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 html[data-ui="mouse"] #bAct{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
 html[data-ui="touch"] #bbs .tb,
@@ -460,6 +461,7 @@ html[data-ui="touch"] .shead .tab{min-height:44px}
   /* the .82 pad scale shrank Dodge to 38 and Stim to 43: grow them so they land at 44+ on screen (kept centred) */
   html[data-ui="touch"] #bDodge{width:54px;height:54px;right:162px;bottom:66px}
   html[data-ui="touch"] #bPot{width:54px;height:54px;right:153px;bottom:139px}
+  html[data-ui="touch"] #bCell{width:54px;height:54px;right:153px;bottom:199px}
   html[data-ui="touch"] #log{bottom:calc(188px + env(safe-area-inset-bottom,0px))}
 }
 
@@ -641,6 +643,7 @@ html[data-ui="touch"] .menuFoot button{min-height:44px}
     <div id="pad">
       <button id="bDodge" title="Shift">DODGE<br><span id="dgn">2</span></button>
       <button id="bPot" title="Q">STIM<br><span id="potn">3</span></button>
+      <button id="bCell" title="W">BATT<br><span id="celln">2</span></button>
       <button class="sk" data-i="2"><em></em><b></b></button>
       <button class="sk" data-i="1"><em></em><b></b></button>
       <button class="sk" data-i="0"><em></em><b></b></button>

@@ -340,7 +340,7 @@ function brain(cfg) {
     for (const r of roles) {
       if (!castable(r.i)) {
         /* why a listed skill did not go off, when it was learned and off cooldown: short of energy is the one worth knowing */
-        if (G.sk[r.i] && SK[r.i].a && (P.cd[r.i] || 0) <= 0.02 && G.en < (SK[r.i].cost || 0) && (r.role === 'buff' || d <= reachOf(r.i) + (e.r || 0.4)) && holds(r.when, r.i, e, d)) log.starved[SK[r.i].n] = (log.starved[SK[r.i].n] || 0) + 1;
+        if (G.sk[r.i] && SK[r.i].a && (P.cd[r.i] || 0) <= 0.02 && G.en < (SK[r.i].cost || 0) && (r.role === 'buff' || d <= reachOf(r.i) + (e.r || 0.4)) && holds(r.when, r.i, e, d)) { log.starved[SK[r.i].n] = (log.starved[SK[r.i].n] || 0) + 1; if (g.battery && (G.cells || 0) > 0 && G.en < S.maxEn * 0.3 && G.time - (bot.cellAt || -99) > 4) { bot.cellAt = G.time; const c0 = G.cells; g.battery(); if (G.cells < c0) log.cells = (log.cells || 0) + 1; } }   /* a wanted skill is short of energy: drink a battery */
         continue;
       }
       if (r.role !== 'buff' && r.role !== 'escape' && d > (r.reach || reachOf(r.i)) + (e.r || 0.4)) continue;
@@ -370,6 +370,7 @@ function brain(cfg) {
       rec.sold = sold;
       let st = 0; while (G.stims < S.cap && st < 12) { const b = G.stims; g.vendBuyStim(); if (G.stims === b) break; st++; }
       rec.stims = st;
+      if (g.battery) { let bt = 0; const want = Math.min(S.cap, ROT.enHungry ? S.cap : 2); while ((G.cells || 0) < want && bt < 12) { const b = G.cells || 0; g.vendBuyStim(true); if ((G.cells || 0) === b) break; bt++; } rec.cells = bt; }
       const shop = g.shop || []; let bi = -1, bd = 0.06;
       shop.forEach((it, i) => { if (!it || !g.canWear(it)) return; const d = score(it); if (d > bd) { bd = d; bi = i; } });
       if (bi >= 0) { const nm = shop[bi].name; if (g.vendBuy(bi)) { log.vendorBuys++; rec.bought = nm; gearUp('vendor'); } }

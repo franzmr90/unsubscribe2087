@@ -517,6 +517,10 @@ const FAM={sign:{cls:'scrapper',n:'Sign',bases:['Road Sign','Girder','Wrecking B
 function famify(it){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls),k=Math.random()<.5&&mine?mine:pick(Object.keys(FAM)),F=FAM[k],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];
   if(it.name&&it.base&&it.name.includes(it.base))it.name=it.name.replace(it.base,nb);else if(it.q===0)it.name=nb;it.base=nb;it.fam=k;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp;return it}
 /* Nonce always has one weapon the class can use, three item levels ahead of the character. */
+/* The weapon a new hero starts with: the first base of the class's own family, Normal, no attribute requirement, and a little weaker than a dropped one, so the first upgrade is a real one. The Maximalist has no family and gets a plain base. */
+function starterWeapon(){const it=makeItem(1,0,'weapon');if(!it)return it;const b=BASE.weapon[0][0];it.base=it.bn=b.n;it.dmin=b.lo;it.dmax=b.hi;it.spd=b.s||0;it.crk=0;it.gr=0;it.aff=[];it.fam=null;
+  const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls);if(mine){const F=FAM[mine];it.dmin*=F.dm;it.dmax*=F.dm;it.spd+=F.sp;it.fam=mine;it.base=F.bases[0]}
+  it.dmin=Math.max(1,Math.round(it.dmin*.8));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*.8));it.name=it.base;it.starter=1;it.id=true;stampReq(it);return it}
 function classWeapon(il){const mine=Object.keys(FAM).find(k=>FAM[k].cls===G.cls);if(!mine)return null;const it=makeItem(Math.max(1,il|0),Math.random()<.35?2:1,'weapon');
   if(it.fam&&it.fam!==mine&&FAM[it.fam]){const old=FAM[it.fam];it.dmin=Math.max(1,Math.round(it.dmin/old.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax/old.dm));it.spd=(it.spd||0)-old.sp;it.fam=null}
   if(it.fam!==mine){const F=FAM[mine],nb=F.bases[it.tr!=null?it.tr:tierOf(it.il)];it.name=nb;it.base=nb;it.fam=mine;it.dmin=Math.max(1,Math.round(it.dmin*F.dm));it.dmax=Math.max(it.dmin+1,Math.round(it.dmax*F.dm));it.spd=(it.spd||0)+F.sp}
@@ -551,7 +555,7 @@ function weaponRole(it){
   return 'neutral'}
 function stampReq(it){
   if(!it||it.charm)return it;
-  if(it.loan||it.free||it.slot==='ring'||it.slot==='amulet'){it.reqMgt=0;it.reqRef=0;it.reqBnd=0;return it}
+  if(it.loan||it.free||it.starter||it.slot==='ring'||it.slot==='amulet'){it.reqMgt=0;it.reqRef=0;it.reqBnd=0;return it}
   /* A base with a drop level sets the requirement from that level, as Diablo's bases do; the rest keep item level. */
   const il=it.ql!=null?it.ql*1.08+1:(+it.il||0),q=it.q||0,bw=typeof baseOf==='function'&&baseOf(it),wt=bw&&bw.wt;let m=0,r=0,b=0;
   if(it.slot==='weapon'){const role=weaponRole(it);

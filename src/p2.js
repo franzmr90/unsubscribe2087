@@ -238,7 +238,7 @@ function dropWeights(tc,n){const T=TC[tc],rest=T.gold+T.item+T.stim;return{no:pa
 function dropFrom(tc,x,y,ml,minQ,forceU){const T=TC[tc],rest=T.gold+T.item+T.stim,no=partyNoWeight(T.no,rest,partyDropN());
   for(let i=0;i<T.picks;i++){let r=wpick([['no',no],['gold',T.gold],['item',T.item],['stim',T.stim]]);if((minQ||forceU)&&i===0)r='item';
     if(r==='gold')addDrop({cr:(3+ml*2)*rnd(.6,1.4)*Math.pow(G.cpi,.9)*(T.goldMul||1)*(EV&&EV.k==='stipend'?3:1)*GOLDM()},x,y);
-    else if(r==='stim')addDrop({pot:1},x,y);
+    else if(r==='stim')addDrop({pot:Math.random()<CELL.drop?2:1},x,y);
     else if(r==='item'){let q=rollQ(tc,i===0?minQ:0);if(forceU&&i===0)q=4;addDrop({it:makeItem(ml+ri(0,2),q,T.jewel&&Math.random()<.45?pick(JEW):null)},x,y)}}if(tc==='chest')charmFrom('champ',x,y)}
 
 /* ================= character ================= */
@@ -287,12 +287,12 @@ function calc(){
   if(s.pdr)s.pdr=Math.min(FORMULAS.brace.pdrCap,s.pdr);
   s.aspd+=s.wspd;if(typeof arcPace==='function')arcPace(s);if(G.st&&G.st.nextTier==='stim')s.cap=(s.cap||4)+1;s.mspd=Math.min(s.mspd,50);
   if(s.r_all)for(const k of RTK)s['r_'+k]=(s['r_'+k]||0)+s.r_all;
-  s.blow=typeof swingBlow==='function'?swingBlow(s):0;S=s;G.hp=Math.min(G.hp,S.maxHp);G.en=Math.min(G.en,S.maxEn);G.stims=Math.min(G.stims,S.cap);scrubItemBinds()}
+  s.blow=typeof swingBlow==='function'?swingBlow(s):0;S=s;G.hp=Math.min(G.hp,S.maxHp);G.en=Math.min(G.en,S.maxEn);G.stims=Math.min(G.stims,S.cap);G.cells=Math.min(G.cells||0,S.cap);scrubItemBinds()}
 function newGame(cls,sex){
-  G={v:2,cls,sex:sex==='f'?'f':'m',lvl:1,xp:0,sp:0,ap:0,sk:[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],slots:[0,-1,-1],at:{mgt:0,ref:0,vit:0,bnd:0},hp:9999,en:9999,credits:120,cpi:1,stims:3,bag:[],
+  G={v:2,cls,sex:sex==='f'?'f':'m',lvl:1,xp:0,sp:0,ap:0,sk:[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],slots:[0,-1,-1],at:{mgt:0,ref:0,vit:0,bnd:0},hp:9999,en:9999,credits:120,cpi:1,stims:3,cells:2,bag:[],
     eq:{weapon:null,helm:null,armor:null,gloves:null,boots:null,belt:null,ring:null,amulet:null},unlocked:1,wp:[],tier:0,maxTier:0,kills:0,deaths:0,ubiT:0,time:0,zone:0,
     sats:0,merc:null,sq:{},stash:[],q:{q1:0,q2:0,q3:0,q4:0,q5:0,q6:0,q7:0,q8:0,q9:0,q10:0},memos:[],marrow:false,disc:false,portal:null,chuteT:0,bossKills:0,seenIntro:false,god:false,statNote:1};ensureMouse();
-  G.eq.weapon=makeItem(1,0,'weapon');ZS={};freshState();calc();G.hp=S.maxHp;G.en=S.maxEn;
+  G.eq.weapon=starterWeapon();ZS={};freshState();calc();G.hp=S.maxHp;G.en=S.maxEn;
   G.walkNew=1;G.pre=1;playScene(PRE_INTRO,()=>startPlay())}
 
 /* ================= save ================= */
@@ -302,7 +302,7 @@ function encW(w){return{zi:w.zi,N:w.N,ml:w.ml,tier:w.tier,map:packTiles(w.map),w
 function decW(o){if(!o||typeof o!=='object')return null;try{const w=Object.assign({},o);w.map=unpackTiles(o.map);w.wh=unpackTiles(o.wh);w.seen=unpackTiles(o.seen);return w}catch(e){return null}}
 function keepGround(o){if(!o||!G)return;if(!Array.isArray(G.bag))G.bag=[];if(!Array.isArray(G.stash))G.stash=[];
   for(const d of (Array.isArray(o.drops)?o.drops:[])){if(!d)continue;if(d.it){if(bagCan(d.it))G.bag.push(d.it);else G.stash.push(d.it)}
-    else if(d.sat)G.sats=(G.sats||0)+(d.sat|0);else if(d.cr)G.credits=(G.credits||0)+Math.floor(+d.cr||0);else if(d.pot)G.stims=(G.stims||0)+1;
+    else if(d.sat)G.sats=(G.sats||0)+(d.sat|0);else if(d.cr)G.credits=(G.credits||0)+Math.floor(+d.cr||0);else if(d.pot===2)G.cells=(G.cells||0)+1;else if(d.pot)G.stims=(G.stims||0)+1;
     else if(d.word){G.words=G.words||{};G.words[d.word]=(G.words[d.word]||0)+1}}}
 function packSave(G0,zs,cur){const G2=Object.assign({},G0);G2.eq=Object.assign({},G0.eq||{});for(const sl of SLOTS)if(G2.eq[sl]&&G2.eq[sl].test)G2.eq[sl]=null;G2.bag=(G0.bag||[]).filter(it=>!(it&&it.test));G2.stash=(G0.stash||[]).filter(it=>!(it&&it.test));G2.cslots=(G0.cslots||[]).filter(it=>!(it&&it.test));if(G0.merc){G2.merc=Object.assign({},G0.merc);for(const sl of ['weapon','helm','armor'])if(G2.merc[sl]&&G2.merc[sl].test)G2.merc[sl]=null}delete G2._buyback;return{G:G2,zs,cur,opt:OPT,t:Date.now()}}
 function saveObj(){const zs={};for(const k in ZS)if(String(k).indexOf('g:')!==0)zs[k]=encW(ZS[k]);let cur=null;if(W&&P){if(!W.z.town&&!W.z.sim)zs[W.zi]=encW(W);cur={zi:W.zi,x:P.x,y:P.y};if(W.z.sim&&W.sim)cur.sim=W.sim.rush?{rush:1}:{wave:Math.max(1,W.sim.wave|0)}}const o=packSave(G,zs,cur);const bb=[];for(const r of BUYBACK)if(r&&r.it&&!r.it.test)bb.push({it:r.it,paid:r.paid|0,ask:r.ask|0,kind:r.kind||'brenda'});if(bb.length)o.buyback=bb;return o}
@@ -1380,6 +1380,9 @@ function castIndex(i){castWhy='';if(i>=0&&i<100&&P&&CLS[G.cls].sk[i])P.lastSk=CL
   const fk=forkOf(i);let cost=s.cost*(S.sp.hoodie?.75:1)*(fk.cost||1);if(P.freeThrow&&G.cls==='courier'&&(i===0||i===6||i===9||i===12)){cost=0;P.freeThrow=0}if(G.en<cost){if(leaving)cost=0;else{castWhy='wait';toast('Not enough energy');scRelay();sfx('err');return}}
   if(P.spot){let dx=P.spot.x-P.x,dy=P.spot.y-P.y;const d=Math.hypot(dx,dy)||.001;if(d>.05){const spec=aimSpec(i);if(spec&&spec.back){dx=-dx;dy=-dy}P.dir={x:dx/d,y:dy/d}}}else{const t=nearest(6.5);if(t)face(t)}G.en-=cost;P.cd[i]=s.cd*(1-Math.min(.6,S.cdr))*(fk.cd||1)*(G.sk[i]>=10?.8:1);skvPlay(G.cls,i,P.x,P.y,P.dir);poseStart(G.cls,i);mpNoteCast(i);if(!(G.cls==='anon'&&(i===3||i===1)&&P.stealth>0&&sl(11)&&!boonOn(11)))unstealth();sfx(SKS[G.cls][i]||'cast');if(G.cls==='witness'){P.witHold=1;P.witCast=1}P.fm={m:fk.dm||1,t:(G.fork||{})[i]==='refund'?2:1.2,k:(G.fork||{})[i],dt:skType(G.cls,i)};forkCast((G.fork||{})[i]);const na=W.allies.length;P.hitSk=i;try{SKF[G.cls][i](L,syn(i))}finally{P.hitSk=-1}for(let k=na;k<W.allies.length;k++)if(!W.allies[k].holdDt)W.allies[k].dt=skType(G.cls,i);for(const a of W.allies)if(a.per&&!a.dt)a.dt=skType(G.cls,i);forkAfter(i,L);castWhy='ok'}
 function stim(){if(mode!=='play')return;if(W.sub&&W.sub.mods.includes('dry')){toast('Stims do not work in these proceedings');sfx('err');return}if(G.stims<1){toast('No stims. Brenda sells them.');return}if(G.hp>=S.maxHp&&!(S.sp.repair&&G.en<S.maxEn))return;G.stims--;scStimBark(G.stims<1);heal(S.maxHp*.45);if(S.sp.repair)G.en=S.maxEn;sfx('stim');float(P.x,P.y,'+stim','#7be495');parts(P.x,P.y,10,['#7be495','#fff'],1.5,1.5)}
+/* a battery: the belt's energy draught. 40% of the pool at once, carried beside the stims up to the same belt size */
+function battery(){if(mode!=='play')return;if(W.sub&&W.sub.mods.includes('dry')){toast('Batteries do not work in these proceedings');sfx('err');return}if((G.cells||0)<1){toast('No batteries. Brenda sells them.');return}if(G.en>=S.maxEn)return;if(G.time-(P.cellAt??-9)<.5)return;
+  G.cells--;P.cellAt=G.time;G.en=Math.min(S.maxEn,G.en+S.maxEn*CELL.en);sfx('stim');float(P.x,P.y,'+energy','#6bc8ff');parts(P.x,P.y,10,['#6bc8ff','#fff'],1.5,1.5)}
 function stimPackItem(){const it={name:'Stim',base:'Stim',q:1,il:1,stim:1,free:1,req:1,reqMgt:0,reqRef:0,reqBnd:0,aff:[],id:true,val:0,fl:STIM.pack};if(typeof stampReq==='function')stampReq(it);return it}
 function beltHasRoom(){return (G.stims||0)<((S&&S.cap)||0)}
 function giveStim(){if(beltHasRoom()){G.stims=(G.stims||0)+1;return 'belt'}const it=stimPackItem();if(typeof bagCan==='function'&&bagCan(it)){G.bag.push(it);if(typeof arcBarge==='function')arcBarge();return 'pack'}if(typeof packFullCue==='function')packFullCue();return 'full'}
@@ -1529,7 +1532,7 @@ function pickAt(wx,wy){
   for(const p of W.portals)take('use',p,portalLabel(p),null,null,p.x,p.y,()=>usePortal(p),1.35,1.25);
   if(W.z.town&&G.portal&&!W.z.pre)take('use',null,'Portal home',null,null,12.5,11.5,()=>usePortal({kind:'back'}),1.25,1.15);
   for(const d of W.drops){
-    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot?'stim':d.cr?'credits':null;
+    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
     if(!nm)continue;
     take('item',d,nm,null,null,d.x,d.y,()=>{d.force=1},.95,.9)}
   for(const o of W.objs){if(o.used)continue;let name=null,fn=null;
@@ -1555,7 +1558,7 @@ function pickScreen(vx,vy){
   for(const p of W.portals)cons('use',p,portalLabel(p),null,null,p.x,p.y,()=>usePortal(p),1.35,34);
   if(W.z.town&&G.portal&&!W.z.pre)cons('use',null,'Portal home',null,null,12.5,11.5,()=>usePortal({kind:'back'}),1.25,34);
   for(const d of W.drops){
-    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot?'stim':d.cr?'credits':null;
+    const nm=d.it?(d.it.id?d.it.name:(d.it.base||'Item')):d.word?d.word:d.sat?'sats':d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
     if(!nm)continue;
     cons('item',d,nm,null,null,d.x,d.y,()=>{d.force=1},.95,26)}
   for(const o of W.objs){if(o.used)continue;let name=null,fn=null;
@@ -1716,7 +1719,7 @@ function drawHover(){
   if(keys.AltLeft||keys.AltRight){
     for(const d of W.drops){
       if(!(d.t>.3)||d.it)continue;
-      const nm=d.word?('\u201c'+d.word+'\u201d'):d.sat?(d.sat+' sats'):d.pot?'stim':d.cr?'credits':null;
+      const nm=d.word?('\u201c'+d.word+'\u201d'):d.sat?(d.sat+' sats'):d.pot===2?'battery':d.pot?'stim':d.cr?'credits':null;
       if(nm)label(SX(d.x,d.y),SY(d.x,d.y)-20,nm,'#ffe36b','700 10px Cinzel,serif')}}
   if(MO&&MO.k==='move'){
     const X=SX(MO.x,MO.y),Y=SY(MO.x,MO.y);
@@ -1866,6 +1869,7 @@ function update(dt){
     if(d.sat){const n=Math.ceil(d.sat*(W.merc&&W.merc.hp>0&&G.merc.k==='node'?1.5:1)*(repRank('btc')>=2?1.25:1)*(S.sp.coldwallet?1.25:1));G.sats+=n;float(P.x,P.y,'+'+n+' sats','#f7931a');sfx('coin');W.drops.splice(W.drops.indexOf(d),1);continue}
     /* The pickup line prints whole credits, so the purse gains that floor. */
     if(d.cr){const v=Math.floor(d.cr*(1+S.gold/100));G.credits+=v;if(v){float(P.x,P.y,'+'+fmt(v),'#ffe36b');sfx('coin')}}
+    else if(d.pot===2){if((G.cells||0)>=S.cap)continue;G.cells=(G.cells||0)+1;float(P.x,P.y,'+battery','#6bc8ff');toast('Battery');sfx('pick')}
     else if(d.pot||(d.it&&d.it.stim)){const where=giveStim();if(where==='full')continue;float(P.x,P.y,'+stim','#7be495');toast('Stim');sfx('pick')}
     else if(d.it.charm){charmNormalize(d.it);if(!bagCan(d.it)){packFullCue();continue}G.bag.push(d.it);sfx('pick');float(P.x,P.y,lootName(d),lootCol(d));toast(lootName(d))}
     else{if(!d.force&&skipPick(d.it))continue;if(!bagCan(d.it)){packFullCue();continue}G.bag.push(d.it);sfx('pick');float(P.x,P.y,lootName(d),lootCol(d));if(typeof canWear==='function'?canWear(d.it):(d.it.id&&G.lvl>=d.it.req&&!d.it.charm)){const dl=itemDelta(d.it),emp=!G.eq[d.it.slot];if(emp||(OPT.autoEq&&dl>.01)){equipFromBag(G.bag.indexOf(d.it));toast('Equipped '+d.it.name);W.drops.splice(W.drops.indexOf(d),1);continue}if(dl>.2&&(!SWAP||dl>SWAP.d))SWAP={it:d.it,d:dl,t:8}}toast(d.it.id?d.it.name:'Unidentified '+d.it.base)}
