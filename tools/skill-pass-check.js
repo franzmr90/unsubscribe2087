@@ -47,6 +47,8 @@ const wait=ms=>p.waitForTimeout(ms);
 
 /* 2. Last Shift: nothing on the cast, the blow after the wind-up */
 let r=await p.evaluate(()=>{__stage('scrapper',14);const h0=__hp();__g.cast(0);return {h0,h1:__hp(),wait:__g.P.castWait}});
+const swingErr=await p.evaluate(()=>{const P=__g.P,w=P.castWait;P.castWait=0;P.atk=0;let e='';try{__g.attack()}catch(x){e=x.message}P.castWait=w;return e});
+ok(!swingErr,'a swing during the Last Shift wind-up does not throw'+(swingErr?' ('+swingErr+')':''));
 await wait(1300);
 let r2=await p.evaluate(()=>({h:__hp(),stun:__g.W.ents.some(e=>e.stun>0&&Math.abs(e.x-__g.P.x)<4)}));
 ok(r.wait>.5&&r.h1===r.h0,'Last Shift winds up first (castWait '+r.wait.toFixed(2)+')');

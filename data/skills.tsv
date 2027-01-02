@@ -24,7 +24,7 @@ hacker	7	Black Storm	BLACK\nSTORM	active	30	12	dmg=pct(.7+.12*L)	Call a storm on
 hacker	8	Botnet	BOTNET	active	30	20	sec=15+L; dmg=pct(.4+.07*L)	Hijack three drones for {sec}s. Each bite deals {dmg}.	5:8,6:4
 hacker	9	Zero Day		passive			deadly=3*L; dmg=pct(2+.1*L)	Passive. +{deadly}% deadly strike chance, and deadly strikes deal {dmg}.	
 hacker	10	Ground Fault	GROUND\nFAULT	active	14	6	sec=fixed1(3.2+.15*L); dmg=pct(.4+.06*L)	A line of heat on the floor for {sec}s, {dmg} every half second. Casting it locks your hands for a moment.	4:8,11:6
-hacker	11	Cron Job	CRON\nJOB	active	16	8	dmg=pct(.5+.08*L)	Schedule a strike on a spot. About 1.6 seconds later it runs: {dmg} Noise to everything there. Walking away does not cancel it.	4:8,10:6
+hacker	11	Cron Job	CRON\nJOB	active	16	8	dmg=pct(.5+.08*L)	Schedule a storm on a spot. About 1.6 seconds later it runs: {dmg} Noise to everything there, every half second for 3 seconds. Walking away does not cancel it.	4:8,10:6
 hacker	12	Schema		passive			element=schema; bonus=8*L	Passive. You work in one element{element}. Damage of that type gains +{bonus}%. The other two do not. Sister Null can make you choose again. Dying cannot.	
 hacker	13	Step Back	STEP\nBACK	active	8	4	dmg=pct(.8+.15*L)	About four paces back along your facing. Where you stood, a Surge pop hits for {dmg} and stuns for half a second.	4:10
 hacker	14	Patched		passive			barrier=round((10+2*L)); cap=round(20+2*L)	Passive. {barrier}% of the Surge damage you deal becomes a barrier, up to {cap}% of your life. Nothing, if your Schema is Heat or Noise.	
